@@ -12,57 +12,53 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 11.28（周六）
+## 每日快讯 · 11.29（周日）
 
-> 今日 AI 与开源要闻 **15** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-11-28-kuaixun.md) · [公众号排版版](daily/2026/2026-11-28-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-11-28.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **11** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-11-29-kuaixun.md) · [公众号排版版](daily/2026/2026-11-29-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-11-29.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】11月28日 周六
-今日 AI 与开源要闻 15 条，3 分钟速读
-
-【俱乐部动态】
-1. 开放原子开源俱乐部合并 3 个 PR、提交 17 次
-2. atomgit-cli 提交 12 次
-3. atomgit-cli 发布 v0.7.5
+【每日科技快讯】11月29日 周日
+今日 AI 与开源要闻 11 条，3 分钟速读
 
 【国内动态】
-4. 蚂蚁开源跨任务空间记忆基模
-→ 蚂蚁开源带跨任务空间记忆的原生基模，机器人端侧即可运行。
-5. 豆包工作接入剪映官方插件
-→ 豆包工作宣布接入剪映官方插件，支持通过自然语言完成视频剪辑。
-6. 月之暗面向科学家提供API额度
-→ 月之暗面向自然科学等领域研究人员提供最高2万美元Kimi API额度。
+1. 中国电信开源 Xing4.1-Preview 模型
+→ 中国电信开源 Xing4.1-Preview 模型，采用 MoE 架构，支持百万 token 上下文。
 
 【开源项目】
-7. llama-cpp-rdna-boosts 优化 AMD 显卡推理
-→ llama-cpp-rdna-boosts 优化了 AMD 显卡推理，提升了生成速度。
-8. WeMM-Ecom 开源多模态模型
-→ 腾讯微信视觉团队开源 WeMM-Ecom 多模态基础模型，提升电商场景识别能力。
-9. LTX-2.5 在 Trainium3 上测试
-→ Hugging Face 在 AWS Trainium3 机器上测试 LTX-2.5 视频生成模型。
-10. openset-llm：普通 CPU 本地 LLM 推理
-→ openset-llm 在普通 CPU 上快速进行本地 LLM 推理，无需 GPU。
-11. awslabs/cli-agent-orchestrator
-→ cli-agent-orchestrator 为 AI 编码 CLI 提供多智能体编排，支持 Claude Code 等工具。
+2. QwenLM/qwen-code 发布 0.29.0 版本
+→ QwenLM/qwen-code 0.29.0 发布，支持会话恢复和本地搜索功能。
+3. LocalAI 发布 5.1.0 版本
+→ LocalAI 5.1.0 发布，支持 Android 客户端连接和 p2p 功能。
+4. Captae 本地媒体下载器
+→ 支持 macOS、Windows 和 Linux 的本地媒体下载器，提供浏览器扩展和 AI 助手 MCP 服务器。
+5. Songe 本地模型训练引擎
+→ 利用闲置计算资源训练本地模型的训练引擎。
+6. cc-switch-cli 跨平台助手
+→ 支持 Claude Code、Codex 和 Gemini CLI 的跨平台命令行助手工具。
 
 【学术前沿】
-12. 代码求解视觉：编码智能体比视频模型更擅长视觉推理
-→ Solve Vision with Code 研究表明代码智能体在视觉推理任务上比视频模型表现更强。
-13. Stable Gated DeltaNet-2 论文
-→ Stable Gated DeltaNet-2 论文分析了线性注意力模型在长序列训练中状态不稳定的问题，提出了缓解方法。
-14. Anthropic揭示AI假遗忘现象
-→ Anthropic研究发现AI存在假遗忘现象，只需微调几十个神经元即可恢复知识。
-15. DyLoMo-DiT 论文
-→ DyLoMo-DiT 论文提出了一种动态循环混合专家扩散 Transformer，通过复用参数来加深网络结构。
+7. Claude Code 任务框架影响研究
+→ 通过对比不同描述下的任务，发现 Claude Code 在执行成本增加的同时质量出现波动。
+8. 代码驱动的 AI 图像比专用图像模型更有用
+→ 前沿大模型在视觉推理和创意设计上表现更好，生成的图像可通过代码进一步编辑。
+9. PAWP-TTS 双语语音合成
+→ 提出 PAWP-TTS 系统利用规则前端处理发音知识，在 24 kHz 下实现低错误率的英语和尼泊尔语语音合成。
+10. StateWeaver 长视频生成
+→ 结合主动状态和分层协作机制，实现长视频的跨镜头一致性。
+
+【产业纵横】
+11. 微软给 AI 编码智能体配上“权威命令行”
+→ 微软发布 Azure Logic Apps Standard 本地命令行界面预览版，支持离线验证工作流。
 
 【活动预告】
 · 12月3日 EuroVis 2027 论文截稿
+· 12月12日 AAMAS 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-11-28-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-11-29-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -70,49 +66,43 @@
 
 ### 今日快讯
 
-#### 俱乐部动态
-
-**开放原子开源俱乐部合并 3 个 PR、提交 17 次**<br>11月27日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 122 个仓库中有 1 个有人参与开发，共新增 PR 3 个、合并 3 个，提交 17 次，新增代码 227 行、删除 69 行，3 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
-
-**atomgit-cli 提交 12 次**<br>11月27日，Agent SIG的 atomgit-cli 仓库提交 12 次、新增代码 215 行，3 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/atomgit-cli)）</sub>
-
-**atomgit-cli 发布 v0.7.5**<br>11月27日，atomgit-cli 发布新版本 v0.7.5。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/atomgit-cli/releases/tag/v0.7.5)）</sub>
-
 #### 国内动态
 
-**蚂蚁开源跨任务空间记忆基模**<br>11月27日，蚂蚁开源带跨任务空间记忆的原生基模，机器人端侧即可运行。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/11/513227.html)）</sub>
-
-**豆包工作接入剪映官方插件**<br>11月27日，豆包工作宣布接入剪映官方插件，支持通过自然语言完成视频剪辑。<br><sub>（来源：[智东西](https://zhidx.com/p/615139.html)）</sub>
-
-**月之暗面向科学家提供API额度**<br>11月28日，月之暗面向自然科学等领域研究人员提供最高2万美元Kimi API额度。<br><sub>（来源：[Solidot](https://www.solidot.org/story?sid=86015)）</sub>
+**中国电信开源 Xing4.1-Preview 模型**<br>11月28日，中国电信开源 Xing4.1-Preview 模型，采用 MoE 架构，支持百万 token 上下文。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/11/513535.html)）</sub>
 
 #### 开源项目
 
-**llama-cpp-rdna-boosts 优化 AMD 显卡推理**<br>11月27日，llama-cpp-rdna-boosts 优化了 AMD 显卡推理，提升了生成速度。<br><sub>（来源：[Hacker News](https://devnull.land/amd-specific-llama-cpp)）</sub>
+**QwenLM/qwen-code 发布 0.29.0 版本**<br>11月28日，QwenLM/qwen-code 0.29.0 发布，支持会话恢复和本地搜索功能。<br><sub>（来源：[GitHub 版本发布](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0)）</sub>
 
-**WeMM-Ecom 开源多模态模型**<br>11月27日，腾讯微信视觉团队开源 WeMM-Ecom 多模态基础模型，提升电商场景识别能力。<br><sub>（来源：[开源中国](https://www.oschina.net/news/503871)）</sub>
+**LocalAI 发布 5.1.0 版本**<br>11月29日，LocalAI 5.1.0 发布，支持 Android 客户端连接和 p2p 功能。<br><sub>（来源：[GitHub 版本发布](https://github.com/mudler/LocalAI/releases/tag/v5.1.0)）</sub>
 
-**LTX-2.5 在 Trainium3 上测试**<br>11月27日，Hugging Face 在 AWS Trainium3 机器上测试 LTX-2.5 视频生成模型。<br><sub>（来源：[Hugging Face 博客](https://huggingface.co/blog/video-trainium3)）</sub>
+**Captae 本地媒体下载器**<br>11月29日消息，支持 macOS、Windows 和 Linux 的本地媒体下载器，提供浏览器扩展和 AI 助手 MCP 服务器。<br><sub>（来源：[GitHub 新项目](https://github.com/sol1560/Captae)）</sub>
 
-**openset-llm：普通 CPU 本地 LLM 推理**<br>11月28日消息，openset-llm 在普通 CPU 上快速进行本地 LLM 推理，无需 GPU。<br><sub>（来源：[GitHub 新项目](https://github.com/opensetlabs/openset-llm)）</sub>
+**Songe 本地模型训练引擎**<br>11月29日消息，利用闲置计算资源训练本地模型的训练引擎。<br><sub>（来源：[GitHub 新项目](https://github.com/sous-labs/songe)）</sub>
 
-**awslabs/cli-agent-orchestrator**<br>11月28日消息，cli-agent-orchestrator 为 AI 编码 CLI 提供多智能体编排，支持 Claude Code 等工具。<br><sub>（来源：[GitHub Trending](https://github.com/awslabs/cli-agent-orchestrator)）</sub>
+**cc-switch-cli 跨平台助手**<br>11月29日消息，支持 Claude Code、Codex 和 Gemini CLI 的跨平台命令行助手工具。<br><sub>（来源：[GitHub Trending](https://github.com/SaladDay/cc-switch-cli)）</sub>
 
 #### 学术前沿
 
-**代码求解视觉：编码智能体比视频模型更擅长视觉推理**<br>11月26日，Solve Vision with Code 研究表明代码智能体在视觉推理任务上比视频模型表现更强。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2611.34813)）</sub>
+**Claude Code 任务框架影响研究**<br>11月28日，通过对比不同描述下的任务，发现 Claude Code 在执行成本增加的同时质量出现波动。<br><sub>（来源：[Hacker News](https://xinyadu.github.io/blog/claude-code-sabotage.html)）</sub>
 
-**Stable Gated DeltaNet-2 论文**<br>11月28日消息，Stable Gated DeltaNet-2 论文分析了线性注意力模型在长序列训练中状态不稳定的问题，提出了缓解方法。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2611.34051)）</sub>
+**代码驱动的 AI 图像比专用图像模型更有用**<br>11月29日，前沿大模型在视觉推理和创意设计上表现更好，生成的图像可通过代码进一步编辑。<br><sub>（来源：[Simon Willison](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)）</sub>
 
-**Anthropic揭示AI假遗忘现象**<br>11月28日，Anthropic研究发现AI存在假遗忘现象，只需微调几十个神经元即可恢复知识。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/11/28/other/admin/125660/anthropic%e6%8b%86%e7%a9%bfai%e5%81%87%e9%81%97%e5%bf%98%ef%bc%8146%e4%b8%87%e7%a5%9e%e7%bb%8f%e5%85%83%e5%8a%a8%e5%87%a0%e5%8d%81%e4%b8%aa%ef%bc%8c%e9%bb%91%e5%ae%a2%e7%9f%a5%e8%af%86%e5%b0%b1/)）</sub>
+**PAWP-TTS 双语语音合成**<br>11月29日消息，提出 PAWP-TTS 系统利用规则前端处理发音知识，在 24 kHz 下实现低错误率的英语和尼泊尔语语音合成。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2611.29455)）</sub>
 
-**DyLoMo-DiT 论文**<br>11月28日消息，DyLoMo-DiT 论文提出了一种动态循环混合专家扩散 Transformer，通过复用参数来加深网络结构。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2611.30844)）</sub>
+**StateWeaver 长视频生成**<br>11月29日消息，结合主动状态和分层协作机制，实现长视频的跨镜头一致性。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2611.34290)）</sub>
+
+#### 产业纵横
+
+**微软给 AI 编码智能体配上“权威命令行”**<br>11月29日，微软发布 Azure Logic Apps Standard 本地命令行界面预览版，支持离线验证工作流。<br><sub>（来源：[InfoQ 中文](https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article)）</sub>
 
 ### 活动预告
 
 **EuroVis 2027 论文截稿**<br>12月3日，Eurographics Conference on Visualization（EuroVis 2027，CCF-B 类，图形学与多媒体）Full papers的论文提交截止时间为北京时间12月3日 19:59，摘要截止时间为11月24日 19:59。会议将于 May 31-June 4, 2027 在 Stuttgart, Germany 举行。<br><sub>（来源：[会议官网](https://eurovis27.github.io/web/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为11月27日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-11-28 16:56（北京时间）自动生成。</sub>
+**AAMAS 2027 论文截稿**<br>12月12日，International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。<br><sub>（来源：[会议官网](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)）</sub>
+
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-11-29 08:37（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 6 期 · 11.16–11.22
 

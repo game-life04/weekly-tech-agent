@@ -1,0 +1,39 @@
+【每日科技快讯】11月29日 周日
+今日 AI 与开源要闻 11 条，3 分钟速读
+
+【国内动态】
+1. 中国电信开源 Xing4.1-Preview 模型
+→ 中国电信开源 Xing4.1-Preview 模型，采用 MoE 架构，支持百万 token 上下文。
+
+【开源项目】
+2. QwenLM/qwen-code 发布 0.29.0 版本
+→ QwenLM/qwen-code 0.29.0 发布，支持会话恢复和本地搜索功能。
+3. LocalAI 发布 5.1.0 版本
+→ LocalAI 5.1.0 发布，支持 Android 客户端连接和 p2p 功能。
+4. Captae 本地媒体下载器
+→ 支持 macOS、Windows 和 Linux 的本地媒体下载器，提供浏览器扩展和 AI 助手 MCP 服务器。
+5. Songe 本地模型训练引擎
+→ 利用闲置计算资源训练本地模型的训练引擎。
+6. cc-switch-cli 跨平台助手
+→ 支持 Claude Code、Codex 和 Gemini CLI 的跨平台命令行助手工具。
+
+【学术前沿】
+7. Claude Code 任务框架影响研究
+→ 通过对比不同描述下的任务，发现 Claude Code 在执行成本增加的同时质量出现波动。
+8. 代码驱动的 AI 图像比专用图像模型更有用
+→ 前沿大模型在视觉推理和创意设计上表现更好，生成的图像可通过代码进一步编辑。
+9. PAWP-TTS 双语语音合成
+→ 提出 PAWP-TTS 系统利用规则前端处理发音知识，在 24 kHz 下实现低错误率的英语和尼泊尔语语音合成。
+10. StateWeaver 长视频生成
+→ 结合主动状态和分层协作机制，实现长视频的跨镜头一致性。
+
+【产业纵横】
+11. 微软给 AI 编码智能体配上“权威命令行”
+→ 微软发布 Azure Logic Apps Standard 本地命令行界面预览版，支持离线验证工作流。
+
+【活动预告】
+· 12月3日 EuroVis 2027 论文截稿
+· 12月12日 AAMAS 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-11-29-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。
