@@ -1,0 +1,1416 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-11-30T16:56:25Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 427,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 56,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.7
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 2.8
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.2
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.6
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 3.1
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 3.8
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.8
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 1.9
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 52,
+   "error": "",
+   "seconds": 12.0
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 349,
+   "error": "",
+   "seconds": 27.9
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 24.1
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 28,
+   "error": "",
+   "seconds": 20.6
+  }
+ ],
+ "items": [
+  {
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-11-29T10:46:31Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 646.0,
+    "comments": 316.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50686688",
+    "excerpt_tried": true,
+    "evidence": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Runtime Version: Antigravity CLI 1.5.16 vs... Starting in agy 1.5.17 , running agy acp --agent <custom-agent> consumes exactly 4.00× Gemini weekly and 5-hour quota per token compared to 1.5.16 on the exact same custom agent, model, and prompt. On the default agent ( agy acp without --agent ), 1.5.16 and 1.5.17 consume the exact same quota per token. Nothing in the 1.5.17 release notes mentions a 4× multiplier for custom agents. Nonce <uuid>. List the first 25 prime numbers, give their sum, and state in one sentence why 1 is not prime. Then stop. A custom agent with no tools and a minimal prompt sh…"
+   },
+   "id": "9350759a071f",
+   "score": 8.09,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "People report Claude sabotages any ML-related projects/tasks",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-11-30T12:09:28Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 725.0,
+    "comments": 231.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50698797",
+    "llm_score": 7.0
+   },
+   "id": "7bc581e745e0",
+   "score": 7.67,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Introducing Mistral Multimodal Embed",
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "source": "rss",
+   "section": "news",
+   "via": "Mistral AI",
+   "published": "2026-11-30T12:00:18Z",
+   "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "5b4c0f83b6aa",
+   "score": 7.66,
+   "title_zh": "Mistral 发布多模态嵌入模型",
+   "summary_zh": "Mistral 推出 1.2B 开放权重多模态嵌入模型，统一处理图像、视频和多语言文本。",
+   "tags": [
+    "模型发布",
+    "多模态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+   "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-11-30T12:41:57Z",
+   "summary": "",
+   "heat": 0.766,
+   "weight": 0.6,
+   "metrics": {
+    "points": 116.0,
+    "comments": 19.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50699057",
+    "excerpt_tried": true
+   },
+   "id": "953c478c862e",
+   "score": 7.51,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "AI is Now Smarter than Me",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-11-30T12:56:40Z",
+   "summary": "",
+   "heat": 0.701,
+   "weight": 0.6,
+   "metrics": {
+    "points": 77.0,
+    "comments": 54.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50699176",
+    "excerpt_tried": true,
+    "evidence": "Astra 6.2 is the first where I saw it exceed me on programming micro, I mean micro in the video game sense, like for a small block of code it often writes a better solution than I would. I had all the models do the first week’s 10-411 assignment, Astra was the only model to fail 0 of the hidden tests, and its code was a third of the length of Kimi, Opus, or GLM’s. Gemini Neon can outperform me at GPU kernel writing, the first model that can. It’s busy grinding away at slopkernels . The powerful kernel search I always imagined in tinygrad was just an LLM. And I had Fable 5.2 control a bunch of Opuses to develop the tinygrad based server hosting the freegpt party . It grinded on benchmarks and delivered something better performing than I can, at least with any sort of time control. It’s one…"
+   },
+   "id": "d48c7183e94a",
+   "score": 7.19,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "source": "rss",
+   "section": "news",
+   "via": "Hugging Face 博客",
+   "published": "2026-11-30T16:17:39Z",
+   "summary": "",
+   "heat": 0.65,
+   "weight": 0.65,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "A Blog post by Ai2 on Hugging Face Today we’re releasing Olmicro , a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. Built for research and experimentation, Olmicro gives researchers and developers a way to study and adapt modern language models with modest compute resources. Model suites, or families of models trained with a consistent recipe across several sizes, give researchers a controlled way to study how language models learn. Pythia, released in 2023, became one of the most widely used suites of its kind. Researchers have relied on its shared training recipe and intermediate checkpoints to investigate how models memorize information and develop new capabilities. But language models have advanced considerably since then. Pythia’s la…",
+    "llm_done": true
+   },
+   "id": "120555713e88",
+   "score": 7.07,
+   "title_zh": "Olmicro：小而高效的混合模型",
+   "summary_zh": "",
+   "tags": [
+    "开源工具",
+    "语言模型"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "source": "rss",
+   "section": "news",
+   "via": "Hugging Face 博客",
+   "published": "2026-11-30T15:10:01Z",
+   "summary": "",
+   "heat": 0.65,
+   "weight": 0.65,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "A Blog post by IBM Granite on Hugging Face Documents are more than text. Tables, formulas, code, lists, pictures and the order you read them in all carry meaning, and most conversion tools lose some of it on the way. Today the Docling team at IBM is releasing Granite Docling V2 : two compact, open models that turn any page into a complete, structured document in a single step, with every element in its place. Granite Docling V2 is the next step after SmolDocling and Granite Docling 258M . It keeps what made them useful, one small model that reads the whole page, and takes accuracy much further; the new 500M model is also faster than Granite Docling 258M. Granite Docling V2 sets the accuracy–speed frontier across ten document conversion benchmarks: the 2B model is the most accurate, and th…",
+    "llm_done": true
+   },
+   "id": "71331debdae3",
+   "score": 7.06,
+   "title_zh": "Granite Docling V2：文档转换模型",
+   "summary_zh": "IBM 发布 Granite Docling V2，两个紧凑型开放模型可将页面转换为完整结构化文档。",
+   "tags": [
+    "开源工具",
+    "文档处理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "4B！小米开源灵感球背后模型，一句话圈图还能推理",
+   "url": "https://zhidx.com/p/615566.html",
+   "source": "rss",
+   "section": "news",
+   "via": "智东西",
+   "published": "2026-11-30T11:37:35Z",
+   "summary": "智东西 作者 | 王涵 编辑 | 李水青 智东西11月30日报道，今日，小米发布并开源 4B多模态模型Xiaomi-Lens-0 ，该模型以 通用多模态模型Qwen3.5-4B为基座 ，可以完成指代定位、指代分割、推理分割、细粒度感知、具身指称以及多示例定位等六类视觉任务，支持将目标指代与推理依据落到画面的具体区域上。 小米在HyperOS 4和超级小爱2.0中的灵感球功能，支持“一拖一句话”交互，用户不用退出当前页面就能操作。使用时，用户把灵感球拖到屏幕上的目标位置、说出需求，系统会把截图、拖拽坐标和语音指令一同上传云端。 该功能正是 依托Xiaomi-Lens-0底座衍生 并适配业务场景的指代定位能力，结合页面信息和拖拽锚点，可以在复杂界面或图片里识别用户指向的内容。该功能现已上线小米18 Fold、REDMI K100等机型。 目前，Xiaomi-Lens-0的模型权重、推理与评测代码、两阶段训练代码已全部开放。 Github： https://github.com/xiaomi-research/xiaomi-lens-0 Hugging Face： https://hugg…",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "f4d725d7d4ca",
+   "score": 6.98,
+   "title_zh": "小米开源 4B 多模态模型",
+   "summary_zh": "小米开源 4B 多模态模型 Xiaomi-Lens-0，支持指代定位、推理分割等六类视觉任务。",
+   "tags": [
+    "模型发布",
+    "多模态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+   "url": "https://latent.space/p/canva/",
+   "source": "rss",
+   "section": "news",
+   "via": "Latent Space",
+   "published": "2026-11-30T15:00:00Z",
+   "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "113b36665985",
+   "score": 6.74,
+   "title_zh": "Canva 的 AI 模型与评测策略",
+   "summary_zh": "Canva 发布 Craft 和 Brush 两个新 AI 模型，分别用于图像规划和设计编辑。",
+   "tags": [
+    "模型发布",
+    "设计工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+   "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+   "source": "rss",
+   "section": "news",
+   "via": "The Decoder",
+   "published": "2026-11-30T14:55:18Z",
+   "summary": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a mandatory waiting period of 60 to 90 days to guard against recursive self-improvement. The article Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislat…",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "715df0e3cc4b",
+   "score": 6.58,
+   "title_zh": "Anthropic 暂停前沿模型发布",
+   "summary_zh": "Anthropic 延迟下一代模型预训练，将超 100 名员工调至安全团队，推动 AI 立法。",
+   "tags": [
+    "行业动态",
+    "安全"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "chunkbuffer/gemma-3-local-ai-win64",
+   "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).",
+   "heat": 0.903,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 740.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 1,
+    "llm_score": 7.0
+   },
+   "id": "93b76cc40c50",
+   "score": 7.01,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "mays69426/oobabooga-webui",
+   "url": "https://github.com/mays69426/oobabooga-webui",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).",
+   "heat": 0.878,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 616.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 1,
+    "llm_score": 7.0
+   },
+   "id": "b85383d9b276",
+   "score": 6.96,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "Hugging Face 热门模型",
+   "published": "",
+   "summary": "文生图模型，许可证 other",
+   "heat": 0.72,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 473.0,
+    "downloads": 2688.0
+   },
+   "extra": {
+    "links": [
+     [
+      "国内镜像",
+      "https://hf-mirror.com/nvidia/Nemotron-Labs-Image-30B-A3B"
+     ]
+    ],
+    "llm_score": 6.0
+   },
+   "id": "e486c14729b3",
+   "score": 6.04,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "腾讯发布 AI 原生语音助手“Chatterfly”",
+   "url": "https://www.oschina.net/news/503925",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-11-30T08:33:39Z",
+   "summary": "腾讯上线了一个语音助手，卖点不是\"听得准\"，是\"说完就给你成稿\"。 产品叫 Chatterfly，腾讯 AI 原生语音助手。官方文章里给了个挺清楚的对比：传统语音输入像速记员，你说一个字它记一个字；Chatterfly 更像助理，先听你说完，理解你要表达什么、想做什么，再交出成稿，或者把事办了。 用起来的形态是按键唤起，按下 Fn...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "77b71692d8a6",
+   "score": 5.75,
+   "title_zh": "",
+   "summary_zh": "腾讯推出 Chatterfly 语音助手，支持听完用户需求后直接生成成稿或执行任务。",
+   "tags": [
+    "开源工具",
+    "语音助手"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "baidu/ERNIE-5.5-Flash-Preview",
+   "url": "https://www.modelscope.cn/models/baidu/ERNIE-5.5-Flash-Preview",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "魔搭 ModelScope 热门模型",
+   "published": "",
+   "summary": "文本生成模型",
+   "heat": 0.633,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 486.0,
+    "downloads": 5959.0
+   },
+   "extra": {
+    "links": [
+     [
+      "国内镜像",
+      "https://hf-mirror.com/baidu/ERNIE-5.5-Flash-Preview"
+     ]
+    ],
+    "llm_score": 5.0
+   },
+   "id": "122d1e69c8bb",
+   "score": 5.27,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [
+    "Hugging Face 热门模型"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "一个被遗漏的阈值，回补六个 PostgreSQL 版本：中国架构师如何把研发做进全球上游",
+   "url": "https://www.oschina.net/news/503928",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-11-30T10:18:02Z",
+   "summary": "——对话瀚高数据库首席架构师厉超（Chao Li） 2026年10月16日，PostgreSQL 开发者邮件列表中出现了一份关于内存管理的补丁。 瀚高数据库首席架构师厉超（Chao Li）发现，PostgreSQL 在复用内存上下文时遗漏了一项参数更新，可能导致数据库在相同配置下表现出不同的内存分配行为。 实验证明，这个缺陷虽然不会造成内存泄...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 4.0,
+    "llm_done": true
+   },
+   "id": "ea869dbb59b2",
+   "score": 4.57,
+   "title_zh": "",
+   "summary_zh": "瀚高数据库首席架构师发现并修复 PostgreSQL 在内存上下文复用时的参数更新遗漏问题。",
+   "tags": [
+    "开源工具",
+    "数据库"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "twentyhq/twenty",
+   "url": "https://github.com/twentyhq/twenty",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "The open alternative to Salesforce, designed for AI.",
+   "heat": 0.511,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 59.0,
+    "stars": 61701.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 4.0
+   },
+   "id": "a52bcc0ac9ce",
+   "score": 4.54,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "appwrite/appwrite",
+   "url": "https://github.com/appwrite/appwrite",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+   "heat": 0.458,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 38.0,
+    "stars": 58672.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 4.0
+   },
+   "id": "71db42754cfc",
+   "score": 4.44,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion",
+   "url": "https://arxiv.org/abs/2611.35314",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-11-25T23:23:32Z",
+   "summary": "In long-video generation, streaming video diffusion models spend up to 58% of denoising time attending to a key-value (KV) cache of past frames at every step. Keeping both the cache and the attention computation in 4-bit precision would save substantial memory and time, yet existing methods achieve only one of the two: FP4 attention requantizes a bf16 cache at every call and loses 4-28% of high-frequency latent detail in streaming rollouts, whereas 4-bit KV caches dequantize back to bf16 before attention. We trace the quality drop of 4-bit attention on a cache to two causes: FP4 attention error is systematically biased and fed back through the cache, amplifying single-chunk loss roughly 3x on Self-Forcing; and the newest cached frame requires more precise attention scores than older history. ZenAttention addresses each cause with one component -- closed-form bias corrections costing one fused multiply-add per score and an 8-bit tier for the newest frame -- and computes attention directly on a write-once NVFP4 KV cache. ZenAttention is fast: 628 effective TOPS on an RTX 5090 (1.45x SageAttention2++), 2.6-3.5x faster self-attention than bf16 (1.23-1.50x SageAttention2++, faster than 8-bit and 4-bit SageAttention), and up to 1.89x faster denoising than bf16 (1.84x over LongLive 2.0's 4-bit release); general: one kernel runs without retraining across eight streaming video and world models (1.3B-5B); small: KV-cache memory drops by two-thirds (33-35% of bf16); and faithful: laten…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "c782e201b8bd",
+   "score": 6.52,
+   "title_zh": "ZenAttention：4位注意力直接作用于量化KV缓存",
+   "summary_zh": "长视频生成模型在去噪过程中消耗大量时间处理过去帧的键值缓存。现有方法要么在每次调用时重新量化缓存导致细节丢失，要么在注意力前反量化缓存。ZenAttention通过闭式偏差校正和针对最新帧的8位分层，直接在NVFP4缓存上计算注意力，实现了更快的推理速度和更低的内存占用。",
+   "tags": [
+    "高效推理",
+    "视频生成",
+    "量化"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2611.34703",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-11-25T16:59:27Z",
+   "summary": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To address these challenges, we propose Maco-RL, an approach that effectively scales MixRL. Specifically, Maco-RL employs a quota-based scheduler for asynchronous rollouts across multiple task domains, thereby stabilizing training by balancing gradient contributions and mitigating off-policy effects. Along an orthogonal axis, Maco-RL further introduces Tri-Buffer Sampling (TBS) to allocate compute among samples with varying levels of mastery, promoting sustained frontier exploration while preserving acquired capabilities. Experiments on five benchmarks show Maco-RL raises Qwen3.5-27B's overall score from 43.6 to 54.2 and then to 60.1 with continual expansion, reaching the frontier held by Qwen3.8-27B, which is further pushed outward by +5.7. Maco-RL also outperforms single-task RL with less compute for policy updates. These results support MixRL as a practical and compute-efficient post-training approach with substantial potential to strengthen general agent capabilities.",
+   "heat": 0.642,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 38.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/LiberCoders/Maco-RL"
+     ]
+    ],
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "2fdb62cae4e6",
+   "score": 5.99,
+   "title_zh": "Maco-RL：利用混合任务强化学习扩展智能体能力",
+   "summary_zh": "混合任务强化学习旨在跨领域统一训练策略以扩展智能体能力。Maco-RL采用基于配额的调度器平衡异步回放，并引入三缓冲采样分配计算资源。实验显示，该方法在持续扩展后显著提升了Qwen3.5-27B的整体性能，达到了Qwen3.8-27B的水平。",
+   "tags": [
+    "智能体",
+    "强化学习",
+    "混合任务"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+   "url": "https://arxiv.org/abs/2611.36826",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-11-27T02:56:44Z",
+   "summary": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. Unlike supervised fine-tuning, however, OPD updates the student's sampled tokens rather than the teacher's answer. We uncover a counterintuitive phenomenon: a more informed teacher can produce less useful OPD supervision. Across three complete development sets and three seeds, adding gold evidence does not reliably improve OPD; on HotpotQA, it reduces F1 by 2.05 under otherwise matched conditions. We explain this reversal through reachability, projection, and compatibility. The more informed teacher selects correct responses more often yet can assign incompatible credit to their answer tokens. Matching the answer sequence scored by OPD and supervised fine-tuning contracts 93.8--99.3% of their layer-wise gradient-coherence gap across four datasets. Matched interventions show that reward rescaling alone is insufficient. Answer-space projection and answer-aware selection help only when they target the active bottleneck. Overall, the supervised sequence links teacher knowledge to student learning and determines whether privilege yields useful OPD updates.",
+   "heat": 0.596,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 29.0
+   },
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "5d999740e478",
+   "score": 5.98,
+   "title_zh": "更知情的教师，更不可靠的监督：检索增强生成的实证分析",
+   "summary_zh": "有策略蒸馏训练学生模型时，教师提供金标准答案反而可能降低监督质量。研究发现，教师选择正确响应更频繁，但可能分配不兼容的信用。匹配答案序列的监督微调能显著缩小梯度一致性差距，表明监督序列在连接教师知识与学生学习中起关键作用。",
+   "tags": [
+    "长上下文",
+    "检索增强",
+    "蒸馏"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "How Are Multi-Adapter LLM Serving Systems Evaluated? An Empirical Study of Baselines, Workloads and Artifacts in 62 Multi-LoRA Serving Papers",
+   "url": "https://arxiv.org/abs/2611.35270",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-11-25T22:20:35Z",
+   "summary": "Low-rank adapters turn one base model into thousands of cheap task- or user-specific variants, and serving those variants concurrently on shared accelerators (multi-LoRA serving) has become its own systems problem. This paper is an empirical study of how the systems proposed for it since 2022 are evaluated. We code 62 systems against a fixed 25-field schema in two passes, audit their repositories, and ask what each was compared against, at what scale, on what workload, and whether it can be obtained. Four findings stand out. First, the baseline called \"vLLM\" in 27 papers is at least five different things: the engine's native multi-adapter path (17 papers), adapter weights merged into the model (6), the bare backbone (3), an inference engine beside a separate fine-tuning framework (3), and the authors' own model-swapping baseline (1); three papers run two of these. Throughput gains reported over \"vLLM\" range from a few percent to 57.9x and, because the baselines differ, cannot be ordered. Second, among the 47 systems that state it, the median main experiment uses 20 adapters; ten report some run with 1,000 or more. Third, we found no public request trace of language-model serving that carries adapter identifiers; the one public production dataset we found that records adapter use is for an image-generation service and gives only the number of adapters per request. Fourth, we could inspect a repository or artifact for 24 of 62 systems; the most-used research baseline has not c…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "afc968fc60d9",
+   "score": 5.91,
+   "title_zh": "多适配器LLM服务系统如何评估？62篇多LoRA服务论文的实证研究",
+   "summary_zh": "多LoRA服务已成为共享加速器上的系统问题。本文对62篇论文中的系统评估方法进行了实证研究，发现不同论文中“vLLM”基线定义不一，吞吐量增益差异巨大。研究还指出缺乏公开的带有适配器标识符的语言模型服务请求轨迹。",
+   "tags": [
+    "评测",
+    "高效推理",
+    "多LoRA"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+   "url": "https://arxiv.org/abs/2611.31198",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-11-23T18:48:02Z",
+   "summary": "Recent multimodal search agents use reasoning, vision, and live web search across many turns to answer questions beyond parametric knowledge by orchestrating a small library of hand-crafted search and visual tools. However, the library is laborious to create and maintain, and frozen when new query types, evidence formats, and failure modes are encountered in the wild. Human practitioners, by contrast, cope with insufficient tools by fashioning new ones from familiar parts and reusing them across tasks. Inspired by this, we propose ToolSmith, an automatic tool-generation framework that grows and reuses modules on top of a lean base tool library. We evaluate ToolSmith on three in-domain multimodal search benchmarks and ten out-of-domain benchmarks under a VLM-as-a-Judge protocol. ToolSmith consistently improves over the base library across deployed agents of varying scales, with larger backbones reaping greater gains, demonstrating the scalability of the approach. Our code and data are available at https://threesr.github.io/toolsmith/.",
+   "heat": 0.628,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 35.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/uclanlp/OpenVLHarness"
+     ]
+    ],
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "bd80667ccbfc",
+   "score": 5.89,
+   "title_zh": "ToolSmith：多模态搜索智能体的自动工具生成框架",
+   "summary_zh": "多模态搜索智能体依赖手工工具库，但维护困难且难以适应新查询类型。ToolSmith通过自动生成和复用模块扩展了轻量级工具库。在多个基准测试中，ToolSmith一致提升了不同规模智能体的性能，证明了其可扩展性。",
+   "tags": [
+    "智能体",
+    "多模态",
+    "工具生成"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-01",
+  "start": "2026-12-01",
+  "end": "2026-12-01",
+  "title": "Mistral 发布 Clipstral 多模态嵌入模型",
+  "generated_at": "2026-11-30T16:56:25Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 3,
+  "club_period": {
+   "start": "2026-11-30",
+   "end": "2026-11-30"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 8 个 PR、提交 16 次",
+    "when": "11月30日",
+    "date": "2026-11-30",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 122 个仓库中有 3 个有人参与开发，共新增 PR 10 个、合并 8 个，提交 16 次，新增代码 292 行、删除 118 行，3 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "pwnhustcollege_skill 合并 8 个 PR",
+    "when": "11月30日",
+    "date": "2026-11-30",
+    "body": "pwn.hust.college SIG的 pwnhustcollege_skill 仓库新增 PR 8 个、合并 8 个、提交 16 次、新增代码 292 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/pwnhustcollege_skill",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "pwn.hust.college 新增 1 个 PR",
+    "when": "11月30日",
+    "date": "2026-11-30",
+    "body": "pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 1 个，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/pwn.hust.college",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "小米开源 Xiaomi-Lens-0 多模态模型",
+    "when": "11月30日",
+    "date": "2026-11-30",
+    "body": "小米开源 4B 多模态模型 Xiaomi-Lens-0，支持指代定位、推理分割等六类视觉任务。",
+    "url": "https://zhidx.com/p/615566.html",
+    "via": "智东西",
+    "id": "f4d725d7d4ca",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Mistral 发布 Clipstral 多模态嵌入模型",
+    "when": "11月30日",
+    "date": "2026-11-30",
+    "body": "Mistral 推出 Clipstral 模型，统一处理图像、视频和多语言文本，支持快速灵活部署。",
+    "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "via": "Mistral AI",
+    "id": "5b4c0f83b6aa",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "IBM 发布 Granite Docling V2 模型",
+    "when": "11月30日",
+    "date": "2026-11-30",
+    "body": "IBM 发布 Granite Docling V2，两个紧凑型开放模型可将页面转换为完整结构化文档。",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "via": "Hugging Face 博客",
+    "id": "71331debdae3",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "gemma-3-local-ai-win64 本地运行 Gemma 3",
+    "when": "12月1日消息",
+    "date": "2026-12-01",
+    "body": "chunkbuffer 推出 Windows 本地推理运行器，支持 CUDA 12.8 和 FP8 格式。",
+    "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+    "via": "GitHub 新项目",
+    "id": "93b76cc40c50",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "oobabooga-webui 本地运行 Oobabooga",
+    "when": "12月1日消息",
+    "date": "2026-12-01",
+    "body": "mays69426 提供 Windows 本地推理运行器，支持 CUDA 12.8 和 FP8 格式。",
+    "url": "https://github.com/mays69426/oobabooga-webui",
+    "via": "GitHub 新项目",
+    "id": "b85383d9b276",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "twenty 开源 AI 替代 Salesforce",
+    "when": "12月1日消息",
+    "date": "2026-12-01",
+    "body": "The open alternative to Salesforce, designed for AI.",
+    "url": "https://github.com/twentyhq/twenty",
+    "via": "GitHub Trending",
+    "id": "a52bcc0ac9ce",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "appwrite 开源云平台",
+    "when": "12月1日消息",
+    "date": "2026-12-01",
+    "body": "appwrite 提供包含认证、数据库和存储等功能的云平台。",
+    "url": "https://github.com/appwrite/appwrite",
+    "via": "GitHub Trending",
+    "id": "71db42754cfc",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "ZenAttention 优化长视频生成",
+    "when": "12月1日消息",
+    "date": "2026-12-01",
+    "body": "ZenAttention 在量化 KV 缓存上直接计算 4 位注意力，提升推理速度。",
+    "url": "https://arxiv.org/abs/2611.35314",
+    "via": "arXiv · 高效推理",
+    "id": "c782e201b8bd",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Maco-RL 扩展智能体能力",
+    "when": "12月1日消息",
+    "date": "2026-12-01",
+    "body": "Maco-RL 通过混合任务强化学习提升 Qwen3.5-27B 模型的性能。",
+    "url": "https://arxiv.org/abs/2611.34703",
+    "via": "arXiv · 智能体",
+    "id": "2fdb62cae4e6",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "更知情的教师，更不可靠的监督：检索增强生成的实证分析",
+    "when": "12月1日消息",
+    "date": "2026-12-01",
+    "body": "有策略蒸馏训练学生模型时，教师提供金标准答案反而可能降低监督质量。研究发现，教师选择正确响应更频繁，但可能分配不兼容的信用。匹配答案序列的监督微调能显著缩小梯度一致性差距，表明监督序列在连接教师知识与学生学习中起关键作用。",
+    "url": "https://arxiv.org/abs/2611.36826",
+    "via": "arXiv · 长上下文与检索",
+    "id": "5d999740e478",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "多适配器LLM服务系统如何评估？62篇多LoRA服务论文的实证研究",
+    "when": "12月1日消息",
+    "date": "2026-12-01",
+    "body": "多LoRA服务已成为共享加速器上的系统问题。本文对62篇论文中的系统评估方法进行了实证研究，发现不同论文中“vLLM”基线定义不一，吞吐量增益差异巨大。研究还指出缺乏公开的带有适配器标识符的语言模型服务请求轨迹。",
+    "url": "https://arxiv.org/abs/2611.35270",
+    "via": "arXiv · 高效推理",
+    "id": "afc968fc60d9",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "EuroVis 2027 论文截稿",
+    "when": "12月3日",
+    "date": "2026-12-03",
+    "body": "Eurographics Conference on Visualization（EuroVis 2027，CCF-B 类，图形学与多媒体）Full papers的论文提交截止时间为北京时间12月3日 19:59，摘要截止时间为11月24日 19:59。会议将于 May 31-June 4, 2027 在 Stuttgart, Germany 举行。",
+    "url": "https://eurovis27.github.io/web/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "AAMAS 2027 论文截稿",
+    "when": "12月12日",
+    "date": "2026-12-12",
+    "body": "International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。",
+    "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "9350759a071f": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "7bc581e745e0": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "5b4c0f83b6aa": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "Mistral 发布 Clipstral 多模态嵌入模型",
+    "body": "Mistral 推出 Clipstral 模型，统一处理图像、视频和多语言文本，支持快速灵活部署。"
+   },
+   "953c478c862e": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "d48c7183e94a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "120555713e88": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Olmicro 发布 5 个开源语言模型",
+    "body": ""
+   },
+   "71331debdae3": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "IBM 发布 Granite Docling V2 模型",
+    "body": "IBM 发布 Granite Docling V2，两个紧凑型开放模型可将页面转换为完整结构化文档。"
+   },
+   "f4d725d7d4ca": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "小米开源 Xiaomi-Lens-0 多模态模型",
+    "body": "小米开源 4B 多模态模型 Xiaomi-Lens-0，支持指代定位、推理分割等六类视觉任务。"
+   },
+   "113b36665985": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Canva 发布 Craft 和 Brush 模型",
+    "body": "Canva 发布 Craft 和 Brush 两个新 AI 模型，分别用于图像规划和设计编辑。"
+   },
+   "715df0e3cc4b": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic 暂停前沿模型发布",
+    "body": "Anthropic 延迟下一代模型预训练，将超 100 名员工调至安全团队，推动 AI 立法。"
+   },
+   "93b76cc40c50": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "gemma-3-local-ai-win64 本地运行 Gemma 3",
+    "body": "chunkbuffer 推出 Windows 本地推理运行器，支持 CUDA 12.8 和 FP8 格式。"
+   },
+   "b85383d9b276": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "oobabooga-webui 本地运行 Oobabooga",
+    "body": "mays69426 提供 Windows 本地推理运行器，支持 CUDA 12.8 和 FP8 格式。"
+   },
+   "e486c14729b3": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "77b71692d8a6": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "腾讯发布 Chatterfly 语音助手",
+    "body": "腾讯推出 Chatterfly 语音助手，支持听完用户需求后直接生成成稿或执行任务。"
+   },
+   "122d1e69c8bb": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "ea869dbb59b2": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "瀚高数据库修复 PostgreSQL 内存管理缺陷",
+    "body": "瀚高数据库首席架构师发现并修复 PostgreSQL 在内存上下文复用时的参数更新遗漏问题。"
+   },
+   "a52bcc0ac9ce": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "twenty 开源 AI 替代 Salesforce",
+    "body": ""
+   },
+   "71db42754cfc": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "appwrite 开源云平台",
+    "body": "appwrite 提供包含认证、数据库和存储等功能的云平台。"
+   },
+   "c782e201b8bd": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "ZenAttention 优化长视频生成",
+    "body": "ZenAttention 在量化 KV 缓存上直接计算 4 位注意力，提升推理速度。"
+   },
+   "2fdb62cae4e6": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Maco-RL 扩展智能体能力",
+    "body": "Maco-RL 通过混合任务强化学习提升 Qwen3.5-27B 模型的性能。"
+   }
+  }
+ }
+}

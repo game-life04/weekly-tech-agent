@@ -1,0 +1,44 @@
+【每日科技快讯】12月1日 周二
+今日 AI 与开源要闻 14 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 8 个 PR、提交 16 次
+2. pwnhustcollege_skill 合并 8 个 PR
+3. pwn.hust.college 新增 1 个 PR
+
+【国内动态】
+4. 小米开源 Xiaomi-Lens-0 多模态模型
+→ 小米开源 4B 多模态模型 Xiaomi-Lens-0，支持指代定位、推理分割等六类视觉任务。
+
+【海外动态】
+5. Mistral 发布 Clipstral 多模态嵌入模型
+→ Mistral 推出 Clipstral 模型，统一处理图像、视频和多语言文本，支持快速灵活部署。
+6. IBM 发布 Granite Docling V2 模型
+→ IBM 发布 Granite Docling V2，两个紧凑型开放模型可将页面转换为完整结构化文档。
+
+【开源项目】
+7. gemma-3-local-ai-win64 本地运行 Gemma 3
+→ chunkbuffer 推出 Windows 本地推理运行器，支持 CUDA 12.8 和 FP8 格式。
+8. oobabooga-webui 本地运行 Oobabooga
+→ mays69426 提供 Windows 本地推理运行器，支持 CUDA 12.8 和 FP8 格式。
+9. twenty 开源 AI 替代 Salesforce
+→ The open alternative to Salesforce, designed for AI.
+10. appwrite 开源云平台
+→ appwrite 提供包含认证、数据库和存储等功能的云平台。
+
+【学术前沿】
+11. ZenAttention 优化长视频生成
+→ ZenAttention 在量化 KV 缓存上直接计算 4 位注意力，提升推理速度。
+12. Maco-RL 扩展智能体能力
+→ Maco-RL 通过混合任务强化学习提升 Qwen3.5-27B 模型的性能。
+13. 更知情的教师，更不可靠的监督：检索增强生成的实证分析
+→ 有策略蒸馏训练学生模型时，教师提供金标准答案反而可能降低监督质量。研究发现，教师选择正确响应更频繁，但可能分配不兼容的信用。匹配答案序列的监督微调能显著缩小梯度一致性差距，表明监督序列在连接教师知识与学生学习中起关键作用。
+14. 多适配器LLM服务系统如何评估？62篇多LoRA服务论文的实证研究
+→ 多LoRA服务已成为共享加速器上的系统问题。本文对62篇论文中的系统评估方法进行了实证研究，发现不同论文中“vLLM”基线定义不一，吞吐量增益差异巨大。研究还指出缺乏公开的带有适配器标识符的语言模型服务请求轨迹。
+
+【活动预告】
+· 12月3日 EuroVis 2027 论文截稿
+· 12月12日 AAMAS 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-01-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。

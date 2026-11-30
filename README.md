@@ -12,51 +12,58 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 11.30（周一）
+## 每日快讯 · 12.01（周二）
 
-> 今日 AI 与开源要闻 **12** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-11-30-kuaixun.md) · [公众号排版版](daily/2026/2026-11-30-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-11-30.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **14** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-01-kuaixun.md) · [公众号排版版](daily/2026/2026-12-01-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-01.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】11月30日 周一
-今日 AI 与开源要闻 12 条，3 分钟速读
+【每日科技快讯】12月1日 周二
+今日 AI 与开源要闻 14 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 3 个 PR、提交 3 次
-2. pwnhustcollege_skill 合并 2 个 PR
-3. Robustone 新增 1 个 PR
+1. 开放原子开源俱乐部合并 8 个 PR、提交 16 次
+2. pwnhustcollege_skill 合并 8 个 PR
+3. pwn.hust.college 新增 1 个 PR
+
+【国内动态】
+4. 小米开源 Xiaomi-Lens-0 多模态模型
+→ 小米开源 4B 多模态模型 Xiaomi-Lens-0，支持指代定位、推理分割等六类视觉任务。
+
+【海外动态】
+5. Mistral 发布 Clipstral 多模态嵌入模型
+→ Mistral 推出 Clipstral 模型，统一处理图像、视频和多语言文本，支持快速灵活部署。
+6. IBM 发布 Granite Docling V2 模型
+→ IBM 发布 Granite Docling V2，两个紧凑型开放模型可将页面转换为完整结构化文档。
 
 【开源项目】
-4. gguf-radar：检查 LLM 模型文件中隐藏的恶意软件
-→ 检查 LLM 模型文件中隐藏的恶意软件和中毒聊天模板，并构建干净的 GGUF 文件。
-5. clipy：AI 原生屏幕录制工具
-→ 支持录制屏幕并说话，方便分享和 AI 代理使用。
-6. Kandinsky-ImageSR-2.0：图像编辑模型
-→ 图像编辑模型，许可证 mit。
-7. Termexo v0.18.1 与 Fleet v0.1.1 发布
-→ Termexo 发布新版本，支持桌面悬浮监控和多机编排，提供跨平台安装包。
-8. XXL-AI v1.8.0 发布
-→ XXL-AI 增强了可观测性，新增会话信息面板和长期记忆强化功能。
+7. gemma-3-local-ai-win64 本地运行 Gemma 3
+→ chunkbuffer 推出 Windows 本地推理运行器，支持 CUDA 12.8 和 FP8 格式。
+8. oobabooga-webui 本地运行 Oobabooga
+→ mays69426 提供 Windows 本地推理运行器，支持 CUDA 12.8 和 FP8 格式。
+9. twenty 开源 AI 替代 Salesforce
+→ The open alternative to Salesforce, designed for AI.
+10. appwrite 开源云平台
+→ appwrite 提供包含认证、数据库和存储等功能的云平台。
 
 【学术前沿】
-9. Anthropic 利用 Claude 拆解 270 位大数
-→ Anthropic 利用 Claude 和集群闲置算力，成功将一个 270 位的大数拆解为两个质数。
-10. TrojanMaxxing：利用权重空间编程实现 VLM 后门
-→ 通过将后门问题重构为权重空间编程任务，提出了一种新的 VLM 后门策略。
-11. DRBench Pro：面向专业深度研究智能体的知识基准
-→ 通过构建本地知识树和生成基于证据的评分标准，从知识覆盖结构的角度评估智能体。
-12. Let the Fixer Decide：训练代码定位器
-→ 利用冻结的修复者对定位进行评分，通过加权监督微调训练定位器。
+11. ZenAttention 优化长视频生成
+→ ZenAttention 在量化 KV 缓存上直接计算 4 位注意力，提升推理速度。
+12. Maco-RL 扩展智能体能力
+→ Maco-RL 通过混合任务强化学习提升 Qwen3.5-27B 模型的性能。
+13. 更知情的教师，更不可靠的监督：检索增强生成的实证分析
+→ 有策略蒸馏训练学生模型时，教师提供金标准答案反而可能降低监督质量。研究发现，教师选择正确响应更频繁，但可能分配不兼容的信用。匹配答案序列的监督微调能显著缩小梯度一致性差距，表明监督序列在连接教师知识与学生学习中起关键作用。
+14. 多适配器LLM服务系统如何评估？62篇多LoRA服务论文的实证研究
+→ 多LoRA服务已成为共享加速器上的系统问题。本文对62篇论文中的系统评估方法进行了实证研究，发现不同论文中“vLLM”基线定义不一，吞吐量增益差异巨大。研究还指出缺乏公开的带有适配器标识符的语言模型服务请求轨迹。
 
 【活动预告】
 · 12月3日 EuroVis 2027 论文截稿
 · 12月12日 AAMAS 2027 论文截稿
 
-上周快讯（11.23–11.29）已出：https://github.com/game-life04/weekly-tech-agent/blob/main/weekly/2026-W48.md
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-11-30-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-01-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -66,33 +73,41 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 3 个 PR、提交 3 次**<br>11月29日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 122 个仓库中有 2 个有人参与开发，共新增 PR 4 个、合并 3 个，提交 3 次，新增代码 394 行、删除 33 行，2 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 8 个 PR、提交 16 次**<br>11月30日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 122 个仓库中有 3 个有人参与开发，共新增 PR 10 个、合并 8 个，提交 16 次，新增代码 292 行、删除 118 行，3 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**pwnhustcollege\_skill 合并 2 个 PR**<br>11月29日，pwn.hust.college SIG的 pwnhustcollege\_skill 仓库新增 PR 2 个、合并 2 个、提交 2 次、新增代码 392 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/pwnhustcollege_skill)）</sub>
+**pwnhustcollege\_skill 合并 8 个 PR**<br>11月30日，pwn.hust.college SIG的 pwnhustcollege\_skill 仓库新增 PR 8 个、合并 8 个、提交 16 次、新增代码 292 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/pwnhustcollege_skill)）</sub>
 
-**Robustone 新增 1 个 PR**<br>11月29日，R² SIG的 Robustone 仓库新增 PR 1 个，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/Robustone)）</sub>
+**pwn.hust.college 新增 1 个 PR**<br>11月30日，pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 1 个，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/pwn.hust.college)）</sub>
+
+#### 国内动态
+
+**小米开源 Xiaomi-Lens-0 多模态模型**<br>11月30日，小米开源 4B 多模态模型 Xiaomi-Lens-0，支持指代定位、推理分割等六类视觉任务。<br><sub>（来源：[智东西](https://zhidx.com/p/615566.html)）</sub>
+
+#### 海外动态
+
+**Mistral 发布 Clipstral 多模态嵌入模型**<br>11月30日，Mistral 推出 Clipstral 模型，统一处理图像、视频和多语言文本，支持快速灵活部署。<br><sub>（来源：[Mistral AI](https://mistral.ai/news/mistral-multimodal-embed/)）</sub>
+
+**IBM 发布 Granite Docling V2 模型**<br>11月30日，IBM 发布 Granite Docling V2，两个紧凑型开放模型可将页面转换为完整结构化文档。<br><sub>（来源：[Hugging Face 博客](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)）</sub>
 
 #### 开源项目
 
-**gguf-radar：检查 LLM 模型文件中隐藏的恶意软件**<br>11月30日消息，检查 LLM 模型文件中隐藏的恶意软件和中毒聊天模板，并构建干净的 GGUF 文件。<br><sub>（来源：[GitHub 新项目](https://github.com/Root0ne/gguf-radar)）</sub>
+**gemma-3-local-ai-win64 本地运行 Gemma 3**<br>12月1日消息，chunkbuffer 推出 Windows 本地推理运行器，支持 CUDA 12.8 和 FP8 格式。<br><sub>（来源：[GitHub 新项目](https://github.com/chunkbuffer/gemma-3-local-ai-win64)）</sub>
 
-**clipy：AI 原生屏幕录制工具**<br>11月30日消息，支持录制屏幕并说话，方便分享和 AI 代理使用。<br><sub>（来源：[GitHub 新项目](https://github.com/clipy-recorder/clipy)）</sub>
+**oobabooga-webui 本地运行 Oobabooga**<br>12月1日消息，mays69426 提供 Windows 本地推理运行器，支持 CUDA 12.8 和 FP8 格式。<br><sub>（来源：[GitHub 新项目](https://github.com/mays69426/oobabooga-webui)）</sub>
 
-**Kandinsky-ImageSR-2.0：图像编辑模型**<br>11月30日消息，图像编辑模型，许可证 mit。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0)）</sub>
+**twenty 开源 AI 替代 Salesforce**<br>12月1日消息，The open alternative to Salesforce, designed for AI.<br><sub>（来源：[GitHub Trending](https://github.com/twentyhq/twenty)）</sub>
 
-**Termexo v0.18.1 与 Fleet v0.1.1 发布**<br>11月30日，Termexo 发布新版本，支持桌面悬浮监控和多机编排，提供跨平台安装包。<br><sub>（来源：[开源中国](https://www.oschina.net/news/503887)）</sub>
-
-**XXL-AI v1.8.0 发布**<br>11月30日，XXL-AI 增强了可观测性，新增会话信息面板和长期记忆强化功能。<br><sub>（来源：[开源中国](https://www.oschina.net/news/503886)）</sub>
+**appwrite 开源云平台**<br>12月1日消息，appwrite 提供包含认证、数据库和存储等功能的云平台。<br><sub>（来源：[GitHub Trending](https://github.com/appwrite/appwrite)）</sub>
 
 #### 学术前沿
 
-**Anthropic 利用 Claude 拆解 270 位大数**<br>11月30日，Anthropic 利用 Claude 和集群闲置算力，成功将一个 270 位的大数拆解为两个质数。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/11/30/other/admin/125881/rsa%e4%b9%8b%e7%88%b6%e5%bc%9f%e5%ad%90%e5%b8%a6claude%e5%87%ba%e6%89%8b%ef%bc%81%e6%8d%a1%e6%9c%ba%e6%88%bf%e9%97%b2%e7%bd%ae%e7%ae%97%e5%8a%9b%ef%bc%8c10%e5%a4%a9%e6%8b%86%e5%bc%80270%e4%bd%8d/)）</sub>
+**ZenAttention 优化长视频生成**<br>12月1日消息，ZenAttention 在量化 KV 缓存上直接计算 4 位注意力，提升推理速度。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2611.35314)）</sub>
 
-**TrojanMaxxing：利用权重空间编程实现 VLM 后门**<br>11月30日，通过将后门问题重构为权重空间编程任务，提出了一种新的 VLM 后门策略。<br><sub>（来源：[Hacker News](https://arxiv.org/abs/2611.27425)）</sub>
+**Maco-RL 扩展智能体能力**<br>12月1日消息，Maco-RL 通过混合任务强化学习提升 Qwen3.5-27B 模型的性能。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2611.34703)）</sub>
 
-**DRBench Pro：面向专业深度研究智能体的知识基准**<br>11月30日消息，通过构建本地知识树和生成基于证据的评分标准，从知识覆盖结构的角度评估智能体。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2611.34852)）</sub>
+**更知情的教师，更不可靠的监督：检索增强生成的实证分析**<br>12月1日消息，有策略蒸馏训练学生模型时，教师提供金标准答案反而可能降低监督质量。研究发现，教师选择正确响应更频繁，但可能分配不兼容的信用。匹配答案序列的监督微调能显著缩小梯度一致性差距，表明监督序列在连接教师知识与学生学习中起关键作用。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2611.36826)）</sub>
 
-**Let the Fixer Decide：训练代码定位器**<br>11月30日消息，利用冻结的修复者对定位进行评分，通过加权监督微调训练定位器。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2611.12164)）</sub>
+**多适配器LLM服务系统如何评估？62篇多LoRA服务论文的实证研究**<br>12月1日消息，多LoRA服务已成为共享加速器上的系统问题。本文对62篇论文中的系统评估方法进行了实证研究，发现不同论文中“vLLM”基线定义不一，吞吐量增益差异巨大。研究还指出缺乏公开的带有适配器标识符的语言模型服务请求轨迹。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2611.35270)）</sub>
 
 ### 活动预告
 
@@ -100,7 +115,7 @@
 
 **AAMAS 2027 论文截稿**<br>12月12日，International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。<br><sub>（来源：[会议官网](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为11月29日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-11-30 09:19（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为11月30日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-01 00:56（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 7 期 · 11.23–11.29
 
