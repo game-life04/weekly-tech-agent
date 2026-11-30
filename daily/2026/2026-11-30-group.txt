@@ -1,0 +1,37 @@
+【每日科技快讯】11月30日 周一
+今日 AI 与开源要闻 12 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 3 个 PR、提交 3 次
+2. pwnhustcollege_skill 合并 2 个 PR
+3. Robustone 新增 1 个 PR
+
+【开源项目】
+4. gguf-radar：检查 LLM 模型文件中隐藏的恶意软件
+→ 检查 LLM 模型文件中隐藏的恶意软件和中毒聊天模板，并构建干净的 GGUF 文件。
+5. clipy：AI 原生屏幕录制工具
+→ 支持录制屏幕并说话，方便分享和 AI 代理使用。
+6. Kandinsky-ImageSR-2.0：图像编辑模型
+→ 图像编辑模型，许可证 mit。
+7. Termexo v0.18.1 与 Fleet v0.1.1 发布
+→ Termexo 发布新版本，支持桌面悬浮监控和多机编排，提供跨平台安装包。
+8. XXL-AI v1.8.0 发布
+→ XXL-AI 增强了可观测性，新增会话信息面板和长期记忆强化功能。
+
+【学术前沿】
+9. Anthropic 利用 Claude 拆解 270 位大数
+→ Anthropic 利用 Claude 和集群闲置算力，成功将一个 270 位的大数拆解为两个质数。
+10. TrojanMaxxing：利用权重空间编程实现 VLM 后门
+→ 通过将后门问题重构为权重空间编程任务，提出了一种新的 VLM 后门策略。
+11. DRBench Pro：面向专业深度研究智能体的知识基准
+→ 通过构建本地知识树和生成基于证据的评分标准，从知识覆盖结构的角度评估智能体。
+12. Let the Fixer Decide：训练代码定位器
+→ 利用冻结的修复者对定位进行评分，通过加权监督微调训练定位器。
+
+【活动预告】
+· 12月3日 EuroVis 2027 论文截稿
+· 12月12日 AAMAS 2027 论文截稿
+
+上周快讯（11.23–11.29）已出：https://github.com/game-life04/weekly-tech-agent/blob/main/weekly/2026-W48.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-11-30-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。

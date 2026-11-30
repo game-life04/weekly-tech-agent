@@ -1,0 +1,709 @@
+{
+ "kuaixun": {
+  "kind": "weekly",
+  "week": "2026-W48",
+  "number": 7,
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "title": "OpenAI GPT-6展现内在蛋白质设计能力",
+  "generated_at": "2026-11-30T01:19:56Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
+  "club_period": {
+   "start": "2026-11-23",
+   "end": "2026-11-29"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部一周合并 30 个 PR、提交 43 次",
+    "when": "11月23日至29日",
+    "date": "2026-11-29",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 122 个仓库中有 10 个有人参与开发，共新增 PR 19 个、合并 30 个，提交 43 次，新增代码 8837 行、删除 590 行，11 位贡献者参与，其中 2 位是第一次贡献。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "homebrew-tap 一周合并 15 个 PR",
+    "when": "11月23日至29日",
+    "date": "2026-11-29",
+    "body": "Agent SIG的 homebrew-tap 仓库新增 PR 9 个、合并 15 个、提交 11 次、新增代码 16 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/homebrew-tap",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "TranslateProject 一周合并 6 个 PR",
+    "when": "11月23日至29日",
+    "date": "2026-11-29",
+    "body": "HCTT SIG的 TranslateProject 仓库新增 PR 2 个、合并 6 个、提交 2 次、新增代码 135 行，3 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/TranslateProject",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "AtomGit-Mobile4Android 一周合并 3 个 PR",
+    "when": "11月23日至29日",
+    "date": "2026-11-29",
+    "body": "Agent SIG的 AtomGit-Mobile4Android 仓库新增 PR 2 个、合并 3 个、提交 3 次、新增代码 7920 行，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/AtomGit-Mobile4Android",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "atomgit-cli 发布 v0.7.5",
+    "when": "11月27日",
+    "date": "2026-11-27",
+    "body": "atomgit-cli 发布新版本 v0.7.5。",
+    "url": "https://github.com/hust-open-atom-club/atomgit-cli/releases/tag/v0.7.5",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "智谱AI发布GLM-5.4首个循环Transformer",
+    "when": "11月23日",
+    "date": "2026-11-23",
+    "body": "智谱AI发布GLM-5.4模型，包含首个循环Transformer架构。",
+    "url": "https://z.ai/blog/glm-5.4",
+    "via": "Hacker News",
+    "id": "0db9893a313d",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "蚂蚁开源Ling-3.2-air模型",
+    "when": "11月24日",
+    "date": "2026-11-24",
+    "body": "蚂蚁科技发布并开源Ling-3.2-air模型，拥有1240亿总参数，在代码仓库问题解决和多步骤工作流任务上表现提升。",
+    "url": "https://www.ithome.com/1/031/426.htm",
+    "via": "IT之家",
+    "id": "500f2b0e52a1",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "蚂蚁开源LingBot-Map跨任务空间记忆基模",
+    "when": "11月27日",
+    "date": "2026-11-27",
+    "body": "蚂蚁开源首个带跨任务空间记忆的原生基模，支持机器人端侧运行，能将空间记忆直接打包进通用大脑。",
+    "url": "https://www.qbitai.com/2026/11/513227.html",
+    "via": "量子位",
+    "id": "eec1d12687d5",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "豆包工作接入剪映官方插件",
+    "when": "11月27日",
+    "date": "2026-11-27",
+    "body": "豆包工作宣布接入剪映官方插件，支持通过自然语言完成视频剪辑、多轮修改和多轨编辑。",
+    "url": "https://zhidx.com/p/615139.html",
+    "via": "智东西",
+    "id": "b1df9905093b",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "月之暗面向科学家提供最高2万美元Kimi API额度",
+    "when": "11月28日",
+    "date": "2026-11-28",
+    "body": "月之暗面宣布Kimi for Science项目，向自然科学等领域研究人员提供最高2万美元的Kimi API额度。",
+    "url": "https://www.solidot.org/story?sid=86015",
+    "via": "Solidot",
+    "id": "46293ad241d8",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Shirudo开源运行时帮助保护Linux系统",
+    "when": "11月24日",
+    "date": "2026-11-24",
+    "body": "OpenAI和Cisco推出了用于Linux的开源运行时Shirudo，帮助团队在部署补丁时保护运行中的系统。",
+    "url": "https://openai.com/index/introducing-shirudo",
+    "via": "OpenAI",
+    "id": "60167006a52f",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "MoRI UMBP在NVMe上运行智能体KV缓存",
+    "when": "11月23日",
+    "date": "2026-11-23",
+    "body": "vLLM博客介绍MoRI UMBP，在AMD Instinct MI355X GPU上，NVMe上的MoRI UMBP KV池性能与DRAM池相差不到1%。",
+    "url": "https://vllm.ai/blog/2026-11-23-skip-the-dram-tier",
+    "via": "vLLM 博客",
+    "id": "37de6e4f3b8a",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "llama.cpp发布1.1.0版本",
+    "when": "11月26日",
+    "date": "2026-11-26",
+    "body": "llama.cpp v1.1.0新增Inkling 2等模型，支持TTS音频模型，并重构了llama-server的调度。",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0",
+    "via": "GitHub 版本发布",
+    "id": "133023c922a1",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "llama-cpp-rdna-boosts 优化 AMD 显卡推理",
+    "when": "11月27日",
+    "date": "2026-11-27",
+    "body": "llama-cpp-rdna-boosts 是 llama.cpp 的 AMD 专用分支，优化了显卡推理，提升了生成速度。",
+    "url": "https://devnull.land/amd-specific-llama-cpp",
+    "via": "Hacker News",
+    "id": "a1d60a2f72d2",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "llm.asm 实现 Qwen3-0.6B 推理",
+    "when": "11月27日消息",
+    "date": "2026-11-27",
+    "body": "llm.asm 用纯 x86-64 NASM 汇编编写了 Qwen3-0.6B 推理、裸机启动 OS 和 Mini-GPT 训练器。",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "via": "GitHub 新项目",
+    "id": "a3324cb4a5e1",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "OpenAI提出衡量AI进展的新指标Perplexity",
+    "when": "11月23日消息",
+    "date": "2026-11-23",
+    "body": "OpenAI提出了一种衡量AI模型进展的方法，旨在帮助开发者建立统一的评估新兴能力的标准。",
+    "url": "https://openai.com/index/perplexity-and-intelligence",
+    "via": "OpenAI",
+    "id": "bd545a438b27",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "OpenAI GPT-6展现内在蛋白质设计能力",
+    "when": "11月24日",
+    "date": "2026-11-24",
+    "body": "OpenAI的GPT-6利用推理和代码设计蛋白质结构和序列，实验室测试显示在五个目标上具有结合证据。",
+    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "via": "OpenAI",
+    "id": "e32ed061be72",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Google 发布 Cogentic 研究论文",
+    "when": "11月25日",
+    "date": "2026-11-25",
+    "body": "Google Research 发布了 Cogentic 研究论文，包含整数分解、离散对数等内容。",
+    "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
+    "via": "Hacker News",
+    "id": "06e4afb07db2",
+    "ai": true
+   },
+   {
+    "cat": "industry",
+    "headline": "MiniMax内部模型MIM破译密码学悬案",
+    "when": "11月26日",
+    "date": "2026-11-26",
+    "body": "MiniMax内部模型MIM攻破多个NIST密码候选方案，破译效率提升43400倍，被哥伦比亚大学教授引用。",
+    "url": "https://www.leiphone.com/category/yanxishe/T2xmmiMAC6WbuuCM.html",
+    "via": "雷峰网",
+    "id": "eed70e1f61e8",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "EuroVis 2027 论文截稿",
+    "when": "12月3日",
+    "date": "2026-12-03",
+    "body": "Eurographics Conference on Visualization（EuroVis 2027，CCF-B 类，图形学与多媒体）Full papers的论文提交截止时间为北京时间12月3日 19:59，摘要截止时间为11月24日 19:59。会议将于 May 31-June 4, 2027 在 Stuttgart, Germany 举行。",
+    "url": "https://eurovis27.github.io/web/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "AAMAS 2027 论文截稿",
+    "when": "12月12日",
+    "date": "2026-12-12",
+    "body": "International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。",
+    "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICAPS 2027 论文截稿",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。",
+    "url": "https://icaps27.icaps-conference.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "COLING 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "International Conference on Computational Linguistics（COLING 2027，CCF-B 类，人工智能）Commitment deadline for long research p…的论文提交截止时间为北京时间12月24日 19:59。会议将于 May 9-14 (in-person) and 6-7 (virtual),… 在 Macau SAR, China / Online 举行。",
+    "url": "https://2027.coling-iccl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "NAACL 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。",
+    "url": "https://2027.naacl.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "e32ed061be72": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OpenAI GPT-6展现内在蛋白质设计能力",
+    "body": "OpenAI的GPT-6利用推理和代码设计蛋白质结构和序列，实验室测试显示在五个目标上具有结合证据。"
+   },
+   "ffa42bb33567": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "06e4afb07db2": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "37ebed4a37d0": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "e78d8b645c55": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "bd545a438b27": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OpenAI提出衡量AI进展的新指标Perplexity",
+    "body": "OpenAI提出了一种衡量AI模型进展的方法，旨在帮助开发者建立统一的评估新兴能力的标准。"
+   },
+   "875060338ff1": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Google DeepMind利用智能体和形式验证改进量子算法",
+    "body": "Google DeepMind使用智能体团队和形式验证来改进用于聚变和化学的量子算法。"
+   },
+   "da4c86c16f1c": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "fa2ff0bf9023": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "0db9893a313d": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "智谱AI发布GLM-5.4首个循环Transformer",
+    "body": "智谱AI发布GLM-5.4模型，包含首个循环Transformer架构。"
+   },
+   "e1359e286892": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "b39aca2571fd": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "bccf72c112d7": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "09c2224b5dd7": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "041144557241": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "1dbe3060c3e5": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic CEO长文刷屏",
+    "body": "Anthropic CEO Dario Amodei在X上发了一篇长帖，内容涉及超级智能时代的桌面APP。"
+   },
+   "a1d60a2f72d2": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "llama-cpp-rdna-boosts 优化 AMD 显卡推理",
+    "body": "llama-cpp-rdna-boosts 是 llama.cpp 的 AMD 专用分支，优化了显卡推理，提升了生成速度。"
+   },
+   "3e0a805d6b3e": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic 指控我公司蒸馏",
+    "body": "讨论 Anthropic 指控某公司蒸馏 AI 模型的相关话题。"
+   },
+   "eb5095b13600": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic 2028 年电力来源分析",
+    "body": "分析 Anthropic 的电力使用和排放，预计 2028 年将排放 3200 万公吨二氧化碳。"
+   },
+   "d6e3540513d1": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 可能进入成本控制模式",
+    "body": "OpenAI 的 Astra 6.2 和 Sol 6.2 发布后评价不佳，数据显示其输出和推理 token 数量下降。"
+   },
+   "9921ceee6fef": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "我害怕 AI",
+    "body": "订阅者分享了对 AI 的恐惧，担心其威胁全球经济。"
+   },
+   "42cfffd5a574": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 限制 GPT-6.2 使用",
+    "body": "OpenAI 限制 GPT-6.2 的使用，Astra 和 Sol 的限制速度更快。"
+   },
+   "dadebd14f24a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Google 要求 AI 代理使用其 MCP 服务器",
+    "body": "Google 规定从 2027 年起，AI 代理必须通过其 MCP 服务器访问 Workspace 服务。"
+   },
+   "60167006a52f": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Shirudo开源运行时帮助保护Linux系统",
+    "body": "OpenAI和Cisco推出了用于Linux的开源运行时Shirudo，帮助团队在部署补丁时保护运行中的系统。"
+   },
+   "71b6787f7c1a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "过去十二个月LLM的三个关键转折点",
+    "body": "作者在AI工程师代码峰会上指出，过去一年LLM和编码智能体能力出现了三个重大转折点。"
+   },
+   "4812d6e15334": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OpenAI利用Astra寻找遥远行星",
+    "body": "两位业余天文学家使用Codex和Astra在NASA的开普勒和TESS望远镜公开数据中发现了潜在系外行星。"
+   },
+   "c9d3bd8cd295": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Marginalia 搜索引擎进展",
+    "body": "作者更新了 Marginalia 搜索引擎的进展，主要进行了 bug 修复和技术债务清理。"
+   },
+   "eed70e1f61e8": {
+    "v": "4f7b2f10",
+    "cat": "industry",
+    "headline": "MiniMax内部模型MIM破译密码学悬案",
+    "body": "MiniMax内部模型MIM攻破多个NIST密码候选方案，破译效率提升43400倍，被哥伦比亚大学教授引用。"
+   },
+   "61168f7dba34": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "AI 助手称可延迟房租",
+    "body": "房东的 AI 助手称可延迟房租，导致女子被驱逐。"
+   },
+   "a7448e8ca3ea": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Michael Nielsen 下架神经网络书籍",
+    "body": "作者认为前沿实验室的鲁莽行为导致 AI 系统发展过快，人类应对挑战的时间不足。"
+   },
+   "a3324cb4a5e1": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "llm.asm 实现 Qwen3-0.6B 推理",
+    "body": "llm.asm 用纯 x86-64 NASM 汇编编写了 Qwen3-0.6B 推理、裸机启动 OS 和 Mini-GPT 训练器。"
+   },
+   "37de6e4f3b8a": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "MoRI UMBP在NVMe上运行智能体KV缓存",
+    "body": "vLLM博客介绍MoRI UMBP，在AMD Instinct MI355X GPU上，NVMe上的MoRI UMBP KV池性能与DRAM池相差不到1%。"
+   },
+   "133023c922a1": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "llama.cpp发布1.1.0版本",
+    "body": "llama.cpp v1.1.0新增Inkling 2等模型，支持TTS音频模型，并重构了llama-server的调度。"
+   },
+   "c0f9e0924a06": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "PiBot 开源桌面 AI 智能体",
+    "body": "PiBot 是桌面端开源、本地优先的 AI 智能体团队，支持多智能体群聊和电脑使用。"
+   },
+   "f92b97acc3ca": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "MR Office：浏览器办公套件",
+    "body": "MR Office 是浏览器中的开源办公套件，支持文档、表格、演示文稿、PDF 和代码编辑。"
+   },
+   "b09cac1ce23d": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "OpenSet LLM：CPU 本地推理",
+    "body": "OpenSet LLM 提供兼容 OpenAI 的服务器，能在普通 CPU 上快速进行本地大模型推理。"
+   },
+   "edd6f65e374e": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "OpenGame：AI 游戏工作室",
+    "body": "OpenGame 提供游戏素材，支持将编码代理转化为全栈 AI 游戏工作室。"
+   },
+   "35a013249ed1": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "vLLM支持ERNIE 5.5 Flash Preview",
+    "body": "vLLM发布0.32.0版本，支持ERNIE 5.5 Flash Preview，提供插件部署和端到端推理加速。"
+   },
+   "8cb69e31490b": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "xorbitsai/inference发布4.3.0版本",
+    "body": "xorbitsai/inference v4.3.0支持可选的聊天优先级提示，并允许在张量并行和多模态vLLM副本间共享Xavier快照。"
+   },
+   "d3649e267ce0": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "safe-anything：漏洞扫描器",
+    "body": "safe-anything 是一个快速、100% Rust 编写的漏洞扫描器，支持 XSS、SQL 注入等多种检测。"
+   },
+   "d3f28940c174": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "LangSmith Agent Lake：智能体轨迹存储与修复",
+    "body": "LangChain 推出 Agent Lake，用于存储和筛选智能体产生的轨迹，将其转化为修复方案和微调模型。"
+   },
+   "c20b3a1fca5e": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "WeMM-Ecom：多模态电商识别模型",
+    "body": "腾讯微信视觉团队开源 WeMM-Ecom 多模态基础模型，提升电商场景识别能力。"
+   },
+   "9be62e7232c9": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Hy4 flash：能在 Mac mini 上运行的模型",
+    "body": "腾讯混元开源 Hy4 flash 的 GGUF 量化权重，官方实测在 48GB 显存设备上生成速度最高到每秒 89 个 token。"
+   },
+   "ee7b8b4d4ca0": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "CLI Agent Orchestrator：多智能体编排",
+    "body": "CLI Agent Orchestrator 为 AI 编码 CLI 提供多智能体编排，支持 Claude Code 等工具。"
+   },
+   "9c3be8b40052": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "100x Engineer Skill：提示词转代码",
+    "body": "100x Engineer Skill 将提示词转化为形式化验证的代码，由前 Cursor 工程师开发。"
+   },
+   "71cbd0380775": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "fast-anything：Rust 重写",
+    "body": "fast-anything 使用编码代理将 Python、Node 或 Ruby 应用中 5% 的慢速部分重写为 Rust。"
+   },
+   "a896e4d243d1": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "LocalAI 发布 5.1.0 版本",
+    "body": "LocalAI 5.1.0 发布，支持 Android 客户端连接和 p2p 功能。"
+   },
+   "febe0d9b6d42": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Claude Cookbooks：使用指南",
+    "body": "Claude Cookbooks 展示了使用 Claude 的有趣且有效方式的笔记本和食谱集合。"
+   },
+   "dbcb12f2284e": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "LLM Zoomcamp：问答 AI 课程",
+    "body": "LLM Zoomcamp 是一个免费在线课程，教授如何构建问答 AI 系统。"
+   },
+   "71df3124d33d": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Ladybird 浏览器引擎进入 alpha 测试",
+    "body": "Ladybird 浏览器引擎进入 alpha 测试阶段，这是一个从零开始开发的开源浏览器引擎。"
+   },
+   "acda2684c9cc": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Lazy Agents：强化学习",
+    "body": "Lazy Agents 论文提出了可验证信念强化学习方法，利用模拟器计算后验概率来指导智能体何时行动。"
+   },
+   "676167064a4c": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Mind2Act World：具身智能体基准",
+    "body": "Mind2Act World 基准包含 30 个模拟操作任务，通过三种视图评估具身智能体的认知推理和物理执行能力。"
+   },
+   "f665daa5216c": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "代码求解视觉：编码智能体",
+    "body": "代码求解视觉论文对比了视频生成模型和代码生成智能体，实验表明代码合成在视觉推理任务上更可靠。"
+   },
+   "d25c0b99747f": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "NightWatch框架提升计算机使用智能体感知能力",
+    "body": "论文提出NightWatch框架，通过轻量级系统模型实时监控界面状态，减少非推理时间并提高任务成功率。"
+   },
+   "2280d2fec317": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Stable Gated DeltaNet-2缓解循环状态不稳定性",
+    "body": "论文提出改进方法，通过对称擦除和衰减调节的残差写入确保状态传播的非扩张性，在~1.6B参数模型上实现稳定训练。"
+   },
+   "4764e04832ec": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Sage-Med扩展医疗多模态智能",
+    "body": "论文提出Sage-Med-Preview模型，通过结合特定阶段的数据筛选和渐进式训练课程，在238项临床任务中平均得分达到58.26%。"
+   },
+   "05c2289e4c74": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Any-Rate实现半比特多精度LLM量化",
+    "body": "论文提出Any-Rate方法，从单个检查点提供2-8比特的量化，在2-4比特范围内以半比特步进，在2比特下保持69%的FP16精度。"
+   },
+   "4d1421a85b89": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "CUA-SEE环境提升计算机使用智能体评估能力",
+    "body": "论文提出CUA-SEE环境，通过闭环机制共同演化任务和可执行验证器，提升评估环境的基准演化、诊断进化和验证器进化能力。"
+   },
+   "5192aaccdea0": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Claude Opus 5.6 灰测效果",
+    "body": "网友爆料 Claude Opus 5.6 响应速度加快，整体效率约为此前版本的 2 到 3 倍。"
+   },
+   "538c870c7020": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "可灵 4.0 全量上线",
+    "body": "可灵 4.0 全量上线，支持单次原生生成最长 30 秒。"
+   },
+   "87efdbf7b792": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "AI Agents 优化开源搜索引擎",
+    "body": "AI 团队优化开源搜索引擎 Quickwit，热查询评分从 403 毫秒降至 304 毫秒。"
+   },
+   "78c9ee2dc87f": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI dots 成为干活主要方式",
+    "body": "前 Codex 负责人表示在 OpenAI，dots 正成为干活的主要方式。"
+   },
+   "ba4d471af81b": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "智能体复杂记忆提出「记忆税」",
+    "body": "UIUC 等机构提出「记忆税」概念，指出智能体在建立记忆时，原始交互记录会被重新编织，导致性能下降。"
+   },
+   "43b82ed342ca": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Tripo H3.5 Preview 发布",
+    "body": "VAST 发布 Tripo H3.5 Preview，在复杂结构还原和几何生成上显著优于竞品。"
+   },
+   "e49139f95ceb": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "智谱发布 GLM-5.4",
+    "body": "智谱采用 Loop Transformer 架构发布 GLM-5.4，非高峰时段最高可达 200 Token/s。"
+   },
+   "eec1d12687d5": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "蚂蚁开源LingBot-Map跨任务空间记忆基模",
+    "body": "蚂蚁开源首个带跨任务空间记忆的原生基模，支持机器人端侧运行，能将空间记忆直接打包进通用大脑。"
+   },
+   "46293ad241d8": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "月之暗面向科学家提供最高2万美元Kimi API额度",
+    "body": "月之暗面宣布Kimi for Science项目，向自然科学等领域研究人员提供最高2万美元的Kimi API额度。"
+   },
+   "0e003a90c1b3": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Claude和ChatGPT挑战AlphaFold蛋白质预测",
+    "body": "Anthropic Claude在鲜为人知细菌蛋白质序列预测上表现优于其它大模型，OpenAI宣布其大模型成功设计出新蛋白质。"
+   },
+   "b1df9905093b": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "豆包工作接入剪映官方插件",
+    "body": "豆包工作宣布接入剪映官方插件，支持通过自然语言完成视频剪辑、多轮修改和多轨编辑。"
+   },
+   "500f2b0e52a1": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "蚂蚁开源Ling-3.2-air模型",
+    "body": "蚂蚁科技发布并开源Ling-3.2-air模型，拥有1240亿总参数，在代码仓库问题解决和多步骤工作流任务上表现提升。"
+   }
+  }
+ }
+}

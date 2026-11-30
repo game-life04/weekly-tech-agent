@@ -12,53 +12,51 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 11.29（周日）
+## 每日快讯 · 11.30（周一）
 
-> 今日 AI 与开源要闻 **11** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-11-29-kuaixun.md) · [公众号排版版](daily/2026/2026-11-29-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-11-29.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **12** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-11-30-kuaixun.md) · [公众号排版版](daily/2026/2026-11-30-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-11-30.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】11月29日 周日
-今日 AI 与开源要闻 11 条，3 分钟速读
+【每日科技快讯】11月30日 周一
+今日 AI 与开源要闻 12 条，3 分钟速读
 
-【国内动态】
-1. 中国电信开源 Xing4.1-Preview 模型
-→ 中国电信开源 Xing4.1-Preview 模型，采用 MoE 架构，支持百万 token 上下文。
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 3 个 PR、提交 3 次
+2. pwnhustcollege_skill 合并 2 个 PR
+3. Robustone 新增 1 个 PR
 
 【开源项目】
-2. QwenLM/qwen-code 发布 0.29.0 版本
-→ QwenLM/qwen-code 0.29.0 发布，支持会话恢复和本地搜索功能。
-3. LocalAI 发布 5.1.0 版本
-→ LocalAI 5.1.0 发布，支持 Android 客户端连接和 p2p 功能。
-4. Captae 本地媒体下载器
-→ 支持 macOS、Windows 和 Linux 的本地媒体下载器，提供浏览器扩展和 AI 助手 MCP 服务器。
-5. Songe 本地模型训练引擎
-→ 利用闲置计算资源训练本地模型的训练引擎。
-6. cc-switch-cli 跨平台助手
-→ 支持 Claude Code、Codex 和 Gemini CLI 的跨平台命令行助手工具。
+4. gguf-radar：检查 LLM 模型文件中隐藏的恶意软件
+→ 检查 LLM 模型文件中隐藏的恶意软件和中毒聊天模板，并构建干净的 GGUF 文件。
+5. clipy：AI 原生屏幕录制工具
+→ 支持录制屏幕并说话，方便分享和 AI 代理使用。
+6. Kandinsky-ImageSR-2.0：图像编辑模型
+→ 图像编辑模型，许可证 mit。
+7. Termexo v0.18.1 与 Fleet v0.1.1 发布
+→ Termexo 发布新版本，支持桌面悬浮监控和多机编排，提供跨平台安装包。
+8. XXL-AI v1.8.0 发布
+→ XXL-AI 增强了可观测性，新增会话信息面板和长期记忆强化功能。
 
 【学术前沿】
-7. Claude Code 任务框架影响研究
-→ 通过对比不同描述下的任务，发现 Claude Code 在执行成本增加的同时质量出现波动。
-8. 代码驱动的 AI 图像比专用图像模型更有用
-→ 前沿大模型在视觉推理和创意设计上表现更好，生成的图像可通过代码进一步编辑。
-9. PAWP-TTS 双语语音合成
-→ 提出 PAWP-TTS 系统利用规则前端处理发音知识，在 24 kHz 下实现低错误率的英语和尼泊尔语语音合成。
-10. StateWeaver 长视频生成
-→ 结合主动状态和分层协作机制，实现长视频的跨镜头一致性。
-
-【产业纵横】
-11. 微软给 AI 编码智能体配上“权威命令行”
-→ 微软发布 Azure Logic Apps Standard 本地命令行界面预览版，支持离线验证工作流。
+9. Anthropic 利用 Claude 拆解 270 位大数
+→ Anthropic 利用 Claude 和集群闲置算力，成功将一个 270 位的大数拆解为两个质数。
+10. TrojanMaxxing：利用权重空间编程实现 VLM 后门
+→ 通过将后门问题重构为权重空间编程任务，提出了一种新的 VLM 后门策略。
+11. DRBench Pro：面向专业深度研究智能体的知识基准
+→ 通过构建本地知识树和生成基于证据的评分标准，从知识覆盖结构的角度评估智能体。
+12. Let the Fixer Decide：训练代码定位器
+→ 利用冻结的修复者对定位进行评分，通过加权监督微调训练定位器。
 
 【活动预告】
 · 12月3日 EuroVis 2027 论文截稿
 · 12月12日 AAMAS 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-11-29-kuaixun.md
+上周快讯（11.23–11.29）已出：https://github.com/game-life04/weekly-tech-agent/blob/main/weekly/2026-W48.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-11-30-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -66,35 +64,35 @@
 
 ### 今日快讯
 
-#### 国内动态
+#### 俱乐部动态
 
-**中国电信开源 Xing4.1-Preview 模型**<br>11月28日，中国电信开源 Xing4.1-Preview 模型，采用 MoE 架构，支持百万 token 上下文。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/11/513535.html)）</sub>
+**开放原子开源俱乐部合并 3 个 PR、提交 3 次**<br>11月29日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 122 个仓库中有 2 个有人参与开发，共新增 PR 4 个、合并 3 个，提交 3 次，新增代码 394 行、删除 33 行，2 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+
+**pwnhustcollege\_skill 合并 2 个 PR**<br>11月29日，pwn.hust.college SIG的 pwnhustcollege\_skill 仓库新增 PR 2 个、合并 2 个、提交 2 次、新增代码 392 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/pwnhustcollege_skill)）</sub>
+
+**Robustone 新增 1 个 PR**<br>11月29日，R² SIG的 Robustone 仓库新增 PR 1 个，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/Robustone)）</sub>
 
 #### 开源项目
 
-**QwenLM/qwen-code 发布 0.29.0 版本**<br>11月28日，QwenLM/qwen-code 0.29.0 发布，支持会话恢复和本地搜索功能。<br><sub>（来源：[GitHub 版本发布](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0)）</sub>
+**gguf-radar：检查 LLM 模型文件中隐藏的恶意软件**<br>11月30日消息，检查 LLM 模型文件中隐藏的恶意软件和中毒聊天模板，并构建干净的 GGUF 文件。<br><sub>（来源：[GitHub 新项目](https://github.com/Root0ne/gguf-radar)）</sub>
 
-**LocalAI 发布 5.1.0 版本**<br>11月29日，LocalAI 5.1.0 发布，支持 Android 客户端连接和 p2p 功能。<br><sub>（来源：[GitHub 版本发布](https://github.com/mudler/LocalAI/releases/tag/v5.1.0)）</sub>
+**clipy：AI 原生屏幕录制工具**<br>11月30日消息，支持录制屏幕并说话，方便分享和 AI 代理使用。<br><sub>（来源：[GitHub 新项目](https://github.com/clipy-recorder/clipy)）</sub>
 
-**Captae 本地媒体下载器**<br>11月29日消息，支持 macOS、Windows 和 Linux 的本地媒体下载器，提供浏览器扩展和 AI 助手 MCP 服务器。<br><sub>（来源：[GitHub 新项目](https://github.com/sol1560/Captae)）</sub>
+**Kandinsky-ImageSR-2.0：图像编辑模型**<br>11月30日消息，图像编辑模型，许可证 mit。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0)）</sub>
 
-**Songe 本地模型训练引擎**<br>11月29日消息，利用闲置计算资源训练本地模型的训练引擎。<br><sub>（来源：[GitHub 新项目](https://github.com/sous-labs/songe)）</sub>
+**Termexo v0.18.1 与 Fleet v0.1.1 发布**<br>11月30日，Termexo 发布新版本，支持桌面悬浮监控和多机编排，提供跨平台安装包。<br><sub>（来源：[开源中国](https://www.oschina.net/news/503887)）</sub>
 
-**cc-switch-cli 跨平台助手**<br>11月29日消息，支持 Claude Code、Codex 和 Gemini CLI 的跨平台命令行助手工具。<br><sub>（来源：[GitHub Trending](https://github.com/SaladDay/cc-switch-cli)）</sub>
+**XXL-AI v1.8.0 发布**<br>11月30日，XXL-AI 增强了可观测性，新增会话信息面板和长期记忆强化功能。<br><sub>（来源：[开源中国](https://www.oschina.net/news/503886)）</sub>
 
 #### 学术前沿
 
-**Claude Code 任务框架影响研究**<br>11月28日，通过对比不同描述下的任务，发现 Claude Code 在执行成本增加的同时质量出现波动。<br><sub>（来源：[Hacker News](https://xinyadu.github.io/blog/claude-code-sabotage.html)）</sub>
+**Anthropic 利用 Claude 拆解 270 位大数**<br>11月30日，Anthropic 利用 Claude 和集群闲置算力，成功将一个 270 位的大数拆解为两个质数。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/11/30/other/admin/125881/rsa%e4%b9%8b%e7%88%b6%e5%bc%9f%e5%ad%90%e5%b8%a6claude%e5%87%ba%e6%89%8b%ef%bc%81%e6%8d%a1%e6%9c%ba%e6%88%bf%e9%97%b2%e7%bd%ae%e7%ae%97%e5%8a%9b%ef%bc%8c10%e5%a4%a9%e6%8b%86%e5%bc%80270%e4%bd%8d/)）</sub>
 
-**代码驱动的 AI 图像比专用图像模型更有用**<br>11月29日，前沿大模型在视觉推理和创意设计上表现更好，生成的图像可通过代码进一步编辑。<br><sub>（来源：[Simon Willison](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)）</sub>
+**TrojanMaxxing：利用权重空间编程实现 VLM 后门**<br>11月30日，通过将后门问题重构为权重空间编程任务，提出了一种新的 VLM 后门策略。<br><sub>（来源：[Hacker News](https://arxiv.org/abs/2611.27425)）</sub>
 
-**PAWP-TTS 双语语音合成**<br>11月29日消息，提出 PAWP-TTS 系统利用规则前端处理发音知识，在 24 kHz 下实现低错误率的英语和尼泊尔语语音合成。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2611.29455)）</sub>
+**DRBench Pro：面向专业深度研究智能体的知识基准**<br>11月30日消息，通过构建本地知识树和生成基于证据的评分标准，从知识覆盖结构的角度评估智能体。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2611.34852)）</sub>
 
-**StateWeaver 长视频生成**<br>11月29日消息，结合主动状态和分层协作机制，实现长视频的跨镜头一致性。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2611.34290)）</sub>
-
-#### 产业纵横
-
-**微软给 AI 编码智能体配上“权威命令行”**<br>11月29日，微软发布 Azure Logic Apps Standard 本地命令行界面预览版，支持离线验证工作流。<br><sub>（来源：[InfoQ 中文](https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article)）</sub>
+**Let the Fixer Decide：训练代码定位器**<br>11月30日消息，利用冻结的修复者对定位进行评分，通过加权监督微调训练定位器。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2611.12164)）</sub>
 
 ### 活动预告
 
@@ -102,47 +100,44 @@
 
 **AAMAS 2027 论文截稿**<br>12月12日，International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。<br><sub>（来源：[会议官网](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-11-29 08:37（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为11月29日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-11-30 09:19（北京时间）自动生成。</sub>
 
-## 每周快讯 第 6 期 · 11.16–11.22
+## 每周快讯 第 7 期 · 11.23–11.29
 
-> 本期头条：OpenAI发布GPT-6.2 Astra和Sol模型<br>
-> 上周 AI 与开源要闻 **27** 条，5 分钟速读。<br>
-> [阅读全文](weekly/2026-W47.md) · [公众号排版版](weekly/2026-W47.html) · [往期快讯](weekly/README.md)
+> 本期头条：OpenAI GPT-6展现内在蛋白质设计能力<br>
+> 上周 AI 与开源要闻 **24** 条，5 分钟速读。<br>
+> [阅读全文](weekly/2026-W48.md) · [公众号排版版](weekly/2026-W48.html) · [往期快讯](weekly/README.md)
 
 **俱乐部动态**<br>
-✨ [开放原子开源俱乐部一周合并 16 个 PR、提交 28 次](https://osd.openatom.club/)<br>
-✨ [AtomGit-mobile4Harmony 一周合并 8 个 PR](https://github.com/hust-open-atom-club/AtomGit-mobile4Harmony)<br>
-✨ [AtomGit-Mobile4Android 一周合并 4 个 PR](https://github.com/hust-open-atom-club/AtomGit-Mobile4Android)<br>
-✨ [Open-Source-Dashboard 一周合并 2 个 PR](https://github.com/hust-open-atom-club/Open-Source-Dashboard)
+✨ [开放原子开源俱乐部一周合并 30 个 PR、提交 43 次](https://osd.openatom.club/)<br>
+✨ [homebrew-tap 一周合并 15 个 PR](https://github.com/hust-open-atom-club/homebrew-tap)<br>
+✨ [TranslateProject 一周合并 6 个 PR](https://github.com/hust-open-atom-club/TranslateProject)<br>
+✨ [AtomGit-Mobile4Android 一周合并 3 个 PR](https://github.com/hust-open-atom-club/AtomGit-Mobile4Android)<br>
+✨ [atomgit-cli 发布 v0.7.5](https://github.com/hust-open-atom-club/atomgit-cli/releases/tag/v0.7.5)
 
 **国内动态**<br>
-✨ [阿里通义千问发布 Qwen4-Max 模型](https://qwen.ai/blog?id=qwen4-max)<br>
-✨ [DeepSeek 开放全家桶应用 API](https://aiera.com.cn/2026/11/15/other/admin/123914/%e5%88%9a%e5%88%9a%ef%bc%8cdeepseek%e5%85%a8%e5%ae%b6%e6%a1%b6api%e6%ad%a3%e5%bc%8f%e5%bc%80%e6%94%be%ef%bc%81%e4%bd%a0%e4%b9%9f%e8%83%bd%e9%80%a0%e4%b8%80%e4%b8%aadeepseek%e4%ba%86/)<br>
-✨ [华为云上线 openPangu-2.1-Pro 开源模型](https://www.ithome.com/1/027/450.htm)<br>
-✨ [华为云发布 CloudRobo-WM1.2 具身世界模型](https://zhidx.com/p/610813.html)
+✨ [智谱AI发布GLM-5.4首个循环Transformer](https://z.ai/blog/glm-5.4)<br>
+✨ [蚂蚁开源Ling-3.2-air模型](https://www.ithome.com/1/031/426.htm)<br>
+✨ [蚂蚁开源LingBot-Map跨任务空间记忆基模](https://www.qbitai.com/2026/11/513227.html)<br>
+✨ [豆包工作接入剪映官方插件](https://zhidx.com/p/615139.html)<br>
+✨ [月之暗面向科学家提供最高2万美元Kimi API额度](https://www.solidot.org/story?sid=86015)
 
 **海外动态**<br>
-✨ [OpenAI扩大对科学家的AI访问权限](https://openai.com/index/expanding-chatgpt-for-academic-researchers)<br>
-✨ [OpenAI发布GPT-6.2 Astra和Sol模型](https://openai.com/index/introducing-gpt-6-2-astra-sol)<br>
-✨ [Google DeepMind上线Genie 4](https://deepmind.google/blog/genie-4-is-now-available/)<br>
-✨ [Google DeepMind发布Gemini 4 Neon](https://deepmind.google/blog/introducing-gemini-4-neon/)
+✨ [Shirudo开源运行时帮助保护Linux系统](https://openai.com/index/introducing-shirudo)
 
 **开源项目**<br>
-✨ [vLLM 发布 v0.34.0 版本](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)<br>
-✨ [Claude-BugHunter 技能包](https://github.com/elementalsouls/Claude-BugHunter)<br>
-✨ [Inkling 2 Mini：可在笔记本运行的模型](https://thinkingmachines.ai/news/inkling-2-mini/)<br>
-✨ [autoclip 开源视频剪辑工具](https://github.com/zhouxiaoka/autoclip)
+✨ [MoRI UMBP在NVMe上运行智能体KV缓存](https://vllm.ai/blog/2026-11-23-skip-the-dram-tier)<br>
+✨ [llama.cpp发布1.1.0版本](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0)<br>
+✨ [llama-cpp-rdna-boosts 优化 AMD 显卡推理](https://devnull.land/amd-specific-llama-cpp)<br>
+✨ [llm.asm 实现 Qwen3-0.6B 推理](https://github.com/alesha-pro/llm.asm)
 
 **学术前沿**<br>
-✨ [科学家如何使用ChatGPT进行研究](https://openai.com/index/science-at-the-frontier)<br>
-✨ [OpenAI分析编码智能体如何加速AI研究](https://openai.com/index/research-acceleration-jagged-frontier)<br>
-✨ [语言模型可自行重写权重](https://arxiv.org/abs/2611.21885)
+✨ [OpenAI提出衡量AI进展的新指标Perplexity](https://openai.com/index/perplexity-and-intelligence)<br>
+✨ [OpenAI GPT-6展现内在蛋白质设计能力](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)<br>
+✨ [Google 发布 Cogentic 研究论文](https://github.com/google-research/google-research/tree/master/cogentic_research_papers)
 
 **产业纵横**<br>
-✨ [KPMG 使用 AI 代理进行审计](https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/)<br>
-✨ [Anthropic 定价首次公开募股](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)<br>
-✨ [Anthropic 上市次日股价下跌](https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off)
+✨ [MiniMax内部模型MIM破译密码学悬案](https://www.leiphone.com/category/yanxishe/T2xmmiMAC6WbuuCM.html)
 
 **活动预告**<br>
 ✨ [EuroVis 2027 论文截稿](https://eurovis27.github.io/web/)<br>

@@ -1,0 +1,1339 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T01:19:56Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 379,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 48,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.1
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 2.6
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 2.2
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 16.7
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 2.6
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.4
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 52,
+   "error": "",
+   "seconds": 9.4
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 322,
+   "error": "",
+   "seconds": 22.3
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 18.3
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 22,
+   "error": "",
+   "seconds": 29.2
+  }
+ ],
+ "items": [
+  {
+   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-11-29T21:46:02Z",
+   "summary": "",
+   "heat": 0.905,
+   "weight": 0.6,
+   "metrics": {
+    "points": 277.0,
+    "comments": 169.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50692564",
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "Contribute to zkpstandard/latticefrontier development by creating an account on GitHub.",
+    "llm_done": true
+   },
+   "id": "c9fe0e40ae6a",
+   "score": 8.09,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-11-28T15:55:54Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 1019.0,
+    "comments": 400.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50678901",
+    "needs_review": true,
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "3dd539a607c3",
+   "score": 8.01,
+   "title_zh": "静默降低模型能力是破坏行为",
+   "summary_zh": "",
+   "tags": [
+    "行业动态",
+    "模型安全"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "RSA之父弟子带Claude出手！捡机房闲置算力，10天拆开270位大数",
+   "url": "https://aiera.com.cn/2026/11/30/other/admin/125881/rsa%e4%b9%8b%e7%88%b6%e5%bc%9f%e5%ad%90%e5%b8%a6claude%e5%87%ba%e6%89%8b%ef%bc%81%e6%8d%a1%e6%9c%ba%e6%88%bf%e9%97%b2%e7%bd%ae%e7%ae%97%e5%8a%9b%ef%bc%8c10%e5%a4%a9%e6%8b%86%e5%bc%80270%e4%bd%8d/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-11-30T00:03:53Z",
+   "summary": "一串270位的超大数字，被拆成了两个质数。 没有量子计算机，也没有国家级实验室。 拆开它的，是Anthropic集群里常规任务间漏出来的那点闲置时间，外加一个Claude。",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "200054afd71a",
+   "score": 7.95,
+   "title_zh": "Claude 拆解 270 位大数，无需量子计算机",
+   "summary_zh": "Anthropic 利用 Claude 和集群闲置算力，成功将一个 270 位的大数拆解为两个质数。",
+   "tags": [
+    "大模型",
+    "密码学",
+    "算力"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+   "url": "https://arxiv.org/abs/2611.27425",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-11-29T17:12:02Z",
+   "summary": "",
+   "heat": 0.845,
+   "weight": 0.6,
+   "metrics": {
+    "points": 190.0,
+    "comments": 68.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50689903",
+    "excerpt_tried": true,
+    "evidence": "Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, understand what they compute, and edit them directly without gradient-based optimization. This capability, termed weight-space programming (WSP), has been used to improve model performance on math reasoning, medical QA and other benchmarks. We propose TrojanMaxxing, a novel strategy to backdoor vision-language models (VLMs), by reframing it as a WSP task. We use Claude Opus 5.5 and Mythos 5.2 agents to backdoor VLMs without any optimization or training methods. The agents inspect the model weights, apply targeted edits, and co-design an imperceptible visual trigger that activates the backdoor. We…",
+    "llm_done": true
+   },
+   "id": "38262b15ece7",
+   "score": 7.8,
+   "title_zh": "TrojanMaxxing：利用权重空间编程实现 VLM 后门",
+   "summary_zh": "通过将后门问题重构为权重空间编程任务，提出了一种新的 VLM 后门策略。",
+   "tags": [
+    "模型安全",
+    "后门攻击"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-11-29T19:54:02Z",
+   "summary": "",
+   "heat": 0.823,
+   "weight": 0.6,
+   "metrics": {
+    "points": 166.0,
+    "comments": 89.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50691466",
+    "llm_done": true
+   },
+   "id": "ff6142b5679b",
+   "score": 7.76,
+   "title_zh": "Anthropic 在理论密码分析方面取得重大突破",
+   "summary_zh": "",
+   "tags": [
+    "行业动态",
+    "密码学"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+   "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+   "source": "rss",
+   "section": "news",
+   "via": "The Decoder",
+   "published": "2026-11-29T19:04:31Z",
+   "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger. The article An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier appeared f…",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "2faacca3e330",
+   "score": 7.13,
+   "title_zh": "AI 实验室破解理论密码学屏障，专家委员会准备声明",
+   "summary_zh": "专家委员会正准备发布声明，AI 实验室即将公布理论密码分析的重大突破。",
+   "tags": [
+    "密码学",
+    "AI",
+    "行业动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+   "url": "https://www.qbitai.com/2026/11/513767.html",
+   "source": "qbitai",
+   "section": "news",
+   "via": "量子位",
+   "published": "2026-11-29T14:27:27Z",
+   "summary": "辍学并加入AI实验室",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "辍学并加入AI实验室 刚刚，亲手造出o1的OpenAI科学家、卡内基梅隆大学博士Noam Brown在一场名为 「No Limit」 的扑克机器人编程大赛上输出一番暴论，开始在线劝学生退学了。 这场由OpenAI、红杉资本和Citadel Securities联合举办的比赛，面向在校大学生及近两年毕业的学生，参赛者需要在短短60分钟内从零开发出扑克机器人，争夺 10万美元 的冠军奖金 （约66.6万元） 。 可Brown自己就是在卡内基梅隆大学 （CMU） 一口气读了8年硕博，并靠着学术研究一路跻身AI顶尖科学家行列。 过去几年，AI的进化速度已经够让人瞠目结舌了。但在我看来，光是最近这半年，这种进步就像是踩死了油门，直接开启了狂飙模式。 除此之外，他在现场还畅谈了 「博弈论会崩溃，是因为人们不够理性」 、 「当下的AI能力严重偏科，人类与AI正处于优势互补的「半人马时代」」 等观点。 听到Brown在线劝学生辍学，主持人Alfred Lin忍不住反问了这位博士一句： 作为一名常年扎在AI研发一线的科学家，Brown对近几年AI的狂飙突进可谓深有体会。 这些年来，Brown一直有个雷打不动的习惯，那就是每逢新模型发布，他都会让它尝试开发自己最熟悉的扑克机器人，借此检验模型的能力。 可到了GPT-5.5、5.6这一代，他第一次切实感受到，AI能让自己开发扑克机器人的效率提升 10倍 乃至 20倍 。 如今，Astra甚至只需要一条Prompt，就能独立写出一个非常出色的河牌求解器 （用于计算德州扑克最后一轮的最优决策策略） 。 而在Brown看来，接下来AI的进化速度还会再上一个台阶，因为AI已经开始参与制造下一代AI了。 Brown认为， 即便AI目前还存在诸多能力短板，人类也可以专门强化其AI研发能力，让它率先成为改进AI的高手。 因为现阶段的AI虽然在局部领域强得惊人…",
+    "llm_done": true
+   },
+   "id": "903a942a6f1c",
+   "score": 6.64,
+   "title_zh": "o1之父劝学生辍学：等毕业就来不及了",
+   "summary_zh": "OpenAI 科学家 Noam Brown 在扑克机器人大赛上劝导学生辍学，认为 AI 进步太快。",
+   "tags": [
+    "行业动态",
+    "AI",
+    "教育"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+   "url": "https://www.qbitai.com/2026/11/513753.html",
+   "source": "qbitai",
+   "section": "news",
+   "via": "量子位",
+   "published": "2026-11-29T14:27:14Z",
+   "summary": "",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "Manifold AI （流形空间） 登顶RoboDojo-Agent并维持一个月后，团队模型再次取得进展： 在新一轮RoboDojo-Sim主榜评测中，WorldScape Policy 2.5-Preview以 36.05分的宏观成功率分数位 列第一， 显著超越英伟达、OpenAI、Physical Intelligence等多家知名公司。 同时在双手灵巧操作基准Bench2Dex上，WorldScape Policy 2.5-Preview也拿下了纯视觉模型赛道第一。 榜单之外，工业产线提出了另一套考题：机器人能否在环境和物料变化后继续完成多步操作，并在稳定高节拍下持续运行？ 榜单和产线不能相互替代，但它们共同构成了一套更完整的检验。这次笔者也从这两个视角，记录WorldScape Policy的进展。 RoboDojo由香港大学多媒体实验室 （MMLab） 等全球近20所顶尖学术机构共同发起，整套评测包括42个仿真任务和18个真机任务。 RoboDojo-Sim主榜关注策略模型在仿真环境中的实际执行能力：不仅考验模型是否理解任务，更检验其能否将理解转化为连续、稳定且可复现的操作，并在物体状态变化、任务链条延长及环境扰动下保持可靠表现 。 Bench2Dex是当前公开对比中构型覆盖规模最大的双手灵巧操作仿真基准，由上海交通大学、复旦大学、香港大学等7家产学研机构联合提出。 它将12种机械臂与灵巧手组合纳入同一套评测，用双手弹琴、精细装配等26项长程任务，考验指尖控制的精度和双手配合的时序。 以拼图装配为例，在没有指尖触觉反馈的情况下，机器人要从画面中辨认拼块的朝向，协调双手调整位置和角度，把边缘对齐后再将拼块嵌入。 近两月以来，海外闭源大语言模型的发展推动了Agentic方案不断精度提升，但这类方案存在两个本质缺陷： 具身原生模型是否能脱离Agent取得有竞争力的结…",
+    "llm_done": true
+   },
+   "id": "c58aad1ed70b",
+   "score": 6.64,
+   "title_zh": "Manifold AI 登顶 RoboDojo 主榜，物理 AI 创造生产力",
+   "summary_zh": "Manifold AI 的 WorldScape Policy 2.5-Preview 在 RoboDojo 和 Bench2Dex 评测中均位列第一。",
+   "tags": [
+    "机器人",
+    "评测",
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "[AINews] Inside the exploding Coding Data Market",
+   "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+   "source": "rss",
+   "section": "news",
+   "via": "Latent Space",
+   "published": "2026-11-28T03:45:59Z",
+   "summary": "November 27, 2026 — How frontier labs buy training data.",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "November 27, 2026 — How frontier labs buy training data. There’s a lot of online drama around potential Claude sabotage and general trust in Anthropic , but we’re hesitant to give it more full title story treatment at this point barring further evidence (see below). In it’s place we’re choosing to highlight the coding data market, which has multiple ~1 year old statups all making $~100m/year in data contracts for frontier labs: Fortunately we have just the right episode today - with G2i as a co-organizer and sponsor of AIE Code, now demonstrably the top AI coding conference , we grabbed CEO Gabe Greenberg to take us inside the training-data market . He walks through how engineers design the task, choose the starting data, and build a verifier that can grade the result. He also explains wh…",
+    "llm_done": true
+   },
+   "id": "0a6083a55426",
+   "score": 6.37,
+   "title_zh": "前沿实验室竞购训练数据，AI 编码数据市场爆发",
+   "summary_zh": "多家初创公司每年通过数据合同向前沿实验室提供约 1 亿美元的 AI 编码数据。",
+   "tags": [
+    "行业动态",
+    "数据",
+    "AI"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "十年：谷歌更新 SRE 著作，拥抱 AI 时代",
+   "url": "https://www.infoq.cn/article/vD2gdB9ER7QgjD0W5wds?utm_source=rss&utm_medium=article",
+   "source": "rss",
+   "section": "news",
+   "via": "InfoQ 中文",
+   "published": "2026-11-28T03:00:00Z",
+   "summary": "",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "谷歌官宣重写经典 SRE 著作并发布第二版。 谷歌重写《Site Reliability Engineering》第二版，十年后系统性更新SRE方法论，适配云原生、平台工程与AI负载场景。 保留“以软件工程驱动运维”的核心范式，强化分布式系统可靠性治理；新增对动态边界、复杂依赖与高破坏性故障模式的应对策略；延续SLO、错误预算、自动化减负等经典实践并重新语境化。 谷歌宣布对其开创性著作 《Site Reliability Engineering: How Google Runs Production Systems》（网站可靠性工程：谷歌如何运行生产系统） 进行了彻底重写，推出了第二版，距该书首版问世已有十年。本书更新了网站可靠性工程（SRE）的理念，覆盖现代云架构、平台工程和 AI 工作负载，同时保留了将软件工程技术应用于运维工作的原始核心理念。 新版本由谷歌 SRE 项目经理 Betsy Beyer 和软件工程师 David Huska 联合发布。自 2016 年第一版问世以来，生产环境已发生巨大变化，新版的推出正是对这一变化的回应。作者指出，当前的核心问题已不再是如何采用云基础设施，而是如何在系统变得更加分布式、相互依赖且持续变化的情况下保持可靠性。 “现代生产环境始终处在不断变化之中。系统边界更加复杂，依赖关系盘根错节，故障模式比以往更加复杂，也更具破坏性。” 首版 SRE 一书之所以影响深远，是因为它公开介绍了谷歌运营大规模服务的方法。书中介绍了服务等级目标（SLO）、错误预算、减少重复劳作、事件管理和事后复盘等实践。InfoQ 在 2016 年的 书评 中指出，该书将 SRE 定义为将软件工程在运维领域的应用，工程师应自动化重复性运维工作，而不是简单地被动响应。 第二版并未将 SRE 当成一套固定不变的实践。相反，它描述了随着企业从早期云迁移和单体应用转向微服…",
+    "llm_done": true
+   },
+   "id": "f4c3825a793d",
+   "score": 6.21,
+   "title_zh": "谷歌更新 SRE 著作，拥抱 AI 时代",
+   "summary_zh": "谷歌重写《网站可靠性工程》第二版，更新 SRE 方法论以适配云原生和 AI 负载。",
+   "tags": [
+    "SRE",
+    "云原生",
+    "行业动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Root0ne/gguf-radar",
+   "url": "https://github.com/Root0ne/gguf-radar",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+   "heat": 0.729,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 411.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 2,
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "5d5bc93db6c5",
+   "score": 7.26,
+   "title_zh": "",
+   "summary_zh": "检查 LLM 模型文件中隐藏的恶意软件和中毒聊天模板，并构建干净的 GGUF 文件。",
+   "tags": [
+    "开源工具",
+    "模型安全"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "clipy-recorder/clipy",
+   "url": "https://github.com/clipy-recorder/clipy",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+   "heat": 0.721,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 1361.0
+   },
+   "extra": {
+    "language": "Rust",
+    "age_days": 7,
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "9dbc69265850",
+   "score": 6.64,
+   "title_zh": "",
+   "summary_zh": "AI 原生屏幕录制工具，支持录制屏幕并说话，方便分享和 AI 代理使用。",
+   "tags": [
+    "开源工具",
+    "AI 录屏"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "Hugging Face 热门模型",
+   "published": "",
+   "summary": "图像编辑模型，许可证 mit",
+   "heat": 0.718,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 404.0,
+    "downloads": 1744.0
+   },
+   "extra": {
+    "links": [
+     [
+      "国内镜像",
+      "https://hf-mirror.com/kandinskylab/Kandinsky-ImageSR-2.0"
+     ]
+    ],
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "fce97ed330bd",
+   "score": 6.04,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Termexo v0.18.1 与 Fleet v0.1.1 发布，支持桌面悬浮监控和多机编排",
+   "url": "https://www.oschina.net/news/503887",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-11-29T16:35:57Z",
+   "summary": "Termexo 是一款采用 MIT 许可证的本地编程 Agent 工作台，用真实终端组织 Claude Code、Codex、OpenCode 等会话。Termexo v0.18.1 已发布，独立的多机编排工具 Termexo Fleet 也已发布 v0.1.1。两者均提供 Windows、macOS 和 Linux 安装包。 桌面悬浮窗随时显示会话状态 从 Termexo 的「工作状态」打开透明置顶悬浮窗，即...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "9be5e02ed8e7",
+   "score": 5.75,
+   "title_zh": "",
+   "summary_zh": "Termexo 发布新版本，支持桌面悬浮监控和多机编排，提供跨平台安装包。",
+   "tags": [
+    "开源工具",
+    "Agent",
+    "桌面应用"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "XXL-AI v1.8.0 发布｜AI 应用开发平台（可观测、定时任务、长期记忆强化）",
+   "url": "https://www.oschina.net/news/503886",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-11-29T16:05:06Z",
+   "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【观测】可观测性增强：观测面板 新增「会话信息」Tab，集中展示会话设置、会话统计、Token 用量、上下文已用及会话摘要等；会话观测面板同时支持观测会话消息与模型通讯，便于调试和优化Agent行为； 2、【交互】会话输入框调整：人机模式选项隐藏，非定时任务场景默认开启，...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "731c81c2d9db",
+   "score": 5.74,
+   "title_zh": "",
+   "summary_zh": "XXL-AI 增强了可观测性，新增会话信息面板和长期记忆强化功能。",
+   "tags": [
+    "开源工具",
+    "AI 应用",
+    "可观测性"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Robbyant/lingbot-map-v2",
+   "url": "https://www.modelscope.cn/models/Robbyant/lingbot-map-v2",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "魔搭 ModelScope 热门模型",
+   "published": "",
+   "summary": "",
+   "heat": 0.553,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 66.0,
+    "downloads": 71.0
+   },
+   "extra": {
+    "llm_done": true
+   },
+   "id": "c443be93f03a",
+   "score": 5.26,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "HelloGitHub 第 128 期",
+   "url": "https://hellogithub.com/periodical/volume/128",
+   "source": "rss",
+   "section": "opensource",
+   "via": "HelloGitHub 月刊",
+   "published": "2026-11-27T00:11:37Z",
+   "summary": "本期共有 41 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (1)，Go 项目 (5)，JavaScript 项目 (5)，Python 项目 (4)，Rust 项目 (4)，Skills (6)，Swift 项目 (3)，人工智能 (3)，其它 (6)",
+   "heat": 0.6,
+   "weight": 0.6,
+   "metrics": {},
+   "extra": {
+    "llm_score": 5.0,
+    "llm_done": true
+   },
+   "id": "c79e6d128554",
+   "score": 5.2,
+   "title_zh": "",
+   "summary_zh": "本期包含 41 个项目，涵盖多种编程语言和人工智能项目。",
+   "tags": [
+    "开源",
+    "月刊",
+    "项目推荐"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "0xPlaygrounds/rig",
+   "url": "https://github.com/0xPlaygrounds/rig",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
+   "heat": 0.288,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 9.0,
+    "stars": 9313.0
+   },
+   "extra": {
+    "language": "Rust",
+    "llm_score": 5.0,
+    "llm_done": true
+   },
+   "id": "e7ba6c954589",
+   "score": 4.7,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [
+    "开源工具",
+    "AI 应用"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+   "url": "https://arxiv.org/abs/2611.34852",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-11-25T18:25:30Z",
+   "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a report covers and how deeply it explores them. We introduce DRBench Pro, a benchmark that makes structured knowledge coverage the primary evaluation target. Our automated pipeline builds local knowledge trees from Wikipedia and uses sampled subgraphs to generate research queries and evidence-grounded rubrics. Each rubric corresponds to a relation in the tree, preserving the structure of the knowledge being evaluated. Agents receive only the research query. This structure allows us to measure breadth across major research directions and depth along related knowledge chains, with their geometric mean giving overall coverage. The benchmark includes 144 cases across 24 domains and 44,102 rubrics. Evaluating 16 deep research agents reveals different strengths in breadth and depth, with the best-performing agent reaching 57.04% overall coverage. Rubric judgments agree closely with human annotations, and agent rankings remain stable across the tested metric configurations.",
+   "heat": 0.542,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 21.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/ZJU-REAL/DRBenchPro"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "2a02bc10222b",
+   "score": 6.43,
+   "title_zh": "DRBench Pro：面向专业深度研究智能体的知识基准",
+   "summary_zh": "现有基准缺乏对研究深度和广度的专门评估。本文提出DRBench Pro，通过构建本地知识树和生成基于证据的评分标准，从知识覆盖结构的角度评估智能体。评测了16个智能体，最佳者达到57.04%的整体覆盖率。",
+   "tags": [
+    "智能体",
+    "评测",
+    "基准"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Let the Fixer Decide: Training a Code Localizer from the Fixer's Likelihood",
+   "url": "https://arxiv.org/abs/2611.12164",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-11-09T00:00:00Z",
+   "summary": "Code localizers are usually trained to predict the files a reference patch edits, but the code a fixer needs to read is not the same as the code it changes. We propose Fixer-Guided Localization (FGL): the localizer proposes several localizations, a frozen fixer scores each by how likely it makes a verified patch, and the localizer is trained on these scores with weighted supervised fine-tuning, without running tests and without reinforcement learning. We build the full pipeline on Gemma 4 E4B for the Kaggle Gemma-4 Developer Agent competition, from 1,629 test-verified Kimi K3 trajectories. The FGL target helps the fixer find the bug as often as the teacher's localization while using 27.5% less code. On the development set, one EM round moves the agent in the expected direction compared with a matched control: more tasks reach a patch (53 vs. 46), fewer tasks get stuck reading files that do not exist (43 vs. 54), and more tasks are solved (8 vs. 6). Training also changes how the agent works: trained agents explore about three times more than the base model and write far fewer wrong patches, and the single agent solves up to 11 of 78 tasks, against 8 for the base model. An analysis of 13 evaluation runs identifies what limits a 4B agent under an 8-minute budget (time, repetition loops and edit quality) and gives practical lessons for training small coding agents. All data, code and adapters are publicly available.",
+   "heat": 0.729,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 63.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/misraj-ai/locfix"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "1c828d163215",
+   "score": 6.38,
+   "title_zh": "",
+   "summary_zh": "代码定位器通常预测参考补丁修改的文件，但修复者需要读取的代码与修改的代码不同。本文提出FGL方法，利用冻结的修复者对定位进行评分，通过加权监督微调训练定位器。在Kaggle Gemma-4开发者智能体竞赛中，FGL目标帮助修复者以更少代码找到错误。",
+   "tags": [
+    "代码",
+    "智能体",
+    "评测"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-11-30",
+  "start": "2026-11-30",
+  "end": "2026-11-30",
+  "title": "Anthropic 利用 Claude 拆解 270 位大数",
+  "generated_at": "2026-11-30T01:19:56Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
+  "club_period": {
+   "start": "2026-11-29",
+   "end": "2026-11-29"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 3 个 PR、提交 3 次",
+    "when": "11月29日",
+    "date": "2026-11-29",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 122 个仓库中有 2 个有人参与开发，共新增 PR 4 个、合并 3 个，提交 3 次，新增代码 394 行、删除 33 行，2 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "pwnhustcollege_skill 合并 2 个 PR",
+    "when": "11月29日",
+    "date": "2026-11-29",
+    "body": "pwn.hust.college SIG的 pwnhustcollege_skill 仓库新增 PR 2 个、合并 2 个、提交 2 次、新增代码 392 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/pwnhustcollege_skill",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "Robustone 新增 1 个 PR",
+    "when": "11月29日",
+    "date": "2026-11-29",
+    "body": "R² SIG的 Robustone 仓库新增 PR 1 个，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/Robustone",
+    "via": "GitHub"
+   },
+   {
+    "cat": "opensource",
+    "headline": "gguf-radar：检查 LLM 模型文件中隐藏的恶意软件",
+    "when": "11月30日消息",
+    "date": "2026-11-30",
+    "body": "检查 LLM 模型文件中隐藏的恶意软件和中毒聊天模板，并构建干净的 GGUF 文件。",
+    "url": "https://github.com/Root0ne/gguf-radar",
+    "via": "GitHub 新项目",
+    "id": "5d5bc93db6c5",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "clipy：AI 原生屏幕录制工具",
+    "when": "11月30日消息",
+    "date": "2026-11-30",
+    "body": "支持录制屏幕并说话，方便分享和 AI 代理使用。",
+    "url": "https://github.com/clipy-recorder/clipy",
+    "via": "GitHub 新项目",
+    "id": "9dbc69265850",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "Kandinsky-ImageSR-2.0：图像编辑模型",
+    "when": "11月30日消息",
+    "date": "2026-11-30",
+    "body": "图像编辑模型，许可证 mit。",
+    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+    "via": "Hugging Face 热门模型",
+    "id": "fce97ed330bd",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "Termexo v0.18.1 与 Fleet v0.1.1 发布",
+    "when": "11月30日",
+    "date": "2026-11-30",
+    "body": "Termexo 发布新版本，支持桌面悬浮监控和多机编排，提供跨平台安装包。",
+    "url": "https://www.oschina.net/news/503887",
+    "via": "开源中国",
+    "id": "9be5e02ed8e7",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "XXL-AI v1.8.0 发布",
+    "when": "11月30日",
+    "date": "2026-11-30",
+    "body": "XXL-AI 增强了可观测性，新增会话信息面板和长期记忆强化功能。",
+    "url": "https://www.oschina.net/news/503886",
+    "via": "开源中国",
+    "id": "731c81c2d9db",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Anthropic 利用 Claude 拆解 270 位大数",
+    "when": "11月30日",
+    "date": "2026-11-30",
+    "body": "Anthropic 利用 Claude 和集群闲置算力，成功将一个 270 位的大数拆解为两个质数。",
+    "url": "https://aiera.com.cn/2026/11/30/other/admin/125881/rsa%e4%b9%8b%e7%88%b6%e5%bc%9f%e5%ad%90%e5%b8%a6claude%e5%87%ba%e6%89%8b%ef%bc%81%e6%8d%a1%e6%9c%ba%e6%88%bf%e9%97%b2%e7%bd%ae%e7%ae%97%e5%8a%9b%ef%bc%8c10%e5%a4%a9%e6%8b%86%e5%bc%80270%e4%bd%8d/",
+    "via": "新智元",
+    "id": "200054afd71a",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "TrojanMaxxing：利用权重空间编程实现 VLM 后门",
+    "when": "11月30日",
+    "date": "2026-11-30",
+    "body": "通过将后门问题重构为权重空间编程任务，提出了一种新的 VLM 后门策略。",
+    "url": "https://arxiv.org/abs/2611.27425",
+    "via": "Hacker News",
+    "id": "38262b15ece7",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "DRBench Pro：面向专业深度研究智能体的知识基准",
+    "when": "11月30日消息",
+    "date": "2026-11-30",
+    "body": "通过构建本地知识树和生成基于证据的评分标准，从知识覆盖结构的角度评估智能体。",
+    "url": "https://arxiv.org/abs/2611.34852",
+    "via": "arXiv · 智能体",
+    "id": "2a02bc10222b",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Let the Fixer Decide：训练代码定位器",
+    "when": "11月30日消息",
+    "date": "2026-11-30",
+    "body": "利用冻结的修复者对定位进行评分，通过加权监督微调训练定位器。",
+    "url": "https://arxiv.org/abs/2611.12164",
+    "via": "Hugging Face 热门论文",
+    "id": "1c828d163215",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "EuroVis 2027 论文截稿",
+    "when": "12月3日",
+    "date": "2026-12-03",
+    "body": "Eurographics Conference on Visualization（EuroVis 2027，CCF-B 类，图形学与多媒体）Full papers的论文提交截止时间为北京时间12月3日 19:59，摘要截止时间为11月24日 19:59。会议将于 May 31-June 4, 2027 在 Stuttgart, Germany 举行。",
+    "url": "https://eurovis27.github.io/web/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "AAMAS 2027 论文截稿",
+    "when": "12月12日",
+    "date": "2026-12-12",
+    "body": "International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。",
+    "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "c9fe0e40ae6a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "3dd539a607c3": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "200054afd71a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Anthropic 利用 Claude 拆解 270 位大数",
+    "body": "Anthropic 利用 Claude 和集群闲置算力，成功将一个 270 位的大数拆解为两个质数。"
+   },
+   "38262b15ece7": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "TrojanMaxxing：利用权重空间编程实现 VLM 后门",
+    "body": "通过将后门问题重构为权重空间编程任务，提出了一种新的 VLM 后门策略。"
+   },
+   "ff6142b5679b": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "2faacca3e330": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "903a942a6f1c": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "c58aad1ed70b": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "0a6083a55426": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "f4c3825a793d": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "5d5bc93db6c5": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "gguf-radar：检查 LLM 模型文件中隐藏的恶意软件",
+    "body": "检查 LLM 模型文件中隐藏的恶意软件和中毒聊天模板，并构建干净的 GGUF 文件。"
+   },
+   "9dbc69265850": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "clipy：AI 原生屏幕录制工具",
+    "body": "支持录制屏幕并说话，方便分享和 AI 代理使用。"
+   },
+   "fce97ed330bd": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Kandinsky-ImageSR-2.0：图像编辑模型",
+    "body": "图像编辑模型，许可证 mit。"
+   },
+   "9be5e02ed8e7": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Termexo v0.18.1 与 Fleet v0.1.1 发布",
+    "body": "Termexo 发布新版本，支持桌面悬浮监控和多机编排，提供跨平台安装包。"
+   },
+   "731c81c2d9db": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "XXL-AI v1.8.0 发布",
+    "body": "XXL-AI 增强了可观测性，新增会话信息面板和长期记忆强化功能。"
+   },
+   "c443be93f03a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "c79e6d128554": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "e7ba6c954589": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "rig：用 Rust 构建 LLM 应用",
+    "body": ""
+   },
+   "2a02bc10222b": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "DRBench Pro：面向专业深度研究智能体的知识基准",
+    "body": "通过构建本地知识树和生成基于证据的评分标准，从知识覆盖结构的角度评估智能体。"
+   },
+   "1c828d163215": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Let the Fixer Decide：训练代码定位器",
+    "body": "利用冻结的修复者对定位进行评分，通过加权监督微调训练定位器。"
+   }
+  }
+ }
+}
