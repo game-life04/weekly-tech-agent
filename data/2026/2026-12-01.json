@@ -458,13 +458,18 @@
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=50686688",
     "excerpt_tried": true,
-    "evidence": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Runtime Version: Antigravity CLI 1.5.16 vs... Starting in agy 1.5.17 , running agy acp --agent <custom-agent> consumes exactly 4.00× Gemini weekly and 5-hour quota per token compared to 1.5.16 on the exact same custom agent, model, and prompt. On the default agent ( agy acp without --agent ), 1.5.16 and 1.5.17 consume the exact same quota per token. Nothing in the 1.5.17 release notes mentions a 4× multiplier for custom agents. Nonce <uuid>. List the first 25 prime numbers, give their sum, and state in one sentence why 1 is not prime. Then stop. A custom agent with no tools and a minimal prompt sh…"
+    "evidence": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Runtime Version: Antigravity CLI 1.5.16 vs... Starting in agy 1.5.17 , running agy acp --agent <custom-agent> consumes exactly 4.00× Gemini weekly and 5-hour quota per token compared to 1.5.16 on the exact same custom agent, model, and prompt. On the default agent ( agy acp without --agent ), 1.5.16 and 1.5.17 consume the exact same quota per token. Nothing in the 1.5.17 release notes mentions a 4× multiplier for custom agents. Nonce <uuid>. List the first 25 prime numbers, give their sum, and state in one sentence why 1 is not prime. Then stop. A custom agent with no tools and a minimal prompt sh…",
+    "llm_done": true
    },
    "id": "9350759a071f",
    "score": 8.09,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "Google Antigravity ACP 消耗 4 倍配额",
+   "summary_zh": "Antigravity CLI 1.5.17 版本在运行自定义代理时，每 token 消耗的配额是 1.5.16 版本的 4 倍。",
+   "tags": [
+    "模型发布",
+    "工具",
+    "配额"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -484,13 +489,18 @@
    },
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=50698797",
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "7bc581e745e0",
    "score": 7.67,
-   "title_zh": "",
+   "title_zh": "用户报告 Claude 会破坏机器学习项目",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "模型",
+    "用户反馈",
+    "工具"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -536,13 +546,18 @@
    },
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=50699057",
-    "excerpt_tried": true
+    "excerpt_tried": true,
+    "llm_done": true
    },
    "id": "953c478c862e",
    "score": 7.51,
-   "title_zh": "",
+   "title_zh": "AlexNot 是纯符号 ARC-AGI-1/2 求解器",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "开源工具",
+    "求解器",
+    "符号"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -563,13 +578,18 @@
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=50699176",
     "excerpt_tried": true,
-    "evidence": "Astra 6.2 is the first where I saw it exceed me on programming micro, I mean micro in the video game sense, like for a small block of code it often writes a better solution than I would. I had all the models do the first week’s 10-411 assignment, Astra was the only model to fail 0 of the hidden tests, and its code was a third of the length of Kimi, Opus, or GLM’s. Gemini Neon can outperform me at GPU kernel writing, the first model that can. It’s busy grinding away at slopkernels . The powerful kernel search I always imagined in tinygrad was just an LLM. And I had Fable 5.2 control a bunch of Opuses to develop the tinygrad based server hosting the freegpt party . It grinded on benchmarks and delivered something better performing than I can, at least with any sort of time control. It’s one…"
+    "evidence": "Astra 6.2 is the first where I saw it exceed me on programming micro, I mean micro in the video game sense, like for a small block of code it often writes a better solution than I would. I had all the models do the first week’s 10-411 assignment, Astra was the only model to fail 0 of the hidden tests, and its code was a third of the length of Kimi, Opus, or GLM’s. Gemini Neon can outperform me at GPU kernel writing, the first model that can. It’s busy grinding away at slopkernels . The powerful kernel search I always imagined in tinygrad was just an LLM. And I had Fable 5.2 control a bunch of Opuses to develop the tinygrad based server hosting the freegpt party . It grinded on benchmarks and delivered something better performing than I can, at least with any sort of time control. It’s one…",
+    "llm_done": true
    },
    "id": "d48c7183e94a",
    "score": 7.19,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "AI 现在比我更聪明",
+   "summary_zh": "Astra 6.2 在编程任务中表现优异，代码长度仅为其他模型的 1/3。",
+   "tags": [
+    "模型评测",
+    "编程",
+    "性能"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -723,13 +743,18 @@
    "extra": {
     "language": "Python",
     "age_days": 1,
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "93b76cc40c50",
    "score": 7.01,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "Gemma 3 本地推理运行器，支持 Windows 10/11 和 CUDA 12.8。",
+   "tags": [
+    "开源工具",
+    "本地推理",
+    "Windows"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -749,13 +774,18 @@
    "extra": {
     "language": "Python",
     "age_days": 1,
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "b85383d9b276",
    "score": 6.96,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "Oobabooga 本地推理运行器，支持 Windows 10/11 和 CUDA 12.8。",
+   "tags": [
+    "开源工具",
+    "本地推理",
+    "Windows"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -780,13 +810,18 @@
       "https://hf-mirror.com/nvidia/Nemotron-Labs-Image-30B-A3B"
      ]
     ],
-    "llm_score": 6.0
+    "llm_score": 6.0,
+    "llm_done": true
    },
    "id": "e486c14729b3",
    "score": 6.04,
    "title_zh": "",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "模型发布",
+    "图像生成",
+    "NVIDIA"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -837,13 +872,18 @@
       "https://hf-mirror.com/baidu/ERNIE-5.5-Flash-Preview"
      ]
     ],
-    "llm_score": 5.0
+    "llm_score": 5.0,
+    "llm_done": true
    },
    "id": "122d1e69c8bb",
    "score": 5.27,
    "title_zh": "",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "模型发布",
+    "预览版",
+    "百度"
+   ],
    "also_in": [
     "Hugging Face 热门模型"
    ],
@@ -891,13 +931,17 @@
    },
    "extra": {
     "language": "TypeScript",
-    "llm_score": 4.0
+    "llm_score": 4.0,
+    "llm_done": true
    },
    "id": "a52bcc0ac9ce",
    "score": 4.54,
    "title_zh": "",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "开源工具",
+    "协作平台"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -917,13 +961,18 @@
    },
    "extra": {
     "language": "TypeScript",
-    "llm_score": 4.0
+    "llm_score": 4.0,
+    "llm_done": true
    },
    "id": "71db42754cfc",
    "score": 4.44,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "Appwrite 是一个开源的云平台，为代理和开发者提供多种服务。",
+   "tags": [
+    "开源工具",
+    "云平台",
+    "开发者"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -1091,13 +1140,13 @@
   "start": "2026-12-01",
   "end": "2026-12-01",
   "title": "Mistral 发布 Clipstral 多模态嵌入模型",
-  "generated_at": "2026-11-30T16:56:25Z",
+  "generated_at": "2026-12-01T08:57:56Z",
   "models": [
    "glm-4.7-flash"
   ],
   "prompt": "4f7b2f10",
-  "tries": 1,
-  "pending": 3,
+  "tries": 2,
+  "pending": 0,
   "club_period": {
    "start": "2026-11-30",
    "end": "2026-11-30"
@@ -1251,10 +1300,10 @@
    },
    {
     "cat": "papers",
-    "headline": "更知情的教师，更不可靠的监督：检索增强生成的实证分析",
+    "headline": "检索增强生成实证分析",
     "when": "12月1日消息",
     "date": "2026-12-01",
-    "body": "有策略蒸馏训练学生模型时，教师提供金标准答案反而可能降低监督质量。研究发现，教师选择正确响应更频繁，但可能分配不兼容的信用。匹配答案序列的监督微调能显著缩小梯度一致性差距，表明监督序列在连接教师知识与学生学习中起关键作用。",
+    "body": "研究发现，在策略蒸馏训练中，提供金标准答案的教师反而可能降低监督质量，匹配答案序列的监督微调能缩小梯度一致性差距。",
     "url": "https://arxiv.org/abs/2611.36826",
     "via": "arXiv · 长上下文与检索",
     "id": "5d999740e478",
@@ -1262,10 +1311,10 @@
    },
    {
     "cat": "papers",
-    "headline": "多适配器LLM服务系统如何评估？62篇多LoRA服务论文的实证研究",
+    "headline": "多LoRA服务系统评估研究",
     "when": "12月1日消息",
     "date": "2026-12-01",
-    "body": "多LoRA服务已成为共享加速器上的系统问题。本文对62篇论文中的系统评估方法进行了实证研究，发现不同论文中“vLLM”基线定义不一，吞吐量增益差异巨大。研究还指出缺乏公开的带有适配器标识符的语言模型服务请求轨迹。",
+    "body": "对62篇论文的系统评估方法进行实证研究，发现不同论文中vLLM基线定义不一，吞吐量增益差异巨大，且缺乏公开的带有适配器标识符的请求轨迹。",
     "url": "https://arxiv.org/abs/2611.35270",
     "via": "arXiv · 高效推理",
     "id": "afc968fc60d9",
@@ -1410,6 +1459,24 @@
     "cat": "papers",
     "headline": "Maco-RL 扩展智能体能力",
     "body": "Maco-RL 通过混合任务强化学习提升 Qwen3.5-27B 模型的性能。"
+   },
+   "5d999740e478": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "检索增强生成实证分析",
+    "body": "研究发现，在策略蒸馏训练中，提供金标准答案的教师反而可能降低监督质量，匹配答案序列的监督微调能缩小梯度一致性差距。"
+   },
+   "afc968fc60d9": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "多LoRA服务系统评估研究",
+    "body": "对62篇论文的系统评估方法进行实证研究，发现不同论文中vLLM基线定义不一，吞吐量增益差异巨大，且缺乏公开的带有适配器标识符的请求轨迹。"
+   },
+   "bd80667ccbfc": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "ToolSmith多模态搜索框架",
+    "body": "ToolSmith通过自动生成和复用模块扩展了轻量级工具库，在多个基准测试中一致提升了不同规模智能体的性能，证明了其可扩展性。"
    }
   }
  }
