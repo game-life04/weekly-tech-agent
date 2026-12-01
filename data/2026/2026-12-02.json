@@ -1,0 +1,1264 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-01T17:23:17Z",
+ "llm": null,
+ "candidates": 447,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 74,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.0
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 3.9
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.0
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.9
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 5.1
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.8
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.0
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 54,
+   "error": "",
+   "seconds": 14.1
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 329,
+   "error": "",
+   "seconds": 33.9
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 27.6
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 32,
+   "error": "",
+   "seconds": 33.1
+  }
+ ],
+ "items": [
+  {
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "url": "https://cirg.org/statements/1/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-11-30T22:55:32Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 767.0,
+    "comments": 413.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50707834",
+    "excerpt_tried": true,
+    "evidence": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography. On November 16th, Anthropic shared with several of us a collection of mathematical results about lattice cryptography , a leading category of “post-quantum” cryptography (PQC) — the term for cryptosystems meant to be secure against attacks by future quantum computers. We welcome cryptographic research of this kind by frontier AI labs, with responsible disclosure of the results. Anthropic’s findings relate to two flavors of lattices: structured ones and unstructured ones. A family of structured lattices called module lattices forms the basis of several NIST PQC standards. Unstructured lattices are the foundation for other cryptosystems that are less efficient, but may offer fewer avenues…"
+   },
+   "id": "c20285860a45",
+   "score": 8.33,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "url": "https://www.crowdgpt.net/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-11-30T19:48:01Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 568.0,
+    "comments": 217.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50705136",
+    "excerpt_tried": true,
+    "evidence": "CrowdGPT is building the world's first $0, datacenterless, 100% open AI. Run the app on your computer, and the model gets better. CrowdGPT is a community-driven AI lab. Traditional AI projects train their models behind closed doors; CrowdGPT does the opposite. It skips the AI race and the new datacenters, and uses the computers people already own to train one shared AI model. On Windows, Linux or macOS the desktop app shows live model predictions, loss history and training stats. The headless client runs in any terminal or on any server, with CUDA, ROCm, MPS, XPU or CPU support. You can stop either at any time. A single company training a frontier model uses thousands of A100s in a datacenter. Most people don't have that hardware. But millions of people have gaming PCs with RTX cards sitt…"
+   },
+   "id": "4bca3258d802",
+   "score": 8.26,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Cryptanalytic result from Anthropic: paper title leaked",
+   "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-11-30T15:41:36Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 555.0,
+    "comments": 765.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50701252"
+   },
+   "id": "28dcf37be65d",
+   "score": 8.18,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+   "url": "https://weights-as-code.pages.dev/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-11-30T13:00:19Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 520.0,
+    "comments": 182.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50699217",
+    "excerpt_tried": true,
+    "evidence": "An LLM writes the program that builds most of a language model's initial weights from corpus statistics; gradient descent trains the rest, and an external edit layer adds facts without training. An LLM writes the program that fills 97% of a language model's stored weights with corpus statistics, with no gradient step. Gradient descent trains only a 103M-parameter network on top, and the model supports continual knowledge updates without training . Weight-space programming (WSP) is the idea that a frontier LLM can read and write the weights of a neural network directly, without gradient descent. So far, however, WSP has been limited to small networks or to sparse edits of existing models, and it has not been used to build a language model from scratch. We instead have an LLM write a compil…"
+   },
+   "id": "4bd5b88a671c",
+   "score": 8.13,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google DeepMind",
+   "published": "2026-12-01T17:01:46Z",
+   "summary": "",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies. Our new open model predicts how human cells respond to candidate treatments. In collaboration with our academic partners, it helped researchers identify drugs that sensitize previously resistant tumor cells to CAR T immunotherapy — a finding verified in the lab. Senior Staff Research Scientist and Research Lead, Google DeepMind Senior Director of Research & Engineering, Google DeepMind Your browser does not support the audio element. Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments. By modeling how human cells react to medicines, CellGemma helps researchers screen t…"
+   },
+   "id": "854f585f23d9",
+   "score": 7.72,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Voxtral Transcribe 3: Under the hood.",
+   "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+   "source": "rss",
+   "section": "news",
+   "via": "Mistral AI",
+   "published": "2026-12-01T12:00:23Z",
+   "summary": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0
+   },
+   "id": "697b9ba50c4a",
+   "score": 7.66,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google DeepMind",
+   "published": "2026-12-01T16:58:29Z",
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "llm_score": 6.0
+   },
+   "id": "4df5dccad740",
+   "score": 7.12,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "source": "rss",
+   "section": "news",
+   "via": "Hugging Face 博客",
+   "published": "2026-12-01T15:56:55Z",
+   "summary": "",
+   "heat": 0.65,
+   "weight": 0.65,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "A Blog post by Ai2 on Hugging Face 📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code Today we’re releasing DR Tulu 2 , a state-of-the-art truly open deep research (DR) agent, and DR-Anything, the framework we developed to automatically build and scale its simulated training environments. With just 4B parameters without any distillation, DR-Tulu2-4B – our model – sets a new state of the art among open DR agents on 9 of 10 challenging benchmarks. Average accuracy across ten benchmarks versus API cost per question with prompt caching. Post-trained agents are priced as their base model, and open agents exclude a page summarizer. DR Tulu 2 is the second of four releases as part of our Beyond the Model event , a week of fully open research releases to enable greater transparency and accountability in…"
+   },
+   "id": "5e8e8184e374",
+   "score": 7.06,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+   "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+   "source": "rss",
+   "section": "news",
+   "via": "Microsoft Research",
+   "published": "2026-11-30T17:00:54Z",
+   "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery. The post Forgotten, or just hidden? Stress testing how AI models unlearn appeared first on Microsoft Research .",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {},
+   "id": "290fd9d49f97",
+   "score": 7.01,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-11-30T00:00:00Z",
+   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "heat": 0.919,
+   "weight": 0.9,
+   "metrics": {
+    "points": 302.0,
+    "comments": 456.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50704063",
+    "llm_score": 6.0
+   },
+   "id": "453a7f5a85ef",
+   "score": 6.96,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "opendatalab/MinerU mineru-4.3.0-released",
+   "url": "https://github.com/opendatalab/MinerU/releases/tag/mineru-4.3.0-released",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-01T14:18:54Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## 4.3.0 - **增强 Flash 原生 PDF 解析**：基于逐页伪置信度自动回落，样本中约 7% 的页面使用布局模型，以较小的额外性能开销显著提升困难页面的解析精度。 - **PDF 小页面自适应渲染**：根据页面尺寸自动提高渲染分辨率，改善小幅面文档的识别效果。 - **改善表格解析**：优化表格结构与单元格文本恢复，自动处理换行文本拼接，支持保留原生粗体、斜体样式。 - **优化 WebUI**：新增原文与解析结果的双向滚动联动，支持启动时配置转换并发数。 - **新增命令行更新提示**：后台检查并提示新稳定版，不阻塞命令执行，支持按需关闭。 **依赖更新**：DocVortex 最低版本提升至 `0.7.2`。 --- ## 4.3.0 - **Improve Flash native PDF parsing**: Automatically fall back to a layout model based on per-page pseudo-confidence. About 7% of pages in the sample set use the layout model, significantly improving accuracy on difficult pages with little additional overhead. - **Adaptive rendering for small PDF pages**: Automatically increase rendering resolution based on page dimensions to improve recognition of small-format documents. - **Improve table parsing**: Refine table structure and cell text recovery, automatically join text across line breaks, and preserve native bold and italic styles. - **Improve WebUI**: Add bidirectional scroll synchronization between source documents and parsed results, with conversion concurrency configurable at startup. - **Add CLI update notifications**: Check for new stable releases in the background without blocking command execution. Notifications can be disabled. **Dependency update**: Raise the minimum DocVortex version to `0.7.2`. 升级 / Upgrade ```bash pip install -U \"mineru==4.3.0\" ``` [完整变更 / Full changes](https://github.com/opendatalab/MinerU/compare/mineru-4.2.3-released...mineru-4.3.0-released)",
+    "level": "minor",
+    "llm_score": 8.0
+   },
+   "id": "211c4f3cee92",
+   "score": 7.71,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open",
+   "url": "https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding",
+   "source": "rss",
+   "section": "opensource",
+   "via": "vLLM 博客",
+   "published": "2026-12-01T00:00:00Z",
+   "summary": "Inferact and Red Hat AI release DSpark and DFlash2 draft models for Kimi K3.1 Pro and Muse Spark Open, with evaluation results and vLLM KV cache improvements that enable independent draft attention architectures.",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0
+   },
+   "id": "6c1ce81c8daa",
+   "score": 7.06,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "baidu/Unlimited-SVG",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "Hugging Face 热门模型",
+   "published": "",
+   "summary": "图文理解模型，许可证 mit",
+   "heat": 0.799,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 623.0,
+    "downloads": 1729.0
+   },
+   "extra": {
+    "links": [
+     [
+      "国内镜像",
+      "https://hf-mirror.com/baidu/Unlimited-SVG"
+     ]
+    ]
+   },
+   "id": "9e2df66e4e3e",
+   "score": 6.49,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [
+    "魔搭 ModelScope 热门模型"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "seleniumartifact/t2i-fp8",
+   "url": "https://github.com/seleniumartifact/t2i-fp8",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
+   "heat": 0.773,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 284.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 1
+   },
+   "id": "248502387dc2",
+   "score": 6.36,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "mocasus/unprompted",
+   "url": "https://github.com/mocasus/unprompted",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
+   "heat": 0.752,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 487.0
+   },
+   "extra": {
+    "language": "JavaScript",
+    "age_days": 2
+   },
+   "id": "38454ea98aee",
+   "score": 6.26,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "XingChen-AGI/Xing4.1-Preview",
+   "url": "https://www.modelscope.cn/models/XingChen-AGI/Xing4.1-Preview",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "魔搭 ModelScope 热门模型",
+   "published": "",
+   "summary": "文本生成模型",
+   "heat": 0.649,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 138.0,
+    "downloads": 13488.0
+   },
+   "extra": {},
+   "id": "01794091a327",
+   "score": 5.75,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Dario Amodei 提议给前沿 AI 模型研发设等待期",
+   "url": "https://www.oschina.net/news/503961",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-01T11:18:37Z",
+   "summary": "Anthropic CEO Dario Amodei 近日发文提议给 AI 立法。其中最具争议的一条是：给前沿模型的研发设一个\"等待期\"，初始 60 到 90 天。 这是《We Must Pace the Frontier》的第二篇，11 月发的。第一篇在九月，当时提了三步方案：公司内部派驻评审员、政府与行业共同治理节奏、美国与中国做安全协调同时守住出口管制。 这次...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {},
+   "id": "e5974c73e40e",
+   "score": 5.43,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "以放量定义增长，2026年度AIGC行业四大标杆榜单重磅揭晓",
+   "url": "https://www.oschina.net/news/503960",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-01T10:19:54Z",
+   "summary": "2026年11月26日，由杭州市良渚新城管理委员会指导，极新主办，水母智能、致趣百川、北航杭研院概念验证中心、良渚芯云影视基地联合主办的【放量·2026极新AIGC创新大会】在杭州良渚芯云影视基地成功举办，汇聚了从技术先驱、产业巨头到跨界创变者的全行业智慧。 会上，极新联合烯牛数据发布了《2026 AIGC行业创新榜TOP10...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {},
+   "id": "f9cbad3ac319",
+   "score": 5.41,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+   "url": "https://arxiv.org/abs/2611.38132",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-11-27T18:04:04Z",
+   "summary": "As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrieving useful skills from large repositories has become essential. However, existing skill search methods primarily rely on the initial user request, overlooking the evolving capability needs that arise as agents execute tasks. To address this limitation, we introduce Skill-Venus, an agent-oriented skill search framework that enables a new paradigm of on-demand skill acquisition through a skill-search meta-skill. Agents use the meta-skill to autonomously formulate queries for the current step, inspect candidate skills, load suitable ones, and search again as new needs arise. Training a skill search model for this paradigm requires data that capture both what agents search for during execution and which skills help them make progress. To obtain these data, we develop a skill-grounded synthesis pipeline that produces nearly 100K executable tasks and collect trajectories from agents performing them. From these trajectories, we extract search queries and derive supervision based on skill relevance, adoption, and utility to train our skill searcher with a masked contrastive objective. We further construct complementary benchmarks for offline skill search and end-to-end task execution. Extensive experiments demonstrate that Skill-Venus improves skill search performance over corresponding base models. Notably, across three agent models, Skill-Venus improves average end-…",
+   "heat": 0.757,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 74.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/inclusionAI/Skill-Venus"
+     ]
+    ]
+   },
+   "id": "00a40f1005a3",
+   "score": 6.69,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [
+    "Hugging Face 热门论文"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+   "url": "https://arxiv.org/abs/2611.38800",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-11-28T00:00:00Z",
+   "summary": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-ended, subjective nature of player experience. We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge protocol pairs synchronized gameplay recordings and inputs with human ratings to measure Reference Attainment (RA), the percentage of quality achieved relative to the reference game. We propose an Efficient Elimination Evaluation (EEE) mechanism to facilitate game generation evaluation across Easy, Medium, and Hard tasks, plus a 15-task challenge comparing five harnesses and four-round feedback strategies. In the main study, certified annotators contributed 11,794 qualified evaluations over 979 playable versions across eight models and five harnesses. GPT-6 Astra achieves the highest RA in all three OpenCode tiers and outperforms Opus 5.5 on Easy and Medium despite lower Auto checklist scores. Multi-round analysis shows player feedback outperforms Reward-driven Self-Improvement (RSI) guided by Auto reports across both playability bottlenecks and overall experience. Our trained Game Reviewer Agent (GRA) produces scores closer to human judgments than those of the frozen baselines, with DEV/…",
+   "heat": 0.803,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 97.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/InfRec-Cardinal/AAAWorld"
+     ]
+    ]
+   },
+   "id": "d47c951716f2",
+   "score": 6.37,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
+   "url": "https://arxiv.org/abs/2611.41446",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-11-30T15:48:18Z",
+   "summary": "Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before future questions are known, risking the loss of relevant information. We introduce ReSQue (Representative Surrogate Query), which directly learns reusable queries to preserve information needed by future questions. We define oracle attention as the attention averaged over possible future questions, whose highest-scoring tokens maximize expected attention retention for a fixed cache. Since this oracle is unavailable, ReSQue constructs target attention by averaging question attention for each calibration video and directly optimizes head-level query vectors to match its distribution. Once learned, these queries are reused across videos and compression rounds, scoring cached keys without additional model or scorer-network forward passes. We evaluate ReSQue on three MLLM backbones and four video QA benchmarks. ReSQue achieves the best or tied-best accuracy in 25 of 27 long-video settings. Further analyses demonstrate closer alignment with future-question attention and efficient streaming compression with low recurring computational overhead.",
+   "heat": 0.462,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 13.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/KAIST-Visual-AI-Group/ReSQue"
+     ]
+    ]
+   },
+   "id": "a2a4bb767936",
+   "score": 6.09,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+   "url": "https://arxiv.org/abs/2611.34821",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-11-25T00:00:00Z",
+   "summary": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with other design choices, e.g., network shape and residual scale. We ask, what does parameter revisit itself buy? Using matched non-revisit controls, we find that parameter revisit itself buys almost nothing. We argue that revisit only offers a freedom an MoE already has, i.e., trading experts for depth (more layers, fewer experts each) at fixed parameters. First, at matched budgets, we decompose the state-of-the-art looped recipe, with revisit last. A non-revisit control retains all the gain. Most comes from network shape, and the rest from residual scale. We prove this scale acts as a lower learning rate on revisited layers. This helps under AdamW's uneven layer step sizes, but disappears under Muon, which keeps them nearly equal. Second, beyond matched budgets, we evaluate revisit by adding compute at fixed parameters. One extra visit gains more than doubling the experts. Yet without revisit, a deeper standard MoE at equal parameters and compute obtains 90.2% of that gain under Muon. Overall, gains come from network shape, the optimizer and added compute, which a standard MoE can adopt. Accordingly, we propose LoopTitan-Base as a stronger…",
+   "heat": 0.786,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 88.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/datamllab/LoopTitan"
+     ]
+    ]
+   },
+   "id": "661aa9577075",
+   "score": 5.92,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+   "url": "https://arxiv.org/abs/2611.36464",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-11-26T00:00:00Z",
+   "summary": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce EmbodiedExploreGym, a configurable 3D interactive environment built on UnrealZoo for constructing and evaluating embodied tasks. The Gym provides first-person observations and a unified tool interface that handles spatial computation and path execution, so evaluation can focus on task planning. Within this environment, we construct EmbodiedExploreBench, comprising 307 validated tasks covering 12 task types in 11 indoor and outdoor scenes. Evaluation of 12 MLLMs on this benchmark measures sustained task execution, with the strongest model, Gemini-4-Argon, completing 67.43% of tasks. Long-term memory distinguishes model performance, and the rankings by subtask completion and overall task success reveal the importance of coordinating execution across task stages. These findings identify priorities for developing embodied agents powered by MLLMs that can reliably plan and complete these tasks.",
+   "heat": 0.761,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 76.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/NJU-LINK/EmbodiedExploreGym"
+     ]
+    ]
+   },
+   "id": "466973a045ab",
+   "score": 5.88,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-02",
+  "start": "2026-12-02",
+  "end": "2026-12-02",
+  "title": "opendatalab/MinerU mineru-4.3.0-released",
+  "generated_at": "2026-12-01T17:23:17Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "",
+  "tries": 0,
+  "pending": 23,
+  "club_period": {
+   "start": "2026-12-01",
+   "end": "2026-12-01"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 10 个 PR、提交 11 次",
+    "when": "12月1日",
+    "date": "2026-12-01",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 7 个有人参与开发，共新增 PR 6 个、合并 10 个，提交 11 次，新增代码 4358 行、删除 158 行，7 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 合并 3 个 PR",
+    "when": "12月1日",
+    "date": "2026-12-01",
+    "body": "数字基础设施维护 SIG的 OpenAtomClub 仓库新增 PR 3 个、合并 3 个、提交 8 次、新增代码 1521 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "intro2oss 合并 2 个 PR",
+    "when": "12月1日",
+    "date": "2026-12-01",
+    "body": "数字基础设施维护 SIG的 intro2oss 仓库合并 2 个，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/intro2oss",
+    "via": "GitHub"
+   },
+   {
+    "cat": "overseas",
+    "headline": "People must remain in control of the future",
+    "when": "11月30日",
+    "date": "2026-11-30",
+    "body": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes m…",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "via": "OpenAI",
+    "id": "453a7f5a85ef",
+    "ai": false
+   },
+   {
+    "cat": "overseas",
+    "headline": "Voxtral Transcribe 3: Under the hood.",
+    "when": "12月1日",
+    "date": "2026-12-01",
+    "body": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. I…",
+    "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+    "via": "Mistral AI",
+    "id": "697b9ba50c4a",
+    "ai": false
+   },
+   {
+    "cat": "overseas",
+    "headline": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+    "when": "12月1日",
+    "date": "2026-12-01",
+    "body": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten sp…",
+    "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "via": "Microsoft Research",
+    "id": "290fd9d49f97",
+    "ai": false
+   },
+   {
+    "cat": "overseas",
+    "headline": "Accurate scientific data curation and citation verification with Google Antigra…",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "via": "Google DeepMind",
+    "id": "4df5dccad740",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "opendatalab/MinerU mineru-4.3.0-released",
+    "when": "12月1日",
+    "date": "2026-12-01",
+    "body": "次版本更新。",
+    "url": "https://github.com/opendatalab/MinerU/releases/tag/mineru-4.3.0-released",
+    "via": "GitHub 版本发布",
+    "id": "211c4f3cee92",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Sp…",
+    "when": "12月1日",
+    "date": "2026-12-01",
+    "body": "Inferact and Red Hat AI release DSpark and DFlash2 draft models for Kimi K3.1 Pro and Muse Spark Open, with evaluation…",
+    "url": "https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding",
+    "via": "vLLM 博客",
+    "id": "6c1ce81c8daa",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "baidu/Unlimited-SVG",
+    "when": "12月2日消息",
+    "date": "2026-12-02",
+    "body": "图文理解模型，许可证 mit。",
+    "url": "https://huggingface.co/baidu/Unlimited-SVG",
+    "via": "Hugging Face 热门模型",
+    "id": "9e2df66e4e3e",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "seleniumartifact/t2i-fp8",
+    "when": "12月2日消息",
+    "date": "2026-12-02",
+    "body": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8。",
+    "url": "https://github.com/seleniumartifact/t2i-fp8",
+    "via": "GitHub 新项目",
+    "id": "248502387dc2",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "mocasus/unprompted",
+    "when": "12月2日消息",
+    "date": "2026-12-02",
+    "body": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents。",
+    "url": "https://github.com/mocasus/unprompted",
+    "via": "GitHub 新项目",
+    "id": "38454ea98aee",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
+    "when": "11月30日",
+    "date": "2026-11-30",
+    "body": "Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before fu…",
+    "url": "https://arxiv.org/abs/2611.41446",
+    "via": "arXiv · 高效推理",
+    "id": "a2a4bb767936",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "Skill-Venus: Towards Agent-Oriented Skill Search",
+    "when": "12月2日消息",
+    "date": "2026-12-02",
+    "body": "As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrievin…",
+    "url": "https://arxiv.org/abs/2611.38132",
+    "via": "arXiv · 智能体",
+    "id": "00a40f1005a3",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+    "when": "12月2日消息",
+    "date": "2026-12-02",
+    "body": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed fo…",
+    "url": "https://arxiv.org/abs/2611.38800",
+    "via": "Hugging Face 热门论文",
+    "id": "d47c951716f2",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+    "when": "12月2日消息",
+    "date": "2026-12-02",
+    "body": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective d…",
+    "url": "https://arxiv.org/abs/2611.34821",
+    "via": "Hugging Face 热门论文",
+    "id": "661aa9577075",
+    "ai": false
+   },
+   {
+    "cat": "events",
+    "headline": "EuroVis 2027 论文截稿",
+    "when": "12月3日",
+    "date": "2026-12-03",
+    "body": "Eurographics Conference on Visualization（EuroVis 2027，CCF-B 类，图形学与多媒体）Full papers的论文提交截止时间为北京时间12月3日 19:59，摘要截止时间为11月24日 19:59。会议将于 May 31-June 4, 2027 在 Stuttgart, Germany 举行。",
+    "url": "https://eurovis27.github.io/web/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "AAMAS 2027 论文截稿",
+    "when": "12月12日",
+    "date": "2026-12-12",
+    "body": "International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。",
+    "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICAPS 2027 论文截稿",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。",
+    "url": "https://icaps27.icaps-conference.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {}
+ }
+}

@@ -12,59 +12,61 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.01（周二）
+## 每日快讯 · 12.02（周三）
 
-> 今日 AI 与开源要闻 **14** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-01-kuaixun.md) · [公众号排版版](daily/2026/2026-12-01-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-01.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **16** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-02-kuaixun.md) · [公众号排版版](daily/2026/2026-12-02-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-02.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月1日 周二
-今日 AI 与开源要闻 14 条，3 分钟速读
+【每日科技快讯】12月2日 周三
+今日 AI 与开源要闻 16 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 8 个 PR、提交 16 次
-2. pwnhustcollege_skill 合并 8 个 PR
-3. pwn.hust.college 新增 1 个 PR
-
-【国内动态】
-4. 小米开源 Xiaomi-Lens-0 多模态模型
-→ 小米开源 4B 多模态模型 Xiaomi-Lens-0，支持指代定位、推理分割等六类视觉任务。
+1. 开放原子开源俱乐部合并 10 个 PR、提交 11 次
+2. OpenAtomClub 合并 3 个 PR
+3. intro2oss 合并 2 个 PR
 
 【海外动态】
-5. Mistral 发布 Clipstral 多模态嵌入模型
-→ Mistral 推出 Clipstral 模型，统一处理图像、视频和多语言文本，支持快速灵活部署。
-6. IBM 发布 Granite Docling V2 模型
-→ IBM 发布 Granite Docling V2，两个紧凑型开放模型可将页面转换为完整结构化文档。
+4. People must remain in control of the future
+→ OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes m…
+5. Voxtral Transcribe 3: Under the hood.
+→ Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. I…
+6. Forgotten, or just hidden? Stress testing how AI models unlearn
+→ When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten sp…
+7. Accurate scientific data curation and citation verification with Google Antigra…
+→ New Scientific Literature customizations to turn papers into datasets and verified manuscripts.
 
 【开源项目】
-7. gemma-3-local-ai-win64 本地运行 Gemma 3
-→ chunkbuffer 推出 Windows 本地推理运行器，支持 CUDA 12.8 和 FP8 格式。
-8. oobabooga-webui 本地运行 Oobabooga
-→ mays69426 提供 Windows 本地推理运行器，支持 CUDA 12.8 和 FP8 格式。
-9. twenty 开源 AI 替代 Salesforce
-→ The open alternative to Salesforce, designed for AI.
-10. appwrite 开源云平台
-→ appwrite 提供包含认证、数据库和存储等功能的云平台。
+8. opendatalab/MinerU mineru-4.3.0-released
+→ 次版本更新。
+9. Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Sp…
+→ Inferact and Red Hat AI release DSpark and DFlash2 draft models for Kimi K3.1 Pro and Muse Spark Open, with evaluation…
+10. baidu/Unlimited-SVG
+→ 图文理解模型，许可证 mit。
+11. seleniumartifact/t2i-fp8
+→ T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8。
+12. mocasus/unprompted
+→ Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents。
 
 【学术前沿】
-11. ZenAttention 优化长视频生成
-→ ZenAttention 在量化 KV 缓存上直接计算 4 位注意力，提升推理速度。
-12. Maco-RL 扩展智能体能力
-→ Maco-RL 通过混合任务强化学习提升 Qwen3.5-27B 模型的性能。
-13. 检索增强生成实证分析
-→ 研究发现，在策略蒸馏训练中，提供金标准答案的教师反而可能降低监督质量，匹配答案序列的监督微调能缩小梯度一致性差距。
-14. 多LoRA服务系统评估研究
-→ 对62篇论文的系统评估方法进行实证研究，发现不同论文中vLLM基线定义不一，吞吐量增益差异巨大，且缺乏公开的带有适配器标识符的请求轨迹。
+13. ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression
+→ Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before fu…
+14. Skill-Venus: Towards Agent-Oriented Skill Search
+→ As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrievin…
+15. AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?
+→ As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed fo…
+16. LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?
+→ Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective d…
 
 【活动预告】
 · 12月3日 EuroVis 2027 论文截稿
 · 12月12日 AAMAS 2027 论文截稿
+· 12月15日 ICAPS 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-01-kuaixun.md
-标题和要点由 AI 整理，可能有误，请以原文为准。
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-02-kuaixun.md
 ```
 
 </details>
@@ -73,41 +75,43 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 8 个 PR、提交 16 次**<br>11月30日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 122 个仓库中有 3 个有人参与开发，共新增 PR 10 个、合并 8 个，提交 16 次，新增代码 292 行、删除 118 行，3 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 10 个 PR、提交 11 次**<br>12月1日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 7 个有人参与开发，共新增 PR 6 个、合并 10 个，提交 11 次，新增代码 4358 行、删除 158 行，7 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**pwnhustcollege\_skill 合并 8 个 PR**<br>11月30日，pwn.hust.college SIG的 pwnhustcollege\_skill 仓库新增 PR 8 个、合并 8 个、提交 16 次、新增代码 292 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/pwnhustcollege_skill)）</sub>
+**OpenAtomClub 合并 3 个 PR**<br>12月1日，数字基础设施维护 SIG的 OpenAtomClub 仓库新增 PR 3 个、合并 3 个、提交 8 次、新增代码 1521 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
 
-**pwn.hust.college 新增 1 个 PR**<br>11月30日，pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 1 个，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/pwn.hust.college)）</sub>
-
-#### 国内动态
-
-**小米开源 Xiaomi-Lens-0 多模态模型**<br>11月30日，小米开源 4B 多模态模型 Xiaomi-Lens-0，支持指代定位、推理分割等六类视觉任务。<br><sub>（来源：[智东西](https://zhidx.com/p/615566.html)）</sub>
+**intro2oss 合并 2 个 PR**<br>12月1日，数字基础设施维护 SIG的 intro2oss 仓库合并 2 个，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/intro2oss)）</sub>
 
 #### 海外动态
 
-**Mistral 发布 Clipstral 多模态嵌入模型**<br>11月30日，Mistral 推出 Clipstral 模型，统一处理图像、视频和多语言文本，支持快速灵活部署。<br><sub>（来源：[Mistral AI](https://mistral.ai/news/mistral-multimodal-embed/)）</sub>
+**People must remain in control of the future**<br>11月30日，OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes m…<br><sub>（来源：[OpenAI](https://openai.com/index/people-must-remain-in-control-of-the-future)）</sub>
 
-**IBM 发布 Granite Docling V2 模型**<br>11月30日，IBM 发布 Granite Docling V2，两个紧凑型开放模型可将页面转换为完整结构化文档。<br><sub>（来源：[Hugging Face 博客](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)）</sub>
+**Voxtral Transcribe 3: Under the hood.**<br>12月1日，Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. I…<br><sub>（来源：[Mistral AI](https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/)）</sub>
+
+**Forgotten, or just hidden? Stress testing how AI models unlearn**<br>12月1日，When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten sp…<br><sub>（来源：[Microsoft Research](https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/)）</sub>
+
+**Accurate scientific data curation and citation verification with Google Antigra…**<br>12月2日，New Scientific Literature customizations to turn papers into datasets and verified manuscripts.<br><sub>（来源：[Google DeepMind](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)）</sub>
 
 #### 开源项目
 
-**gemma-3-local-ai-win64 本地运行 Gemma 3**<br>12月1日消息，chunkbuffer 推出 Windows 本地推理运行器，支持 CUDA 12.8 和 FP8 格式。<br><sub>（来源：[GitHub 新项目](https://github.com/chunkbuffer/gemma-3-local-ai-win64)）</sub>
+**opendatalab/MinerU mineru-4.3.0-released**<br>12月1日，次版本更新。<br><sub>（来源：[GitHub 版本发布](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.3.0-released)）</sub>
 
-**oobabooga-webui 本地运行 Oobabooga**<br>12月1日消息，mays69426 提供 Windows 本地推理运行器，支持 CUDA 12.8 和 FP8 格式。<br><sub>（来源：[GitHub 新项目](https://github.com/mays69426/oobabooga-webui)）</sub>
+**Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Sp…**<br>12月1日，Inferact and Red Hat AI release DSpark and DFlash2 draft models for Kimi K3.1 Pro and Muse Spark Open, with evaluation…<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding)）</sub>
 
-**twenty 开源 AI 替代 Salesforce**<br>12月1日消息，The open alternative to Salesforce, designed for AI.<br><sub>（来源：[GitHub Trending](https://github.com/twentyhq/twenty)）</sub>
+**baidu/Unlimited-SVG**<br>12月2日消息，图文理解模型，许可证 mit。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/baidu/Unlimited-SVG)）</sub>
 
-**appwrite 开源云平台**<br>12月1日消息，appwrite 提供包含认证、数据库和存储等功能的云平台。<br><sub>（来源：[GitHub Trending](https://github.com/appwrite/appwrite)）</sub>
+**seleniumartifact/t2i-fp8**<br>12月2日消息，T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8。<br><sub>（来源：[GitHub 新项目](https://github.com/seleniumartifact/t2i-fp8)）</sub>
+
+**mocasus/unprompted**<br>12月2日消息，Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents。<br><sub>（来源：[GitHub 新项目](https://github.com/mocasus/unprompted)）</sub>
 
 #### 学术前沿
 
-**ZenAttention 优化长视频生成**<br>12月1日消息，ZenAttention 在量化 KV 缓存上直接计算 4 位注意力，提升推理速度。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2611.35314)）</sub>
+**ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression**<br>11月30日，Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before fu…<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2611.41446)）</sub>
 
-**Maco-RL 扩展智能体能力**<br>12月1日消息，Maco-RL 通过混合任务强化学习提升 Qwen3.5-27B 模型的性能。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2611.34703)）</sub>
+**Skill-Venus: Towards Agent-Oriented Skill Search**<br>12月2日消息，As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrievin…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2611.38132)）</sub>
 
-**检索增强生成实证分析**<br>12月1日消息，研究发现，在策略蒸馏训练中，提供金标准答案的教师反而可能降低监督质量，匹配答案序列的监督微调能缩小梯度一致性差距。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2611.36826)）</sub>
+**AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?**<br>12月2日消息，As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed fo…<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2611.38800)）</sub>
 
-**多LoRA服务系统评估研究**<br>12月1日消息，对62篇论文的系统评估方法进行实证研究，发现不同论文中vLLM基线定义不一，吞吐量增益差异巨大，且缺乏公开的带有适配器标识符的请求轨迹。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2611.35270)）</sub>
+**LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?**<br>12月2日消息，Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective d…<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2611.34821)）</sub>
 
 ### 活动预告
 
@@ -115,7 +119,9 @@
 
 **AAMAS 2027 论文截稿**<br>12月12日，International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。<br><sub>（来源：[会议官网](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为11月30日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-01 16:57（北京时间）自动生成。</sub>
+**ICAPS 2027 论文截稿**<br>12月15日，International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。<br><sub>（来源：[会议官网](https://icaps27.icaps-conference.org/)）</sub>
+
+<sub>俱乐部动态的统计日期为12月1日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-02 01:23（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 7 期 · 11.23–11.29
 
