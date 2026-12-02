@@ -12,63 +12,67 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.02（周三）
+## 每日快讯 · 12.03（周四）
 
-> 今日 AI 与开源要闻 **17** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-02-kuaixun.md) · [公众号排版版](daily/2026/2026-12-02-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-02.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **18** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-03-kuaixun.md) · [公众号排版版](daily/2026/2026-12-03-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-03.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月2日 周三
-今日 AI 与开源要闻 17 条，3 分钟速读
+【每日科技快讯】12月3日 周四
+今日 AI 与开源要闻 18 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 13 个 PR、提交 11 次
+1. 开放原子开源俱乐部合并 7 个 PR、提交 19 次
 2. OpenAtomClub 合并 6 个 PR
-3. intro2oss 合并 2 个 PR
+3. pwn.hust.college 新增 1 个 PR
+
+【国内动态】
+4. Motubrain 2.0 全家桶开源
+→ Motubrain 2.0 开源 20B 与 8B 模型权重、代码及推理工具，启动千小时真机数据开源计划。
+5. 千诀 PoliAct 登顶具身智能榜单
+→ 千诀 PoliAct 登顶长程任务榜单，跑通具身智能第三条路。
 
 【海外动态】
-4. LLM 编写初始权重代码
-→ LLM 编写程序填充 97% 的权重，其余部分通过梯度下降训练，支持持续知识更新。
-5. OpenAI 提出共享 AI 安全标准
-→ OpenAI 提出共享 AI 安全标准，旨在确保人类在 AI 能力增强后仍保持控制权。
-6. Anthropic 关于格密码的发现：初步评估
-→ Anthropic 分享了关于格密码的数学结果，这是抗量子密码学的重要类别。
-7. CrowdGPT：协作训练的 AI
-→ CrowdGPT 利用个人电脑训练共享 AI 模型，无需数据中心，完全开源。
-8. Mistral AI 发布 Voxtral Transcribe 3
-→ Mistral AI 发布 Voxtral Transcribe 3，支持 50 多种语言，提供快速、准确且实时的转录服务。
+6. Cloudflare开源Clairic模型
+→ Cloudflare将Clairic和Clairic-flash模型转为开源权重，并宣布成为Workers AI超级智能团队。
+7. Amazon发布Ergo开源模型
+→ Amazon Frontier Model Research发布了Ergo，这是一个面向软件工程和智能体工作流的快速且低成本的前沿开源模型。
+8. Mistral 引入生成式 AI 内容检测
+→ Mistral 在产品中引入生成式输出标记和检测，结合水印和元数据识别 AI 内容。
+9. 亚马逊云科技发布开源模型 Amazon Ergo
+→ 亚马逊云科技发布首个开源前沿模型 Amazon Ergo，采用 1.1T MoE 架构，上下文窗口 100 万 Token。
 
 【开源项目】
-9. MinerU 发布 4.3.0 版本
-→ MinerU 4.3.0 版本优化 Flash 原生 PDF 解析，提升困难页面解析精度，并改善表格与 WebUI 体验。
-10. vLLM 发布 Kimi K3.1 Pro 草稿模型
-→ vLLM 与 Red Hat AI 为 Kimi K3.1 Pro 和 Muse Spark Open 发布 DSpark 和 DFlash2 草稿模型，提升推理效率。
-11. baidu/Unlimited-SVG
-→ 图文理解模型，许可证 mit。
-12. seleniumartifact/t2i-fp8
-→ T2I FP8 CUDA 本地 AI WebUI 下载工具。
-13. mocasus/unprompted
-→ AI 编码代理的通用反冗余设计技能和自动化 UI 检查器。
+10. vLLM 支持 Amazon Ergo
+→ vLLM 宣布对 Amazon Ergo 提供零日支持，覆盖多种硬件平台。
+11. transformers v5.25.0 发布
+→ transformers v5.25.0 版本发布，新增 Amazon Ergo 模型支持。
+12. Google DeepMind 开源 CellGemma 模型
+→ Google DeepMind 发布 Gemma 系列新模型 CellGemma，用于预测细胞对药物的反应。
+13. 百度开源 Unlimited SVG 模型
+→ 百度开源 Unlimited SVG，可将任何图片重绘成可编辑的 SVG 矢量图。
+14. Amazon-FMR/Ergo：文本生成模型
+→ Amazon-FMR/Ergo是一个文本生成模型，许可证为other。
 
 【学术前沿】
-14. Ai2 发布 DR Tulu 2 智能体
-→ Ai2 发布 DR Tulu 2，一个 40 亿参数的开源深度研究智能体，在多个基准测试中表现优异。
-15. 微软研究 AI 模型“遗忘”机制
-→ 微软研究发现，AI 模型看似“遗忘”的信息可能只是被隐藏，需通过压力测试验证其真正不可恢复性。
-16. Google DeepMind 发布 CellGemma 模型
-→ Google DeepMind 发布 CellGemma 模型，可预测人类细胞对候选治疗的反应，帮助研究人员优先制定癌症治疗策略。
-17. Google 推出 Antigravity 工具
-→ Google 推出 Antigravity 工具，可将论文转化为数据集并验证引文，提升科学文献管理效率。
+15. Mistral AI 推出无损水印方法 Keyrings
+→ Mistral AI 推出 Keyrings 无损水印方法和 TextOrca 检测器，在推测解码下运行。
+16. Freehand：通用智能体框架
+→ 论文提出Freehand框架，仅赋予模型外壳、内存和计时器，让其自主决策，实验显示其表现更优且成本更低。
+17. Ai2 发布 MolmoWeb 2 视觉网页智能体
+→ Ai2 发布 MolmoWeb 2，支持长程浏览任务，开源 4B 至 27B 模型权重。
+18. AgentDoG2：长时任务风险对齐框架
+→ 论文提出了AgentDoG2框架，用于评估和缓解长时任务智能体中的新兴安全风险，速度比AgentDoG1.5快近100倍。
 
 【活动预告】
 · 12月3日 EuroVis 2027 论文截稿
 · 12月12日 AAMAS 2027 论文截稿
 · 12月15日 ICAPS 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-02-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-03-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -78,45 +82,49 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 13 个 PR、提交 11 次**<br>12月1日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 7 个有人参与开发，共新增 PR 8 个、合并 13 个，提交 11 次，新增代码 4358 行、删除 158 行，8 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 7 个 PR、提交 19 次**<br>12月2日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 6 个有人参与开发，共新增 PR 12 个、合并 7 个，提交 19 次，新增代码 277 行、删除 47 行，4 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**OpenAtomClub 合并 6 个 PR**<br>12月1日，数字基础设施维护 SIG的 OpenAtomClub 仓库新增 PR 5 个、合并 6 个、提交 8 次、新增代码 1521 行，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
+**OpenAtomClub 合并 6 个 PR**<br>12月2日，数字基础设施维护 SIG的 OpenAtomClub 仓库新增 PR 6 个、合并 6 个、提交 18 次、新增代码 275 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
 
-**intro2oss 合并 2 个 PR**<br>12月1日，数字基础设施维护 SIG的 intro2oss 仓库合并 2 个，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/intro2oss)）</sub>
+**pwn.hust.college 新增 1 个 PR**<br>12月2日，pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 1 个，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/pwn.hust.college)）</sub>
+
+#### 国内动态
+
+**Motubrain 2.0 全家桶开源**<br>12月2日，Motubrain 2.0 开源 20B 与 8B 模型权重、代码及推理工具，启动千小时真机数据开源计划。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/12/02/other/admin/126202/motubrain-2-0-%e5%85%a8%e5%ae%b6%e6%a1%b6%e5%bc%80%e6%ba%90%ef%bc%8c%e6%a8%a1%e5%9e%8b%e3%80%81%e6%95%b0%e6%8d%ae%e3%80%81%e4%bb%a3%e7%a0%81%e3%80%81%e8%ae%ad%e7%bb%83%e7%bb%8f%e9%aa%8c%e4%b8%80/)）</sub>
+
+**千诀 PoliAct 登顶具身智能榜单**<br>12月2日，千诀 PoliAct 登顶长程任务榜单，跑通具身智能第三条路。<br><sub>（来源：[雷峰网](https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html)）</sub>
 
 #### 海外动态
 
-**LLM 编写初始权重代码**<br>11月30日，LLM 编写程序填充 97% 的权重，其余部分通过梯度下降训练，支持持续知识更新。<br><sub>（来源：[Hacker News](https://weights-as-code.pages.dev/)）</sub>
+**Cloudflare开源Clairic模型**<br>12月1日，Cloudflare将Clairic和Clairic-flash模型转为开源权重，并宣布成为Workers AI超级智能团队。<br><sub>（来源：[Hacker News](https://blog.cloudflare.com/open-clairic/)）</sub>
 
-**OpenAI 提出共享 AI 安全标准**<br>11月30日，OpenAI 提出共享 AI 安全标准，旨在确保人类在 AI 能力增强后仍保持控制权。<br><sub>（来源：[OpenAI](https://openai.com/index/people-must-remain-in-control-of-the-future)）</sub>
+**Amazon发布Ergo开源模型**<br>12月2日，Amazon Frontier Model Research发布了Ergo，这是一个面向软件工程和智能体工作流的快速且低成本的前沿开源模型。<br><sub>（来源：[Hacker News](https://www.aboutamazon.com/amazon-ergo)）</sub>
 
-**Anthropic 关于格密码的发现：初步评估**<br>12月1日，Anthropic 分享了关于格密码的数学结果，这是抗量子密码学的重要类别。<br><sub>（来源：[Hacker News](https://cirg.org/statements/1/)）</sub>
+**Mistral 引入生成式 AI 内容检测**<br>12月2日，Mistral 在产品中引入生成式输出标记和检测，结合水印和元数据识别 AI 内容。<br><sub>（来源：[Mistral AI](https://mistral.ai/news/content-authenticity/)）</sub>
 
-**CrowdGPT：协作训练的 AI**<br>12月1日，CrowdGPT 利用个人电脑训练共享 AI 模型，无需数据中心，完全开源。<br><sub>（来源：[Hacker News](https://www.crowdgpt.net/)）</sub>
-
-**Mistral AI 发布 Voxtral Transcribe 3**<br>12月1日，Mistral AI 发布 Voxtral Transcribe 3，支持 50 多种语言，提供快速、准确且实时的转录服务。<br><sub>（来源：[Mistral AI](https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/)）</sub>
+**亚马逊云科技发布开源模型 Amazon Ergo**<br>12月2日，亚马逊云科技发布首个开源前沿模型 Amazon Ergo，采用 1.1T MoE 架构，上下文窗口 100 万 Token。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/514404.html)）</sub>
 
 #### 开源项目
 
-**MinerU 发布 4.3.0 版本**<br>12月1日，MinerU 4.3.0 版本优化 Flash 原生 PDF 解析，提升困难页面解析精度，并改善表格与 WebUI 体验。<br><sub>（来源：[GitHub 版本发布](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.3.0-released)）</sub>
+**vLLM 支持 Amazon Ergo**<br>12月1日，vLLM 宣布对 Amazon Ergo 提供零日支持，覆盖多种硬件平台。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-01-amazon-ergo)）</sub>
 
-**vLLM 发布 Kimi K3.1 Pro 草稿模型**<br>12月1日，vLLM 与 Red Hat AI 为 Kimi K3.1 Pro 和 Muse Spark Open 发布 DSpark 和 DFlash2 草稿模型，提升推理效率。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding)）</sub>
+**transformers v5.25.0 发布**<br>12月2日，transformers v5.25.0 版本发布，新增 Amazon Ergo 模型支持。<br><sub>（来源：[GitHub 版本发布](https://github.com/huggingface/transformers/releases/tag/v5.25.0)）</sub>
 
-**baidu/Unlimited-SVG**<br>12月2日消息，图文理解模型，许可证 mit。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/baidu/Unlimited-SVG)）</sub>
+**Google DeepMind 开源 CellGemma 模型**<br>12月2日，Google DeepMind 发布 Gemma 系列新模型 CellGemma，用于预测细胞对药物的反应。<br><sub>（来源：[开源中国](https://www.oschina.net/news/504003/google-deepmind-cellgemma)）</sub>
 
-**seleniumartifact/t2i-fp8**<br>12月2日消息，T2I FP8 CUDA 本地 AI WebUI 下载工具。<br><sub>（来源：[GitHub 新项目](https://github.com/seleniumartifact/t2i-fp8)）</sub>
+**百度开源 Unlimited SVG 模型**<br>12月2日，百度开源 Unlimited SVG，可将任何图片重绘成可编辑的 SVG 矢量图。<br><sub>（来源：[开源中国](https://www.oschina.net/news/504000)）</sub>
 
-**mocasus/unprompted**<br>12月2日消息，AI 编码代理的通用反冗余设计技能和自动化 UI 检查器。<br><sub>（来源：[GitHub 新项目](https://github.com/mocasus/unprompted)）</sub>
+**Amazon-FMR/Ergo：文本生成模型**<br>12月3日消息，Amazon-FMR/Ergo是一个文本生成模型，许可证为other。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/Amazon-FMR/Ergo)）</sub>
 
 #### 学术前沿
 
-**Ai2 发布 DR Tulu 2 智能体**<br>12月1日，Ai2 发布 DR Tulu 2，一个 40 亿参数的开源深度研究智能体，在多个基准测试中表现优异。<br><sub>（来源：[Hugging Face 博客](https://huggingface.co/blog/allenai/dr-tulu2)）</sub>
+**Mistral AI 推出无损水印方法 Keyrings**<br>12月2日，Mistral AI 推出 Keyrings 无损水印方法和 TextOrca 检测器，在推测解码下运行。<br><sub>（来源：[Mistral AI](https://mistral.ai/news/keyrings-textorca-watermark/)）</sub>
 
-**微软研究 AI 模型“遗忘”机制**<br>12月1日，微软研究发现，AI 模型看似“遗忘”的信息可能只是被隐藏，需通过压力测试验证其真正不可恢复性。<br><sub>（来源：[Microsoft Research](https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/)）</sub>
+**Freehand：通用智能体框架**<br>12月2日，论文提出Freehand框架，仅赋予模型外壳、内存和计时器，让其自主决策，实验显示其表现更优且成本更低。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.02442)）</sub>
 
-**Google DeepMind 发布 CellGemma 模型**<br>12月2日，Google DeepMind 发布 CellGemma 模型，可预测人类细胞对候选治疗的反应，帮助研究人员优先制定癌症治疗策略。<br><sub>（来源：[Google DeepMind](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/)）</sub>
+**Ai2 发布 MolmoWeb 2 视觉网页智能体**<br>12月2日，Ai2 发布 MolmoWeb 2，支持长程浏览任务，开源 4B 至 27B 模型权重。<br><sub>（来源：[Hugging Face 博客](https://huggingface.co/blog/allenai/molmoweb2)）</sub>
 
-**Google 推出 Antigravity 工具**<br>12月2日，Google 推出 Antigravity 工具，可将论文转化为数据集并验证引文，提升科学文献管理效率。<br><sub>（来源：[Google DeepMind](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)）</sub>
+**AgentDoG2：长时任务风险对齐框架**<br>12月3日消息，论文提出了AgentDoG2框架，用于评估和缓解长时任务智能体中的新兴安全风险，速度比AgentDoG1.5快近100倍。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2611.41434)）</sub>
 
 ### 活动预告
 
@@ -126,7 +134,7 @@
 
 **ICAPS 2027 论文截稿**<br>12月15日，International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。<br><sub>（来源：[会议官网](https://icaps27.icaps-conference.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月1日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-02 23:39（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月2日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-03 01:02（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 7 期 · 11.23–11.29
 

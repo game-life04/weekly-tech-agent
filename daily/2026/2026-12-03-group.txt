@@ -1,0 +1,53 @@
+【每日科技快讯】12月3日 周四
+今日 AI 与开源要闻 18 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 7 个 PR、提交 19 次
+2. OpenAtomClub 合并 6 个 PR
+3. pwn.hust.college 新增 1 个 PR
+
+【国内动态】
+4. Motubrain 2.0 全家桶开源
+→ Motubrain 2.0 开源 20B 与 8B 模型权重、代码及推理工具，启动千小时真机数据开源计划。
+5. 千诀 PoliAct 登顶具身智能榜单
+→ 千诀 PoliAct 登顶长程任务榜单，跑通具身智能第三条路。
+
+【海外动态】
+6. Cloudflare开源Clairic模型
+→ Cloudflare将Clairic和Clairic-flash模型转为开源权重，并宣布成为Workers AI超级智能团队。
+7. Amazon发布Ergo开源模型
+→ Amazon Frontier Model Research发布了Ergo，这是一个面向软件工程和智能体工作流的快速且低成本的前沿开源模型。
+8. Mistral 引入生成式 AI 内容检测
+→ Mistral 在产品中引入生成式输出标记和检测，结合水印和元数据识别 AI 内容。
+9. 亚马逊云科技发布开源模型 Amazon Ergo
+→ 亚马逊云科技发布首个开源前沿模型 Amazon Ergo，采用 1.1T MoE 架构，上下文窗口 100 万 Token。
+
+【开源项目】
+10. vLLM 支持 Amazon Ergo
+→ vLLM 宣布对 Amazon Ergo 提供零日支持，覆盖多种硬件平台。
+11. transformers v5.25.0 发布
+→ transformers v5.25.0 版本发布，新增 Amazon Ergo 模型支持。
+12. Google DeepMind 开源 CellGemma 模型
+→ Google DeepMind 发布 Gemma 系列新模型 CellGemma，用于预测细胞对药物的反应。
+13. 百度开源 Unlimited SVG 模型
+→ 百度开源 Unlimited SVG，可将任何图片重绘成可编辑的 SVG 矢量图。
+14. Amazon-FMR/Ergo：文本生成模型
+→ Amazon-FMR/Ergo是一个文本生成模型，许可证为other。
+
+【学术前沿】
+15. Mistral AI 推出无损水印方法 Keyrings
+→ Mistral AI 推出 Keyrings 无损水印方法和 TextOrca 检测器，在推测解码下运行。
+16. Freehand：通用智能体框架
+→ 论文提出Freehand框架，仅赋予模型外壳、内存和计时器，让其自主决策，实验显示其表现更优且成本更低。
+17. Ai2 发布 MolmoWeb 2 视觉网页智能体
+→ Ai2 发布 MolmoWeb 2，支持长程浏览任务，开源 4B 至 27B 模型权重。
+18. AgentDoG2：长时任务风险对齐框架
+→ 论文提出了AgentDoG2框架，用于评估和缓解长时任务智能体中的新兴安全风险，速度比AgentDoG1.5快近100倍。
+
+【活动预告】
+· 12月3日 EuroVis 2027 论文截稿
+· 12月12日 AAMAS 2027 论文截稿
+· 12月15日 ICAPS 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-03-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。

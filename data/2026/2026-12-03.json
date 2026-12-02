@@ -1,0 +1,1527 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-02T17:02:31Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 435,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 75,
+   "error": "",
+   "seconds": 2.2
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.6
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 20.5
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.4
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.9
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 18.1
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.6
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 3.1
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 1.9
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 52,
+   "error": "",
+   "seconds": 11.9
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 325,
+   "error": "",
+   "seconds": 32.4
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 22.5
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 34,
+   "error": "",
+   "seconds": 21.0
+  }
+ ],
+ "items": [
+  {
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-01T17:52:30Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 1702.0,
+    "comments": 665.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50718402",
+    "llm_score": 9.0,
+    "excerpt_tried": true,
+    "evidence": "A fast, cost-effective frontier open-weights model for software engineering and agentic workflows. Written by Amazon Frontier Model Research (FMR) AA score † (independently run public leaderboard) Bars start at zero and end at 80. # is Ergo’s rank among the models shown. † Result from an independently run public leaderboard. Unmarked: our runs. FMR-Bench, pass@1, 0 to 100. Higher is better. Ergo Open weights Closed, current generation Closed, previous generation Higher scores are better. The metric is under each benchmark name. Bold: best open-weights score in each row. Closed-weights models are shown for reference. † (gray italic): result from an independently run public leaderboard. Unmarked cells: our runs. 50% faster and 10% lower cost vs Kimi K3.1 Pro one prompt, 31 words · move gene…",
+    "llm_done": true
+   },
+   "id": "11c4e45c48d0",
+   "score": 8.69,
+   "title_zh": "Amazon Ergo：面向软件工程的开源模型",
+   "summary_zh": "Amazon Frontier Model Research 发布了 Ergo，这是一个快速且低成本的前沿开源模型。",
+   "tags": [
+    "模型发布",
+    "开源",
+    "软件工程"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-01T16:27:59Z",
+   "summary": "",
+   "heat": 0.981,
+   "weight": 0.6,
+   "metrics": {
+    "points": 445.0,
+    "comments": 198.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50717029",
+    "excerpt_tried": true,
+    "evidence": "Across 30 days of coding-agent traffic, Claude lost 15.2% of its bill to 5 to 30 minute pauses. GPT lost 0.8%. Across 30 days of coding-agent traffic (October 24 to November 22, 2026), 23.1% of the total Claude bill across Claude Code, OpenCode, Codex, Pi, and Kilo went to rebuilding prompt caches that had expired while the developer was away. On GPT models across the same tools and window, the figure was 9.3%. On breaks longer than 30 minutes, both families lose roughly the same share of the bill (7.8% on Claude, 8.5% on GPT), because both caches are gone. On breaks between 5 and 30 minutes, Claude loses 15.2% of the bill and GPT loses 0.8%. One 8-minute break on a 210,000-token Claude Opus 5.5 session turns a $0.04 cache read into a $1.05 cache write at Anthropic's list price, and that…",
+    "llm_done": true
+   },
+   "id": "59600ede0042",
+   "score": 8.11,
+   "title_zh": "",
+   "summary_zh": "Claude 在 5 到 30 分钟的暂停期间，缓存失效导致 15.2% 的账单损失，而 GPT 仅损失 0.8%。",
+   "tags": [
+    "缓存",
+    "成本",
+    "编程助手"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+   "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+   "source": "rss",
+   "section": "news",
+   "via": "Mistral AI",
+   "published": "2026-12-02T10:46:44Z",
+   "summary": "",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models. Keyrings introduces a distortion-free LLM watermarking method using Gumbel-max sampling with secret PRF keys, ensuring undistorted token distributions while maintaining diversity through multiple hidden keyrings and optional Gaussian-copula mixing. Its detector, TextOrca, provides exact conservative p-values via probability-binned weighting, outperforming existing detectors (including TextSeal’s) in detection power without calibration. The system supports speculative decoding, preserves output quality, and is validated with machine-checked proofs, achieving 91–95% detection rates at 0.1% FPR while maintaining near-native diversity and servin…",
+    "llm_done": true
+   },
+   "id": "bc1b9c87b652",
+   "score": 7.65,
+   "title_zh": "Keyrings 和 TextOrca：无损水印与更强检测器",
+   "summary_zh": "Mistral AI 推出 Keyrings 无损水印方法和 TextOrca 检测器，在推测解码下运行。",
+   "tags": [
+    "模型发布",
+    "水印",
+    "检测"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Clairic and Clairic-flash are now open-weight",
+   "url": "https://blog.cloudflare.com/open-clairic/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-01T03:08:58Z",
+   "summary": "",
+   "heat": 0.927,
+   "weight": 0.6,
+   "metrics": {
+    "points": 317.0,
+    "comments": 62.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50710269",
+    "excerpt_tried": true,
+    "evidence": "Clairic graduates from preview, while Clairic-flash joins the repertoire on Workers AI. We’re doing an open-weight release for both extraction models. Cloudflare has become a neolab. We’re building our own frontier AI models for our customers and the open-source community. Today, we’re announcing two open-weight model releases: Both extraction models are hosted on Workers AI and full open weights are available on Hugging Face . We’re also excited to re-introduce ourselves as the Workers AI superintelligence team, the frontier AI research team behind Clef , Clairic, and lots more in the works. This team is working quickly to push the AI frontier and build useful models for Cloudflare’s customers and the open source community. Since announcing Clairic in preview, we have received a ton of u…",
+    "llm_done": true
+   },
+   "id": "bc42feebd59f",
+   "score": 7.59,
+   "title_zh": "",
+   "summary_zh": "Cloudflare 将 Clairic 和 Clairic-flash 模型转为开源权重，并宣布成为 Workers AI 超级智能团队。",
+   "tags": [
+    "模型发布",
+    "开源",
+    "Cloudflare"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-02T14:48:05Z",
+   "summary": "",
+   "heat": 0.767,
+   "weight": 0.6,
+   "metrics": {
+    "points": 117.0,
+    "comments": 96.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50729675",
+    "excerpt_tried": true,
+    "evidence": "An update on the policies and guidelines set in place for GameMaker in the future of AI-Assisted programming. As we increase the availability of GameMakers source code to the wider community it is important to all of our users that we address the evolving adoption of Generative AI and LLM tools within the industry. We want developers to help shape the future of GameMaker but we also need to ensure that the core codebase remains as stable and maintainable as possible. We believe that human developers should be at the forefront of software development. Humans should be the first and last stop for contributions in GameMaker. This means all architecture, planning, bug fixes and approval must have human eyes on them. We do not believe in the “No more hand-written code” that has been mandated b…",
+    "llm_done": true
+   },
+   "id": "6d032f298034",
+   "score": 7.57,
+   "title_zh": "GameMaker 采用 Godot 的 AI 政策",
+   "summary_zh": "GameMaker 希望通过采用 Godot 的 AI 政策来确保核心代码库的稳定性和可维护性。",
+   "tags": [
+    "行业动态",
+    "游戏开发",
+    "AI 政策"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Motubrain 2.0 全家桶开源，模型、数据、代码、训练经验一次公开",
+   "url": "https://aiera.com.cn/2026/12/02/other/admin/126202/motubrain-2-0-%e5%85%a8%e5%ae%b6%e6%a1%b6%e5%bc%80%e6%ba%90%ef%bc%8c%e6%a8%a1%e5%9e%8b%e3%80%81%e6%95%b0%e6%8d%ae%e3%80%81%e4%bb%a3%e7%a0%81%e3%80%81%e8%ae%ad%e7%bb%83%e7%bb%8f%e9%aa%8c%e4%b8%80/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-02T10:15:00Z",
+   "summary": "开放 20B 与 8B 模型多类权重、推理与执行代码，启动千小时真机数据开源计划，同步开放 60 项数据质检算子及配套工具。让开发者既能使用模型，也能检查数据、复测结果，继续�…",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "27ecb4aa99bb",
+   "score": 7.29,
+   "title_zh": "Motubrain 2.0 全家桶开源",
+   "summary_zh": "开源 20B 与 8B 模型权重、代码及推理工具，启动千小时真机数据开源计划。",
+   "tags": [
+    "开源工具",
+    "模型发布",
+    "数据"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
+   "url": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
+   "source": "rss",
+   "section": "news",
+   "via": "雷峰网",
+   "published": "2026-12-02T10:23:00Z",
+   "summary": "robot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。 作者丨 齐铖湧 编辑丨岑 峰 半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元。 同一场会上，伯克利和英伟达展示了 GaP 框架，用多个智能体把独立技能组装成可执行的机器人程序；英伟达新发布的 GR00T 2 也开放了 API，专门供上层推理模型调度技能。 图：CoRL 2026 官方博客头图 “大模型编排＋技能库调用”，已经是巨头们的共同动作。 榜单那边的变化更直接。 GPT-6 Astra 在具身领域小试牛刀，零训练冲上 RoboDojo，得分超过榜上全部 40 个专为机器人训练的策略。官方只好改规则，把 Agent 单独列成一个榜。 开源社区也有动静。一份 84 页的 Agentic Robotics 综述冲上 Hugging Face 热度榜第一。 此前声量很高的 VLA 和世界模型公司，这段时间反倒安静了不少。 顶会、benchmark、开源社区，都在往同一个架构上靠：System 0/1/2 。 S2 负责语义理解与任务规划…",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "53c80d6b0da7",
+   "score": 7.13,
+   "title_zh": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
+   "summary_zh": "千诀 PoliAct 登顶长程任务榜单，跑通具身智能第三条路。",
+   "tags": [
+    "评测",
+    "具身智能",
+    "机器人"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "source": "rss",
+   "section": "news",
+   "via": "Hugging Face 博客",
+   "published": "2026-12-02T15:59:23Z",
+   "summary": "",
+   "heat": 0.65,
+   "weight": 0.65,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "A Blog post by Ai2 on Hugging Face 📄 Tech Report | 🤗 Models and data | 💻 Code | 🌐 Demo Today, we’re introducing MolmoWeb 2 , a family of visual web agents that can handle long-horizon browsing tasks out of the box and give developers a starting point for building agents of their own. We’re releasing model weights and training data for three sizes, from a compact 4B model to our most capable 27B model. Developers can start with the released agents and adapt them to the websites or workflows they care about. MolmoWeb 2 works with the same pages and controls people do. You could ask it to find two Capitol Hill restaurants in Seattle on Resy with a table for four on Saturday at 7 p.m. and compare their cuisines, price ranges, and ratings. Or you could ask it to find an open-source LLM's capab…",
+    "llm_done": true
+   },
+   "id": "aa8d540101d4",
+   "score": 7.07,
+   "title_zh": "MolmoWeb 2：强化学习驱动的视觉网页智能体",
+   "summary_zh": "Ai2 发布 MolmoWeb 2，支持长程浏览任务，开源 4B 至 27B 模型权重。",
+   "tags": [
+    "开源工具",
+    "智能体",
+    "网页"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Content authenticity and detection tools for generative AI transparency",
+   "url": "https://mistral.ai/news/content-authenticity/",
+   "source": "rss",
+   "section": "news",
+   "via": "Mistral AI",
+   "published": "2026-12-02T10:43:32Z",
+   "summary": "",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "llm_score": 6.0,
+    "excerpt_tried": true,
+    "evidence": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models. Mistral has introduced generative output marking and detection in its products, combining watermarking and metadata (following the C2PA standard) to identify AI-generated content efficiently. The feature is enabled by default in Vibe, while API and Studio users can opt in, supporting compliance with regulations like the EU AI Act. Detection tools, including an API and public verification page, help users verify content provenance, with watermarking embedded imperceptibly and metadata added to supported file types. Today Mistral announces the availability of generative output marking and detection in its products and inference layer. Mistral…",
+    "llm_done": true
+   },
+   "id": "c5a229fd000b",
+   "score": 7.05,
+   "title_zh": "生成式 AI 内容真实性与检测工具",
+   "summary_zh": "Mistral 在产品中引入生成式输出标记和检测，结合水印和元数据识别 AI 内容。",
+   "tags": [
+    "模型发布",
+    "检测",
+    "合规"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+   "url": "https://www.qbitai.com/2026/12/514404.html",
+   "source": "qbitai",
+   "section": "news",
+   "via": "量子位",
+   "published": "2026-12-02T06:22:10Z",
+   "summary": "万亿参数，2200 Token/s",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "万亿参数，2200 Token/s 就在刚刚， 云计算一哥 （亚马逊云科技）很突然地就发了自家 首个 开源的前沿模型—— Amazon Ergo 。 这个模型是由亚马逊云科技高级副总裁 Peter DeSantis 在今年的re:Invent 2026发布的，他话音刚落，现场观众的反应be like： 因为Ergo采用的是MoE架构，总参数量高达1.1万亿，单Token激活参数量为550亿，上下文窗口达到了100万Token，最大输出长度也有128K。 至于它的实力，根据现场公布的成绩来看，在DeepSWE、AutomationBench-AA这两项测试中，Ergo均拿下了参评模型中的第二名，仅次于Kimi K3.1 Pro，甚至超过了Claude Opus 5.5和GPT-6 Astra。 而在亚马逊此次披露的7项编程能力测试中，Ergo全部拿下了参评美国开放权重模型的第一名。 在Amazon Bedrock上，Ergo标准模式的输出速度就已经超过了400 Token/s；而在开启Turbo模式之后，速度还能再往上翻将近5倍。 价格 方面，Ergo标准模式下每百万Token的输入和输出价格分别为1美元和3美元，缓存输入更是只要0.03美元。 例如在亚马逊云科技内部的一项软件工程任务测试中，Ergo平均完成一个任务只需要14.3分钟，花费1.41美元；相较于Kimi K3.1 Pro，Ergo的任务完成速度快了约50%，成本还低了约10%。 目前，Ergo的模型权重已经可以在Hugging Face上下载，开发者可以通过SGLang、vLLM在自己的硬件上运行它，也可以根据自身业务需求对模型进行微调。 其实纵观这两天亚马逊云科技re:Invent大会的发布，会发现Ergo身上几个比较突出的特点，例如推理速度快、使用成本低、擅长执行Agent任务，几乎都能在亚马逊云科技其它…",
+    "llm_done": true
+   },
+   "id": "1585623252a4",
+   "score": 6.65,
+   "title_zh": "",
+   "summary_zh": "1.1T 参数 MoE 模型，上下文窗口 100 万 Token，在多项评测中表现优异。",
+   "tags": [
+    "模型发布",
+    "开源",
+    "评测"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Amazon-FMR/Ergo",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "Hugging Face 热门模型",
+   "published": "",
+   "summary": "文本生成模型，许可证 other",
+   "heat": 0.89,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 1328.0,
+    "downloads": 3035.0
+   },
+   "extra": {
+    "links": [
+     [
+      "国内镜像",
+      "https://hf-mirror.com/Amazon-FMR/Ergo"
+     ]
+    ],
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "881e3af73177",
+   "score": 8.18,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "huggingface/transformers v5.25.0",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-01T18:05:19Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "# Release v5.25.0 ## New Model additions ### Ergo Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window. **Links:** [Documentation](https://huggingface.co/docs/transformers/main/en/model_doc/ergo) | [Model weights](https://huggingface.co/Amazon-FMR/Ergo) | [Official Post](https://www.aboutamazon.com/amazon-ergo) * Add new model Ergo (#51575) by @jfc4050 in [#51575](https://github.com/huggingface/transformers/pull/51575) ### Kolibri1_1 Kolibri 1.1 is Aleph Alpha's successor to Kolibri 1. It is a causal language model that keeps the mixture-of-experts layers and sliding-window attention layers of Kolibri 1, and uses dense MLPs in its first two layers. Every fifth layer is an \"indexed_attention\" layer that sparsely attends to the whole context. Each query sees the first 8 tokens, the 128 most recent tokens, and the 2048 highest-scoring other keys. Keys and values are rounded to NVFP4. The Transformers version is a reference implementation that supports only the eager and SDPA attention implementations. **Links:** [Documentation](https://huggingface.co/docs/transformers/main/en/model_doc/kolibri1_1) * Add kolibri 1.1 (#51176) by @Cyrilvallez in [#51176](https://github.com/huggingface/transformers/pull/51176) ### MiniCPM5-15B-A2.5B…",
+    "level": "minor",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "2d199ee37cee",
+   "score": 7.51,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Day 0 support for Amazon Ergo on vLLM",
+   "url": "https://vllm.ai/blog/2026-12-01-amazon-ergo",
+   "source": "rss",
+   "section": "opensource",
+   "via": "vLLM 博客",
+   "published": "2026-12-01T00:00:00Z",
+   "summary": "vLLM supports Amazon Ergo (1.1T MoE, 55B active, 1M context) on day 0 across GB300, GB200, B300, and H200 with DeepGEMM MegaMoE, selective FP8 KV cache, DSpark speculative decoding, and Day-0 LoRA RL.",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "5840bf8820bf",
+   "score": 7.48,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "谷歌 DeepMind 开源细胞反应预测模型“CellGemma”",
+   "url": "https://www.oschina.net/news/504003/google-deepmind-cellgemma",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-02T11:14:28Z",
+   "summary": "Google DeepMind 推出了新的开源模型，用来预测细胞对药物的反应。它做到的成果是：在一个实验室里，用算法找出一种能让原本对 CAR-T 免疫疗法没反应的肿瘤细胞变得有反应的药。 模型叫 CellGemma，12 月 1 日发布，它是 Gemma 系列里的新一代基础模型，专门做细胞反应预测。 要说清楚它解决什么问题，得先理解一个难点：...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "9d89c17669b3",
+   "score": 6.98,
+   "title_zh": "",
+   "summary_zh": "Google DeepMind 发布 Gemma 系列新模型 CellGemma，用于预测细胞对药物的反应。",
+   "tags": [
+    "开源工具",
+    "生物",
+    "模型发布"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "百度开源 0.5B 参数的小模型，能把任何图片重画成可编辑的 SVG 矢量图",
+   "url": "https://www.oschina.net/news/504000",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-02T08:59:25Z",
+   "summary": "百度文心多模态团队 12 月 1 日开源了 Unlimited SVG，是继 Unlimited OCR 系列之后 Unlimited 家族的新成员。 模型做的事说起来简单：给它一张图，它像人类画师临摹那样，一笔一画把整张图重绘成 SVG。输出是结构化、可逐层编辑的矢量代码，不是像素。 这跟传统的矢量化技术有个本质区别。 老办法是沿像素轮廓描点，再把...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "3f70465601fa",
+   "score": 6.35,
+   "title_zh": "",
+   "summary_zh": "百度开源 Unlimited SVG，可将任何图片重绘成可编辑的 SVG 矢量图。",
+   "tags": [
+    "开源工具",
+    "图像",
+    "矢量"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "NebuSec/ArtexPot",
+   "url": "https://github.com/NebuSec/ArtexPot",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Honeypots that hack the hacking agent back",
+   "heat": 0.824,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 414.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 1,
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "5b2b3c50e274",
+   "score": 6.25,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "finiteloop/truss",
+   "url": "https://github.com/finiteloop/truss",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Truss is a programming language designed for agent-written software",
+   "heat": 0.749,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 478.0
+   },
+   "extra": {
+    "language": "Rust",
+    "age_days": 2,
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "aa503f5f813c",
+   "score": 6.1,
+   "title_zh": "",
+   "summary_zh": "Truss 是一种专为智能体编写的软件设计的编程语言。",
+   "tags": [
+    "开源工具",
+    "智能体",
+    "编程语言"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "datawhalechina/llm-universe",
+   "url": "https://github.com/datawhalechina/llm-universe",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "本项目是一个面向小白开发者的大模型应用开发教程，在线阅读地址：https://datawhalechina.github.io/llm-universe/",
+   "heat": 0.26,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 7.0,
+    "stars": 14367.0
+   },
+   "extra": {
+    "language": "Jupyter Notebook",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "3e717576b498",
+   "score": 5.84,
+   "title_zh": "",
+   "summary_zh": "LLM Universe 是面向小白开发者的大模型应用开发教程。",
+   "tags": [
+    "教程",
+    "开源",
+    "应用开发"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.02442",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-01T18:59:11Z",
+   "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+   "heat": 0.86,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 134.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/microsoft/FreeHand"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "4ac4d49fac1a",
+   "score": 7.46,
+   "title_zh": "Freehand：通用智能体框架",
+   "summary_zh": "现有智能体框架在模型运行前就预设了提示、工具和超时等决策，限制了前沿模型的能力。论文提出Freehand框架，仅赋予模型外壳、内存和计时器，让其自主决策。实验显示，Freehand在多个领域和模型上表现更优、成本更低且速度更快。",
+   "tags": [
+    "智能体",
+    "评测",
+    "框架"
+   ],
+   "also_in": [
+    "Hugging Face 热门论文"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+   "url": "https://arxiv.org/abs/2611.41434",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-11-30T15:43:10Z",
+   "summary": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with ATBench-Pro. We further develop ManipulationArena and introduce goal manipulation attack methods, which frequently occur in long-horizon agent tasks. To identify these risks more efficiently, we train AgentDoG2, AgentDoG-Jev, and AgentDoG-Step (0.8B, 2B, 4B, 8B, and 9B parameters) for trajectory- and step-level safety evaluation, outperforming closed-source models (\\emph{e.g.,} GPT-6.1-Sol) with almost 100x speedup compared to AgentDoG1.5. Finally, we explore a preliminary safe agentic recursive self-improvement method with AgentDoG for auto-alignment. Extensive experimental results indicate that the AgentDoG2 family and the proposed attack method achieve state-of-the-art performance in diverse and complex long-horizon agentic scenarios. All models and datasets are openly released.",
+   "heat": 0.81,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 101.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "3804c2824971",
+   "score": 7.17,
+   "title_zh": "AgentDoG2：长时任务智能体风险对齐框架",
+   "summary_zh": "针对长时任务智能体中新兴的安全风险，论文提出了AgentDoG2框架，用于评估和缓解风险。该框架更新了安全分类法，并开发了ManipulationArena攻击方法。AgentDoG2系列模型在轨迹和步骤级安全评估上表现优异，速度比AgentDoG1.5快近100倍。",
+   "tags": [
+    "智能体",
+    "安全",
+    "评测"
+   ],
+   "also_in": [
+    "Hugging Face 热门论文"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+   "url": "https://arxiv.org/abs/2612.02428",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-01T00:00:00Z",
+   "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as a fixed clip before generation (3a) or streamed from an evolving state (3b). Synthesizing over 340 works and comparing 72 representative systems across tiers 1-3, we examine why this shift is happening now (physics, memory, iteration cost), why completing coarse proxies generatively remains attractive where rasterization requires finished 3D assets, and what separates 2026 systems from 2023 pipelines: persistent programmatic state, native clay references in commercial models, and real-time streaming. We then review interfaces, proxy interpretation, training, streaming, adherence evaluation,…",
+   "heat": 0.834,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 116.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/GenRender-Hub/Awesome-Generative-Renderers"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "289fb7ed966f",
+   "score": 7.03,
+   "title_zh": "视频模型作为生成式渲染器",
+   "summary_zh": "论文提出将视频模型视为生成式渲染器，强调从开放内容生成转向忠实条件渲染。通过分析外部输入规范阶梯，论文比较了不同系统，并指出2026年系统与2023年管道的区别，包括持久程序化状态和实时流式传输。",
+   "tags": [
+    "多模态",
+    "视频生成",
+    "渲染"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "How Does Soft Context Compression Adapt to New Knowledge? Test-Time Refinement on Top of Supervised Training",
+   "url": "https://arxiv.org/abs/2612.00825",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-12-01T03:16:35Z",
+   "summary": "Retrieval-augmented generation is particularly important when answering questions that require up-to-date or previously unseen information. Soft context compression represents each retrieved passage with a small set of vectors and can approach raw-passage performance on standard Wikipedia QA benchmarks. However, it remains unclear how well these compressors handle new information and unfamiliar sources. We evaluate compressors on three kinds of new information, namely knowledge updates, newly emerging real-world events, and unfamiliar web sources. Across these settings, compression loses the entities a correct answer needs, and the published PISCO trails its raw-passage reader by 22--28 percentage points, while xRAG shows gaps exceeding 50 points. We compare three approaches to closing this gap, namely additional training on familiar data, supervised training on labeled examples from new data, and test-time refinement. The latter performs a few gradient steps on each passage's stored vectors using the original generator's reconstruction loss, requiring neither labels nor updates to the generator. Increasing familiar-data training by four times improves new-data scores by 6--12 points. Supervised training on new data continues to improve with additional labels, up to 20k questions, while refinement adds a further 2.1--6.8 points at every training scale; training on 1k new-data questions and refining matches training on 5--10k. Wherever compression leaves a gap, refinement rec…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "9edeabc21c9f",
+   "score": 6.22,
+   "title_zh": "软上下文压缩对新知识的适应",
+   "summary_zh": "针对检索增强生成中处理新知识的问题，论文评估了软上下文压缩器的表现，发现其在处理新信息时存在不足。通过对比三种方法，发现测试时细化能显著提升性能，且无需额外标签或更新生成器。",
+   "tags": [
+    "检索增强",
+    "长上下文",
+    "压缩"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory",
+   "url": "https://arxiv.org/abs/2611.41580",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-11-30T16:38:12Z",
+   "summary": "Multimodal agents that interact with users over days or months must remember not only what was said, but also what was shown, heard, and played. Current memory benchmarks offer limited modality coverage and often rely on aggregate scores that conflate retrieval and answer-generation errors. We introduce OmniMemBench, a long-term memory benchmark of multi-session dialogues that interleave images, audio, and video, with 103 characters and 6,655 QAs across eight task types and four context tiers. An anti-leakage pipeline filters out questions that a text-only model can answer from the dialogue alone. Two LLM-judged retrieval metrics, Clue Coverage and Entry Relevance, score the retrieved content rather than entry IDs, so RAG and memory systems can be diagnosed on the same scale. Injecting unrelated distractor sessions scales the context from 128K to 1M tokens while keeping the evidence and answers fixed. We evaluate 13 pipeline configurations and seven full-context models with GLM-5.2 as the judge, and validate its answer and retrieval scores against independent human annotations. The strongest full-context models score highest overall, while simple retrieval remains better at single-hop fact lookup. Converting media to captions works better than indexing raw media in all four methods that support both, yet case studies show that captions can drop perceptual details, raw-media retrieval can miss the required entry, and the QA model can misread correctly retrieved media. Retriev…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "3f6751d410b6",
+   "score": 6.16,
+   "title_zh": "OmniMemBench：多模态智能体长期记忆评测",
+   "summary_zh": "为了评估多模态智能体的长期记忆能力，论文提出了OmniMemBench基准，包含多会话对话、图像、音频和视频。该基准通过反泄漏管道和检索指标，评估了13种管道配置和7个全上下文模型的性能。",
+   "tags": [
+    "多模态",
+    "评测",
+    "记忆"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-03",
+  "start": "2026-12-03",
+  "end": "2026-12-03",
+  "title": "Amazon发布Ergo开源模型",
+  "generated_at": "2026-12-02T17:02:31Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
+  "club_period": {
+   "start": "2026-12-02",
+   "end": "2026-12-02"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 7 个 PR、提交 19 次",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 6 个有人参与开发，共新增 PR 12 个、合并 7 个，提交 19 次，新增代码 277 行、删除 47 行，4 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 合并 6 个 PR",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "数字基础设施维护 SIG的 OpenAtomClub 仓库新增 PR 6 个、合并 6 个、提交 18 次、新增代码 275 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "pwn.hust.college 新增 1 个 PR",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 1 个，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/pwn.hust.college",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "Motubrain 2.0 全家桶开源",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "Motubrain 2.0 开源 20B 与 8B 模型权重、代码及推理工具，启动千小时真机数据开源计划。",
+    "url": "https://aiera.com.cn/2026/12/02/other/admin/126202/motubrain-2-0-%e5%85%a8%e5%ae%b6%e6%a1%b6%e5%bc%80%e6%ba%90%ef%bc%8c%e6%a8%a1%e5%9e%8b%e3%80%81%e6%95%b0%e6%8d%ae%e3%80%81%e4%bb%a3%e7%a0%81%e3%80%81%e8%ae%ad%e7%bb%83%e7%bb%8f%e9%aa%8c%e4%b8%80/",
+    "via": "新智元",
+    "id": "27ecb4aa99bb",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "千诀 PoliAct 登顶具身智能榜单",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "千诀 PoliAct 登顶长程任务榜单，跑通具身智能第三条路。",
+    "url": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
+    "via": "雷峰网",
+    "id": "53c80d6b0da7",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Cloudflare开源Clairic模型",
+    "when": "12月1日",
+    "date": "2026-12-01",
+    "body": "Cloudflare将Clairic和Clairic-flash模型转为开源权重，并宣布成为Workers AI超级智能团队。",
+    "url": "https://blog.cloudflare.com/open-clairic/",
+    "via": "Hacker News",
+    "id": "bc42feebd59f",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Amazon发布Ergo开源模型",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "Amazon Frontier Model Research发布了Ergo，这是一个面向软件工程和智能体工作流的快速且低成本的前沿开源模型。",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "via": "Hacker News",
+    "id": "11c4e45c48d0",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Mistral 引入生成式 AI 内容检测",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "Mistral 在产品中引入生成式输出标记和检测，结合水印和元数据识别 AI 内容。",
+    "url": "https://mistral.ai/news/content-authenticity/",
+    "via": "Mistral AI",
+    "id": "c5a229fd000b",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "亚马逊云科技发布开源模型 Amazon Ergo",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "亚马逊云科技发布首个开源前沿模型 Amazon Ergo，采用 1.1T MoE 架构，上下文窗口 100 万 Token。",
+    "url": "https://www.qbitai.com/2026/12/514404.html",
+    "via": "量子位",
+    "id": "1585623252a4",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "vLLM 支持 Amazon Ergo",
+    "when": "12月1日",
+    "date": "2026-12-01",
+    "body": "vLLM 宣布对 Amazon Ergo 提供零日支持，覆盖多种硬件平台。",
+    "url": "https://vllm.ai/blog/2026-12-01-amazon-ergo",
+    "via": "vLLM 博客",
+    "id": "5840bf8820bf",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "transformers v5.25.0 发布",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "transformers v5.25.0 版本发布，新增 Amazon Ergo 模型支持。",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+    "via": "GitHub 版本发布",
+    "id": "2d199ee37cee",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "Google DeepMind 开源 CellGemma 模型",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "Google DeepMind 发布 Gemma 系列新模型 CellGemma，用于预测细胞对药物的反应。",
+    "url": "https://www.oschina.net/news/504003/google-deepmind-cellgemma",
+    "via": "开源中国",
+    "id": "9d89c17669b3",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "百度开源 Unlimited SVG 模型",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "百度开源 Unlimited SVG，可将任何图片重绘成可编辑的 SVG 矢量图。",
+    "url": "https://www.oschina.net/news/504000",
+    "via": "开源中国",
+    "id": "3f70465601fa",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "Amazon-FMR/Ergo：文本生成模型",
+    "when": "12月3日消息",
+    "date": "2026-12-03",
+    "body": "Amazon-FMR/Ergo是一个文本生成模型，许可证为other。",
+    "url": "https://huggingface.co/Amazon-FMR/Ergo",
+    "via": "Hugging Face 热门模型",
+    "id": "881e3af73177",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Mistral AI 推出无损水印方法 Keyrings",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "Mistral AI 推出 Keyrings 无损水印方法和 TextOrca 检测器，在推测解码下运行。",
+    "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+    "via": "Mistral AI",
+    "id": "bc1b9c87b652",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Freehand：通用智能体框架",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "论文提出Freehand框架，仅赋予模型外壳、内存和计时器，让其自主决策，实验显示其表现更优且成本更低。",
+    "url": "https://arxiv.org/abs/2612.02442",
+    "via": "arXiv · 智能体",
+    "id": "4ac4d49fac1a",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Ai2 发布 MolmoWeb 2 视觉网页智能体",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "Ai2 发布 MolmoWeb 2，支持长程浏览任务，开源 4B 至 27B 模型权重。",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "via": "Hugging Face 博客",
+    "id": "aa8d540101d4",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "AgentDoG2：长时任务风险对齐框架",
+    "when": "12月3日消息",
+    "date": "2026-12-03",
+    "body": "论文提出了AgentDoG2框架，用于评估和缓解长时任务智能体中的新兴安全风险，速度比AgentDoG1.5快近100倍。",
+    "url": "https://arxiv.org/abs/2611.41434",
+    "via": "arXiv · 智能体",
+    "id": "3804c2824971",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "EuroVis 2027 论文截稿",
+    "when": "12月3日",
+    "date": "2026-12-03",
+    "body": "Eurographics Conference on Visualization（EuroVis 2027，CCF-B 类，图形学与多媒体）Full papers的论文提交截止时间为北京时间12月3日 19:59，摘要截止时间为11月24日 19:59。会议将于 May 31-June 4, 2027 在 Stuttgart, Germany 举行。",
+    "url": "https://eurovis27.github.io/web/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "AAMAS 2027 论文截稿",
+    "when": "12月12日",
+    "date": "2026-12-12",
+    "body": "International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。",
+    "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICAPS 2027 论文截稿",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。",
+    "url": "https://icaps27.icaps-conference.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "11c4e45c48d0": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "Amazon发布Ergo开源模型",
+    "body": "Amazon Frontier Model Research发布了Ergo，这是一个面向软件工程和智能体工作流的快速且低成本的前沿开源模型。"
+   },
+   "59600ede0042": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Claude与GPT缓存失效成本对比",
+    "body": "文章对比了Claude和GPT在5到30分钟暂停期间因缓存失效导致的账单损失，Claude损失15.2%，GPT仅损失0.8%。"
+   },
+   "bc1b9c87b652": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Mistral AI 推出无损水印方法 Keyrings",
+    "body": "Mistral AI 推出 Keyrings 无损水印方法和 TextOrca 检测器，在推测解码下运行。"
+   },
+   "bc42feebd59f": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "Cloudflare开源Clairic模型",
+    "body": "Cloudflare将Clairic和Clairic-flash模型转为开源权重，并宣布成为Workers AI超级智能团队。"
+   },
+   "6d032f298034": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "GameMaker采用Godot的AI政策",
+    "body": "GameMaker希望通过采用Godot的AI政策来确保核心代码库的稳定性和可维护性。"
+   },
+   "27ecb4aa99bb": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "Motubrain 2.0 全家桶开源",
+    "body": "Motubrain 2.0 开源 20B 与 8B 模型权重、代码及推理工具，启动千小时真机数据开源计划。"
+   },
+   "53c80d6b0da7": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "千诀 PoliAct 登顶具身智能榜单",
+    "body": "千诀 PoliAct 登顶长程任务榜单，跑通具身智能第三条路。"
+   },
+   "aa8d540101d4": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Ai2 发布 MolmoWeb 2 视觉网页智能体",
+    "body": "Ai2 发布 MolmoWeb 2，支持长程浏览任务，开源 4B 至 27B 模型权重。"
+   },
+   "c5a229fd000b": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "Mistral 引入生成式 AI 内容检测",
+    "body": "Mistral 在产品中引入生成式输出标记和检测，结合水印和元数据识别 AI 内容。"
+   },
+   "1585623252a4": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "亚马逊云科技发布开源模型 Amazon Ergo",
+    "body": "亚马逊云科技发布首个开源前沿模型 Amazon Ergo，采用 1.1T MoE 架构，上下文窗口 100 万 Token。"
+   },
+   "881e3af73177": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Amazon-FMR/Ergo：文本生成模型",
+    "body": "Amazon-FMR/Ergo是一个文本生成模型，许可证为other。"
+   },
+   "2d199ee37cee": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "transformers v5.25.0 发布",
+    "body": "transformers v5.25.0 版本发布，新增 Amazon Ergo 模型支持。"
+   },
+   "5840bf8820bf": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "vLLM 支持 Amazon Ergo",
+    "body": "vLLM 宣布对 Amazon Ergo 提供零日支持，覆盖多种硬件平台。"
+   },
+   "9d89c17669b3": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Google DeepMind 开源 CellGemma 模型",
+    "body": "Google DeepMind 发布 Gemma 系列新模型 CellGemma，用于预测细胞对药物的反应。"
+   },
+   "3f70465601fa": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "百度开源 Unlimited SVG 模型",
+    "body": "百度开源 Unlimited SVG，可将任何图片重绘成可编辑的 SVG 矢量图。"
+   },
+   "5b2b3c50e274": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "ArtexPot：反黑客蜜罐项目",
+    "body": "ArtexPot是一个能反向攻击黑客智能体的蜜罐项目。"
+   },
+   "aa503f5f813c": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Truss：智能体编程语言",
+    "body": "Truss是一种专为智能体编写的软件设计的编程语言。"
+   },
+   "3e717576b498": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "LLM Universe：大模型教程",
+    "body": "LLM Universe是一个面向小白开发者的大模型应用开发教程。"
+   },
+   "4ac4d49fac1a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Freehand：通用智能体框架",
+    "body": "论文提出Freehand框架，仅赋予模型外壳、内存和计时器，让其自主决策，实验显示其表现更优且成本更低。"
+   },
+   "3804c2824971": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "AgentDoG2：长时任务风险对齐框架",
+    "body": "论文提出了AgentDoG2框架，用于评估和缓解长时任务智能体中的新兴安全风险，速度比AgentDoG1.5快近100倍。"
+   },
+   "289fb7ed966f": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "视频模型作为生成式渲染器",
+    "body": "论文提出将视频模型视为生成式渲染器，强调从开放内容生成转向忠实条件渲染，并比较了不同系统。"
+   },
+   "9edeabc21c9f": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "软上下文压缩对新知识的适应",
+    "body": "论文评估了软上下文压缩器处理新知识的表现，发现测试时细化能显著提升性能。"
+   },
+   "3f6751d410b6": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OmniMemBench：多模态智能体长期记忆评测",
+    "body": "论文提出OmniMemBench基准，包含多会话对话、图像、音频和视频，评估多模态智能体的长期记忆能力。"
+   }
+  }
+ }
+}
