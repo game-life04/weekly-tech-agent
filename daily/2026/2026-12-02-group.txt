@@ -1,42 +1,44 @@
 【每日科技快讯】12月2日 周三
-今日 AI 与开源要闻 16 条，3 分钟速读
+今日 AI 与开源要闻 17 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 10 个 PR、提交 11 次
-2. OpenAtomClub 合并 3 个 PR
+1. 开放原子开源俱乐部合并 13 个 PR、提交 11 次
+2. OpenAtomClub 合并 6 个 PR
 3. intro2oss 合并 2 个 PR
 
 【海外动态】
-4. People must remain in control of the future
-→ OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes m…
-5. Voxtral Transcribe 3: Under the hood.
-→ Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. I…
-6. Forgotten, or just hidden? Stress testing how AI models unlearn
-→ When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten sp…
-7. Accurate scientific data curation and citation verification with Google Antigra…
-→ New Scientific Literature customizations to turn papers into datasets and verified manuscripts.
+4. LLM 编写初始权重代码
+→ LLM 编写程序填充 97% 的权重，其余部分通过梯度下降训练，支持持续知识更新。
+5. OpenAI 提出共享 AI 安全标准
+→ OpenAI 提出共享 AI 安全标准，旨在确保人类在 AI 能力增强后仍保持控制权。
+6. Anthropic 关于格密码的发现：初步评估
+→ Anthropic 分享了关于格密码的数学结果，这是抗量子密码学的重要类别。
+7. CrowdGPT：协作训练的 AI
+→ CrowdGPT 利用个人电脑训练共享 AI 模型，无需数据中心，完全开源。
+8. Mistral AI 发布 Voxtral Transcribe 3
+→ Mistral AI 发布 Voxtral Transcribe 3，支持 50 多种语言，提供快速、准确且实时的转录服务。
 
 【开源项目】
-8. opendatalab/MinerU mineru-4.3.0-released
-→ 次版本更新。
-9. Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Sp…
-→ Inferact and Red Hat AI release DSpark and DFlash2 draft models for Kimi K3.1 Pro and Muse Spark Open, with evaluation…
-10. baidu/Unlimited-SVG
+9. MinerU 发布 4.3.0 版本
+→ MinerU 4.3.0 版本优化 Flash 原生 PDF 解析，提升困难页面解析精度，并改善表格与 WebUI 体验。
+10. vLLM 发布 Kimi K3.1 Pro 草稿模型
+→ vLLM 与 Red Hat AI 为 Kimi K3.1 Pro 和 Muse Spark Open 发布 DSpark 和 DFlash2 草稿模型，提升推理效率。
+11. baidu/Unlimited-SVG
 → 图文理解模型，许可证 mit。
-11. seleniumartifact/t2i-fp8
-→ T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8。
-12. mocasus/unprompted
-→ Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents。
+12. seleniumartifact/t2i-fp8
+→ T2I FP8 CUDA 本地 AI WebUI 下载工具。
+13. mocasus/unprompted
+→ AI 编码代理的通用反冗余设计技能和自动化 UI 检查器。
 
 【学术前沿】
-13. ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression
-→ Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before fu…
-14. Skill-Venus: Towards Agent-Oriented Skill Search
-→ As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrievin…
-15. AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?
-→ As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed fo…
-16. LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?
-→ Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective d…
+14. Ai2 发布 DR Tulu 2 智能体
+→ Ai2 发布 DR Tulu 2，一个 40 亿参数的开源深度研究智能体，在多个基准测试中表现优异。
+15. 微软研究 AI 模型“遗忘”机制
+→ 微软研究发现，AI 模型看似“遗忘”的信息可能只是被隐藏，需通过压力测试验证其真正不可恢复性。
+16. Google DeepMind 发布 CellGemma 模型
+→ Google DeepMind 发布 CellGemma 模型，可预测人类细胞对候选治疗的反应，帮助研究人员优先制定癌症治疗策略。
+17. Google 推出 Antigravity 工具
+→ Google 推出 Antigravity 工具，可将论文转化为数据集并验证引文，提升科学文献管理效率。
 
 【活动预告】
 · 12月3日 EuroVis 2027 论文截稿
@@ -44,3 +46,4 @@
 · 12月15日 ICAPS 2027 论文截稿
 
 完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-02-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。
