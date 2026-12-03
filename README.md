@@ -12,67 +12,64 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.03（周四）
+## 每日快讯 · 12.04（周五）
 
 > 今日 AI 与开源要闻 **18** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-03-kuaixun.md) · [公众号排版版](daily/2026/2026-12-03-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-03.md) · [往期日报](daily/README.md)
+> [单独打开](daily/2026/2026-12-04-kuaixun.md) · [公众号排版版](daily/2026/2026-12-04-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-04.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月3日 周四
+【每日科技快讯】12月4日 周五
 今日 AI 与开源要闻 18 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 7 个 PR、提交 19 次
-2. OpenAtomClub 合并 6 个 PR
-3. pwn.hust.college 新增 1 个 PR
-
-【国内动态】
-4. Motubrain 2.0 全家桶开源
-→ Motubrain 2.0 开源 20B 与 8B 模型权重、代码及推理工具，启动千小时真机数据开源计划。
-5. 千诀 PoliAct 登顶具身智能榜单
-→ 千诀 PoliAct 登顶长程任务榜单，跑通具身智能第三条路。
+1. 开放原子开源俱乐部合并 13 个 PR、提交 10 次
+2. oh-dsh 合并 7 个 PR
+3. OpenSift 合并 3 个 PR
 
 【海外动态】
-6. Cloudflare开源Clairic模型
-→ Cloudflare将Clairic和Clairic-flash模型转为开源权重，并宣布成为Workers AI超级智能团队。
-7. Amazon发布Ergo开源模型
-→ Amazon Frontier Model Research发布了Ergo，这是一个面向软件工程和智能体工作流的快速且低成本的前沿开源模型。
-8. Mistral 引入生成式 AI 内容检测
-→ Mistral 在产品中引入生成式输出标记和检测，结合水印和元数据识别 AI 内容。
-9. 亚马逊云科技发布开源模型 Amazon Ergo
-→ 亚马逊云科技发布首个开源前沿模型 Amazon Ergo，采用 1.1T MoE 架构，上下文窗口 100 万 Token。
+4. WireGuard 项目关注 AI 对密码学的影响
+→ WireGuard 项目关注 AI 在数学上的进展可能影响密码学安全，并正在探索前进路径。
+5. Anthropic 和 OpenAI 应公开内部模型
+→ Dario Amodei 建议立法限制 AI 自我改进的速度，并呼吁两家公司公开内部模型。
+6. 我们如何衡量对齐
+→ OpenAI 介绍通过静态评估、训练监控和对抗性审计来衡量模型对齐的方法。
+7. 剖析 AI 杀戮链
+→ 文章分析了军队如何将生死决策外包给有缺陷的技术，并构建了 AI 目标攻击链模型。
+8. 开源模型与闭源模型差距有多大？
+→ 文章对比了 2024 年至 2026 年开源模型与闭源前沿模型的差距，并使用了 Artificial Analysis 指数进行评估。
+9. MedGemma 2：面向健康 AI 开发者的最强开源模型
+→ Google Research 发布 MedGemma 2，基于 Gemma 4 构建并具备医疗工具调用能力。
 
 【开源项目】
-10. vLLM 支持 Amazon Ergo
-→ vLLM 宣布对 Amazon Ergo 提供零日支持，覆盖多种硬件平台。
-11. transformers v5.25.0 发布
-→ transformers v5.25.0 版本发布，新增 Amazon Ergo 模型支持。
-12. Google DeepMind 开源 CellGemma 模型
-→ Google DeepMind 发布 Gemma 系列新模型 CellGemma，用于预测细胞对药物的反应。
-13. 百度开源 Unlimited SVG 模型
-→ 百度开源 Unlimited SVG，可将任何图片重绘成可编辑的 SVG 矢量图。
-14. Amazon-FMR/Ergo：文本生成模型
-→ Amazon-FMR/Ergo是一个文本生成模型，许可证为other。
+10. vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence
+→ vLLM 发布语义路由器 v0.5，支持单模型决策、无 Envoy 服务和可读路由证据。
+11. 亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数
+→ 亚马逊发布首个开放权重模型 Amazon Ergo，专为长时程任务和企业智能体设计。
+12. PaddlePaddle/PaddleOCR v3.8.0
+→ PaddleOCR 新增 PaddleOCR-VL-1.8 文档解析管道，在 OmniDocBench 等评测中排名第一。
+13. wrong-nebula/forma
+→ 这是一个为 AI 代理构建的 1.2 MB 纯 Rust 重写的无头 Blender，包含 3D B-rep 建模引擎、CLI 和 MCP 服务器。
+14. xikhar/papercraft
+→ 这是一个代理技能，能够以手工纸艺风格构建游戏、交互场景、网页和动画。
 
 【学术前沿】
-15. Mistral AI 推出无损水印方法 Keyrings
-→ Mistral AI 推出 Keyrings 无损水印方法和 TextOrca 检测器，在推测解码下运行。
-16. Freehand：通用智能体框架
-→ 论文提出Freehand框架，仅赋予模型外壳、内存和计时器，让其自主决策，实验显示其表现更优且成本更低。
-17. Ai2 发布 MolmoWeb 2 视觉网页智能体
-→ Ai2 发布 MolmoWeb 2，支持长程浏览任务，开源 4B 至 27B 模型权重。
-18. AgentDoG2：长时任务风险对齐框架
-→ 论文提出了AgentDoG2框架，用于评估和缓解长时任务智能体中的新兴安全风险，速度比AgentDoG1.5快近100倍。
+15. EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training
+→ Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into…
+16. Verified Numerics from Natural Language: Teaching a Small Language Model to Wri…
+→ Large language models (LLMs) can write simulation code, yet a solver that runs may still converge at the wrong rate or…
+17. Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation
+→ Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can…
+18. Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrie…
+→ Retrieval-Augmented Generation (RAG) augments large language models with external knowledge, which in turn exposes thei…
 
 【活动预告】
-· 12月3日 EuroVis 2027 论文截稿
 · 12月12日 AAMAS 2027 论文截稿
 · 12月15日 ICAPS 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-03-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-04-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -82,59 +79,55 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 7 个 PR、提交 19 次**<br>12月2日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 6 个有人参与开发，共新增 PR 12 个、合并 7 个，提交 19 次，新增代码 277 行、删除 47 行，4 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 13 个 PR、提交 10 次**<br>12月3日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 11 个有人参与开发，共新增 PR 2 个、合并 13 个，提交 10 次，新增代码 1037 行、删除 281 行，37 位贡献者参与，其中 1 位是第一次贡献。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**OpenAtomClub 合并 6 个 PR**<br>12月2日，数字基础设施维护 SIG的 OpenAtomClub 仓库新增 PR 6 个、合并 6 个、提交 18 次、新增代码 275 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
+**oh-dsh 合并 7 个 PR**<br>12月3日，Agent SIG的 oh-dsh 仓库合并 7 个，28 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/oh-dsh)）</sub>
 
-**pwn.hust.college 新增 1 个 PR**<br>12月2日，pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 1 个，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/pwn.hust.college)）</sub>
-
-#### 国内动态
-
-**Motubrain 2.0 全家桶开源**<br>12月2日，Motubrain 2.0 开源 20B 与 8B 模型权重、代码及推理工具，启动千小时真机数据开源计划。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/12/02/other/admin/126202/motubrain-2-0-%e5%85%a8%e5%ae%b6%e6%a1%b6%e5%bc%80%e6%ba%90%ef%bc%8c%e6%a8%a1%e5%9e%8b%e3%80%81%e6%95%b0%e6%8d%ae%e3%80%81%e4%bb%a3%e7%a0%81%e3%80%81%e8%ae%ad%e7%bb%83%e7%bb%8f%e9%aa%8c%e4%b8%80/)）</sub>
-
-**千诀 PoliAct 登顶具身智能榜单**<br>12月2日，千诀 PoliAct 登顶长程任务榜单，跑通具身智能第三条路。<br><sub>（来源：[雷峰网](https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html)）</sub>
+**OpenSift 合并 3 个 PR**<br>12月3日，数字基础设施维护 SIG的 OpenSift 仓库合并 3 个，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenSift)）</sub>
 
 #### 海外动态
 
-**Cloudflare开源Clairic模型**<br>12月1日，Cloudflare将Clairic和Clairic-flash模型转为开源权重，并宣布成为Workers AI超级智能团队。<br><sub>（来源：[Hacker News](https://blog.cloudflare.com/open-clairic/)）</sub>
+**WireGuard 项目关注 AI 对密码学的影响**<br>12月3日，WireGuard 项目关注 AI 在数学上的进展可能影响密码学安全，并正在探索前进路径。<br><sub>（来源：[Hacker News](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)）</sub>
 
-**Amazon发布Ergo开源模型**<br>12月2日，Amazon Frontier Model Research发布了Ergo，这是一个面向软件工程和智能体工作流的快速且低成本的前沿开源模型。<br><sub>（来源：[Hacker News](https://www.aboutamazon.com/amazon-ergo)）</sub>
+**Anthropic 和 OpenAI 应公开内部模型**<br>12月3日，Dario Amodei 建议立法限制 AI 自我改进的速度，并呼吁两家公司公开内部模型。<br><sub>（来源：[Hacker News](https://www.dwarkesh.com/p/no-internal-external-gap)）</sub>
 
-**Mistral 引入生成式 AI 内容检测**<br>12月2日，Mistral 在产品中引入生成式输出标记和检测，结合水印和元数据识别 AI 内容。<br><sub>（来源：[Mistral AI](https://mistral.ai/news/content-authenticity/)）</sub>
+**我们如何衡量对齐**<br>12月3日，OpenAI 介绍通过静态评估、训练监控和对抗性审计来衡量模型对齐的方法。<br><sub>（来源：[OpenAI](https://openai.com/index/how-we-measure-alignment)）</sub>
 
-**亚马逊云科技发布开源模型 Amazon Ergo**<br>12月2日，亚马逊云科技发布首个开源前沿模型 Amazon Ergo，采用 1.1T MoE 架构，上下文窗口 100 万 Token。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/514404.html)）</sub>
+**剖析 AI 杀戮链**<br>12月3日，文章分析了军队如何将生死决策外包给有缺陷的技术，并构建了 AI 目标攻击链模型。<br><sub>（来源：[Hacker News](https://ai-killchain.airwars.org)）</sub>
+
+**开源模型与闭源模型差距有多大？**<br>12月4日，文章对比了 2024 年至 2026 年开源模型与闭源前沿模型的差距，并使用了 Artificial Analysis 指数进行评估。<br><sub>（来源：[Hacker News](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)）</sub>
+
+**MedGemma 2：面向健康 AI 开发者的最强开源模型**<br>12月4日，Google Research 发布 MedGemma 2，基于 Gemma 4 构建并具备医疗工具调用能力。<br><sub>（来源：[Google Research](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/)）</sub>
 
 #### 开源项目
 
-**vLLM 支持 Amazon Ergo**<br>12月1日，vLLM 宣布对 Amazon Ergo 提供零日支持，覆盖多种硬件平台。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-01-amazon-ergo)）</sub>
+**vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence**<br>12月2日，vLLM 发布语义路由器 v0.5，支持单模型决策、无 Envoy 服务和可读路由证据。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release)）</sub>
 
-**transformers v5.25.0 发布**<br>12月2日，transformers v5.25.0 版本发布，新增 Amazon Ergo 模型支持。<br><sub>（来源：[GitHub 版本发布](https://github.com/huggingface/transformers/releases/tag/v5.25.0)）</sub>
+**亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数**<br>12月3日，亚马逊发布首个开放权重模型 Amazon Ergo，专为长时程任务和企业智能体设计。<br><sub>（来源：[开源中国](https://www.oschina.net/news/504039/amazon-ergo)）</sub>
 
-**Google DeepMind 开源 CellGemma 模型**<br>12月2日，Google DeepMind 发布 Gemma 系列新模型 CellGemma，用于预测细胞对药物的反应。<br><sub>（来源：[开源中国](https://www.oschina.net/news/504003/google-deepmind-cellgemma)）</sub>
+**PaddlePaddle/PaddleOCR v3.8.0**<br>12月3日，PaddleOCR 新增 PaddleOCR-VL-1.8 文档解析管道，在 OmniDocBench 等评测中排名第一。<br><sub>（来源：[GitHub 版本发布](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0)）</sub>
 
-**百度开源 Unlimited SVG 模型**<br>12月2日，百度开源 Unlimited SVG，可将任何图片重绘成可编辑的 SVG 矢量图。<br><sub>（来源：[开源中国](https://www.oschina.net/news/504000)）</sub>
+**wrong-nebula/forma**<br>12月4日消息，这是一个为 AI 代理构建的 1.2 MB 纯 Rust 重写的无头 Blender，包含 3D B-rep 建模引擎、CLI 和 MCP 服务器。<br><sub>（来源：[GitHub 新项目](https://github.com/wrong-nebula/forma)）</sub>
 
-**Amazon-FMR/Ergo：文本生成模型**<br>12月3日消息，Amazon-FMR/Ergo是一个文本生成模型，许可证为other。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/Amazon-FMR/Ergo)）</sub>
+**xikhar/papercraft**<br>12月4日消息，这是一个代理技能，能够以手工纸艺风格构建游戏、交互场景、网页和动画。<br><sub>（来源：[GitHub 新项目](https://github.com/xikhar/papercraft)）</sub>
 
 #### 学术前沿
 
-**Mistral AI 推出无损水印方法 Keyrings**<br>12月2日，Mistral AI 推出 Keyrings 无损水印方法和 TextOrca 检测器，在推测解码下运行。<br><sub>（来源：[Mistral AI](https://mistral.ai/news/keyrings-textorca-watermark/)）</sub>
+**EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training**<br>12月4日消息，Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2611.41901)）</sub>
 
-**Freehand：通用智能体框架**<br>12月2日，论文提出Freehand框架，仅赋予模型外壳、内存和计时器，让其自主决策，实验显示其表现更优且成本更低。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.02442)）</sub>
+**Verified Numerics from Natural Language: Teaching a Small Language Model to Wri…**<br>12月4日消息，Large language models (LLMs) can write simulation code, yet a solver that runs may still converge at the wrong rate or…<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.01303)）</sub>
 
-**Ai2 发布 MolmoWeb 2 视觉网页智能体**<br>12月2日，Ai2 发布 MolmoWeb 2，支持长程浏览任务，开源 4B 至 27B 模型权重。<br><sub>（来源：[Hugging Face 博客](https://huggingface.co/blog/allenai/molmoweb2)）</sub>
+**Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation**<br>12月4日消息，Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.02084)）</sub>
 
-**AgentDoG2：长时任务风险对齐框架**<br>12月3日消息，论文提出了AgentDoG2框架，用于评估和缓解长时任务智能体中的新兴安全风险，速度比AgentDoG1.5快近100倍。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2611.41434)）</sub>
+**Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrie…**<br>12月4日消息，Retrieval-Augmented Generation (RAG) augments large language models with external knowledge, which in turn exposes thei…<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2611.41116)）</sub>
 
 ### 活动预告
-
-**EuroVis 2027 论文截稿**<br>12月3日，Eurographics Conference on Visualization（EuroVis 2027，CCF-B 类，图形学与多媒体）Full papers的论文提交截止时间为北京时间12月3日 19:59，摘要截止时间为11月24日 19:59。会议将于 May 31-June 4, 2027 在 Stuttgart, Germany 举行。<br><sub>（来源：[会议官网](https://eurovis27.github.io/web/)）</sub>
 
 **AAMAS 2027 论文截稿**<br>12月12日，International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。<br><sub>（来源：[会议官网](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)）</sub>
 
 **ICAPS 2027 论文截稿**<br>12月15日，International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。<br><sub>（来源：[会议官网](https://icaps27.icaps-conference.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月2日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-03 01:02（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月3日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-04 04:10（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 7 期 · 11.23–11.29
 

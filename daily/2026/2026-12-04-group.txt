@@ -1,0 +1,50 @@
+【每日科技快讯】12月4日 周五
+今日 AI 与开源要闻 18 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 13 个 PR、提交 10 次
+2. oh-dsh 合并 7 个 PR
+3. OpenSift 合并 3 个 PR
+
+【海外动态】
+4. WireGuard 项目关注 AI 对密码学的影响
+→ WireGuard 项目关注 AI 在数学上的进展可能影响密码学安全，并正在探索前进路径。
+5. Anthropic 和 OpenAI 应公开内部模型
+→ Dario Amodei 建议立法限制 AI 自我改进的速度，并呼吁两家公司公开内部模型。
+6. 我们如何衡量对齐
+→ OpenAI 介绍通过静态评估、训练监控和对抗性审计来衡量模型对齐的方法。
+7. 剖析 AI 杀戮链
+→ 文章分析了军队如何将生死决策外包给有缺陷的技术，并构建了 AI 目标攻击链模型。
+8. 开源模型与闭源模型差距有多大？
+→ 文章对比了 2024 年至 2026 年开源模型与闭源前沿模型的差距，并使用了 Artificial Analysis 指数进行评估。
+9. MedGemma 2：面向健康 AI 开发者的最强开源模型
+→ Google Research 发布 MedGemma 2，基于 Gemma 4 构建并具备医疗工具调用能力。
+
+【开源项目】
+10. vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence
+→ vLLM 发布语义路由器 v0.5，支持单模型决策、无 Envoy 服务和可读路由证据。
+11. 亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数
+→ 亚马逊发布首个开放权重模型 Amazon Ergo，专为长时程任务和企业智能体设计。
+12. PaddlePaddle/PaddleOCR v3.8.0
+→ PaddleOCR 新增 PaddleOCR-VL-1.8 文档解析管道，在 OmniDocBench 等评测中排名第一。
+13. wrong-nebula/forma
+→ 这是一个为 AI 代理构建的 1.2 MB 纯 Rust 重写的无头 Blender，包含 3D B-rep 建模引擎、CLI 和 MCP 服务器。
+14. xikhar/papercraft
+→ 这是一个代理技能，能够以手工纸艺风格构建游戏、交互场景、网页和动画。
+
+【学术前沿】
+15. EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training
+→ Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into…
+16. Verified Numerics from Natural Language: Teaching a Small Language Model to Wri…
+→ Large language models (LLMs) can write simulation code, yet a solver that runs may still converge at the wrong rate or…
+17. Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation
+→ Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can…
+18. Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrie…
+→ Retrieval-Augmented Generation (RAG) augments large language models with external knowledge, which in turn exposes thei…
+
+【活动预告】
+· 12月12日 AAMAS 2027 论文截稿
+· 12月15日 ICAPS 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-04-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。

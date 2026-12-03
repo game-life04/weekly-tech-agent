@@ -1,0 +1,1360 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-03T20:10:11Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 436,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 64,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.7
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 3.7
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.6
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 3.9
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 4.4
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.9
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.2
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 53,
+   "error": "",
+   "seconds": 12.9
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 332,
+   "error": "",
+   "seconds": 30.3
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 6,
+   "error": "",
+   "seconds": 23.2
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 31,
+   "error": "",
+   "seconds": 21.3
+  }
+ ],
+ "items": [
+  {
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-02T21:26:00Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 974.0,
+    "comments": 220.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50736464",
+    "llm_score": 9.0,
+    "excerpt_tried": true,
+    "evidence": "Previous message (by thread): [PATCH net v4] wireguard: drain per-peer queues with sentinels Messages sorted by: [ date ] [ thread ] [ subject ] [ author ] Hey folks, If you've been following the Internet lately, I'm sure you've noticed the recent chatter [1] about mathematical advances via AI that might impact cryptographic security. I wanted to email you all to let you know that the WireGuard Project is aware of this, and is actively charting a path forward. Firstly, it seems this is as good of a time as any to mention that WireGuard has a 256-bit pre-shared key option. If you have the ability to use this, and you're worried about the implications of the various advances being made, you might consider using it. If you can actually pre-share a key over a secure offline means, the securit…",
+    "llm_done": true
+   },
+   "id": "35a4a0c48f0b",
+   "score": 8.7,
+   "title_zh": "WireGuard 项目关注 AI 对密码学的影响",
+   "summary_zh": "WireGuard 项目关注 AI 在数学上的进展可能影响密码学安全，并正在探索前进路径。",
+   "tags": [
+    "密码学",
+    "AI 安全",
+    "网络安全"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-02T20:28:54Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 838.0,
+    "comments": 547.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50735572",
+    "llm_score": 9.0,
+    "excerpt_tried": true,
+    "evidence": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall! You can watch or listen to me narrate this essay on YouTube , Spotify , and Apple Podcasts. Dario Amodei just released a new essay about pacing . In it, he suggested some legislation that could help us limit the speed at which recursive self-improvement goes. One of his ideas was to impose a waiting period, which could be 60 to 90 days initially but could get much longer later, during which an AI lab is not allowed to use a model it has just trained to help develop an even more capable one. I think this is a good idea, but I want to propose an amendment that would make it an even better one: the model…",
+    "llm_done": true
+   },
+   "id": "57fe2960deb8",
+   "score": 8.69,
+   "title_zh": "Anthropic 和 OpenAI 应公开内部模型",
+   "summary_zh": "Dario Amodei 建议立法限制 AI 自我改进的速度，并呼吁两家公司公开内部模型。",
+   "tags": [
+    "AI 监管",
+    "模型透明度",
+    "行业动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-03T12:00:00Z",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "702f3f34385b",
+   "score": 8.39,
+   "title_zh": "我们如何衡量对齐",
+   "summary_zh": "OpenAI 介绍通过静态评估、训练监控和对抗性审计来衡量模型对齐的方法。",
+   "tags": [
+    "模型发布",
+    "对齐",
+    "评测"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anatomy of an AI Kill Chain",
+   "url": "https://ai-killchain.airwars.org",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-03T08:18:38Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 514.0,
+    "comments": 377.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50742477",
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "Breaking down how militaries are offloading life and death decisions to flawed technologies AI warfare is much discussed, but often little understood. Rather than a single overarching programme, military AI today consists of overlapping machine learning algorithms rapidly automating tasks previously carried out by humans. In turn, human oversight and accountability are steadily disappearing. This story portrays a fictional, and simplified, account of an AI-enabled attack. To demystify military AI, we construct an abstract kill chain that reflects an AI targeting cycle. Rather than copying a formal kill chain framework used by a specific state, our schema instead illustrates the tactical activities and decisions involving the use of AI systems through six stages: 1 Sensor and Data , 2 Surv…",
+    "llm_done": true
+   },
+   "id": "e2dcf235c2c2",
+   "score": 8.19,
+   "title_zh": "剖析 AI 杀戮链",
+   "summary_zh": "文章分析了军队如何将生死决策外包给有缺陷的技术，并构建了 AI 目标攻击链模型。",
+   "tags": [
+    "军事 AI",
+    "AI 战争",
+    "技术伦理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "How Far Behind Are Open-Weight Models?",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-03T16:22:57Z",
+   "summary": "",
+   "heat": 0.921,
+   "weight": 0.6,
+   "metrics": {
+    "points": 305.0,
+    "comments": 243.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50748168",
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "A comparison of open-weight and proprietary LLMs from 2024 to 2026, measuring in days how long it took open-weight models to reach earlier frontier scores. With today’s cryptography announcements, I got curious about how far open-weight models are behind the proprietary frontier and wanted to back this up with some numbers. So I plotted the open-weight lag from May 2024 to December 2026. The Artificial Analysis Intelligence Index is useful for comparing new releases, and the evaluations it uses change between versions. To compare models over time on a common scale, I used the Artificial Analysis Progress Index v1 . How to read this chart below? For each major pen-weight model release listed there, it takes the day its weights became public and then looked back to the first day a (publicly…",
+    "llm_done": true
+   },
+   "id": "d0acb04776bf",
+   "score": 8.12,
+   "title_zh": "开源模型与闭源模型差距有多大？",
+   "summary_zh": "文章对比了 2024 年至 2026 年开源模型与闭源前沿模型的差距，并使用了 Artificial Analysis 指数进行评估。",
+   "tags": [
+    "模型评测",
+    "开源模型",
+    "技术分析"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google Research",
+   "published": "2026-12-03T17:11:00Z",
+   "summary": "",
+   "heat": 0.75,
+   "weight": 0.75,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "Fereshteh Mahvar and Maddie Traverse, Software Engineers, Google Research Introducing MedGemma 2, our most capable open model for health AI developers. Built on Gemma 4, it adds native medical tool calling and grounding capabilities and comes in two sizes tailored for servers and edge devices. Realizing the promise of AI in healthcare requires collaboration among researchers, developers, clinicians, health systems, and policymakers. In that spirit of collaboration, we released MedGemma in 2025 as an open, compute-efficient foundation model, aiming to empower developers worldwide who navigate clinical and regulatory responsibilities to positively impact patients’ lives at scale. Just over a year later, the global developer community has transformed that foundation into a thriving health AI…",
+    "llm_done": true
+   },
+   "id": "8e07f0072087",
+   "score": 7.97,
+   "title_zh": "MedGemma 2：面向健康 AI 开发者的最强开源模型",
+   "summary_zh": "Google Research 发布 MedGemma 2，基于 Gemma 4 构建并具备医疗工具调用能力。",
+   "tags": [
+    "模型发布",
+    "医疗",
+    "开源"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+   "url": "https://www.qbitai.com/2026/12/514860.html",
+   "source": "qbitai",
+   "section": "news",
+   "via": "量子位",
+   "published": "2026-12-03T13:41:53Z",
+   "summary": "",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "excerpt_tried": true,
+    "evidence": "他们宣布，内部Claude研究模型直接攻克了困扰数学界数十年的 希尔伯特空间不变子空间问题 （ISP） 。 它在 ℓ² （平方可和序列空间） 空间中亲手构造出了首个 没有任何非平凡闭不变子空间的有界线性算子 。 要知道，就在2023年，Enflo与Neville还分别发布预印本，宣称证明了肯定答案。 Claude的这一记反例，直接将此前的结论推翻，瞬间在数学与AI社区引发了剧烈震动。 有网友还在用Claude调App的按钮颜色，而Anthropic手里的Claude，已经开始改写现代泛函分析的教科书了…… 用通俗的话来说，它探讨的是： 在可分、无限维的复希尔伯特空间中，每一个有界线性算子，是否都存在一个「非平凡闭不变子空间」？ 所谓不变子空间，就是空间里的一小块区域，算子作用在这块区域上之后，所有的点依然被映射回这块区域内部，不会跑出去。 早在20世纪70年代和80年代，数学家Enflo等人就已经在更广泛的一般 巴拿赫空间 （Banach spaces） 中构造出了反例，证明了这个问题的答案是「否」。 围绕巴拿赫空间子空间结构的相关研究，甚至曾催生出 1998年的菲尔兹奖成果 （由数学家Tim Gowers获得） 。 评论区就有学者感叹，当年Tim Gowers靠解决巴拿赫空间中一个相对没那么基础的问题拿下了菲尔兹奖，这足以说明不变子空间问题在数学界的分量。 然而，当范围缩小到结构最完美、性质最温和的 希尔伯特空间 （Hilbert spaces） 时，所有人却都被卡住了。 希尔伯特空间是量子力学核心使用的数学框架，拥有完备的内积结构与严格的正交几何性质。 正因为它的几何性质太好、约束太强，想要在里面捏造出一个「没有任何非平凡闭不变子空间」的病态算子，难如登天。 打开Anthropic公布在GitHub上的那篇5页论文，可以看到一条非常清晰的构造路径。 Claude并没有…",
+    "llm_done": true
+   },
+   "id": "ddca9416d628",
+   "score": 7.89,
+   "title_zh": "Claude 攻克希尔伯特空间不变子空间问题",
+   "summary_zh": "Anthropic 的 Claude 研究模型构造出首个没有非平凡闭不变子空间的有界线性算子，推翻了此前结论。",
+   "tags": [
+    "模型发布",
+    "数学",
+    "推理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "比黎曼猜想更轰动？！OpenAI 86页论文神作炸场，AI首次跳出人类「凸包」",
+   "url": "https://aiera.com.cn/2026/12/03/other/admin/126395/%e6%af%94%e9%bb%8e%e6%9b%bc%e7%8c%9c%e6%83%b3%e6%9b%b4%e8%bd%b0%e5%8a%a8%ef%bc%9f%ef%bc%81openai-86%e9%a1%b5%e8%ae%ba%e6%96%87%e7%a5%9e%e4%bd%9c%e7%82%b8%e5%9c%ba%ef%bc%8cai%e9%a6%96%e6%ac%a1%e8%b7%b3/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-03T00:04:27Z",
+   "summary": "就在今天，OpenAI一篇一周前发布的论文，忽然火遍全网！ 这篇86页论文，来自OpenAI的未发布模型，被公认为神作。",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "603ab9ab0a96",
+   "score": 7.76,
+   "title_zh": "OpenAI 论文：AI 首次跳出人类「凸包」",
+   "summary_zh": "OpenAI 发布 86 页论文，展示未发布模型在数学推理上的突破性表现。",
+   "tags": [
+    "论文",
+    "数学",
+    "推理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Introducing Mistral Crash Dynamics.",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "source": "rss",
+   "section": "news",
+   "via": "Mistral AI",
+   "published": "2026-12-03T12:00:09Z",
+   "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {
+    "points": 83.0,
+    "comments": 3.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50745806",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "4f6d0cd816df",
+   "score": 7.63,
+   "title_zh": "Mistral Crash Dynamics：毫米级精度的碰撞预测",
+   "summary_zh": "Mistral AI 发布 Crash Dynamics 模型，可在几秒内以毫米级精度预测整车碰撞轨迹。",
+   "tags": [
+    "模型发布",
+    "自动驾驶",
+    "仿真"
+   ],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "source": "rss",
+   "section": "news",
+   "via": "Hugging Face 博客",
+   "published": "2026-12-03T15:55:32Z",
+   "summary": "",
+   "heat": 0.65,
+   "weight": 0.65,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "A Blog post by Ai2 on Hugging Face 📄 Tech Report | 🤗 Models and data | 💻 Code | 🌐 Demo | ✨ Explainer We're introducing Molmo 3 , a vision-language family of models with open weights, data, and code that brings together scene geometry understanding, 3D grounding, and spatial and embodied reasoning while retaining Molmo 2 's general image and video understanding capabilities. Molmo 3 is the last of four releases as part of our Beyond the Model package, a week of open research releases to enable greater transparency and accountability in AI. A vision-language model can accurately describe an image but still struggle to understand its 3D geometry—how far away an object is, for example, or whether a point is visible from another angle. These limitations can impact performance in applications l…",
+    "llm_done": true
+   },
+   "id": "336fdff6cd8c",
+   "score": 7.63,
+   "title_zh": "Molmo 3：开放权重 3D 理解与定位模型",
+   "summary_zh": "Ai2 发布 Molmo 3，在保留通用图像视频理解能力的同时，增强场景几何理解和 3D 定位能力。",
+   "tags": [
+    "模型发布",
+    "视觉",
+    "3D"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/forma",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "heat": 1.0,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 4373.0
+   },
+   "extra": {
+    "language": "Rust",
+    "age_days": 1,
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "61ff88c74b9b",
+   "score": 7.8,
+   "title_zh": "",
+   "summary_zh": "这是一个为 AI 代理构建的 1.2 MB 纯 Rust 重写的无头 Blender，包含 3D B-rep 建模引擎、CLI 和 MCP 服务器。",
+   "tags": [
+    "开源工具",
+    "3D 建模",
+    "Rust"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数",
+   "url": "https://www.oschina.net/news/504039/amazon-ergo",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-03T09:27:54Z",
+   "summary": "亚马逊发布其首个开放权重模型“Amazon Ergo”——拥有 1.1 万亿参数，专为长时程任务设计。主打两个数字：每百万 token 输入 1 美元、输出 3 美元，以及每秒 400 个以上输出 token。 Amazon Ergo 由亚马逊前沿模型研究团队（FMR）开发，定位很明确——\"为真实工作而生的智能体推理模型\"，专攻企业智能体和软件开发场景。...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "688d5411f69f",
+   "score": 7.53,
+   "title_zh": "",
+   "summary_zh": "亚马逊发布首个开放权重模型 Amazon Ergo，专为长时程任务和企业智能体设计。",
+   "tags": [
+    "模型发布",
+    "开源",
+    "企业"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "PaddlePaddle/PaddleOCR v3.8.0",
+   "url": "https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-03T06:06:06Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## 2026.12.03 v3.8.0 released - **PaddleOCR-VL-1.8** is the default document parsing pipeline in PaddleOCR 3.8.0. It scores **97.44%** on OmniDocBench v1.6 and **91.02%** on MDPBench, and ranks first among the evaluated systems on Real5-OmniDocBench and Wild-OmniDocBench. - **Long-tail recognition** improves from **47.92% to 98.91%** on rare Chinese characters. VL-1.8 scores **86.8%** across eight Chinese ethnic-minority scripts on CMLOCRBench and natively supports traditional Mongolian and Liangshan Standard Yi. - **PP-DocLayoutV4** predicts quadrilateral boxes, reading order, and page geometry in one forward pass. The pipeline supports optional page rectification and reconstructs tables, heading hierarchies, and paragraphs across pages. - **Deployment** includes online and offline images for standard NVIDIA and SM120 pipelines, with shared vLLM 0.19.0 server images. VL-1.8 high-stability serving uses PaddleX 3.8 images and the matching SDK. - **Python requirements** are Python 3.9 or later and PaddleX 3.8.x. [Technical report](https://arxiv.org/abs/2612.04209) · [Hugging Face](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8) · [Usage guide](https://github.com/PaddlePaddle/PaddleOCR/blob/v3.8.0/docs/version3.x/algorithm/PaddleOCR-VL/PaddleOCR-VL-1.8.en.md) ## 2026.12.03 v3.8.0 发布 - **PaddleOCR-VL-1.8** 成为 PaddleOCR 3.8.0 的默认文档解析产线。OmniDocBench v1.6 达到 **97.44%**，MDPBench 达到 **91.02%**，在 Real5-OmniDocBench 和 Wild-OmniDocBench 的参评模型中均列第一。 - **长尾文字识别**方面，生僻字精度从 **47.92% 提…",
+    "level": "minor",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "155a97577870",
+   "score": 6.99,
+   "title_zh": "",
+   "summary_zh": "PaddleOCR 新增 PaddleOCR-VL-1.8 文档解析管道，在 OmniDocBench 等评测中排名第一。",
+   "tags": [
+    "开源工具",
+    "OCR",
+    "文档解析"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence",
+   "url": "https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release",
+   "source": "rss",
+   "section": "opensource",
+   "via": "vLLM 博客",
+   "published": "2026-12-02T00:00:00Z",
+   "summary": "vLLM Semantic Router v0.5 Ariadne: one decision model answers every routing judgment, the Router serves the API without Envoy, coding agents connect in one command, and every route leaves evidence you can read.",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "8fc49439b30c",
+   "score": 6.86,
+   "title_zh": "",
+   "summary_zh": "vLLM 发布语义路由器 v0.5，支持单模型决策、无 Envoy 服务和可读路由证据。",
+   "tags": [
+    "开源工具",
+    "路由",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "xikhar/papercraft",
+   "url": "https://github.com/xikhar/papercraft",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+   "heat": 0.743,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 2743.0
+   },
+   "extra": {
+    "language": "JavaScript",
+    "age_days": 12,
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "51b66f41561e",
+   "score": 6.69,
+   "title_zh": "",
+   "summary_zh": "这是一个代理技能，能够以手工纸艺风格构建游戏、交互场景、网页和动画。",
+   "tags": [
+    "开源工具",
+    "代理技能",
+    "创意编程"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "google/adk-python v2.16.0",
+   "url": "https://github.com/google/adk-python/releases/tag/v2.16.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-03T19:30:36Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## [2.16.0](https://github.com/google/adk-python/compare/v2.15.1...v2.16.0) (2026-12-03) ### Highlights This release adds grounding verification and multi-objective agent optimization, introduces Gemini Decisions API classification and Markdown skill loading, opens compatibility with `google-genai` 3.x, promotes Eventarc tools to stable, and hardens remote sandboxes and the default A2A task store. * **`GroundingPlugin`**: Verify agent responses against session- and turn-scoped facts (with optional `agent_names` filtering) using the experimental `GroundingPlugin`. See the [unit guide](https://github.com/google/adk-python/blob/main/docs/guides/integrations/discovery_engine/grounding_plugin/index.md) for more details. ([9efe125](https://github.com/google/adk-python/commit/9efe1252791a76a0eaaa60e72af1c3b2046fa581), [8f4e747](https://github.com/google/adk-python/commit/8f4e7474872917114040b9fe0a40901f3356024a)) * **`GridSearchAgentOptimizer`**: Sweep dotted parameter overrides across agent trees and score candidates on multiple objectives with `GridSearchAgentOptimizer` and `clone_agent_with_params`. See the [unit guide](https://github.com/google/adk-python/blob/main/docs/guides/optimization/agent_optimizer/index.md) for more details. ([276b7e0](https://github.com/google/adk-python/commit/276b7e0e65feb2f31001882702ef476126af34e0), [d723cb8](https://github.com/google/adk-python/commit/d723cb87b9051d451e7c67d8ea20fe0f6b42be80)) * **`GeminiDecisionsClassifier`**: Route workflows and…",
+    "level": "minor",
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "c0c69d0b2293",
+   "score": 6.53,
+   "title_zh": "",
+   "summary_zh": "Google 发布 ADK Python 新版本，新增事实验证、多目标智能体优化和 Gemini Decisions API。",
+   "tags": [
+    "开源工具",
+    "智能体",
+    "API"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+   "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+   "source": "rss",
+   "section": "opensource",
+   "via": "LangChain 博客",
+   "published": "2026-12-03T19:11:41Z",
+   "summary": "LangChain introduces Goals in LangSmith Engine. Users describe what they want to achieve in natural language, and Engine uses that objective to decide where to investigate and which improvements to pursue. Learn more.",
+   "heat": 0.6,
+   "weight": 0.6,
+   "metrics": {},
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "e908b99af419",
+   "score": 6.31,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "两天内连发 Go 和 Rust 版，Laravel 押注 AI 写代码的未来",
+   "url": "https://www.oschina.net/news/504036/laravel-for-rust-golang",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-03T07:39:08Z",
+   "summary": "Laravel 这两天连着发了两个新框架：12 月 1 日 Laravel Rust，12 月 2 日 Laravel Go。 创始人 Taylor Otwell 表示这是一份献给社区的礼物。 Taylor Otwell 在《致 Laravel 社区的信》中说道，“面向一个前瞻性的判断：人类将越来越多地既不亲手写、也不人工阅读大规模的应用代码。在那个世界里，强护栏、严格的编译器和...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "d692f51c698f",
+   "score": 5.71,
+   "title_zh": "",
+   "summary_zh": "Laravel 发布了 Rust 和 Go 两个新框架，创始人认为未来人类将不再亲自编写大规模应用代码。",
+   "tags": [
+    "框架发布",
+    "AI 编程",
+    "Rust"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+   "url": "https://arxiv.org/abs/2611.41901",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-11-30T18:59:23Z",
+   "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis finds that even a capable agent frequently loses this connection, showing an incomplete understanding of model behavior, unfaithful implementation of intended environments, and ineffective use of feedback across iterations. To address these challenges, we introduce \\method{}, a framework that organizes environment evolution around traceable training targets. It combines a traceable behavioral map to expose recurring patterns, iterative environment construction to faithfully realize training targets as executable environments, and target-conditioned context refinement to facilitate accumulated feedback utilization. This turns environment generation from a sequence of isolated attempts into a closed-loop data improvement process that adapts as the target model changes. Extensive experiments on $τ^2$-Bench, BFCL-v4, and AppWorld show that \\method{} yields substantial improvements in the target model's performance, while the vanilla agent baseline shows no consistent improvement trend.",
+   "heat": 0.794,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 92.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/microsoft/EnvOpt"
+     ]
+    ],
+    "llm_score": 7.0
+   },
+   "id": "e96dfea32565",
+   "score": 7.03,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [
+    "Hugging Face 热门论文"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Verified Numerics from Natural Language: Teaching a Small Language Model to Write Groundwater-Flow Solvers",
+   "url": "https://arxiv.org/abs/2612.01303",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-01T08:59:26Z",
+   "summary": "Large language models (LLMs) can write simulation code, yet a solver that runs may still converge at the wrong rate or to the wrong answer. We show that a small open model learns to write correct solvers from plain-English problem statements when it is trained on cheap, programmatically generated and numerically verified data. For two-dimensional steady Darcy flow with heterogeneous and anisotropic conductivity, wells and mixed boundary conditions, a generator produces problems with second-order finite-volume solvers, and a convergence verifier runs every solver on two grids and checks its error and observed order. On 2000 correct and 1857 mutant runs the verifier rejects no correct solver and accepts 0.5% of mutants, where execution and mass-balance checks accept over 94%. Qwen3-8B fine-tuned on 2000 verified solvers passes 99.7$\\pm$0.3% of in-distribution and 99.8$\\pm$0.3% of held-out-combination test problems, level with GPT-6.2 Sol, in one local pass of about 1000 tokens; untuned, it writes no passing solver. Minimal pairs that change one physical fact in the wording show what the trained model still misreads: it solves both problems of 45$\\pm$1% of pairs and writes the same source sign whether a well injects or extracts water. Replacing a quarter of the training problems by paraphrases and minimal pairs raises this to 87% with no loss of test accuracy. Corrupted training targets show which generator errors the verifier must catch: the model absorbs mixed errors in half…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 8.0
+   },
+   "id": "322c72864294",
+   "score": 6.7,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+   "url": "https://arxiv.org/abs/2612.02084",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-01T15:48:20Z",
+   "summary": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can take substantially longer than a conversational response. We present Sage-Interaction, an interaction omni-model that combines full-duplex communication with agentic task delegation through asynchronous background execution. To train Sage-Interaction, we develop a role-playing multi-agent system that generates interaction data from real-world scenarios, such as travel planning and scientific calculation. We further introduce an asymmetric objective for audio-video supervision to account for denser audio signals and sparser video signals. At inference time, a real-time frontend delegates longer-running tasks to a backend while continuing to interact with the user; the frontend then incorporates returned results into the ongoing conversation. Across full-duplex audio evaluations, Sage-Interaction achieves state-of-the-art performance on FD-Bench V1.5 with an aggregate score of 80.73 and a turn-taking latency of 1.29 seconds. It also achieves strong performance on streaming video understanding, leading open-source video models. On agentic tasks, it achieves state-of-the-art delegation F1 on Daily Delegation, with a time-to-speech latency of 1.02 seconds.",
+   "heat": 0.714,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 58.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/InternLM/Sage-Interaction"
+     ]
+    ],
+    "llm_score": 6.0
+   },
+   "id": "6bf4c858759a",
+   "score": 6.36,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrieval-Augmented Generation",
+   "url": "https://arxiv.org/abs/2611.41116",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-11-30T12:59:39Z",
+   "summary": "Retrieval-Augmented Generation (RAG) augments large language models with external knowledge, which in turn exposes their retrieval corpora to data poisoning risks. However, existing poisoning attacks exhibit limited effectiveness against RAG equipped with a reranker to enhance retrieval quality. Remarkably, this defensive capability requires no adversarial training: a reranker fine-tuned solely on benign, in-domain corpora can effectively filter malicious content. Towards realistic RAG red-teaming, we conclude practical prompt design principles that reveal reranker blind spots. Building on these insights, we introduce the Prompt-Perturbation Poisoning Attack ($\\mathbf{P}^3 \\mathbf{A}$). $\\mathbf{P}^3 \\mathbf{A}$ first employs rule-based prompt engineering to craft initial poisoned texts. It then injects subtle character-level perturbations into these texts, which promotes their ranking by the reranker while maintaining their adversarial effectiveness. These perturbations introduce only about 1% textual change, ensuring the poisoned texts remain natural and readable. Extensive experiments show that $\\mathbf{P}^3 \\mathbf{A}$ achieves strong attack effectiveness and transferability, even when constrained to poisoning a single document. Code is available at https://github.com/YyyxKun/P3A.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0
+   },
+   "id": "9dfc671d2f72",
+   "score": 6.02,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "CARB: A Dataset for Evaluating Context, Accent, Response, and Phonetic Ambiguity in ASR",
+   "url": "https://arxiv.org/abs/2611.41260",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-11-30T14:19:58Z",
+   "summary": "Automatic speech recognition (ASR) systems are increasingly deployed in interactive applications where they may be expected to operate in conversational settings with diverse accents and different contextual conditions. To enable controlled evaluations of how these conditions impact performance, we introduce CARB, an English speech dataset designed to evaluate ASR systems under realistic deployment conditions, involving variations along five key dimensions: Context, Accent, Response length and correctness, and Phonetic ambiguity. The dataset contains 43 hours of speech, encompassing 2,244 context-answer pairs recorded in parallel by 138 speakers across 54 countries, and enriched with human judgments. We benchmark eight SOTA ASR models on this dataset to demonstrate the concrete challenges and failure modes that CARB is designed to address.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0
+   },
+   "id": "97b10d8e4990",
+   "score": 6.02,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-04",
+  "start": "2026-12-04",
+  "end": "2026-12-04",
+  "title": "WireGuard 项目关注 AI 对密码学的影响",
+  "generated_at": "2026-12-03T20:10:11Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "",
+  "tries": 0,
+  "pending": 23,
+  "club_period": {
+   "start": "2026-12-03",
+   "end": "2026-12-03"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 13 个 PR、提交 10 次",
+    "when": "12月3日",
+    "date": "2026-12-03",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 11 个有人参与开发，共新增 PR 2 个、合并 13 个，提交 10 次，新增代码 1037 行、删除 281 行，37 位贡献者参与，其中 1 位是第一次贡献。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "oh-dsh 合并 7 个 PR",
+    "when": "12月3日",
+    "date": "2026-12-03",
+    "body": "Agent SIG的 oh-dsh 仓库合并 7 个，28 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/oh-dsh",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenSift 合并 3 个 PR",
+    "when": "12月3日",
+    "date": "2026-12-03",
+    "body": "数字基础设施维护 SIG的 OpenSift 仓库合并 3 个，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenSift",
+    "via": "GitHub"
+   },
+   {
+    "cat": "overseas",
+    "headline": "WireGuard 项目关注 AI 对密码学的影响",
+    "when": "12月3日",
+    "date": "2026-12-03",
+    "body": "WireGuard 项目关注 AI 在数学上的进展可能影响密码学安全，并正在探索前进路径。",
+    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "via": "Hacker News",
+    "id": "35a4a0c48f0b",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Anthropic 和 OpenAI 应公开内部模型",
+    "when": "12月3日",
+    "date": "2026-12-03",
+    "body": "Dario Amodei 建议立法限制 AI 自我改进的速度，并呼吁两家公司公开内部模型。",
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "via": "Hacker News",
+    "id": "57fe2960deb8",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "我们如何衡量对齐",
+    "when": "12月3日",
+    "date": "2026-12-03",
+    "body": "OpenAI 介绍通过静态评估、训练监控和对抗性审计来衡量模型对齐的方法。",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "via": "OpenAI",
+    "id": "702f3f34385b",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "剖析 AI 杀戮链",
+    "when": "12月3日",
+    "date": "2026-12-03",
+    "body": "文章分析了军队如何将生死决策外包给有缺陷的技术，并构建了 AI 目标攻击链模型。",
+    "url": "https://ai-killchain.airwars.org",
+    "via": "Hacker News",
+    "id": "e2dcf235c2c2",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "开源模型与闭源模型差距有多大？",
+    "when": "12月4日",
+    "date": "2026-12-04",
+    "body": "文章对比了 2024 年至 2026 年开源模型与闭源前沿模型的差距，并使用了 Artificial Analysis 指数进行评估。",
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "via": "Hacker News",
+    "id": "d0acb04776bf",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "MedGemma 2：面向健康 AI 开发者的最强开源模型",
+    "when": "12月4日",
+    "date": "2026-12-04",
+    "body": "Google Research 发布 MedGemma 2，基于 Gemma 4 构建并具备医疗工具调用能力。",
+    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "via": "Google Research",
+    "id": "8e07f0072087",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "vLLM 发布语义路由器 v0.5，支持单模型决策、无 Envoy 服务和可读路由证据。",
+    "url": "https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release",
+    "via": "vLLM 博客",
+    "id": "8fc49439b30c",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数",
+    "when": "12月3日",
+    "date": "2026-12-03",
+    "body": "亚马逊发布首个开放权重模型 Amazon Ergo，专为长时程任务和企业智能体设计。",
+    "url": "https://www.oschina.net/news/504039/amazon-ergo",
+    "via": "开源中国",
+    "id": "688d5411f69f",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "PaddlePaddle/PaddleOCR v3.8.0",
+    "when": "12月3日",
+    "date": "2026-12-03",
+    "body": "PaddleOCR 新增 PaddleOCR-VL-1.8 文档解析管道，在 OmniDocBench 等评测中排名第一。",
+    "url": "https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0",
+    "via": "GitHub 版本发布",
+    "id": "155a97577870",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "wrong-nebula/forma",
+    "when": "12月4日消息",
+    "date": "2026-12-04",
+    "body": "这是一个为 AI 代理构建的 1.2 MB 纯 Rust 重写的无头 Blender，包含 3D B-rep 建模引擎、CLI 和 MCP 服务器。",
+    "url": "https://github.com/wrong-nebula/forma",
+    "via": "GitHub 新项目",
+    "id": "61ff88c74b9b",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "xikhar/papercraft",
+    "when": "12月4日消息",
+    "date": "2026-12-04",
+    "body": "这是一个代理技能，能够以手工纸艺风格构建游戏、交互场景、网页和动画。",
+    "url": "https://github.com/xikhar/papercraft",
+    "via": "GitHub 新项目",
+    "id": "51b66f41561e",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+    "when": "12月4日消息",
+    "date": "2026-12-04",
+    "body": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into…",
+    "url": "https://arxiv.org/abs/2611.41901",
+    "via": "arXiv · 智能体",
+    "id": "e96dfea32565",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "Verified Numerics from Natural Language: Teaching a Small Language Model to Wri…",
+    "when": "12月4日消息",
+    "date": "2026-12-04",
+    "body": "Large language models (LLMs) can write simulation code, yet a solver that runs may still converge at the wrong rate or…",
+    "url": "https://arxiv.org/abs/2612.01303",
+    "via": "arXiv · 高效推理",
+    "id": "322c72864294",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+    "when": "12月4日消息",
+    "date": "2026-12-04",
+    "body": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can…",
+    "url": "https://arxiv.org/abs/2612.02084",
+    "via": "arXiv · 智能体",
+    "id": "6bf4c858759a",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrie…",
+    "when": "12月4日消息",
+    "date": "2026-12-04",
+    "body": "Retrieval-Augmented Generation (RAG) augments large language models with external knowledge, which in turn exposes thei…",
+    "url": "https://arxiv.org/abs/2611.41116",
+    "via": "arXiv · 长上下文与检索",
+    "id": "9dfc671d2f72",
+    "ai": false
+   },
+   {
+    "cat": "events",
+    "headline": "AAMAS 2027 论文截稿",
+    "when": "12月12日",
+    "date": "2026-12-12",
+    "body": "International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。",
+    "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICAPS 2027 论文截稿",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。",
+    "url": "https://icaps27.icaps-conference.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {}
+ }
+}
