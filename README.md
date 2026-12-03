@@ -14,7 +14,7 @@
 
 ## 每日快讯 · 12.04（周五）
 
-> 今日 AI 与开源要闻 **18** 条，3 分钟速读。<br>
+> 今日 AI 与开源要闻 **13** 条，3 分钟速读。<br>
 > [单独打开](daily/2026/2026-12-04-kuaixun.md) · [公众号排版版](daily/2026/2026-12-04-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-04.md) · [往期日报](daily/README.md)
 
 <details>
@@ -22,7 +22,7 @@
 
 ```text
 【每日科技快讯】12月4日 周五
-今日 AI 与开源要闻 18 条，3 分钟速读
+今日 AI 与开源要闻 13 条，3 分钟速读
 
 【俱乐部动态】
 1. 开放原子开源俱乐部合并 13 个 PR、提交 10 次
@@ -30,40 +30,30 @@
 3. OpenSift 合并 3 个 PR
 
 【海外动态】
-4. WireGuard 项目关注 AI 对密码学的影响
-→ WireGuard 项目关注 AI 在数学上的进展可能影响密码学安全，并正在探索前进路径。
-5. Anthropic 和 OpenAI 应公开内部模型
-→ Dario Amodei 建议立法限制 AI 自我改进的速度，并呼吁两家公司公开内部模型。
-6. 我们如何衡量对齐
-→ OpenAI 介绍通过静态评估、训练监控和对抗性审计来衡量模型对齐的方法。
-7. 剖析 AI 杀戮链
-→ 文章分析了军队如何将生死决策外包给有缺陷的技术，并构建了 AI 目标攻击链模型。
-8. 开源模型与闭源模型差距有多大？
-→ 文章对比了 2024 年至 2026 年开源模型与闭源前沿模型的差距，并使用了 Artificial Analysis 指数进行评估。
-9. MedGemma 2：面向健康 AI 开发者的最强开源模型
+4. Google 发布 MedGemma 2 医疗模型
 → Google Research 发布 MedGemma 2，基于 Gemma 4 构建并具备医疗工具调用能力。
 
 【开源项目】
-10. vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence
+5. vLLM 发布 Semantic Router v0.5
 → vLLM 发布语义路由器 v0.5，支持单模型决策、无 Envoy 服务和可读路由证据。
-11. 亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数
-→ 亚马逊发布首个开放权重模型 Amazon Ergo，专为长时程任务和企业智能体设计。
-12. PaddlePaddle/PaddleOCR v3.8.0
+6. Ai2 发布 Molmo 3 视觉模型
+→ Ai2 发布 Molmo 3，在保留通用图像视频理解能力的同时，增强场景几何理解和 3D 定位能力。
+7. 亚马逊发布 Amazon Ergo 模型
+→ 亚马逊发布首个开放权重模型 Amazon Ergo，拥有 1.1 万亿参数，专为长时程任务设计。
+8. PaddleOCR 发布 v3.8.0 版本
 → PaddleOCR 新增 PaddleOCR-VL-1.8 文档解析管道，在 OmniDocBench 等评测中排名第一。
-13. wrong-nebula/forma
-→ 这是一个为 AI 代理构建的 1.2 MB 纯 Rust 重写的无头 Blender，包含 3D B-rep 建模引擎、CLI 和 MCP 服务器。
-14. xikhar/papercraft
-→ 这是一个代理技能，能够以手工纸艺风格构建游戏、交互场景、网页和动画。
+9. forma：为 AI 代理构建的无头 Blender
+→ forma 是一个 1.2 MB 纯 Rust 重写的无头 Blender，包含 3D B-rep 建模引擎、CLI 和 MCP 服务器。
 
 【学术前沿】
-15. EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training
-→ Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into…
-16. Verified Numerics from Natural Language: Teaching a Small Language Model to Wri…
-→ Large language models (LLMs) can write simulation code, yet a solver that runs may still converge at the wrong rate or…
-17. Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation
-→ Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can…
-18. Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrie…
-→ Retrieval-Augmented Generation (RAG) augments large language models with external knowledge, which in turn exposes thei…
+10. OpenAI 介绍对齐评估方法
+→ OpenAI 介绍通过静态评估、训练监控和对抗性审计来衡量模型对齐的方法。
+11. Anthropic Claude 攻克数学悬案
+→ Anthropic 的 Claude 研究模型构造出首个没有非平凡闭不变子空间的有界线性算子。
+12. EnvOpt：智能体后训练的闭环环境优化
+→ EnvOpt 通过可追踪的训练目标组织环境演化，结合可追踪行为图、迭代环境构建和目标条件上下文细化，将环境生成转化为闭环数据改进过程。
+13. 从自然语言到验证数值：教小模型写地下水流求解器
+→ 研究显示小模型可以通过在经过验证的数据上训练，学会从自然语言描述中编写正确的地下水流求解器。
 
 【活动预告】
 · 12月12日 AAMAS 2027 论文截稿
@@ -87,39 +77,29 @@
 
 #### 海外动态
 
-**WireGuard 项目关注 AI 对密码学的影响**<br>12月3日，WireGuard 项目关注 AI 在数学上的进展可能影响密码学安全，并正在探索前进路径。<br><sub>（来源：[Hacker News](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)）</sub>
-
-**Anthropic 和 OpenAI 应公开内部模型**<br>12月3日，Dario Amodei 建议立法限制 AI 自我改进的速度，并呼吁两家公司公开内部模型。<br><sub>（来源：[Hacker News](https://www.dwarkesh.com/p/no-internal-external-gap)）</sub>
-
-**我们如何衡量对齐**<br>12月3日，OpenAI 介绍通过静态评估、训练监控和对抗性审计来衡量模型对齐的方法。<br><sub>（来源：[OpenAI](https://openai.com/index/how-we-measure-alignment)）</sub>
-
-**剖析 AI 杀戮链**<br>12月3日，文章分析了军队如何将生死决策外包给有缺陷的技术，并构建了 AI 目标攻击链模型。<br><sub>（来源：[Hacker News](https://ai-killchain.airwars.org)）</sub>
-
-**开源模型与闭源模型差距有多大？**<br>12月4日，文章对比了 2024 年至 2026 年开源模型与闭源前沿模型的差距，并使用了 Artificial Analysis 指数进行评估。<br><sub>（来源：[Hacker News](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)）</sub>
-
-**MedGemma 2：面向健康 AI 开发者的最强开源模型**<br>12月4日，Google Research 发布 MedGemma 2，基于 Gemma 4 构建并具备医疗工具调用能力。<br><sub>（来源：[Google Research](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/)）</sub>
+**Google 发布 MedGemma 2 医疗模型**<br>12月4日，Google Research 发布 MedGemma 2，基于 Gemma 4 构建并具备医疗工具调用能力。<br><sub>（来源：[Google Research](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/)）</sub>
 
 #### 开源项目
 
-**vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence**<br>12月2日，vLLM 发布语义路由器 v0.5，支持单模型决策、无 Envoy 服务和可读路由证据。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release)）</sub>
+**vLLM 发布 Semantic Router v0.5**<br>12月2日，vLLM 发布语义路由器 v0.5，支持单模型决策、无 Envoy 服务和可读路由证据。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release)）</sub>
 
-**亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数**<br>12月3日，亚马逊发布首个开放权重模型 Amazon Ergo，专为长时程任务和企业智能体设计。<br><sub>（来源：[开源中国](https://www.oschina.net/news/504039/amazon-ergo)）</sub>
+**Ai2 发布 Molmo 3 视觉模型**<br>12月3日，Ai2 发布 Molmo 3，在保留通用图像视频理解能力的同时，增强场景几何理解和 3D 定位能力。<br><sub>（来源：[Hugging Face 博客](https://huggingface.co/blog/allenai/molmo3)）</sub>
 
-**PaddlePaddle/PaddleOCR v3.8.0**<br>12月3日，PaddleOCR 新增 PaddleOCR-VL-1.8 文档解析管道，在 OmniDocBench 等评测中排名第一。<br><sub>（来源：[GitHub 版本发布](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0)）</sub>
+**亚马逊发布 Amazon Ergo 模型**<br>12月3日，亚马逊发布首个开放权重模型 Amazon Ergo，拥有 1.1 万亿参数，专为长时程任务设计。<br><sub>（来源：[开源中国](https://www.oschina.net/news/504039/amazon-ergo)）</sub>
 
-**wrong-nebula/forma**<br>12月4日消息，这是一个为 AI 代理构建的 1.2 MB 纯 Rust 重写的无头 Blender，包含 3D B-rep 建模引擎、CLI 和 MCP 服务器。<br><sub>（来源：[GitHub 新项目](https://github.com/wrong-nebula/forma)）</sub>
+**PaddleOCR 发布 v3.8.0 版本**<br>12月3日，PaddleOCR 新增 PaddleOCR-VL-1.8 文档解析管道，在 OmniDocBench 等评测中排名第一。<br><sub>（来源：[GitHub 版本发布](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0)）</sub>
 
-**xikhar/papercraft**<br>12月4日消息，这是一个代理技能，能够以手工纸艺风格构建游戏、交互场景、网页和动画。<br><sub>（来源：[GitHub 新项目](https://github.com/xikhar/papercraft)）</sub>
+**forma：为 AI 代理构建的无头 Blender**<br>12月4日消息，forma 是一个 1.2 MB 纯 Rust 重写的无头 Blender，包含 3D B-rep 建模引擎、CLI 和 MCP 服务器。<br><sub>（来源：[GitHub 新项目](https://github.com/wrong-nebula/forma)）</sub>
 
 #### 学术前沿
 
-**EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training**<br>12月4日消息，Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2611.41901)）</sub>
+**OpenAI 介绍对齐评估方法**<br>12月3日，OpenAI 介绍通过静态评估、训练监控和对抗性审计来衡量模型对齐的方法。<br><sub>（来源：[OpenAI](https://openai.com/index/how-we-measure-alignment)）</sub>
 
-**Verified Numerics from Natural Language: Teaching a Small Language Model to Wri…**<br>12月4日消息，Large language models (LLMs) can write simulation code, yet a solver that runs may still converge at the wrong rate or…<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.01303)）</sub>
+**Anthropic Claude 攻克数学悬案**<br>12月3日，Anthropic 的 Claude 研究模型构造出首个没有非平凡闭不变子空间的有界线性算子。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/514860.html)）</sub>
 
-**Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation**<br>12月4日消息，Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.02084)）</sub>
+**EnvOpt：智能体后训练的闭环环境优化**<br>12月4日消息，EnvOpt 通过可追踪的训练目标组织环境演化，结合可追踪行为图、迭代环境构建和目标条件上下文细化，将环境生成转化为闭环数据改进过程。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2611.41901)）</sub>
 
-**Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrie…**<br>12月4日消息，Retrieval-Augmented Generation (RAG) augments large language models with external knowledge, which in turn exposes thei…<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2611.41116)）</sub>
+**从自然语言到验证数值：教小模型写地下水流求解器**<br>12月4日消息，研究显示小模型可以通过在经过验证的数据上训练，学会从自然语言描述中编写正确的地下水流求解器。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.01303)）</sub>
 
 ### 活动预告
 
@@ -127,7 +107,7 @@
 
 **ICAPS 2027 论文截稿**<br>12月15日，International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。<br><sub>（来源：[会议官网](https://icaps27.icaps-conference.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月3日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-04 04:10（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月3日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-04 05:13（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 7 期 · 11.23–11.29
 
