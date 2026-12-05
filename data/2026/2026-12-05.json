@@ -1,7 +1,10 @@
 {
  "date": "2026-12-05",
  "generated_at": "2026-12-05T01:47:13Z",
- "llm": null,
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
  "candidates": 451,
  "sources": [
   {
@@ -455,13 +458,18 @@
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=50762585",
     "excerpt_tried": true,
-    "evidence": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ ↩ https://words.filippo.io/nsa-advisory/ ↩ https://blog.google/security/keeping-https-connections-safe-in-chrome/ ↩ https://cirg.org/statements/1/ ↩ https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39 ↩ I suspect the Recent Discovery is not new, but a rediscovery. There has been speculation that NSA had k…"
+    "evidence": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ ↩ https://words.filippo.io/nsa-advisory/ ↩ https://blog.google/security/keeping-https-connections-safe-in-chrome/ ↩ https://cirg.org/statements/1/ ↩ https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39 ↩ I suspect the Recent Discovery is not new, but a rediscovery. There has been speculation that NSA had k…",
+    "llm_done": true
    },
    "id": "a25d8414268e",
    "score": 8.54,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "AI是否重新发现了NSA自2015年就知晓的加密攻击？",
+   "summary_zh": "NSA宣布发现影响椭圆曲线加密系统的安全漏洞，建议立即转向后量子密码学。",
+   "tags": [
+    "安全",
+    "加密",
+    "NSA"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -480,13 +488,18 @@
     "comments": 319.0
    },
    "extra": {
-    "discussion": "https://news.ycombinator.com/item?id=50760520"
+    "discussion": "https://news.ycombinator.com/item?id=50760520",
+    "llm_done": true
    },
    "id": "367d6d4d0a35",
    "score": 8.48,
    "title_zh": "",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "行业动态",
+    "GCP",
+    "账单"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -507,13 +520,18 @@
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=50757517",
     "excerpt_tried": true,
-    "evidence": "Who bears the cost when people and institutions stop cultivating real expertise? James O’Sullivan lectures in the School of English and Digital Humanities at University College Cork, where his work explores the intersection of technology and culture. In March 1992, Ward Cunningham, an American programmer famous for inventing the first wiki, wrote a report for his boss. Recognizing that his boss understood finance better than software, Cunningham turned to a financial analogy. Shipping first-time code, he wrote, was like going into debt , what Cunningham called “technical debt.” If it was paid back promptly through coding fixes and rewrites, a little debt could be a good thing, helping speed development; but left unpaid, interest would accrue in the form of hours spent working around immat…"
+    "evidence": "Who bears the cost when people and institutions stop cultivating real expertise? James O’Sullivan lectures in the School of English and Digital Humanities at University College Cork, where his work explores the intersection of technology and culture. In March 1992, Ward Cunningham, an American programmer famous for inventing the first wiki, wrote a report for his boss. Recognizing that his boss understood finance better than software, Cunningham turned to a financial analogy. Shipping first-time code, he wrote, was like going into debt , what Cunningham called “technical debt.” If it was paid back promptly through coding fixes and rewrites, a little debt could be a good thing, helping speed development; but left unpaid, interest would accrue in the form of hours spent working around immat…",
+    "llm_done": true
    },
    "id": "9f9a3c8ca2cb",
    "score": 8.3,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "生成式AI带来的智力债务",
+   "summary_zh": "文章探讨当人们停止培养真实专业知识时，由谁承担成本的问题。",
+   "tags": [
+    "论文",
+    "生成式AI",
+    "技术债务"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -542,13 +560,18 @@
      ]
     ],
     "excerpt_tried": true,
-    "evidence": "Image-Text-to-Text model with 57B parameters. Download, explore files and run it on Hugging Face. This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. For users seeking managed, scalable inference without infrastructure maintenance, the official Qwen API service is provided by Qwen Cloud . In particular, Qwen4-35B-A3B is served under the model name qwen4-35b-a3b , with more production features, e.g., official built-in tools. For more information, please refer to the Qwen4-35B-A3B Overview . Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for ef…"
+    "evidence": "Image-Text-to-Text model with 57B parameters. Download, explore files and run it on Hugging Face. This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. For users seeking managed, scalable inference without infrastructure maintenance, the official Qwen API service is provided by Qwen Cloud . In particular, Qwen4-35B-A3B is served under the model name qwen4-35b-a3b , with more production features, e.g., official built-in tools. For more information, please refer to the Qwen4-35B-A3B Overview . Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for ef…",
+    "llm_done": true
    },
    "id": "6d2ff8d8e3b8",
    "score": 8.22,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "包含57B参数的图像-文本到文本模型，支持Hugging Face Transformers等多种框架。",
+   "tags": [
+    "模型发布",
+    "Qwen",
+    "开源"
+   ],
    "also_in": [
     "Hugging Face 热门模型"
    ],
@@ -572,13 +595,17 @@
     "discussion": "https://news.ycombinator.com/item?id=50765700",
     "llm_score": 8.0,
     "excerpt_tried": true,
-    "evidence": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. By Jared Kaplan, Co-founder and Chief Science Officer, Anthropic . Last month Jakub Pachocki, OpenAI’s Chief Scientist, published OpenAI’s pretraining loss trend over time , going back to GPT-3.5. He proposed that labs could individually use this measure to help pace the frontier: they could each adopt “common limits” based on loss and other measurements, and commit not to cross each limit until their ability to understand and monitor AI behavior has reached a particular milestone. Labs rarely share this kind of data, and Jakub’s article is a valuable contribution. I’m eager to collaborate on shared measures for pacing, and I’m responding in kind by sharing An…"
+    "evidence": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. By Jared Kaplan, Co-founder and Chief Science Officer, Anthropic . Last month Jakub Pachocki, OpenAI’s Chief Scientist, published OpenAI’s pretraining loss trend over time , going back to GPT-3.5. He proposed that labs could individually use this measure to help pace the frontier: they could each adopt “common limits” based on loss and other measurements, and commit not to cross each limit until their ability to understand and monitor AI behavior has reached a particular milestone. Labs rarely share this kind of data, and Jakub’s article is a valuable contribution. I’m eager to collaborate on shared measures for pacing, and I’m responding in kind by sharing An…",
+    "llm_done": true
    },
    "id": "cdb8de499993",
    "score": 8.07,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "Anthropic：用损失曲线衡量前沿模型能力",
+   "summary_zh": "Anthropic 分享了预训练损失曲线，探讨用损失来衡量前沿 AI 的优缺点。",
+   "tags": [
+    "模型发布",
+    "评测"
+   ],
    "also_in": [
     "Hacker News"
    ],
@@ -598,13 +625,17 @@
    "extra": {
     "llm_score": 8.0,
     "excerpt_tried": true,
-    "evidence": "Chu-Cheng Lin, Software Engineer, and Eugene Ie, Senior Engineering Director, Google Cloud We introduce a family of post-training losses J Q , a family of post-training losses for reasoning models whose single commitment parameter interpolates between reinforcement learning and maximum likelihood, the objective behind supervised fine-tuning. By dynamically amplifying training signals on difficult examples, commitment tuning enables models to escape cold start and learn complex reasoning from input-output pairs alone, without annotated rationales, and maintains resistance to noisy labels. The standard recipe for post-training a reasoning model has two stages. First, a bootstrapping stage — usually supervised fine-tuning (SFT) on annotated reasoning traces, sometimes distillation or careful…"
+    "evidence": "Chu-Cheng Lin, Software Engineer, and Eugene Ie, Senior Engineering Director, Google Cloud We introduce a family of post-training losses J Q , a family of post-training losses for reasoning models whose single commitment parameter interpolates between reinforcement learning and maximum likelihood, the objective behind supervised fine-tuning. By dynamically amplifying training signals on difficult examples, commitment tuning enables models to escape cold start and learn complex reasoning from input-output pairs alone, without annotated rationales, and maintains resistance to noisy labels. The standard recipe for post-training a reasoning model has two stages. First, a bootstrapping stage — usually supervised fine-tuning (SFT) on annotated reasoning traces, sometimes distillation or careful…",
+    "llm_done": true
    },
    "id": "76d96e5b763d",
    "score": 7.9,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "Google：无需标注推理过程的承诺调优",
+   "summary_zh": "Google 提出一种后训练损失函数，让模型无需标注推理过程也能学习复杂推理。",
+   "tags": [
+    "模型发布",
+    "推理"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -622,13 +653,17 @@
    "extra": {
     "llm_score": 9.0,
     "excerpt_tried": true,
-    "evidence": "核心机密在 Slack 上裸奔，大厂也是草台班子 前OpenAI核心研究员Will DePue披露，OpenAI与Anthropic的私有模型在底层架构上并无显著秘密，开源模型如Kimi K3已逼近其水平；工程决策质量与执行密度构成真实壁垒。 前 OpenAI 核心研究员，把外界对前沿实验室最好奇的机密摊在了台面上。他透露 OpenAI 和 Anthropic 没有“黑魔法”，模型底层架构其实离开源头部没差多少（如 Kimi K3） 。还谈及实验室内部的混乱程度，研发讨论全在聊天软件 Slack 上，员工也总在 X 和会议上泄密。 11 月 30 日早，播客节目 Sabrina Halper Show 放出了一段 70 分钟的对谈。嘉宾是 23 岁的前 OpenAI 核心研究员 Will DePue。 他 20 岁入职 OpenAI，最初只有 5 人时便加入 Sora 核心团队，随后深度参与 GPT-4o、o3、o4-mini 与 GPT-5 的后训练对齐，直到 2026 年 4 月才离职 。 【图注： 前 OpenAI 核心研究员 Will DePue 专访现场 ，图源：Sabrina Halper Show】 底层架构没有黑魔法 ：据他观察，开源前沿模型如 Kimi K3 架构已接近某些未公开私有模型，OA 两家公司并没有底层架构上的黑魔法。真正的壁垒在于持续做对工程决策。 OA 双雄对决 ：他说 OpenAI 是“多动症（ADHD）”科研文化，突破多但做不扎实。Anthropic 极其靠谱但突破少。谁会赢，看真正的终局需要的到底是哪种类型的研究。 OpenAI 被迫跟进 RSI 竞赛 ：他透露 Anthropic 押注递归自我改进（RSI，即 AI 自主迭代造出更强下一代 AI）后，OpenAI 随即立项造“自动化研究实习生”。整个领域都在被迫全速前进。 机密全在…"
+    "evidence": "核心机密在 Slack 上裸奔，大厂也是草台班子 前OpenAI核心研究员Will DePue披露，OpenAI与Anthropic的私有模型在底层架构上并无显著秘密，开源模型如Kimi K3已逼近其水平；工程决策质量与执行密度构成真实壁垒。 前 OpenAI 核心研究员，把外界对前沿实验室最好奇的机密摊在了台面上。他透露 OpenAI 和 Anthropic 没有“黑魔法”，模型底层架构其实离开源头部没差多少（如 Kimi K3） 。还谈及实验室内部的混乱程度，研发讨论全在聊天软件 Slack 上，员工也总在 X 和会议上泄密。 11 月 30 日早，播客节目 Sabrina Halper Show 放出了一段 70 分钟的对谈。嘉宾是 23 岁的前 OpenAI 核心研究员 Will DePue。 他 20 岁入职 OpenAI，最初只有 5 人时便加入 Sora 核心团队，随后深度参与 GPT-4o、o3、o4-mini 与 GPT-5 的后训练对齐，直到 2026 年 4 月才离职 。 【图注： 前 OpenAI 核心研究员 Will DePue 专访现场 ，图源：Sabrina Halper Show】 底层架构没有黑魔法 ：据他观察，开源前沿模型如 Kimi K3 架构已接近某些未公开私有模型，OA 两家公司并没有底层架构上的黑魔法。真正的壁垒在于持续做对工程决策。 OA 双雄对决 ：他说 OpenAI 是“多动症（ADHD）”科研文化，突破多但做不扎实。Anthropic 极其靠谱但突破少。谁会赢，看真正的终局需要的到底是哪种类型的研究。 OpenAI 被迫跟进 RSI 竞赛 ：他透露 Anthropic 押注递归自我改进（RSI，即 AI 自主迭代造出更强下一代 AI）后，OpenAI 随即立项造“自动化研究实习生”。整个领域都在被迫全速前进。 机密全在…",
+    "llm_done": true
    },
    "id": "756cb4352d3b",
    "score": 7.64,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "前 OpenAI 核心研究员透露，两家公司底层架构无秘密，开源模型 Kimi K3 已逼近其水平。",
+   "tags": [
+    "行业动态",
+    "架构"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -644,13 +679,17 @@
    "weight": 0.9,
    "metrics": {},
    "extra": {
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "fca73d6d2816",
    "score": 7.63,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "Sierra 用 Codex 在 2 天内完成 3 个月的工作",
+   "summary_zh": "Sierra 使用 Codex 构建内部 AI 平台，帮助员工查找答案、准备会议和编写代码。",
+   "tags": [
+    "应用",
+    "工具"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -668,13 +707,17 @@
    "extra": {
     "llm_score": 8.0,
     "excerpt_tried": true,
-    "evidence": "A Blog post by Multiverse Computing on Hugging Face While a robot's low-level controls run on board, the AI models driving them often can't. Vision-Language-Action models (VLAs) are currently the standard for this kind of task, effectively being the \"brain\" of the robot. All of these compete for computing and memory on a board already busy enough running the controller's stack (movement, perception, energy management etc.). The cloud is the usual workaround, but it ties every decision to a network link that adds delay and can drop out. Our solution? Ash, a compact VLA built by applying our CompactifAI technology to π0.5, one of the leading open-source robotic models pioneered by Physical Intelligence. It comes in two versions, Ash-Droid and Ash-Libero, both about 60% smaller than the orig…"
+    "evidence": "A Blog post by Multiverse Computing on Hugging Face While a robot's low-level controls run on board, the AI models driving them often can't. Vision-Language-Action models (VLAs) are currently the standard for this kind of task, effectively being the \"brain\" of the robot. All of these compete for computing and memory on a board already busy enough running the controller's stack (movement, perception, energy management etc.). The cloud is the usual workaround, but it ties every decision to a network link that adds delay and can drop out. Our solution? Ash, a compact VLA built by applying our CompactifAI technology to π0.5, one of the leading open-source robotic models pioneered by Physical Intelligence. It comes in two versions, Ash-Droid and Ash-Libero, both about 60% smaller than the orig…",
+    "llm_done": true
    },
    "id": "185b1b93327a",
    "score": 7.57,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "Ash：专为边缘设计的物理 AI 模型",
+   "summary_zh": "Multiverse Computing 发布 Ash，一种紧凑的视觉-语言-动作模型，适合在边缘设备运行。",
+   "tags": [
+    "模型发布",
+    "机器人"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -692,13 +735,17 @@
    "extra": {
     "llm_score": 8.0,
     "excerpt_tried": true,
-    "evidence": "We’re on a journey to advance and democratize artificial intelligence through open source and open science. Qwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face! Following the architectural preview in Qwen3.8-Flash-Next, Qwen4-35B-A3B brings Qwen's full next-generation hybrid design into production. It is a natively multimodal Mixture-of-Experts (MoE) model with ~35B main parameters and ~3.8B active parameters per token and ~20.5B Per-Layer N-gram Embedding (PLE) parameters (~56B total). It supports native text, image, and video inputs, a 1M token context window , and is licensed under Apache-2.0 . We collaborated with the Qwen Team to ship day-0 support across transformers, llama.cpp, Llama App, vLLM, SGLang, MLX, Inference Providers, and Inference Endpoints. This post walks thr…"
+    "evidence": "We’re on a journey to advance and democratize artificial intelligence through open source and open science. Qwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face! Following the architectural preview in Qwen3.8-Flash-Next, Qwen4-35B-A3B brings Qwen's full next-generation hybrid design into production. It is a natively multimodal Mixture-of-Experts (MoE) model with ~35B main parameters and ~3.8B active parameters per token and ~20.5B Per-Layer N-gram Embedding (PLE) parameters (~56B total). It supports native text, image, and video inputs, a 1M token context window , and is licensed under Apache-2.0 . We collaborated with the Qwen Team to ship day-0 support across transformers, llama.cpp, Llama App, vLLM, SGLang, MLX, Inference Providers, and Inference Endpoints. This post walks thr…",
+    "llm_done": true
    },
    "id": "707b979c6447",
    "score": 7.43,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "Qwen 4：端侧前沿智能",
+   "summary_zh": "阿里巴巴 Qwen 团队发布 Qwen4-35B-A3B，支持文本、图像和视频输入，上下文窗口达 1M。",
+   "tags": [
+    "模型发布",
+    "端侧"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -716,13 +763,17 @@
    "extra": {
     "evidence": "# SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. **What changes when you upgrade** * **Unsupported settings are rejected.** Settings that SGLang adjusted or ignored with a warning in 0.5 now fail at startup or with a 4xx, for the cases fixed in this release. * **A cleaner interface.** The options deprecated in 0.5 are removed, and admin routes need their own key. * **Invalid requests get a 4xx.** In the cases fixed in this release, they are rejected at the entry point instead of failing later or crashing. **What's new** * **One router, and a Rust serving stack.** sgl-router 0.1.0 replaces sgl-model-gateway; the experimental Rust frontend server covers nearly all of the HTTP API. * **Faster serving.** Up to 59% more throughput per GPU for DeepSeek-V4.1-Flash PD on GB300, and up to 49% faster first tokens with long shared prefixes. * **More models and platforms.** 12 new models including Kimi-K3.1-Pro and ERNIE-5.5-Flash, Cambricon MLU support, broader T-Head SAIL PPU support, and DeepSeek-V4-Flash on one 16 GB consumer GPU (with 62 GB of RAM) through Paged Experts. Upgrading from 0.5 may require changes to launch commands; see Upgrading from 0.5 below. # What's in 1.0 1835 PRs from 418 contributors. ## What changes when you upgrade * **Unsupported settings are rejected.** In the cases fixed in this release, a setting SGLang cannot honor now stops the server, or…",
     "level": "major",
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "c6c3e35eda13",
    "score": 7.6,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "SGLang v1.0.0 发布，清理了不支持的设置，移除了已弃用的选项，并改进了请求处理。",
+   "tags": [
+    "开源工具",
+    "版本发布"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -738,13 +789,17 @@
    "weight": 0.7,
    "metrics": {},
    "extra": {
-    "llm_score": 8.0
+    "llm_score": 8.0,
+    "llm_done": true
    },
    "id": "71745c8facf5",
    "score": 7.59,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "vLLM 原生支持 Qwen4-35B-A3B，支持混合 Gated DeltaNet 和稀疏注意力，单请求吞吐量达 514 tokens/s。",
+   "tags": [
+    "开源工具",
+    "推理加速"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -762,13 +817,17 @@
    "extra": {
     "evidence": "## New Model additions ### Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, `Qwen4ForCausalLM` handles text generation, and `Qwen4ForConditionalGeneration` handles image and video inputs. The documentation shows usage with the `Qwen/Qwen4-27B` checkpoint. **Links:** [Documentation](https://huggingface.co/docs/transformers/main/en/model_doc/qwen4) * Add qwen4 (#51678) by @vasqu in [#51678](https://github.com/huggingface/transformers/pull/51678) ### Qwen4 MoE Qwen4 MoE uses the mixture-of-experts and per-layer embedding architecture described in Qwen4-Exp. `Qwen4MoeForCausalLM` handles text generation, and `Qwen4MoeForConditionalGeneration` handles image and video inputs. The documentation gives no further detail on the model's capabilities, training, or sizes. **Links:** [Documentation](https://huggingface.co/docs/transformers/main/en/model_doc/qwen4_moe) * Add qwen4 (#51678) by @vasqu in [#51678](https://github.com/huggingface/transformers/pull/51678) ### Molmo3 Molmo3 is a family of open vision-language models from the Allen Institute for AI (Ai2), focused on spatial and 3D understanding and grounding. It accepts single images, multiple images and videos. It uses the Molmo2 architecture: a SigLIP 2-initialized vision transformer, an adapter that pools patch features into image tokens, and a Qwen3-initialized text decoder. A grounding head, intro…",
     "level": "minor",
-    "llm_score": 8.0
+    "llm_score": 8.0,
+    "llm_done": true
    },
    "id": "af9822716f9c",
    "score": 7.51,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "Hugging Face Transformers v5.26.0 添加 Qwen4 模型支持，包括文本生成和图像视频输入处理。",
+   "tags": [
+    "开源工具",
+    "版本发布"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -787,13 +846,18 @@
    },
    "extra": {
     "language": "Python",
-    "age_days": 1
+    "age_days": 1,
+    "llm_done": true
    },
    "id": "2aaf3193e9f5",
    "score": 7.03,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "Windows上的AI代理，可在任何应用中根据语音输入进行打字。",
+   "tags": [
+    "开源工具",
+    "语音输入",
+    "Windows"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -812,13 +876,18 @@
    },
    "extra": {
     "language": "Python",
-    "age_days": 2
+    "age_days": 2,
+    "llm_done": true
    },
    "id": "624ee3892a31",
    "score": 6.99,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "基于6.4B token训练的326M参数解码器Transformer，包含完整预训练和推理流程。",
+   "tags": [
+    "开源工具",
+    "Transformer",
+    "预训练"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -837,13 +906,18 @@
     "stars": 158790.0
    },
    "extra": {
-    "language": "Python"
+    "language": "Python",
+    "llm_done": true
    },
    "id": "8a0f0aa595cb",
    "score": 6.8,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "提供跨平台专业UI/UX设计智能的AI技能。",
+   "tags": [
+    "开源工具",
+    "UI/UX",
+    "设计"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -862,13 +936,18 @@
     "stars": 8366.0
    },
    "extra": {
-    "language": "Python"
+    "language": "Python",
+    "llm_done": true
    },
    "id": "6c26c5d650a4",
    "score": 6.34,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "基于Claude或ChatGPT的开源外联平台，可自动寻找公司、验证邮箱并发送冷邮件。",
+   "tags": [
+    "开源工具",
+    "外联",
+    "自动化"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -886,13 +965,17 @@
    "extra": {
     "evidence": "## New Features - Start a Cloud chat with `codex --cloud`, or reopen one with `codex resume --cloud`. Use `--env <ENV_ID>` to choose an environment for a new chat. The terminal also remembers the environment you select for each project. (#65063, #65033) - Browse local and connected Cloud tasks together in the Agent Command Center. With `features.tui_workspace` enabled, you can dock and resize the task list beside a full-screen conversation on wide terminals. (#64930, #62986, #62990) - Review `/diff` beside your chat and open file citations with the entire cited line range highlighted. Supported terminals also preview local Markdown images directly in replies. (#64258, #64211, #64254) - Choose Auto, Concise, Detailed, or None for reasoning summaries in new chats under **Sessions** in `/config`. OpenAI models default to Auto in the terminal. (#62904, #62905) - Terminal sign-in now offers guided setup for Google Cloud Vertex AI and custom gateways by default. Compatible HTTPS gateways can populate the model picker from their `/models` endpoint. (#64795, #64791, #63807) - `/status` opens a tabbed report with live usage, rate limits, and the active chat’s confirmed permissions. Copy an individual field or the whole report. (#64772, #64396) ## Bug Fixes - After a Cloud disconnect, the terminal can recover missed replies even in long chats, preserve your draft, and wait to send queued messages until history catches up. Press `Ctrl+R` if automatic reconnection fails. (#64770, #64932…",
     "level": "minor",
-    "llm_score": 6.0
+    "llm_score": 6.0,
+    "llm_done": true
    },
    "id": "9ea38086735e",
    "score": 6.31,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "OpenAI Codex Rust v0.174.0 新增云聊天、Agent Command Center 和代码审查功能。",
+   "tags": [
+    "开源工具",
+    "版本发布"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -915,13 +998,18 @@
       "代码",
       "https://github.com/naver-ai/seoul-world-model-2"
      ]
-    ]
+    ],
+    "llm_done": true
    },
    "id": "b2579b4eb26a",
    "score": 7.39,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "SWM2通过自然语言查询和智能体工作流，从地形和建筑记录中推导场景约束并规划相机路径，实现了从地面到空中的城市模拟。该方法在街景和航拍视频上联合训练，显著降低了街景FVD和航拍相机误差。",
+   "tags": [
+    "智能体",
+    "世界模型",
+    "仿真"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -938,12 +1026,18 @@
    "metrics": {
     "upvotes": 68.0
    },
-   "extra": {},
+   "extra": {
+    "llm_done": true
+   },
    "id": "4a0eecc4e9fa",
    "score": 7.39,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "智能体几何感知",
+   "summary_zh": "Agentic Geometric Perception提出一种智能体在测试时搜索推理过程的框架，利用现有方法作为工具动态编写程序。该方法在12项任务中超越最强现有方法，在16个基准设置中有15个表现更优，准确率提升最高达5.8倍。",
+   "tags": [
+    "智能体",
+    "几何感知",
+    "3D重建"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -966,13 +1060,18 @@
       "代码",
       "https://github.com/DANG-ai/ScreenSpot-Efficiency-Code"
      ]
-    ]
+    ],
+    "llm_done": true
    },
    "id": "34b0e3d9222f",
    "score": 7.02,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "Time to Ground：GUI定位能否匹配人类效率？",
+   "summary_zh": "ScreenSpot-Efficiency（SS-E）是首个全面的GUI定位效率基准，包含9,160个来自真实屏幕录制的任务。研究提出H-GATE指标评估准确性与延迟的权衡，发现现有智能体在涉及小目标、复杂界面和严格响应时间要求的任务上显著落后于人类专家。",
+   "tags": [
+    "GUI",
+    "评测",
+    "效率"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -995,13 +1094,18 @@
       "代码",
       "https://github.com/zgcagi/Recurloop"
      ]
-    ]
+    ],
+    "llm_done": true
    },
    "id": "be7a925d5f2e",
    "score": 6.64,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "Recurloop Transformer：深度与令牌的叠加",
+   "summary_zh": "Recurloop Transformer通过垂直深度循环和水平跨令牌循环实现权重复用，结合门控RMS缩放反馈和非对称双流复用。在113M-1.3B参数规模下，该方法在匹配令牌和FLOPs时优于标准和循环基线，FLOP效率最高达2.39倍。",
+   "tags": [
+    "Transformer",
+    "效率",
+    "大模型"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -1024,13 +1128,18 @@
       "代码",
       "https://github.com/WeChatCV/WeGen2"
      ]
-    ]
+    ],
+    "llm_done": true
    },
    "id": "e174d0c57cb8",
    "score": 6.2,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "WeGen2：原生像素空间统一多模态生成",
+   "summary_zh": "WeGen2采用非对称混合Transformer（A-MoT）和渐进异构训练（PHT）范式，在原生像素空间架构中统一理解和生成。该模型在11个生成/编辑基准上达到顶尖性能，展示了在复杂商业应用中的精细创作能力。",
+   "tags": [
+    "多模态",
+    "生成",
+    "像素空间"
+   ],
    "also_in": [],
    "merged_ids": []
   }
@@ -1040,14 +1149,14 @@
   "day": "2026-12-05",
   "start": "2026-12-05",
   "end": "2026-12-05",
-  "title": "Qwen4-35B-A3B",
-  "generated_at": "2026-12-05T01:47:13Z",
+  "title": "Qwen4-35B-A3B 发布 57B 参数模型",
+  "generated_at": "2026-12-05T03:09:32Z",
   "models": [
    "glm-4.7-flash"
   ],
-  "prompt": "",
-  "tries": 0,
-  "pending": 23,
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
   "club_period": {
    "start": "2026-12-04",
    "end": "2026-12-04"
@@ -1101,125 +1210,136 @@
     "via": "GitHub"
    },
    {
-    "cat": "overseas",
-    "headline": "Qwen4-35B-A3B",
+    "cat": "domestic",
+    "headline": "Ash：专为边缘设计的物理 AI 模型",
     "when": "12月4日",
     "date": "2026-12-04",
-    "body": "图文理解模型，许可证 apache-2.0。",
-    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "via": "Hacker News",
-    "id": "6d2ff8d8e3b8",
-    "ai": false
+    "body": "Multiverse Computing 发布 Ash，一种紧凑的视觉-语言-动作模型，适合在边缘设备运行。",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "via": "Hugging Face 博客",
+    "id": "185b1b93327a",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "Qwen 4：端侧前沿智能",
+    "when": "12月4日",
+    "date": "2026-12-04",
+    "body": "阿里巴巴 Qwen 团队发布 Qwen4-35B-A3B，支持文本、图像和视频输入，上下文窗口达 1M。",
+    "url": "https://huggingface.co/blog/qwen4",
+    "via": "Hugging Face 博客",
+    "id": "707b979c6447",
+    "ai": true
    },
    {
     "cat": "overseas",
-    "headline": "Sierra completes 3 months of work in 2 days with Codex",
+    "headline": "Sierra 用 Codex 在 2 天内完成 3 个月的工作",
     "when": "12月4日",
     "date": "2026-12-04",
-    "body": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, s…",
+    "body": "Sierra 使用 Codex 构建内部 AI 平台，帮助员工查找答案、准备会议和编写代码。",
     "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
     "via": "OpenAI",
     "id": "fca73d6d2816",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "Qwen4-35B-A3B on vLLM: Day-0 Support",
+    "headline": "Qwen4-35B-A3B 发布 57B 参数模型",
     "when": "12月4日",
     "date": "2026-12-04",
-    "body": "vLLM supports Qwen4-35B-A3B from day 0: hybrid Gated DeltaNet and Qwen Sparse Attention, an NVFP4 KV cache, N-gram embe…",
+    "body": "Qwen4-35B-A3B 是一个包含 57B 参数的图像-文本到文本模型，支持 Hugging Face Transformers 等多种框架。",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "via": "Hacker News",
+    "id": "6d2ff8d8e3b8",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "vLLM 原生支持 Qwen4-35B-A3B",
+    "when": "12月4日",
+    "date": "2026-12-04",
+    "body": "vLLM 原生支持 Qwen4-35B-A3B，支持混合 Gated DeltaNet 和稀疏注意力，单请求吞吐量达 514 tokens/s。",
     "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
     "via": "vLLM 博客",
     "id": "71745c8facf5",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
     "headline": "huggingface/transformers v5.26.0",
     "when": "12月4日",
     "date": "2026-12-04",
-    "body": "次版本更新。",
+    "body": "Hugging Face Transformers v5.26.0 添加 Qwen4 模型支持，包括文本生成和图像视频输入处理。",
     "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
     "via": "GitHub 版本发布",
     "id": "af9822716f9c",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "sgl-project/sglang v1.0.0",
+    "headline": "SGLang 发布 1.0.0 版本",
     "when": "12月5日",
     "date": "2026-12-05",
-    "body": "主版本更新。",
+    "body": "SGLang 1.0.0 清理了不支持的设置，移除了已弃用的选项，并改进了请求处理。",
     "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
     "via": "GitHub 版本发布",
     "id": "c6c3e35eda13",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "sarvarbekabdupattoyev/dictator-win",
+    "headline": "dictator-win：Windows AI 打字代理",
     "when": "12月5日消息",
     "date": "2026-12-05",
-    "body": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under…",
+    "body": "dictator-win 是 Windows 上的 AI 代理，可在任何应用中根据语音输入进行打字。",
     "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
     "via": "GitHub 新项目",
     "id": "2aaf3193e9f5",
-    "ai": false
-   },
-   {
-    "cat": "opensource",
-    "headline": "luka0x12/Lyra",
-    "when": "12月5日消息",
-    "date": "2026-12-05",
-    "body": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the…",
-    "url": "https://github.com/luka0x12/Lyra",
-    "via": "GitHub 新项目",
-    "id": "624ee3892a31",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+    "headline": "Seoul World Model 2：城市模拟",
     "when": "12月3日",
     "date": "2026-12-03",
-    "body": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario…",
+    "body": "Seoul World Model 2 通过智能体工作流从地形和建筑记录中推导场景约束并规划相机路径，实现了从地面到空中的城市模拟。",
     "url": "https://arxiv.org/abs/2612.05086",
     "via": "arXiv · 智能体",
     "id": "b2579b4eb26a",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "Agentic Geometric Perception",
+    "headline": "Anthropic 用损失曲线衡量前沿模型能力",
     "when": "12月4日",
     "date": "2026-12-04",
-    "body": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate result…",
+    "body": "Anthropic 分享了预训练损失曲线，探讨用损失来衡量前沿 AI 的优缺点。",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "via": "Anthropic 研究",
+    "id": "cdb8de499993",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Agentic Geometric Perception：智能体几何感知",
+    "when": "12月4日",
+    "date": "2026-12-04",
+    "body": "Agentic Geometric Perception 提出一种智能体在测试时搜索推理过程的框架，利用现有方法作为工具动态编写程序。",
     "url": "https://arxiv.org/abs/2612.06322",
     "via": "arXiv · 智能体",
     "id": "4a0eecc4e9fa",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
-    "when": "12月5日消息",
+    "headline": "Google 提出无需标注推理过程的承诺调优",
+    "when": "12月5日",
     "date": "2026-12-05",
-    "body": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans…",
-    "url": "https://arxiv.org/abs/2611.41659",
-    "via": "Hugging Face 热门论文",
-    "id": "34b0e3d9222f",
-    "ai": false
-   },
-   {
-    "cat": "papers",
-    "headline": "Recurloop Transformer: Superposition Across Depth and Tokens",
-    "when": "12月5日消息",
-    "date": "2026-12-05",
-    "body": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far effici…",
-    "url": "https://arxiv.org/abs/2612.03907",
-    "via": "Hugging Face 热门论文",
-    "id": "be7a925d5f2e",
-    "ai": false
+    "body": "Google 提出一种后训练损失函数，让模型无需标注推理过程也能学习复杂推理。",
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "via": "Google Research",
+    "id": "76d96e5b763d",
+    "ai": true
    },
    {
     "cat": "events",
@@ -1240,6 +1360,145 @@
     "via": "会议官网"
    }
   ],
-  "written": {}
+  "written": {
+   "a25d8414268e": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "367d6d4d0a35": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "9f9a3c8ca2cb": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "6d2ff8d8e3b8": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Qwen4-35B-A3B 发布 57B 参数模型",
+    "body": "Qwen4-35B-A3B 是一个包含 57B 参数的图像-文本到文本模型，支持 Hugging Face Transformers 等多种框架。"
+   },
+   "cdb8de499993": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Anthropic 用损失曲线衡量前沿模型能力",
+    "body": "Anthropic 分享了预训练损失曲线，探讨用损失来衡量前沿 AI 的优缺点。"
+   },
+   "76d96e5b763d": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Google 提出无需标注推理过程的承诺调优",
+    "body": "Google 提出一种后训练损失函数，让模型无需标注推理过程也能学习复杂推理。"
+   },
+   "756cb4352d3b": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 和 Anthropic 底层架构接近 Kimi",
+    "body": "前核心研究员透露两家公司底层架构无秘密，开源模型 Kimi K3 已逼近其水平。"
+   },
+   "fca73d6d2816": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "",
+    "body": ""
+   },
+   "185b1b93327a": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "",
+    "body": "Multiverse Computing 发布 Ash，一种紧凑的视觉-语言-动作模型，适合在边缘设备运行。"
+   },
+   "707b979c6447": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "",
+    "body": ""
+   },
+   "c6c3e35eda13": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "SGLang 发布 1.0.0 版本",
+    "body": "SGLang 1.0.0 清理了不支持的设置，移除了已弃用的选项，并改进了请求处理。"
+   },
+   "71745c8facf5": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "vLLM 原生支持 Qwen4-35B-A3B",
+    "body": "vLLM 原生支持 Qwen4-35B-A3B，支持混合 Gated DeltaNet 和稀疏注意力，单请求吞吐量达 514 tokens/s。"
+   },
+   "af9822716f9c": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "Hugging Face Transformers v5.26.0 添加 Qwen4 模型支持，包括文本生成和图像视频输入处理。"
+   },
+   "2aaf3193e9f5": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "dictator-win：Windows AI 打字代理",
+    "body": "dictator-win 是 Windows 上的 AI 代理，可在任何应用中根据语音输入进行打字。"
+   },
+   "624ee3892a31": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Lyra：326M 参数解码器 Transformer",
+    "body": "Lyra 是一个 326M 参数的解码器 Transformer，使用 6.4B token 从头训练，包含完整的预训练和推理流程。"
+   },
+   "8a0f0aa595cb": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "ui-ux-pro-max-skill：UI/UX 设计智能",
+    "body": "ui-ux-pro-max-skill 提供跨平台专业 UI/UX 设计智能的 AI 技能。"
+   },
+   "6c26c5d650a4": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "sellbird：开源外联平台",
+    "body": "sellbird 是基于 Claude 或 ChatGPT 的开源外联平台，可自动寻找公司、验证邮箱并发送冷邮件。"
+   },
+   "9ea38086735e": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "OpenAI Codex Rust 发布 0.174.0 版本",
+    "body": "OpenAI Codex Rust v0.174.0 新增云聊天、Agent Command Center 和代码审查功能。"
+   },
+   "b2579b4eb26a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Seoul World Model 2：城市模拟",
+    "body": "Seoul World Model 2 通过智能体工作流从地形和建筑记录中推导场景约束并规划相机路径，实现了从地面到空中的城市模拟。"
+   },
+   "4a0eecc4e9fa": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Agentic Geometric Perception：智能体几何感知",
+    "body": "Agentic Geometric Perception 提出一种智能体在测试时搜索推理过程的框架，利用现有方法作为工具动态编写程序。"
+   },
+   "34b0e3d9222f": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Time to Ground：GUI 定位效率基准",
+    "body": "Time to Ground 提出了首个全面的 GUI 定位效率基准 ScreenSpot-Efficiency，发现现有智能体在涉及小目标的任务上显著落后于人类专家。"
+   },
+   "be7a925d5f2e": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Recurloop Transformer：深度与令牌叠加",
+    "body": "Recurloop Transformer 通过垂直深度循环和水平跨令牌循环实现权重复用，在匹配令牌和 FLOPs 时优于标准和循环基线。"
+   },
+   "e174d0c57cb8": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "WeGen2：原生像素空间统一多模态生成",
+    "body": "WeGen2采用非对称混合Transformer和渐进异构训练范式，在原生像素空间架构中统一理解和生成。该模型在11个生成/编辑基准上达到顶尖性能，展示了在复杂商业应用中的精细创作能力。"
+   }
+  }
  }
 }

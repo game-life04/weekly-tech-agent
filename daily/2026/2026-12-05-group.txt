@@ -1,41 +1,46 @@
 【每日科技快讯】12月5日 周六
-今日 AI 与开源要闻 14 条，3 分钟速读
+今日 AI 与开源要闻 15 条，3 分钟速读
 
 【俱乐部动态】
 1. 开放原子开源俱乐部合并 17 个 PR、提交 21 次
 2. OpenAtomClub 合并 5 个 PR
 3. linux-insides-zh 合并 4 个 PR
 
+【国内动态】
+4. Ash：专为边缘设计的物理 AI 模型
+→ Multiverse Computing 发布 Ash，一种紧凑的视觉-语言-动作模型，适合在边缘设备运行。
+5. Qwen 4：端侧前沿智能
+→ 阿里巴巴 Qwen 团队发布 Qwen4-35B-A3B，支持文本、图像和视频输入，上下文窗口达 1M。
+
 【海外动态】
-4. Qwen4-35B-A3B
-→ 图文理解模型，许可证 apache-2.0。
-5. Sierra completes 3 months of work in 2 days with Codex
-→ Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, s…
+6. Sierra 用 Codex 在 2 天内完成 3 个月的工作
+→ Sierra 使用 Codex 构建内部 AI 平台，帮助员工查找答案、准备会议和编写代码。
 
 【开源项目】
-6. Qwen4-35B-A3B on vLLM: Day-0 Support
-→ vLLM supports Qwen4-35B-A3B from day 0: hybrid Gated DeltaNet and Qwen Sparse Attention, an NVFP4 KV cache, N-gram embe…
-7. huggingface/transformers v5.26.0
-→ 次版本更新。
-8. sgl-project/sglang v1.0.0
-→ 主版本更新。
-9. sarvarbekabdupattoyev/dictator-win
-→ Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under…
-10. luka0x12/Lyra
-→ A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the…
+7. Qwen4-35B-A3B 发布 57B 参数模型
+→ Qwen4-35B-A3B 是一个包含 57B 参数的图像-文本到文本模型，支持 Hugging Face Transformers 等多种框架。
+8. vLLM 原生支持 Qwen4-35B-A3B
+→ vLLM 原生支持 Qwen4-35B-A3B，支持混合 Gated DeltaNet 和稀疏注意力，单请求吞吐量达 514 tokens/s。
+9. huggingface/transformers v5.26.0
+→ Hugging Face Transformers v5.26.0 添加 Qwen4 模型支持，包括文本生成和图像视频输入处理。
+10. SGLang 发布 1.0.0 版本
+→ SGLang 1.0.0 清理了不支持的设置，移除了已弃用的选项，并改进了请求处理。
+11. dictator-win：Windows AI 打字代理
+→ dictator-win 是 Windows 上的 AI 代理，可在任何应用中根据语音输入进行打字。
 
 【学术前沿】
-11. Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky
-→ Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario…
-12. Agentic Geometric Perception
-→ AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate result…
-13. Time to Ground: Can GUI Grounding Match Human Efficiency?
-→ GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans…
-14. Recurloop Transformer: Superposition Across Depth and Tokens
-→ Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far effici…
+12. Seoul World Model 2：城市模拟
+→ Seoul World Model 2 通过智能体工作流从地形和建筑记录中推导场景约束并规划相机路径，实现了从地面到空中的城市模拟。
+13. Anthropic 用损失曲线衡量前沿模型能力
+→ Anthropic 分享了预训练损失曲线，探讨用损失来衡量前沿 AI 的优缺点。
+14. Agentic Geometric Perception：智能体几何感知
+→ Agentic Geometric Perception 提出一种智能体在测试时搜索推理过程的框架，利用现有方法作为工具动态编写程序。
+15. Google 提出无需标注推理过程的承诺调优
+→ Google 提出一种后训练损失函数，让模型无需标注推理过程也能学习复杂推理。
 
 【活动预告】
 · 12月12日 AAMAS 2027 论文截稿
 · 12月15日 ICAPS 2027 论文截稿
 
 完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-05-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。

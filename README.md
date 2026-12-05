@@ -14,7 +14,7 @@
 
 ## 每日快讯 · 12.05（周六）
 
-> 今日 AI 与开源要闻 **14** 条，3 分钟速读。<br>
+> 今日 AI 与开源要闻 **15** 条，3 分钟速读。<br>
 > [单独打开](daily/2026/2026-12-05-kuaixun.md) · [公众号排版版](daily/2026/2026-12-05-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-05.md) · [往期日报](daily/README.md)
 
 <details>
@@ -22,46 +22,51 @@
 
 ```text
 【每日科技快讯】12月5日 周六
-今日 AI 与开源要闻 14 条，3 分钟速读
+今日 AI 与开源要闻 15 条，3 分钟速读
 
 【俱乐部动态】
 1. 开放原子开源俱乐部合并 17 个 PR、提交 21 次
 2. OpenAtomClub 合并 5 个 PR
 3. linux-insides-zh 合并 4 个 PR
 
+【国内动态】
+4. Ash：专为边缘设计的物理 AI 模型
+→ Multiverse Computing 发布 Ash，一种紧凑的视觉-语言-动作模型，适合在边缘设备运行。
+5. Qwen 4：端侧前沿智能
+→ 阿里巴巴 Qwen 团队发布 Qwen4-35B-A3B，支持文本、图像和视频输入，上下文窗口达 1M。
+
 【海外动态】
-4. Qwen4-35B-A3B
-→ 图文理解模型，许可证 apache-2.0。
-5. Sierra completes 3 months of work in 2 days with Codex
-→ Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, s…
+6. Sierra 用 Codex 在 2 天内完成 3 个月的工作
+→ Sierra 使用 Codex 构建内部 AI 平台，帮助员工查找答案、准备会议和编写代码。
 
 【开源项目】
-6. Qwen4-35B-A3B on vLLM: Day-0 Support
-→ vLLM supports Qwen4-35B-A3B from day 0: hybrid Gated DeltaNet and Qwen Sparse Attention, an NVFP4 KV cache, N-gram embe…
-7. huggingface/transformers v5.26.0
-→ 次版本更新。
-8. sgl-project/sglang v1.0.0
-→ 主版本更新。
-9. sarvarbekabdupattoyev/dictator-win
-→ Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under…
-10. luka0x12/Lyra
-→ A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the…
+7. Qwen4-35B-A3B 发布 57B 参数模型
+→ Qwen4-35B-A3B 是一个包含 57B 参数的图像-文本到文本模型，支持 Hugging Face Transformers 等多种框架。
+8. vLLM 原生支持 Qwen4-35B-A3B
+→ vLLM 原生支持 Qwen4-35B-A3B，支持混合 Gated DeltaNet 和稀疏注意力，单请求吞吐量达 514 tokens/s。
+9. huggingface/transformers v5.26.0
+→ Hugging Face Transformers v5.26.0 添加 Qwen4 模型支持，包括文本生成和图像视频输入处理。
+10. SGLang 发布 1.0.0 版本
+→ SGLang 1.0.0 清理了不支持的设置，移除了已弃用的选项，并改进了请求处理。
+11. dictator-win：Windows AI 打字代理
+→ dictator-win 是 Windows 上的 AI 代理，可在任何应用中根据语音输入进行打字。
 
 【学术前沿】
-11. Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky
-→ Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario…
-12. Agentic Geometric Perception
-→ AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate result…
-13. Time to Ground: Can GUI Grounding Match Human Efficiency?
-→ GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans…
-14. Recurloop Transformer: Superposition Across Depth and Tokens
-→ Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far effici…
+12. Seoul World Model 2：城市模拟
+→ Seoul World Model 2 通过智能体工作流从地形和建筑记录中推导场景约束并规划相机路径，实现了从地面到空中的城市模拟。
+13. Anthropic 用损失曲线衡量前沿模型能力
+→ Anthropic 分享了预训练损失曲线，探讨用损失来衡量前沿 AI 的优缺点。
+14. Agentic Geometric Perception：智能体几何感知
+→ Agentic Geometric Perception 提出一种智能体在测试时搜索推理过程的框架，利用现有方法作为工具动态编写程序。
+15. Google 提出无需标注推理过程的承诺调优
+→ Google 提出一种后训练损失函数，让模型无需标注推理过程也能学习复杂推理。
 
 【活动预告】
 · 12月12日 AAMAS 2027 论文截稿
 · 12月15日 ICAPS 2027 论文截稿
 
 完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-05-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
 </details>
@@ -76,33 +81,37 @@
 
 **linux-insides-zh 合并 4 个 PR**<br>12月4日，Linux内核SIG的 linux-insides-zh 仓库新增 PR 1 个、合并 4 个、提交 3 次、新增代码 58 行，3 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/linux-insides-zh)）</sub>
 
+#### 国内动态
+
+**Ash：专为边缘设计的物理 AI 模型**<br>12月4日，Multiverse Computing 发布 Ash，一种紧凑的视觉-语言-动作模型，适合在边缘设备运行。<br><sub>（来源：[Hugging Face 博客](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)）</sub>
+
+**Qwen 4：端侧前沿智能**<br>12月4日，阿里巴巴 Qwen 团队发布 Qwen4-35B-A3B，支持文本、图像和视频输入，上下文窗口达 1M。<br><sub>（来源：[Hugging Face 博客](https://huggingface.co/blog/qwen4)）</sub>
+
 #### 海外动态
 
-**Qwen4-35B-A3B**<br>12月4日，图文理解模型，许可证 apache-2.0。<br><sub>（来源：[Hacker News](https://huggingface.co/Qwen/Qwen4-35B-A3B)）</sub>
-
-**Sierra completes 3 months of work in 2 days with Codex**<br>12月4日，Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, s…<br><sub>（来源：[OpenAI](https://openai.com/business/customer-stories/sierra-internal-ai-codex)）</sub>
+**Sierra 用 Codex 在 2 天内完成 3 个月的工作**<br>12月4日，Sierra 使用 Codex 构建内部 AI 平台，帮助员工查找答案、准备会议和编写代码。<br><sub>（来源：[OpenAI](https://openai.com/business/customer-stories/sierra-internal-ai-codex)）</sub>
 
 #### 开源项目
 
-**Qwen4-35B-A3B on vLLM: Day-0 Support**<br>12月4日，vLLM supports Qwen4-35B-A3B from day 0: hybrid Gated DeltaNet and Qwen Sparse Attention, an NVFP4 KV cache, N-gram embe…<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b)）</sub>
+**Qwen4-35B-A3B 发布 57B 参数模型**<br>12月4日，Qwen4-35B-A3B 是一个包含 57B 参数的图像-文本到文本模型，支持 Hugging Face Transformers 等多种框架。<br><sub>（来源：[Hacker News](https://huggingface.co/Qwen/Qwen4-35B-A3B)）</sub>
 
-**huggingface/transformers v5.26.0**<br>12月4日，次版本更新。<br><sub>（来源：[GitHub 版本发布](https://github.com/huggingface/transformers/releases/tag/v5.26.0)）</sub>
+**vLLM 原生支持 Qwen4-35B-A3B**<br>12月4日，vLLM 原生支持 Qwen4-35B-A3B，支持混合 Gated DeltaNet 和稀疏注意力，单请求吞吐量达 514 tokens/s。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b)）</sub>
 
-**sgl-project/sglang v1.0.0**<br>12月5日，主版本更新。<br><sub>（来源：[GitHub 版本发布](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)）</sub>
+**huggingface/transformers v5.26.0**<br>12月4日，Hugging Face Transformers v5.26.0 添加 Qwen4 模型支持，包括文本生成和图像视频输入处理。<br><sub>（来源：[GitHub 版本发布](https://github.com/huggingface/transformers/releases/tag/v5.26.0)）</sub>
 
-**sarvarbekabdupattoyev/dictator-win**<br>12月5日消息，Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under…<br><sub>（来源：[GitHub 新项目](https://github.com/sarvarbekabdupattoyev/dictator-win)）</sub>
+**SGLang 发布 1.0.0 版本**<br>12月5日，SGLang 1.0.0 清理了不支持的设置，移除了已弃用的选项，并改进了请求处理。<br><sub>（来源：[GitHub 版本发布](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)）</sub>
 
-**luka0x12/Lyra**<br>12月5日消息，A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the…<br><sub>（来源：[GitHub 新项目](https://github.com/luka0x12/Lyra)）</sub>
+**dictator-win：Windows AI 打字代理**<br>12月5日消息，dictator-win 是 Windows 上的 AI 代理，可在任何应用中根据语音输入进行打字。<br><sub>（来源：[GitHub 新项目](https://github.com/sarvarbekabdupattoyev/dictator-win)）</sub>
 
 #### 学术前沿
 
-**Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky**<br>12月3日，Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.05086)）</sub>
+**Seoul World Model 2：城市模拟**<br>12月3日，Seoul World Model 2 通过智能体工作流从地形和建筑记录中推导场景约束并规划相机路径，实现了从地面到空中的城市模拟。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.05086)）</sub>
 
-**Agentic Geometric Perception**<br>12月4日，AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate result…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.06322)）</sub>
+**Anthropic 用损失曲线衡量前沿模型能力**<br>12月4日，Anthropic 分享了预训练损失曲线，探讨用损失来衡量前沿 AI 的优缺点。<br><sub>（来源：[Anthropic 研究](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)）</sub>
 
-**Time to Ground: Can GUI Grounding Match Human Efficiency?**<br>12月5日消息，GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans…<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2611.41659)）</sub>
+**Agentic Geometric Perception：智能体几何感知**<br>12月4日，Agentic Geometric Perception 提出一种智能体在测试时搜索推理过程的框架，利用现有方法作为工具动态编写程序。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.06322)）</sub>
 
-**Recurloop Transformer: Superposition Across Depth and Tokens**<br>12月5日消息，Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far effici…<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.03907)）</sub>
+**Google 提出无需标注推理过程的承诺调优**<br>12月5日，Google 提出一种后训练损失函数，让模型无需标注推理过程也能学习复杂推理。<br><sub>（来源：[Google Research](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/)）</sub>
 
 ### 活动预告
 
@@ -110,7 +119,7 @@
 
 **ICAPS 2027 论文截稿**<br>12月15日，International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。<br><sub>（来源：[会议官网](https://icaps27.icaps-conference.org/)）</sub>
 
-<sub>俱乐部动态的统计日期为12月4日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-05 09:47（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月4日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-05 11:09（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 7 期 · 11.23–11.29
 
