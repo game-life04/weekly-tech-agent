@@ -12,55 +12,56 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.04（周五）
+## 每日快讯 · 12.05（周六）
 
-> 今日 AI 与开源要闻 **13** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-04-kuaixun.md) · [公众号排版版](daily/2026/2026-12-04-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-04.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **14** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-05-kuaixun.md) · [公众号排版版](daily/2026/2026-12-05-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-05.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月4日 周五
-今日 AI 与开源要闻 13 条，3 分钟速读
+【每日科技快讯】12月5日 周六
+今日 AI 与开源要闻 14 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 13 个 PR、提交 10 次
-2. oh-dsh 合并 7 个 PR
-3. OpenSift 合并 3 个 PR
+1. 开放原子开源俱乐部合并 17 个 PR、提交 21 次
+2. OpenAtomClub 合并 5 个 PR
+3. linux-insides-zh 合并 4 个 PR
 
 【海外动态】
-4. Google 发布 MedGemma 2 医疗模型
-→ Google Research 发布 MedGemma 2，基于 Gemma 4 构建并具备医疗工具调用能力。
+4. Qwen4-35B-A3B
+→ 图文理解模型，许可证 apache-2.0。
+5. Sierra completes 3 months of work in 2 days with Codex
+→ Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, s…
 
 【开源项目】
-5. vLLM 发布 Semantic Router v0.5
-→ vLLM 发布语义路由器 v0.5，支持单模型决策、无 Envoy 服务和可读路由证据。
-6. Ai2 发布 Molmo 3 视觉模型
-→ Ai2 发布 Molmo 3，在保留通用图像视频理解能力的同时，增强场景几何理解和 3D 定位能力。
-7. 亚马逊发布 Amazon Ergo 模型
-→ 亚马逊发布首个开放权重模型 Amazon Ergo，拥有 1.1 万亿参数，专为长时程任务设计。
-8. PaddleOCR 发布 v3.8.0 版本
-→ PaddleOCR 新增 PaddleOCR-VL-1.8 文档解析管道，在 OmniDocBench 等评测中排名第一。
-9. forma：为 AI 代理构建的无头 Blender
-→ forma 是一个 1.2 MB 纯 Rust 重写的无头 Blender，包含 3D B-rep 建模引擎、CLI 和 MCP 服务器。
+6. Qwen4-35B-A3B on vLLM: Day-0 Support
+→ vLLM supports Qwen4-35B-A3B from day 0: hybrid Gated DeltaNet and Qwen Sparse Attention, an NVFP4 KV cache, N-gram embe…
+7. huggingface/transformers v5.26.0
+→ 次版本更新。
+8. sgl-project/sglang v1.0.0
+→ 主版本更新。
+9. sarvarbekabdupattoyev/dictator-win
+→ Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under…
+10. luka0x12/Lyra
+→ A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the…
 
 【学术前沿】
-10. OpenAI 介绍对齐评估方法
-→ OpenAI 介绍通过静态评估、训练监控和对抗性审计来衡量模型对齐的方法。
-11. Anthropic Claude 攻克数学悬案
-→ Anthropic 的 Claude 研究模型构造出首个没有非平凡闭不变子空间的有界线性算子。
-12. EnvOpt：智能体后训练的闭环环境优化
-→ EnvOpt 通过可追踪的训练目标组织环境演化，结合可追踪行为图、迭代环境构建和目标条件上下文细化，将环境生成转化为闭环数据改进过程。
-13. 从自然语言到验证数值：教小模型写地下水流求解器
-→ 研究显示小模型可以通过在经过验证的数据上训练，学会从自然语言描述中编写正确的地下水流求解器。
+11. Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky
+→ Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario…
+12. Agentic Geometric Perception
+→ AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate result…
+13. Time to Ground: Can GUI Grounding Match Human Efficiency?
+→ GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans…
+14. Recurloop Transformer: Superposition Across Depth and Tokens
+→ Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far effici…
 
 【活动预告】
 · 12月12日 AAMAS 2027 论文截稿
 · 12月15日 ICAPS 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-04-kuaixun.md
-标题和要点由 AI 整理，可能有误，请以原文为准。
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-05-kuaixun.md
 ```
 
 </details>
@@ -69,37 +70,39 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 13 个 PR、提交 10 次**<br>12月3日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 11 个有人参与开发，共新增 PR 2 个、合并 13 个，提交 10 次，新增代码 1037 行、删除 281 行，37 位贡献者参与，其中 1 位是第一次贡献。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 17 个 PR、提交 21 次**<br>12月4日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 10 个有人参与开发，共新增 PR 17 个、合并 17 个，提交 21 次，新增代码 4349 行、删除 1008 行，11 位贡献者参与，其中 1 位是第一次贡献。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**oh-dsh 合并 7 个 PR**<br>12月3日，Agent SIG的 oh-dsh 仓库合并 7 个，28 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/oh-dsh)）</sub>
+**OpenAtomClub 合并 5 个 PR**<br>12月4日，数字基础设施维护 SIG的 OpenAtomClub 仓库新增 PR 3 个、合并 5 个、提交 9 次、新增代码 253 行，3 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
 
-**OpenSift 合并 3 个 PR**<br>12月3日，数字基础设施维护 SIG的 OpenSift 仓库合并 3 个，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenSift)）</sub>
+**linux-insides-zh 合并 4 个 PR**<br>12月4日，Linux内核SIG的 linux-insides-zh 仓库新增 PR 1 个、合并 4 个、提交 3 次、新增代码 58 行，3 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/linux-insides-zh)）</sub>
 
 #### 海外动态
 
-**Google 发布 MedGemma 2 医疗模型**<br>12月4日，Google Research 发布 MedGemma 2，基于 Gemma 4 构建并具备医疗工具调用能力。<br><sub>（来源：[Google Research](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/)）</sub>
+**Qwen4-35B-A3B**<br>12月4日，图文理解模型，许可证 apache-2.0。<br><sub>（来源：[Hacker News](https://huggingface.co/Qwen/Qwen4-35B-A3B)）</sub>
+
+**Sierra completes 3 months of work in 2 days with Codex**<br>12月4日，Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, s…<br><sub>（来源：[OpenAI](https://openai.com/business/customer-stories/sierra-internal-ai-codex)）</sub>
 
 #### 开源项目
 
-**vLLM 发布 Semantic Router v0.5**<br>12月2日，vLLM 发布语义路由器 v0.5，支持单模型决策、无 Envoy 服务和可读路由证据。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release)）</sub>
+**Qwen4-35B-A3B on vLLM: Day-0 Support**<br>12月4日，vLLM supports Qwen4-35B-A3B from day 0: hybrid Gated DeltaNet and Qwen Sparse Attention, an NVFP4 KV cache, N-gram embe…<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b)）</sub>
 
-**Ai2 发布 Molmo 3 视觉模型**<br>12月3日，Ai2 发布 Molmo 3，在保留通用图像视频理解能力的同时，增强场景几何理解和 3D 定位能力。<br><sub>（来源：[Hugging Face 博客](https://huggingface.co/blog/allenai/molmo3)）</sub>
+**huggingface/transformers v5.26.0**<br>12月4日，次版本更新。<br><sub>（来源：[GitHub 版本发布](https://github.com/huggingface/transformers/releases/tag/v5.26.0)）</sub>
 
-**亚马逊发布 Amazon Ergo 模型**<br>12月3日，亚马逊发布首个开放权重模型 Amazon Ergo，拥有 1.1 万亿参数，专为长时程任务设计。<br><sub>（来源：[开源中国](https://www.oschina.net/news/504039/amazon-ergo)）</sub>
+**sgl-project/sglang v1.0.0**<br>12月5日，主版本更新。<br><sub>（来源：[GitHub 版本发布](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)）</sub>
 
-**PaddleOCR 发布 v3.8.0 版本**<br>12月3日，PaddleOCR 新增 PaddleOCR-VL-1.8 文档解析管道，在 OmniDocBench 等评测中排名第一。<br><sub>（来源：[GitHub 版本发布](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0)）</sub>
+**sarvarbekabdupattoyev/dictator-win**<br>12月5日消息，Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under…<br><sub>（来源：[GitHub 新项目](https://github.com/sarvarbekabdupattoyev/dictator-win)）</sub>
 
-**forma：为 AI 代理构建的无头 Blender**<br>12月4日消息，forma 是一个 1.2 MB 纯 Rust 重写的无头 Blender，包含 3D B-rep 建模引擎、CLI 和 MCP 服务器。<br><sub>（来源：[GitHub 新项目](https://github.com/wrong-nebula/forma)）</sub>
+**luka0x12/Lyra**<br>12月5日消息，A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the…<br><sub>（来源：[GitHub 新项目](https://github.com/luka0x12/Lyra)）</sub>
 
 #### 学术前沿
 
-**OpenAI 介绍对齐评估方法**<br>12月3日，OpenAI 介绍通过静态评估、训练监控和对抗性审计来衡量模型对齐的方法。<br><sub>（来源：[OpenAI](https://openai.com/index/how-we-measure-alignment)）</sub>
+**Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky**<br>12月3日，Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.05086)）</sub>
 
-**Anthropic Claude 攻克数学悬案**<br>12月3日，Anthropic 的 Claude 研究模型构造出首个没有非平凡闭不变子空间的有界线性算子。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/514860.html)）</sub>
+**Agentic Geometric Perception**<br>12月4日，AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate result…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.06322)）</sub>
 
-**EnvOpt：智能体后训练的闭环环境优化**<br>12月4日消息，EnvOpt 通过可追踪的训练目标组织环境演化，结合可追踪行为图、迭代环境构建和目标条件上下文细化，将环境生成转化为闭环数据改进过程。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2611.41901)）</sub>
+**Time to Ground: Can GUI Grounding Match Human Efficiency?**<br>12月5日消息，GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans…<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2611.41659)）</sub>
 
-**从自然语言到验证数值：教小模型写地下水流求解器**<br>12月4日消息，研究显示小模型可以通过在经过验证的数据上训练，学会从自然语言描述中编写正确的地下水流求解器。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.01303)）</sub>
+**Recurloop Transformer: Superposition Across Depth and Tokens**<br>12月5日消息，Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far effici…<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.03907)）</sub>
 
 ### 活动预告
 
@@ -107,7 +110,7 @@
 
 **ICAPS 2027 论文截稿**<br>12月15日，International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。<br><sub>（来源：[会议官网](https://icaps27.icaps-conference.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月3日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-04 05:13（北京时间）自动生成。</sub>
+<sub>俱乐部动态的统计日期为12月4日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-05 09:47（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 7 期 · 11.23–11.29
 

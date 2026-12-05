@@ -1,0 +1,41 @@
+【每日科技快讯】12月5日 周六
+今日 AI 与开源要闻 14 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 17 个 PR、提交 21 次
+2. OpenAtomClub 合并 5 个 PR
+3. linux-insides-zh 合并 4 个 PR
+
+【海外动态】
+4. Qwen4-35B-A3B
+→ 图文理解模型，许可证 apache-2.0。
+5. Sierra completes 3 months of work in 2 days with Codex
+→ Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, s…
+
+【开源项目】
+6. Qwen4-35B-A3B on vLLM: Day-0 Support
+→ vLLM supports Qwen4-35B-A3B from day 0: hybrid Gated DeltaNet and Qwen Sparse Attention, an NVFP4 KV cache, N-gram embe…
+7. huggingface/transformers v5.26.0
+→ 次版本更新。
+8. sgl-project/sglang v1.0.0
+→ 主版本更新。
+9. sarvarbekabdupattoyev/dictator-win
+→ Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under…
+10. luka0x12/Lyra
+→ A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the…
+
+【学术前沿】
+11. Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky
+→ Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario…
+12. Agentic Geometric Perception
+→ AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate result…
+13. Time to Ground: Can GUI Grounding Match Human Efficiency?
+→ GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans…
+14. Recurloop Transformer: Superposition Across Depth and Tokens
+→ Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far effici…
+
+【活动预告】
+· 12月12日 AAMAS 2027 论文截稿
+· 12月15日 ICAPS 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-05-kuaixun.md
