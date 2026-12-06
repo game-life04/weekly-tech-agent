@@ -12,60 +12,48 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.05（周六）
+## 每日快讯 · 12.06（周日）
 
-> 今日 AI 与开源要闻 **15** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-05-kuaixun.md) · [公众号排版版](daily/2026/2026-12-05-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-05.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **10** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-06-kuaixun.md) · [公众号排版版](daily/2026/2026-12-06-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-06.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月5日 周六
-今日 AI 与开源要闻 15 条，3 分钟速读
+【每日科技快讯】12月6日 周日
+今日 AI 与开源要闻 10 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 17 个 PR、提交 21 次
-2. OpenAtomClub 合并 5 个 PR
-3. linux-insides-zh 合并 4 个 PR
-
-【国内动态】
-4. Ash：专为边缘设计的物理 AI 模型
-→ Multiverse Computing 发布 Ash，一种紧凑的视觉-语言-动作模型，适合在边缘设备运行。
-5. Qwen 4：端侧前沿智能
-→ 阿里巴巴 Qwen 团队发布 Qwen4-35B-A3B，支持文本、图像和视频输入，上下文窗口达 1M。
-
-【海外动态】
-6. Sierra 用 Codex 在 2 天内完成 3 个月的工作
-→ Sierra 使用 Codex 构建内部 AI 平台，帮助员工查找答案、准备会议和编写代码。
+1. 俱乐部新建 dsh-plugin-weoa-cli 仓库
 
 【开源项目】
-7. Qwen4-35B-A3B 发布 57B 参数模型
-→ Qwen4-35B-A3B 是一个包含 57B 参数的图像-文本到文本模型，支持 Hugging Face Transformers 等多种框架。
-8. vLLM 原生支持 Qwen4-35B-A3B
-→ vLLM 原生支持 Qwen4-35B-A3B，支持混合 Gated DeltaNet 和稀疏注意力，单请求吞吐量达 514 tokens/s。
-9. huggingface/transformers v5.26.0
-→ Hugging Face Transformers v5.26.0 添加 Qwen4 模型支持，包括文本生成和图像视频输入处理。
-10. SGLang 发布 1.0.0 版本
-→ SGLang 1.0.0 清理了不支持的设置，移除了已弃用的选项，并改进了请求处理。
-11. dictator-win：Windows AI 打字代理
-→ dictator-win 是 Windows 上的 AI 代理，可在任何应用中根据语音输入进行打字。
+2. Weavon 发布 3.13 版本
+→ Weavon 发布 3.13 版本，是一个安全的 Rust 实现的 Pandoc 替代品，支持 129 种格式。
+3. awesome-design-md：品牌设计系统分析集合
+→ awesome-design-md 是一个收集热门品牌设计系统 DESIGN.md 文件的分析集合，可帮助编码代理生成匹配的 UI。
+4. microsoft/FreeHand：模型决策代理框架
+→ microsoft/FreeHand 是一个模型决策代理框架，通过简短提示和 bash 工具，在多种设置中击败了 Codex 等竞品。
+5. MIT 免费 AI API 项目
+→ MIT Institute of AI 发布免费 AI API 项目，提供 Claude、GPT、GLM 等顶级模型。
+6. XorbitsAI推理引擎 发布 5.0.0 版本
+→ XorbitsAI推理引擎发布5.0.0版本，内置Xinference AI助手，支持在控制台使用自然语言交互。
 
 【学术前沿】
-12. Seoul World Model 2：城市模拟
-→ Seoul World Model 2 通过智能体工作流从地形和建筑记录中推导场景约束并规划相机路径，实现了从地面到空中的城市模拟。
-13. Anthropic 用损失曲线衡量前沿模型能力
-→ Anthropic 分享了预训练损失曲线，探讨用损失来衡量前沿 AI 的优缺点。
-14. Agentic Geometric Perception：智能体几何感知
-→ Agentic Geometric Perception 提出一种智能体在测试时搜索推理过程的框架，利用现有方法作为工具动态编写程序。
-15. Google 提出无需标注推理过程的承诺调优
-→ Google 提出一种后训练损失函数，让模型无需标注推理过程也能学习复杂推理。
+7. Looped Transformer：共享 Token 潜在变量
+→ Looped Transformer 提出共享 Token 潜在变量，实现约 12× 的 KV 缓存压缩和 28.4% 的训练 FLOPs 减少。
+8. DriveSink：视觉 Token 压缩框架
+→ DriveSink 是面向驾驶 MLLMs 的视觉 Token 压缩框架，通过注意力汇补偿提升推理效率。
+9. Ontology-RAG：零 LLM 索引主体-文档本体与接收者类型虚拟集遍历
+→ 多跳检索增强生成面临成本-精度困境。Ontology-RAG 基于 OntologyWorld 和接收者类型 Outline VirtualSet 代数，无需离线 LLM 调用构建规范化本体，通过 Light Mode 和 Heavy Mode 实现多跳推理，在 3,000 个查询上达到 86.48% 的 Recall@5。
+10. CurveK：批量推测解码的吞吐量曲线估计
+→ 推测解码的效率取决于选择合适的草稿长度 k。CurveK 将动态草稿长度选择建模为估计批量吞吐量曲线并选择其峰值，从验证器已返回的接受 Token 深度估计曲线，无需额外训练或修改验证过程，在 8B 和 70B 模型上提升吞吐量。
 
 【活动预告】
 · 12月12日 AAMAS 2027 论文截稿
 · 12月15日 ICAPS 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-05-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-06-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -75,43 +63,29 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 17 个 PR、提交 21 次**<br>12月4日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 10 个有人参与开发，共新增 PR 17 个、合并 17 个，提交 21 次，新增代码 4349 行、删除 1008 行，11 位贡献者参与，其中 1 位是第一次贡献。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
-
-**OpenAtomClub 合并 5 个 PR**<br>12月4日，数字基础设施维护 SIG的 OpenAtomClub 仓库新增 PR 3 个、合并 5 个、提交 9 次、新增代码 253 行，3 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
-
-**linux-insides-zh 合并 4 个 PR**<br>12月4日，Linux内核SIG的 linux-insides-zh 仓库新增 PR 1 个、合并 4 个、提交 3 次、新增代码 58 行，3 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/linux-insides-zh)）</sub>
-
-#### 国内动态
-
-**Ash：专为边缘设计的物理 AI 模型**<br>12月4日，Multiverse Computing 发布 Ash，一种紧凑的视觉-语言-动作模型，适合在边缘设备运行。<br><sub>（来源：[Hugging Face 博客](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)）</sub>
-
-**Qwen 4：端侧前沿智能**<br>12月4日，阿里巴巴 Qwen 团队发布 Qwen4-35B-A3B，支持文本、图像和视频输入，上下文窗口达 1M。<br><sub>（来源：[Hugging Face 博客](https://huggingface.co/blog/qwen4)）</sub>
-
-#### 海外动态
-
-**Sierra 用 Codex 在 2 天内完成 3 个月的工作**<br>12月4日，Sierra 使用 Codex 构建内部 AI 平台，帮助员工查找答案、准备会议和编写代码。<br><sub>（来源：[OpenAI](https://openai.com/business/customer-stories/sierra-internal-ai-codex)）</sub>
+**俱乐部新建 dsh-plugin-weoa-cli 仓库**<br>12月4日，俱乐部在 GitHub 上新建 dsh-plugin-weoa-cli 仓库，仓库简介：DeepSeek Harness plugin: read-only WeChat Official Account access through weoa-cli (status, whoami,…。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/dsh-plugin-weoa-cli)）</sub>
 
 #### 开源项目
 
-**Qwen4-35B-A3B 发布 57B 参数模型**<br>12月4日，Qwen4-35B-A3B 是一个包含 57B 参数的图像-文本到文本模型，支持 Hugging Face Transformers 等多种框架。<br><sub>（来源：[Hacker News](https://huggingface.co/Qwen/Qwen4-35B-A3B)）</sub>
+**Weavon 发布 3.13 版本**<br>12月5日，Weavon 发布 3.13 版本，是一个安全的 Rust 实现的 Pandoc 替代品，支持 129 种格式。<br><sub>（来源：[Hacker News](https://github.com/weavon/weavon)）</sub>
 
-**vLLM 原生支持 Qwen4-35B-A3B**<br>12月4日，vLLM 原生支持 Qwen4-35B-A3B，支持混合 Gated DeltaNet 和稀疏注意力，单请求吞吐量达 514 tokens/s。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b)）</sub>
+**awesome-design-md：品牌设计系统分析集合**<br>12月6日消息，awesome-design-md 是一个收集热门品牌设计系统 DESIGN.md 文件的分析集合，可帮助编码代理生成匹配的 UI。<br><sub>（来源：[GitHub Trending](https://github.com/VoltAgent/awesome-design-md)）</sub>
 
-**huggingface/transformers v5.26.0**<br>12月4日，Hugging Face Transformers v5.26.0 添加 Qwen4 模型支持，包括文本生成和图像视频输入处理。<br><sub>（来源：[GitHub 版本发布](https://github.com/huggingface/transformers/releases/tag/v5.26.0)）</sub>
+**microsoft/FreeHand：模型决策代理框架**<br>12月6日消息，microsoft/FreeHand 是一个模型决策代理框架，通过简短提示和 bash 工具，在多种设置中击败了 Codex 等竞品。<br><sub>（来源：[GitHub 新项目](https://github.com/microsoft/FreeHand)）</sub>
 
-**SGLang 发布 1.0.0 版本**<br>12月5日，SGLang 1.0.0 清理了不支持的设置，移除了已弃用的选项，并改进了请求处理。<br><sub>（来源：[GitHub 版本发布](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)）</sub>
+**MIT 免费 AI API 项目**<br>12月6日消息，MIT Institute of AI 发布免费 AI API 项目，提供 Claude、GPT、GLM 等顶级模型。<br><sub>（来源：[GitHub 新项目](https://github.com/rinbayconra1977/mit-institute-free-ai-api)）</sub>
 
-**dictator-win：Windows AI 打字代理**<br>12月5日消息，dictator-win 是 Windows 上的 AI 代理，可在任何应用中根据语音输入进行打字。<br><sub>（来源：[GitHub 新项目](https://github.com/sarvarbekabdupattoyev/dictator-win)）</sub>
+**XorbitsAI推理引擎 发布 5.0.0 版本**<br>12月6日，XorbitsAI推理引擎发布5.0.0版本，内置Xinference AI助手，支持在控制台使用自然语言交互。<br><sub>（来源：[GitHub 版本发布](https://github.com/xorbitsai/inference/releases/tag/v5.0.0)）</sub>
 
 #### 学术前沿
 
-**Seoul World Model 2：城市模拟**<br>12月3日，Seoul World Model 2 通过智能体工作流从地形和建筑记录中推导场景约束并规划相机路径，实现了从地面到空中的城市模拟。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.05086)）</sub>
+**Looped Transformer：共享 Token 潜在变量**<br>12月6日消息，Looped Transformer 提出共享 Token 潜在变量，实现约 12× 的 KV 缓存压缩和 28.4% 的训练 FLOPs 减少。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2611.39694)）</sub>
 
-**Anthropic 用损失曲线衡量前沿模型能力**<br>12月4日，Anthropic 分享了预训练损失曲线，探讨用损失来衡量前沿 AI 的优缺点。<br><sub>（来源：[Anthropic 研究](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)）</sub>
+**DriveSink：视觉 Token 压缩框架**<br>12月6日消息，DriveSink 是面向驾驶 MLLMs 的视觉 Token 压缩框架，通过注意力汇补偿提升推理效率。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.05634)）</sub>
 
-**Agentic Geometric Perception：智能体几何感知**<br>12月4日，Agentic Geometric Perception 提出一种智能体在测试时搜索推理过程的框架，利用现有方法作为工具动态编写程序。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.06322)）</sub>
+**Ontology-RAG：零 LLM 索引主体-文档本体与接收者类型虚拟集遍历**<br>12月6日消息，多跳检索增强生成面临成本-精度困境。Ontology-RAG 基于 OntologyWorld 和接收者类型 Outline VirtualSet 代数，无需离线 LLM 调用构建规范化本体，通过 Light Mode 和 Heavy Mode 实现多跳推理，在 3,000 个查询上达到 86.48% 的 Recall\@5。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.05414)）</sub>
 
-**Google 提出无需标注推理过程的承诺调优**<br>12月5日，Google 提出一种后训练损失函数，让模型无需标注推理过程也能学习复杂推理。<br><sub>（来源：[Google Research](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/)）</sub>
+**CurveK：批量推测解码的吞吐量曲线估计**<br>12月6日消息，推测解码的效率取决于选择合适的草稿长度 k。CurveK 将动态草稿长度选择建模为估计批量吞吐量曲线并选择其峰值，从验证器已返回的接受 Token 深度估计曲线，无需额外训练或修改验证过程，在 8B 和 70B 模型上提升吞吐量。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.05252)）</sub>
 
 ### 活动预告
 
@@ -119,7 +93,7 @@
 
 **ICAPS 2027 论文截稿**<br>12月15日，International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。<br><sub>（来源：[会议官网](https://icaps27.icaps-conference.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月4日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-05 11:09（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月4日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-06 08:57（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 7 期 · 11.23–11.29
 
