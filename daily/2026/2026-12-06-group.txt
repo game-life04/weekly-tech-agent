@@ -21,10 +21,10 @@
 → Looped Transformer 提出共享 Token 潜在变量，实现约 12× 的 KV 缓存压缩和 28.4% 的训练 FLOPs 减少。
 8. DriveSink：视觉 Token 压缩框架
 → DriveSink 是面向驾驶 MLLMs 的视觉 Token 压缩框架，通过注意力汇补偿提升推理效率。
-9. Ontology-RAG：零 LLM 索引主体-文档本体与接收者类型虚拟集遍历
-→ 多跳检索增强生成面临成本-精度困境。Ontology-RAG 基于 OntologyWorld 和接收者类型 Outline VirtualSet 代数，无需离线 LLM 调用构建规范化本体，通过 Light Mode 和 Heavy Mode 实现多跳推理，在 3,000 个查询上达到 86.48% 的 Recall@5。
+9. Ontology-RAG：零LLM索引本体与虚拟集遍历
+→ Ontology-RAG提出一种通用检索架构，基于可执行本体和代数实现多跳推理，在3000个查询上达到86.48%的召回率。
 10. CurveK：批量推测解码的吞吐量曲线估计
-→ 推测解码的效率取决于选择合适的草稿长度 k。CurveK 将动态草稿长度选择建模为估计批量吞吐量曲线并选择其峰值，从验证器已返回的接受 Token 深度估计曲线，无需额外训练或修改验证过程，在 8B 和 70B 模型上提升吞吐量。
+→ CurveK将动态草稿长度选择建模为估计批量吞吐量曲线，在8B和70B模型上提升了推测解码的效率。
 
 【活动预告】
 · 12月12日 AAMAS 2027 论文截稿

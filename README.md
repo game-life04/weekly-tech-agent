@@ -44,10 +44,10 @@
 → Looped Transformer 提出共享 Token 潜在变量，实现约 12× 的 KV 缓存压缩和 28.4% 的训练 FLOPs 减少。
 8. DriveSink：视觉 Token 压缩框架
 → DriveSink 是面向驾驶 MLLMs 的视觉 Token 压缩框架，通过注意力汇补偿提升推理效率。
-9. Ontology-RAG：零 LLM 索引主体-文档本体与接收者类型虚拟集遍历
-→ 多跳检索增强生成面临成本-精度困境。Ontology-RAG 基于 OntologyWorld 和接收者类型 Outline VirtualSet 代数，无需离线 LLM 调用构建规范化本体，通过 Light Mode 和 Heavy Mode 实现多跳推理，在 3,000 个查询上达到 86.48% 的 Recall@5。
+9. Ontology-RAG：零LLM索引本体与虚拟集遍历
+→ Ontology-RAG提出一种通用检索架构，基于可执行本体和代数实现多跳推理，在3000个查询上达到86.48%的召回率。
 10. CurveK：批量推测解码的吞吐量曲线估计
-→ 推测解码的效率取决于选择合适的草稿长度 k。CurveK 将动态草稿长度选择建模为估计批量吞吐量曲线并选择其峰值，从验证器已返回的接受 Token 深度估计曲线，无需额外训练或修改验证过程，在 8B 和 70B 模型上提升吞吐量。
+→ CurveK将动态草稿长度选择建模为估计批量吞吐量曲线，在8B和70B模型上提升了推测解码的效率。
 
 【活动预告】
 · 12月12日 AAMAS 2027 论文截稿
@@ -83,9 +83,9 @@
 
 **DriveSink：视觉 Token 压缩框架**<br>12月6日消息，DriveSink 是面向驾驶 MLLMs 的视觉 Token 压缩框架，通过注意力汇补偿提升推理效率。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.05634)）</sub>
 
-**Ontology-RAG：零 LLM 索引主体-文档本体与接收者类型虚拟集遍历**<br>12月6日消息，多跳检索增强生成面临成本-精度困境。Ontology-RAG 基于 OntologyWorld 和接收者类型 Outline VirtualSet 代数，无需离线 LLM 调用构建规范化本体，通过 Light Mode 和 Heavy Mode 实现多跳推理，在 3,000 个查询上达到 86.48% 的 Recall\@5。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.05414)）</sub>
+**Ontology-RAG：零LLM索引本体与虚拟集遍历**<br>12月6日消息，Ontology-RAG提出一种通用检索架构，基于可执行本体和代数实现多跳推理，在3000个查询上达到86.48%的召回率。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.05414)）</sub>
 
-**CurveK：批量推测解码的吞吐量曲线估计**<br>12月6日消息，推测解码的效率取决于选择合适的草稿长度 k。CurveK 将动态草稿长度选择建模为估计批量吞吐量曲线并选择其峰值，从验证器已返回的接受 Token 深度估计曲线，无需额外训练或修改验证过程，在 8B 和 70B 模型上提升吞吐量。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.05252)）</sub>
+**CurveK：批量推测解码的吞吐量曲线估计**<br>12月6日消息，CurveK将动态草稿长度选择建模为估计批量吞吐量曲线，在8B和70B模型上提升了推测解码的效率。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.05252)）</sub>
 
 ### 活动预告
 
@@ -93,7 +93,7 @@
 
 **ICAPS 2027 论文截稿**<br>12月15日，International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。<br><sub>（来源：[会议官网](https://icaps27.icaps-conference.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月4日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-06 08:57（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月4日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-06 10:48（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 7 期 · 11.23–11.29
 
