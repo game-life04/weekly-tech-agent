@@ -1104,13 +1104,13 @@
   "start": "2026-12-07",
   "end": "2026-12-07",
   "title": "腾讯开源数学研究助手",
-  "generated_at": "2026-12-07T01:12:11Z",
+  "generated_at": "2026-12-07T02:54:31Z",
   "models": [
    "glm-4.7-flash"
   ],
   "prompt": "4f7b2f10",
-  "tries": 1,
-  "pending": 7,
+  "tries": 2,
+  "pending": 0,
   "club_period": {
    "start": "2026-12-06",
    "end": "2026-12-06"
@@ -1176,10 +1176,10 @@
    },
    {
     "cat": "domestic",
-    "headline": "中电信发布基于昇腾的Xing4.1-Preview大模型",
+    "headline": "中电信发布Xing4.1-Preview大模型",
     "when": "12月7日",
     "date": "2026-12-07",
-    "body": "Xing4.1-Preview是千亿参数MoE大模型，基于昇腾超节点训练，支持1M上下文窗口。",
+    "body": "中国电信发布Xing4.1-Preview大模型，基于昇腾超节点训练，支持1M上下文窗口。",
     "url": "https://www.ithome.com/1/037/804.htm",
     "via": "IT之家",
     "id": "59ae9eba83c0",
@@ -1198,10 +1198,10 @@
    },
    {
     "cat": "overseas",
-    "headline": "DeepMind推出Gemini Robotics 2.5",
+    "headline": "DeepMind发布Gemini Robotics 2.5模型",
     "when": "12月6日",
     "date": "2026-12-06",
-    "body": "Gemini Robotics 2.5 VLA模型提升机器人灵巧度、可靠性和学习速度，任务成功率提升30%–100%。",
+    "body": "DeepMind发布Gemini Robotics 2.5 VLA模型，提升机器人灵巧度、可靠性和学习速度，任务成功率提升30%–100%。",
     "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
     "via": "InfoQ 中文",
     "id": "7e936ee00228",
@@ -1253,10 +1253,10 @@
    },
    {
     "cat": "opensource",
-    "headline": "The unreasonable effectiveness of ticketing systems for agents",
+    "headline": "LangChain博客探讨工单系统对智能体的有效性",
     "when": "12月7日",
     "date": "2026-12-07",
-    "body": "Harrison Chase探讨工单系统为何对智能体有效，取决于人类或智能体创建工单。",
+    "body": "LangChain博客探讨工单系统为何对智能体有效，取决于创建工单的主体是智能体还是人类。",
     "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
     "via": "LangChain 博客",
     "id": "fdd1d51c7b0c",
@@ -1297,10 +1297,10 @@
    },
    {
     "cat": "papers",
-    "headline": "LEAN：通过目标对齐训练实现高级上下文压缩的轻量级证据提取",
+    "headline": "LEAN框架实现RAG上下文压缩",
     "when": "12月7日消息",
     "date": "2026-12-07",
-    "body": "检索增强生成（RAG）的上下文压缩需要在保留证据、减少上下文和最小化延迟之间取得平衡。LEAN是一个轻量级目标对齐的上下文压缩框架，通过定制奖励设计和文档级推理，在监督预热和目标对齐强化学习下，实现了高压缩率和极低延迟的RAG性能。",
+    "body": "LEAN是一个轻量级目标对齐的上下文压缩框架，通过定制奖励设计和文档级推理，实现了高压缩率和极低延迟的RAG性能。",
     "url": "https://arxiv.org/abs/2612.03679",
     "via": "arXiv · 长上下文与检索",
     "id": "161690779c9a",
@@ -1308,10 +1308,10 @@
    },
    {
     "cat": "papers",
-    "headline": "Less Random, More Incoherent：LLM量化的贪婪哈达玛对齐",
+    "headline": "GHA方法提升LLM量化效果",
     "when": "12月7日消息",
     "date": "2026-12-07",
-    "body": "现有哈达玛预处理方法通常依赖随机符号翻转，未利用目标数据分布信息。本文提出贪婪哈达玛对齐（GHA），一种无需训练的简单方法，通过贪婪搜索构建有符号排列预处理器。GHA在KV缓存量化中效果最佳，在隐藏状态量化中有中等增益，且推理计算开销极小。",
+    "body": "贪婪哈达玛对齐（GHA）是一种无需训练的简单方法，通过贪婪搜索构建有符号排列预处理器，在KV缓存量化中效果最佳。",
     "url": "https://arxiv.org/abs/2612.01389",
     "via": "arXiv · 高效推理",
     "id": "218dd2bc869e",
@@ -1385,6 +1385,18 @@
     "headline": "中山大学开源多智能体具身智能项目",
     "body": "中山大学开源首个多智能体具身智能项目，推动多机器人协同技术发展。"
    },
+   "7e936ee00228": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "DeepMind发布Gemini Robotics 2.5模型",
+    "body": "DeepMind发布Gemini Robotics 2.5 VLA模型，提升机器人灵巧度、可靠性和学习速度，任务成功率提升30%–100%。"
+   },
+   "59ae9eba83c0": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "中电信发布Xing4.1-Preview大模型",
+    "body": "中国电信发布Xing4.1-Preview大模型，基于昇腾超节点训练，支持1M上下文窗口。"
+   },
    "788e84c4ec27": {
     "v": "4f7b2f10",
     "cat": "opensource",
@@ -1396,6 +1408,12 @@
     "cat": "opensource",
     "headline": "locally-uncensored：本地AI工作室",
     "body": "本地 AI 工作室提供聊天、图像和视频生成及编码代理，支持 Windows 和 Linux，无需云端。"
+   },
+   "fdd1d51c7b0c": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "LangChain博客探讨工单系统对智能体的有效性",
+    "body": "LangChain博客探讨工单系统为何对智能体有效，取决于创建工单的主体是智能体还是人类。"
    },
    "e6d710746d56": {
     "v": "4f7b2f10",
@@ -1421,6 +1439,12 @@
     "headline": "blender-ai-mcp-addon：Blender AI插件",
     "body": "Blender AI 插件提供视觉聊天、场景工具和多智能体工作流，支持与 ChatGPT、Claude 等集成。"
    },
+   "f5d3dff93451": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Apache Casbin发布AI Agent零信任授权白皮书",
+    "body": "Apache Casbin社区发布白皮书，讨论AI Agent在生产环境中如何使用零信任方法进行授权。"
+   },
    "6a205defe357": {
     "v": "4f7b2f10",
     "cat": "papers",
@@ -1432,6 +1456,24 @@
     "cat": "papers",
     "headline": "LongMemOS：企业智能体长期记忆",
     "body": "LongMemOS 是一个单可执行 Rust 确定性内存操作系统，采用零 LLM 写入路径实现高效持久化。"
+   },
+   "161690779c9a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "LEAN框架实现RAG上下文压缩",
+    "body": "LEAN是一个轻量级目标对齐的上下文压缩框架，通过定制奖励设计和文档级推理，实现了高压缩率和极低延迟的RAG性能。"
+   },
+   "218dd2bc869e": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "GHA方法提升LLM量化效果",
+    "body": "贪婪哈达玛对齐（GHA）是一种无需训练的简单方法，通过贪婪搜索构建有符号排列预处理器，在KV缓存量化中效果最佳。"
+   },
+   "558cc8f533ee": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Caesura模型提升TTS自然度",
+    "body": "Caesura模型在96k小时对话语音上预训练，能模拟真实对话的停顿和语速变化，在验证损失和自然度上显著优于从头训练。"
    }
   }
  }

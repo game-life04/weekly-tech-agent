@@ -32,14 +32,14 @@
 【国内动态】
 4. 腾讯开源数学研究助手
 → 腾讯开源了让开源模型成为可靠数学研究助手的工具，旨在提升模型在数学领域的表现。
-5. 中电信发布基于昇腾的Xing4.1-Preview大模型
-→ Xing4.1-Preview是千亿参数MoE大模型，基于昇腾超节点训练，支持1M上下文窗口。
+5. 中电信发布Xing4.1-Preview大模型
+→ 中国电信发布Xing4.1-Preview大模型，基于昇腾超节点训练，支持1M上下文窗口。
 
 【海外动态】
 6. OpenAI和Anthropic发现密码学缺陷
 → OpenAI和Anthropic在测试未发布模型时发现密码技术缺陷，已向美国政府报告。
-7. DeepMind推出Gemini Robotics 2.5
-→ Gemini Robotics 2.5 VLA模型提升机器人灵巧度、可靠性和学习速度，任务成功率提升30%–100%。
+7. DeepMind发布Gemini Robotics 2.5模型
+→ DeepMind发布Gemini Robotics 2.5 VLA模型，提升机器人灵巧度、可靠性和学习速度，任务成功率提升30%–100%。
 8. 美国国家安全局拟限制AI密码学研究
 → 美国国家安全局拟限制商用AI搜索加密漏洞的能力，要求重大发现需经审阅。
 
@@ -50,8 +50,8 @@
 → 中山大学开源首个多智能体具身智能项目，推动多机器人协同技术发展。
 11. locally-uncensored：本地AI工作室
 → 本地 AI 工作室提供聊天、图像和视频生成及编码代理，支持 Windows 和 Linux，无需云端。
-12. The unreasonable effectiveness of ticketing systems for agents
-→ Harrison Chase探讨工单系统为何对智能体有效，取决于人类或智能体创建工单。
+12. LangChain博客探讨工单系统对智能体的有效性
+→ LangChain博客探讨工单系统为何对智能体有效，取决于创建工单的主体是智能体还是人类。
 13. AI-For-Beginners：AI入门课程
 → 微软开源的 AI 入门课程包含 12 周和 24 节课，旨在让所有人都能学习 AI 知识。
 
@@ -60,10 +60,10 @@
 → 综述文章提出统一框架，从表示、优化和系统视角刻画量化设计空间，为高效部署提供法则。
 15. LongMemOS：企业智能体长期记忆
 → LongMemOS 是一个单可执行 Rust 确定性内存操作系统，采用零 LLM 写入路径实现高效持久化。
-16. LEAN：通过目标对齐训练实现高级上下文压缩的轻量级证据提取
-→ 检索增强生成（RAG）的上下文压缩需要在保留证据、减少上下文和最小化延迟之间取得平衡。LEAN是一个轻量级目标对齐的上下文压缩框架，通过定制奖励设计和文档级推理，在监督预热和目标对齐强化学习下，实现了高压缩率和极低延迟的RAG性能。
-17. Less Random, More Incoherent：LLM量化的贪婪哈达玛对齐
-→ 现有哈达玛预处理方法通常依赖随机符号翻转，未利用目标数据分布信息。本文提出贪婪哈达玛对齐（GHA），一种无需训练的简单方法，通过贪婪搜索构建有符号排列预处理器。GHA在KV缓存量化中效果最佳，在隐藏状态量化中有中等增益，且推理计算开销极小。
+16. LEAN框架实现RAG上下文压缩
+→ LEAN是一个轻量级目标对齐的上下文压缩框架，通过定制奖励设计和文档级推理，实现了高压缩率和极低延迟的RAG性能。
+17. GHA方法提升LLM量化效果
+→ 贪婪哈达玛对齐（GHA）是一种无需训练的简单方法，通过贪婪搜索构建有符号排列预处理器，在KV缓存量化中效果最佳。
 
 【活动预告】
 · 12月12日 AAMAS 2027 论文截稿
@@ -90,13 +90,13 @@
 
 **腾讯开源数学研究助手**<br>12月7日，腾讯开源了让开源模型成为可靠数学研究助手的工具，旨在提升模型在数学领域的表现。<br><sub>（来源：[Hacker News](https://hy.tencent.ai/research/hymath?langVersion=en)）</sub>
 
-**中电信发布基于昇腾的Xing4.1-Preview大模型**<br>12月7日，Xing4.1-Preview是千亿参数MoE大模型，基于昇腾超节点训练，支持1M上下文窗口。<br><sub>（来源：[IT之家](https://www.ithome.com/1/037/804.htm)）</sub>
+**中电信发布Xing4.1-Preview大模型**<br>12月7日，中国电信发布Xing4.1-Preview大模型，基于昇腾超节点训练，支持1M上下文窗口。<br><sub>（来源：[IT之家](https://www.ithome.com/1/037/804.htm)）</sub>
 
 #### 海外动态
 
 **OpenAI和Anthropic发现密码学缺陷**<br>12月6日，OpenAI和Anthropic在测试未发布模型时发现密码技术缺陷，已向美国政府报告。<br><sub>（来源：[智东西](https://zhidx.com/p/617698.html)）</sub>
 
-**DeepMind推出Gemini Robotics 2.5**<br>12月6日，Gemini Robotics 2.5 VLA模型提升机器人灵巧度、可靠性和学习速度，任务成功率提升30%–100%。<br><sub>（来源：[InfoQ 中文](https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article)）</sub>
+**DeepMind发布Gemini Robotics 2.5模型**<br>12月6日，DeepMind发布Gemini Robotics 2.5 VLA模型，提升机器人灵巧度、可靠性和学习速度，任务成功率提升30%–100%。<br><sub>（来源：[InfoQ 中文](https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article)）</sub>
 
 **美国国家安全局拟限制AI密码学研究**<br>12月7日，美国国家安全局拟限制商用AI搜索加密漏洞的能力，要求重大发现需经审阅。<br><sub>（来源：[IT之家](https://www.ithome.com/1/037/798.htm)）</sub>
 
@@ -108,7 +108,7 @@
 
 **locally-uncensored：本地AI工作室**<br>12月7日消息，本地 AI 工作室提供聊天、图像和视频生成及编码代理，支持 Windows 和 Linux，无需云端。<br><sub>（来源：[GitHub Trending](https://github.com/PurpleDoubleD/locally-uncensored)）</sub>
 
-**The unreasonable effectiveness of ticketing systems for agents**<br>12月7日，Harrison Chase探讨工单系统为何对智能体有效，取决于人类或智能体创建工单。<br><sub>（来源：[LangChain 博客](https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents)）</sub>
+**LangChain博客探讨工单系统对智能体的有效性**<br>12月7日，LangChain博客探讨工单系统为何对智能体有效，取决于创建工单的主体是智能体还是人类。<br><sub>（来源：[LangChain 博客](https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents)）</sub>
 
 **AI-For-Beginners：AI入门课程**<br>12月7日消息，微软开源的 AI 入门课程包含 12 周和 24 节课，旨在让所有人都能学习 AI 知识。<br><sub>（来源：[GitHub Trending](https://github.com/microsoft/AI-For-Beginners)）</sub>
 
@@ -118,9 +118,9 @@
 
 **LongMemOS：企业智能体长期记忆**<br>12月7日消息，LongMemOS 是一个单可执行 Rust 确定性内存操作系统，采用零 LLM 写入路径实现高效持久化。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.04831)）</sub>
 
-**LEAN：通过目标对齐训练实现高级上下文压缩的轻量级证据提取**<br>12月7日消息，检索增强生成（RAG）的上下文压缩需要在保留证据、减少上下文和最小化延迟之间取得平衡。LEAN是一个轻量级目标对齐的上下文压缩框架，通过定制奖励设计和文档级推理，在监督预热和目标对齐强化学习下，实现了高压缩率和极低延迟的RAG性能。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.03679)）</sub>
+**LEAN框架实现RAG上下文压缩**<br>12月7日消息，LEAN是一个轻量级目标对齐的上下文压缩框架，通过定制奖励设计和文档级推理，实现了高压缩率和极低延迟的RAG性能。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.03679)）</sub>
 
-**Less Random, More Incoherent：LLM量化的贪婪哈达玛对齐**<br>12月7日消息，现有哈达玛预处理方法通常依赖随机符号翻转，未利用目标数据分布信息。本文提出贪婪哈达玛对齐（GHA），一种无需训练的简单方法，通过贪婪搜索构建有符号排列预处理器。GHA在KV缓存量化中效果最佳，在隐藏状态量化中有中等增益，且推理计算开销极小。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.01389)）</sub>
+**GHA方法提升LLM量化效果**<br>12月7日消息，贪婪哈达玛对齐（GHA）是一种无需训练的简单方法，通过贪婪搜索构建有符号排列预处理器，在KV缓存量化中效果最佳。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.01389)）</sub>
 
 ### 活动预告
 
@@ -128,12 +128,12 @@
 
 **ICAPS 2027 论文截稿**<br>12月15日，International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。<br><sub>（来源：[会议官网](https://icaps27.icaps-conference.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月6日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-07 09:12（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月6日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-07 10:54（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 8 期 · 11.30–12.06
 
-> 本期头条：WireGuard 项目关注 AI 对密码学的影响<br>
-> 上周 AI 与开源要闻 **30** 条，5 分钟速读。<br>
+> 本期头条：Amazon Ergo：面向软件工程的开源模型<br>
+> 上周 AI 与开源要闻 **23** 条，5 分钟速读。<br>
 > [阅读全文](weekly/2026-W49.md) · [公众号排版版](weekly/2026-W49.html) · [往期快讯](weekly/README.md)
 
 **俱乐部动态**<br>
@@ -144,34 +144,27 @@
 ✨ [俱乐部新建 dsh-plugin-pwnhustcollege 仓库](https://github.com/hust-open-atom-club/dsh-plugin-pwnhustcollege)
 
 **政策动向**<br>
-✨ [图表：拟服务超2万家 人工智能赋能中小企业全国行启动](https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7087892.htm)
+✨ [工信部启动智赋万企活动](https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7087892.htm)
 
 **国内动态**<br>
-✨ [小米开源 4B 多模态模型](https://zhidx.com/p/615566.html)<br>
-✨ [o1之父劝学生辍学：等毕业就来不及了](https://www.qbitai.com/2026/11/513767.html)<br>
-✨ [Motubrain 2.0 全家桶开源](https://aiera.com.cn/2026/12/02/other/admin/126202/motubrain-2-0-%e5%85%a8%e5%ae%b6%e6%a1%b6%e5%bc%80%e6%ba%90%ef%bc%8c%e6%a8%a1%e5%9e%8b%e3%80%81%e6%95%b0%e6%8d%ae%e3%80%81%e4%bb%a3%e7%a0%81%e3%80%81%e8%ae%ad%e7%bb%83%e7%bb%8f%e9%aa%8c%e4%b8%80/)<br>
-✨ [75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩](https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html)<br>
-✨ [刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了](https://www.qbitai.com/2026/12/514404.html)<br>
-✨ [AI巨头联合声明：找到加密算法漏洞](http://www.geekpark.net/news/374941)
+✨ [Manifold AI登顶RoboDojo主榜](https://www.qbitai.com/2026/11/513753.html)<br>
+✨ [千诀PoliAct登顶LADDER-Lite榜单](https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html)
 
 **海外动态**<br>
-✨ [Anthropic 关于格密码的发现：初步评估](https://cirg.org/statements/1/)<br>
 ✨ [Amazon Ergo：面向软件工程的开源模型](https://www.aboutamazon.com/amazon-ergo)<br>
-✨ [WireGuard 项目关注 AI 对密码学的影响](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)<br>
-✨ [Anthropic 和 OpenAI 应公开内部模型](https://www.dwarkesh.com/p/no-internal-external-gap)<br>
-✨ [我们如何衡量对齐](https://openai.com/index/how-we-measure-alignment)<br>
-✨ [AI是否重新发现了NSA自2015年就知晓的加密攻击？](https://an.dywa.ng/ecc.html)
+✨ [亚马逊云科技发布Ergo模型](https://www.qbitai.com/2026/12/514404.html)<br>
+✨ [MedGemma 2：面向健康 AI 开发者的最强开源模型](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/)
 
 **开源项目**<br>
-✨ [opendatalab/MinerU mineru-4.3.0-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.3.0-released)<br>
-✨ [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)<br>
-✨ [wrong-nebula/forma](https://github.com/wrong-nebula/forma)<br>
-✨ [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
+✨ [CrowdGPT：协作训练的 AI](https://www.crowdgpt.net/)<br>
+✨ [Amazon-FMR/Ergo：文本生成模型](https://huggingface.co/Amazon-FMR/Ergo)<br>
+✨ [Qwen4-35B-A3B 模型发布](https://huggingface.co/Qwen/Qwen4-35B-A3B)<br>
+✨ [forma：为 AI 代理构建的无头 Blender](https://github.com/wrong-nebula/forma)
 
 **学术前沿**<br>
-✨ [Freehand：通用智能体框架](https://arxiv.org/abs/2612.02442)<br>
-✨ [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086)<br>
-✨ [智能体几何感知](https://arxiv.org/abs/2612.06322)
+✨ [Anthropic 分享格密码学数学结果](https://cirg.org/statements/1/)<br>
+✨ [OpenAI：我们如何衡量对齐](https://openai.com/index/how-we-measure-alignment)<br>
+✨ [Anthropic与OpenAI联合声明：发现加密算法漏洞](https://www.anthropic.com/news/joint-statement-cryptography)
 
 **活动预告**<br>
 ✨ [AAMAS 2027 论文截稿](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)<br>

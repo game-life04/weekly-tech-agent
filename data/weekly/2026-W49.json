@@ -5,14 +5,14 @@
   "number": 8,
   "start": "2026-11-30",
   "end": "2026-12-06",
-  "title": "WireGuard 项目关注 AI 对密码学的影响",
-  "generated_at": "2026-12-07T01:12:11Z",
+  "title": "Amazon Ergo：面向软件工程的开源模型",
+  "generated_at": "2026-12-07T02:54:31Z",
   "models": [
    "glm-4.7-flash"
   ],
   "prompt": "4f7b2f10",
-  "tries": 1,
-  "pending": 71,
+  "tries": 2,
+  "pending": 1,
   "club_period": {
    "start": "2026-11-30",
    "end": "2026-12-06"
@@ -85,90 +85,35 @@
    },
    {
     "cat": "policy",
-    "headline": "图表：拟服务超2万家 人工智能赋能中小企业全国行启动",
+    "headline": "工信部启动智赋万企活动",
     "when": "12月2日",
     "date": "2026-12-02",
-    "body": "据中国政府网消息：图表：拟服务超2万家 人工智能赋能中小企业全国行启动。",
+    "body": "工信部组织开展“智赋万企”人工智能赋能中小企业全国行活动，拟服务超2万家中小企业。",
     "url": "https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7087892.htm",
     "via": "中国政府网",
     "id": "f955f03e671e",
-    "ai": false
-   },
-   {
-    "cat": "domestic",
-    "headline": "小米开源 4B 多模态模型",
-    "when": "11月30日",
-    "date": "2026-11-30",
-    "body": "小米开源 4B 多模态模型 Xiaomi-Lens-0，支持指代定位、推理分割等六类视觉任务。",
-    "url": "https://zhidx.com/p/615566.html",
-    "via": "智东西",
-    "id": "f4d725d7d4ca",
     "ai": true
    },
    {
     "cat": "domestic",
-    "headline": "o1之父劝学生辍学：等毕业就来不及了",
+    "headline": "Manifold AI登顶RoboDojo主榜",
     "when": "11月30日消息",
     "date": "2026-11-30",
-    "body": "OpenAI 科学家 Noam Brown 在扑克机器人大赛上劝导学生辍学，认为 AI 进步太快。",
-    "url": "https://www.qbitai.com/2026/11/513767.html",
+    "body": "Manifold AI的WorldScape Policy 2.5-Preview在RoboDojo和Bench2Dex评测中均位列第一。",
+    "url": "https://www.qbitai.com/2026/11/513753.html",
     "via": "量子位",
-    "id": "903a942a6f1c",
+    "id": "c58aad1ed70b",
     "ai": true
    },
    {
     "cat": "domestic",
-    "headline": "Motubrain 2.0 全家桶开源",
+    "headline": "千诀PoliAct登顶LADDER-Lite榜单",
     "when": "12月2日",
     "date": "2026-12-02",
-    "body": "开源 20B 与 8B 模型权重、代码及推理工具，启动千小时真机数据开源计划。",
-    "url": "https://aiera.com.cn/2026/12/02/other/admin/126202/motubrain-2-0-%e5%85%a8%e5%ae%b6%e6%a1%b6%e5%bc%80%e6%ba%90%ef%bc%8c%e6%a8%a1%e5%9e%8b%e3%80%81%e6%95%b0%e6%8d%ae%e3%80%81%e4%bb%a3%e7%a0%81%e3%80%81%e8%ae%ad%e7%bb%83%e7%bb%8f%e9%aa%8c%e4%b8%80/",
-    "via": "新智元",
-    "id": "27ecb4aa99bb",
-    "ai": true
-   },
-   {
-    "cat": "domestic",
-    "headline": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
-    "when": "12月2日",
-    "date": "2026-12-02",
-    "body": "千诀 PoliAct 登顶长程任务榜单，跑通具身智能第三条路。",
+    "body": "清华系具身大脑公司千诀PoliAct拿下LADDER-Lite最高公开成绩75.7%。",
     "url": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
     "via": "雷峰网",
     "id": "53c80d6b0da7",
-    "ai": true
-   },
-   {
-    "cat": "domestic",
-    "headline": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-    "when": "12月2日",
-    "date": "2026-12-02",
-    "body": "1.1T 参数 MoE 模型，上下文窗口 100 万 Token，在多项评测中表现优异。",
-    "url": "https://www.qbitai.com/2026/12/514404.html",
-    "via": "量子位",
-    "id": "1585623252a4",
-    "ai": true
-   },
-   {
-    "cat": "domestic",
-    "headline": "AI巨头联合声明：找到加密算法漏洞",
-    "when": "12月6日",
-    "date": "2026-12-06",
-    "body": "Anthropic和OpenAI在测试未发布模型时发现互联网加密算法存在漏洞，强烈支持加快转向后量子密码学。",
-    "url": "http://www.geekpark.net/news/374941",
-    "via": "极客公园",
-    "id": "3feb02090832",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "Anthropic 关于格密码的发现：初步评估",
-    "when": "12月1日",
-    "date": "2026-12-01",
-    "body": "Anthropic 分享了关于格密码的数学结果，这是抗量子密码学的重要类别。",
-    "url": "https://cirg.org/statements/1/",
-    "via": "Hacker News",
-    "id": "c20285860a45",
     "ai": true
    },
    {
@@ -176,7 +121,7 @@
     "headline": "Amazon Ergo：面向软件工程的开源模型",
     "when": "12月2日",
     "date": "2026-12-02",
-    "body": "Amazon Frontier Model Research 发布了 Ergo，这是一个快速且低成本的前沿开源模型。",
+    "body": "Amazon Frontier Model Research 发布了 Ergo，这是一个面向软件工程和智能体工作流的前沿开源模型。",
     "url": "https://www.aboutamazon.com/amazon-ergo",
     "via": "Hacker News",
     "id": "11c4e45c48d0",
@@ -184,123 +129,101 @@
    },
    {
     "cat": "overseas",
-    "headline": "WireGuard 项目关注 AI 对密码学的影响",
-    "when": "12月3日",
-    "date": "2026-12-03",
-    "body": "WireGuard 项目关注 AI 在数学上的进展可能影响密码学安全，并正在探索前进路径。",
-    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-    "via": "Hacker News",
-    "id": "35a4a0c48f0b",
+    "headline": "亚马逊云科技发布Ergo模型",
+    "when": "12月2日",
+    "date": "2026-12-02",
+    "body": "亚马逊云科技发布首个开源大模型Ergo，采用1.1T参数MoE架构，上下文窗口100万Token。",
+    "url": "https://www.qbitai.com/2026/12/514404.html",
+    "via": "量子位",
+    "id": "1585623252a4",
     "ai": true
    },
    {
     "cat": "overseas",
-    "headline": "Anthropic 和 OpenAI 应公开内部模型",
-    "when": "12月3日",
-    "date": "2026-12-03",
-    "body": "Dario Amodei 建议立法限制 AI 自我改进的速度，并呼吁两家公司公开内部模型。",
-    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-    "via": "Hacker News",
-    "id": "57fe2960deb8",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "我们如何衡量对齐",
-    "when": "12月3日",
-    "date": "2026-12-03",
-    "body": "OpenAI 介绍通过静态评估、训练监控和对抗性审计来衡量模型对齐的方法。",
-    "url": "https://openai.com/index/how-we-measure-alignment",
-    "via": "OpenAI",
-    "id": "702f3f34385b",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "AI是否重新发现了NSA自2015年就知晓的加密攻击？",
-    "when": "12月5日",
-    "date": "2026-12-05",
-    "body": "NSA宣布发现影响椭圆曲线加密系统的安全漏洞，建议立即转向后量子密码学。",
-    "url": "https://an.dywa.ng/ecc.html",
-    "via": "Hacker News",
-    "id": "a25d8414268e",
+    "headline": "MedGemma 2：面向健康 AI 开发者的最强开源模型",
+    "when": "12月4日",
+    "date": "2026-12-04",
+    "body": "Google Research 发布 MedGemma 2，基于 Gemma 4 构建并具备医疗工具调用能力。",
+    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "via": "Google Research",
+    "id": "8e07f0072087",
     "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "opendatalab/MinerU mineru-4.3.0-released",
+    "headline": "CrowdGPT：协作训练的 AI",
     "when": "12月1日",
     "date": "2026-12-01",
-    "body": "MinerU 4.3.0 版本优化 Flash 原生 PDF 解析，提升困难页面解析精度，并改善表格与 WebUI 体验。",
-    "url": "https://github.com/opendatalab/MinerU/releases/tag/mineru-4.3.0-released",
-    "via": "GitHub 版本发布",
-    "id": "211c4f3cee92",
+    "body": "CrowdGPT 利用个人电脑训练共享 AI 模型，无需数据中心，完全开源。",
+    "url": "https://www.crowdgpt.net/",
+    "via": "Hacker News",
+    "id": "4bca3258d802",
     "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "Amazon-FMR/Ergo",
+    "headline": "Amazon-FMR/Ergo：文本生成模型",
     "when": "12月3日消息",
     "date": "2026-12-03",
-    "body": "文本生成模型，许可证 other。",
+    "body": "Amazon-FMR/Ergo 是一个文本生成模型，许可证为 other。",
     "url": "https://huggingface.co/Amazon-FMR/Ergo",
     "via": "Hugging Face 热门模型",
     "id": "881e3af73177",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "wrong-nebula/forma",
+    "headline": "Qwen4-35B-A3B 模型发布",
+    "when": "12月4日",
+    "date": "2026-12-04",
+    "body": "包含57B参数的图像-文本到文本模型，支持Hugging Face Transformers等多种框架。",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "via": "Hacker News",
+    "id": "6d2ff8d8e3b8",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "forma：为 AI 代理构建的无头 Blender",
     "when": "12月4日消息",
     "date": "2026-12-04",
-    "body": "这是一个为 AI 代理构建的 1.2 MB 纯 Rust 重写的无头 Blender，包含 3D B-rep 建模引擎、CLI 和 MCP 服务器。",
+    "body": "forma 是一个 1.2 MB 纯 Rust 重写的无头 Blender，包含 3D B-rep 建模引擎、CLI 和 MCP 服务器。",
     "url": "https://github.com/wrong-nebula/forma",
     "via": "GitHub 新项目",
     "id": "61ff88c74b9b",
     "ai": true
    },
    {
-    "cat": "opensource",
-    "headline": "VoltAgent/awesome-design-md",
-    "when": "12月6日消息",
-    "date": "2026-12-06",
-    "body": "awesome-design-md 是一个收集热门品牌设计系统 DESIGN.md 文件的分析集合，可帮助编码代理生成匹配的 UI。",
-    "url": "https://github.com/VoltAgent/awesome-design-md",
-    "via": "GitHub Trending",
-    "id": "4a433a7089c5",
+    "cat": "papers",
+    "headline": "Anthropic 分享格密码学数学结果",
+    "when": "12月1日",
+    "date": "2026-12-01",
+    "body": "Anthropic 分享了关于格密码学的数学结果，这是抗量子密码学的重要类别。",
+    "url": "https://cirg.org/statements/1/",
+    "via": "Hacker News",
+    "id": "c20285860a45",
     "ai": true
    },
    {
     "cat": "papers",
-    "headline": "Freehand：通用智能体框架",
-    "when": "12月2日",
-    "date": "2026-12-02",
-    "body": "现有智能体框架在模型运行前就预设了提示、工具和超时等决策，限制了前沿模型的能力。论文提出Freehand框架，仅赋予模型外壳、内存和计时器，让其自主决策。实验显示，Freehand在多个领域和模型上表现更优、成本更低且速度更快。",
-    "url": "https://arxiv.org/abs/2612.02442",
-    "via": "arXiv · 智能体",
-    "id": "4ac4d49fac1a",
-    "ai": true
-   },
-   {
-    "cat": "papers",
-    "headline": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+    "headline": "OpenAI：我们如何衡量对齐",
     "when": "12月3日",
     "date": "2026-12-03",
-    "body": "SWM2通过自然语言查询和智能体工作流，从地形和建筑记录中推导场景约束并规划相机路径，实现了从地面到空中的城市模拟。该方法在街景和航拍视频上联合训练，显著降低了街景FVD和航拍相机误差。",
-    "url": "https://arxiv.org/abs/2612.05086",
-    "via": "arXiv · 智能体",
-    "id": "b2579b4eb26a",
+    "body": "OpenAI介绍通过静态评估、训练监控和对抗性审计来衡量模型对齐的方法。",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "via": "OpenAI",
+    "id": "702f3f34385b",
     "ai": true
    },
    {
     "cat": "papers",
-    "headline": "智能体几何感知",
-    "when": "12月4日",
-    "date": "2026-12-04",
-    "body": "Agentic Geometric Perception提出一种智能体在测试时搜索推理过程的框架，利用现有方法作为工具动态编写程序。该方法在12项任务中超越最强现有方法，在16个基准设置中有15个表现更优，准确率提升最高达5.8倍。",
-    "url": "https://arxiv.org/abs/2612.06322",
-    "via": "arXiv · 智能体",
-    "id": "4a0eecc4e9fa",
+    "headline": "Anthropic与OpenAI联合声明：发现加密算法漏洞",
+    "when": "12月5日",
+    "date": "2026-12-05",
+    "body": "Anthropic和OpenAI在测试未发布模型时发现互联网加密算法存在漏洞，但未影响后量子密码学标准。",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "via": "Anthropic",
+    "id": "ea90b789fa15",
     "ai": true
    },
    {
@@ -349,6 +272,427 @@
     "via": "会议官网"
    }
   ],
-  "written": {}
+  "written": {
+   "35a4a0c48f0b": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "11c4e45c48d0": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "",
+    "body": "Amazon Frontier Model Research 发布了 Ergo，这是一个面向软件工程和智能体工作流的前沿开源模型。"
+   },
+   "57fe2960deb8": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "a25d8414268e": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "367d6d4d0a35": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "ea90b789fa15": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Anthropic与OpenAI联合声明：发现加密算法漏洞",
+    "body": "Anthropic和OpenAI在测试未发布模型时发现互联网加密算法存在漏洞，但未影响后量子密码学标准。"
+   },
+   "702f3f34385b": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OpenAI：我们如何衡量对齐",
+    "body": "OpenAI介绍通过静态评估、训练监控和对抗性审计来衡量模型对齐的方法。"
+   },
+   "c20285860a45": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Anthropic 分享格密码学数学结果",
+    "body": "Anthropic 分享了关于格密码学的数学结果，这是抗量子密码学的重要类别。"
+   },
+   "9f9a3c8ca2cb": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "4bca3258d802": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "CrowdGPT：协作训练的 AI",
+    "body": "CrowdGPT 利用个人电脑训练共享 AI 模型，无需数据中心，完全开源。"
+   },
+   "6d2ff8d8e3b8": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Qwen4-35B-A3B 模型发布",
+    "body": "包含57B参数的图像-文本到文本模型，支持Hugging Face Transformers等多种框架。"
+   },
+   "e2dcf235c2c2": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "28dcf37be65d": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "4bd5b88a671c": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "LLM 编写初始权重代码",
+    "body": "LLM 编写程序填充 97% 的权重，其余部分通过梯度下降训练，支持持续知识更新。"
+   },
+   "d0acb04776bf": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "开源模型与闭源模型差距有多大？",
+    "body": ""
+   },
+   "59600ede0042": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Claude 5分钟提示缓存 vs GPT 30分钟缓存：暂停的成本",
+    "body": ""
+   },
+   "c9fe0e40ae6a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "MIT 密码学研讨会讨论 Anthropic 结果",
+    "body": ""
+   },
+   "9350759a071f": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Google Antigravity ACP 消耗 4 倍配额",
+    "body": ""
+   },
+   "292c36c3c490": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "我的 OpenAI Dot 无需指令便发现新事物",
+    "body": ""
+   },
+   "cdb8de499993": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Anthropic：用损失曲线衡量前沿模型能力",
+    "body": "Anthropic分享了预训练损失曲线，探讨用损失来衡量前沿AI的优缺点。"
+   },
+   "3dd539a607c3": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "静默降低模型能力是破坏行为",
+    "body": ""
+   },
+   "8e07f0072087": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": ""
+   },
+   "200054afd71a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Claude 拆解 270 位大数，无需量子计算机",
+    "body": "Anthropic利用Claude和集群闲置算力，成功将一个270位的大数拆解为两个质数。"
+   },
+   "df4b60e21bc0": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Claude 仍受旧越狱攻击影响",
+    "body": ""
+   },
+   "76d96e5b763d": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Google：无需标注推理过程的承诺调优",
+    "body": "Google提出一种后训练损失函数，让模型无需标注推理过程也能学习复杂推理。"
+   },
+   "ddca9416d628": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Claude 攻克希尔伯特空间不变子空间问题",
+    "body": "Anthropic的Claude研究模型构造出首个没有非平凡闭不变子空间的有界线性算子。"
+   },
+   "38262b15ece7": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "TrojanMaxxing：利用权重空间编程实现 VLM 后门",
+    "body": "研究人员提出 TrojanMaxxing 策略，将视觉语言模型的后门问题重构为权重空间编程任务。"
+   },
+   "ff6142b5679b": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic 在理论密码分析方面取得重大突破",
+    "body": ""
+   },
+   "603ab9ab0a96": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 论文：AI 首次跳出人类「凸包」",
+    "body": "OpenAI发布86页论文，展示未发布模型在数学推理上的突破性表现。"
+   },
+   "a59b9c821a32": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Weavon：9.3 MB Rust 实现的 Pandoc 替代品",
+    "body": ""
+   },
+   "881e3af73177": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Amazon-FMR/Ergo：文本生成模型",
+    "body": "Amazon-FMR/Ergo 是一个文本生成模型，许可证为 other。"
+   },
+   "61ff88c74b9b": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "forma：为 AI 代理构建的无头 Blender",
+    "body": "forma 是一个 1.2 MB 纯 Rust 重写的无头 Blender，包含 3D B-rep 建模引擎、CLI 和 MCP 服务器。"
+   },
+   "4a433a7089c5": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "awesome-design-md：品牌设计系统分析集合",
+    "body": "awesome-design-md 收集热门品牌设计系统的 DESIGN.md 文件，帮助编码代理生成匹配的 UI。"
+   },
+   "211c4f3cee92": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": ""
+   },
+   "c6c3e35eda13": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": ""
+   },
+   "71745c8facf5": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": ""
+   },
+   "2d199ee37cee": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "Hugging Face Transformers 发布 v5.25.0 版本，新增 Amazon Ergo 模型支持。"
+   },
+   "af9822716f9c": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "Hugging Face Transformers 发布 v5.26.0 版本，新增 Qwen4 模型支持。"
+   },
+   "5840bf8820bf": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "vLLM 支持 Amazon Ergo 模型",
+    "body": "vLLM 支持 Amazon Ergo 模型，提供 Day 0 支持。"
+   },
+   "5d5bc93db6c5": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "gguf-radar：检查模型文件恶意软件",
+    "body": "gguf-radar 检查 LLM 模型文件中的隐藏恶意软件和中毒聊天模板，并构建干净的 GGUF 文件。"
+   },
+   "cca4021de26d": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "FreeHand：智能体框架",
+    "body": "FreeHand 是一个智能体框架，仅赋予模型外壳、内存和计时器，让其自主决策。"
+   },
+   "afd21b521188": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "mit-institute-free-ai-api 提供兼容 OpenAI 的端点，免费调用 Claude、GPT、GLM 等模型。"
+   },
+   "6c1ce81c8daa": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "vLLM 推出 Kimi K3.1 Pro 草稿模型",
+    "body": "vLLM 与 Red Hat AI 为 Kimi K3.1 Pro 和 Muse Spark Open 发布 DSpark 和 DFlash2 草稿模型。"
+   },
+   "2aaf3193e9f5": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "dictator-win：Windows 语音打字代理",
+    "body": "dictator-win 是 Windows 上的 AI 代理，可在任何应用中根据语音输入进行打字。"
+   },
+   "93b76cc40c50": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "gemma-3-local-ai-win64 是 Gemma 3 的本地推理运行器，支持 Windows 10/11 和 CUDA 12.8。"
+   },
+   "155a97577870": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "PaddleOCR 发布 v3.8.0 版本",
+    "body": "PaddleOCR 发布 v3.8.0 版本，新增 PaddleOCR-VL-1.8 文档解析管道。"
+   },
+   "624ee3892a31": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Lyra：326M 参数解码器 Transformer",
+    "body": "Lyra 是一个 326M 参数的解码器 Transformer，在 6.4B token 上训练，包含完整预训练和推理流程。"
+   },
+   "9d89c17669b3": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Google DeepMind 开源 CellGemma 模型",
+    "body": "Google DeepMind 开源 Gemma 系列新模型 CellGemma，用于预测细胞对药物的反应。"
+   },
+   "7b0bd9fef916": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "XorbitsAI 推理引擎发布 v5.0.0 版本",
+    "body": "XorbitsAI 推理引擎发布 v5.0.0 版本，内置 Xinference AI 助手。"
+   },
+   "4ac4d49fac1a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Freehand：通用智能体框架",
+    "body": "Freehand 论文提出仅赋予模型外壳、内存和计时器的框架，让其自主决策，实验显示表现更优。"
+   },
+   "b2579b4eb26a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Seoul World Model 2：城市模拟",
+    "body": "SWM2 通过自然语言查询和智能体工作流，从地形和建筑记录中推导场景约束并规划相机路径。"
+   },
+   "4a0eecc4e9fa": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Agentic Geometric Perception：智能体几何感知",
+    "body": "Agentic Geometric Perception 提出智能体在测试时搜索推理过程的框架，利用现有方法作为工具。"
+   },
+   "3804c2824971": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "AgentDoG2：长时任务智能体风险对齐框架",
+    "body": "AgentDoG2 针对长时任务智能体的安全风险，提出评估和缓解风险的框架，速度比 AgentDoG1.5 快近 100 倍。"
+   },
+   "289fb7ed966f": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": "论文提出将视频模型视为生成式渲染器，强调从开放内容生成转向忠实条件渲染。"
+   },
+   "e96dfea32565": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "EnvOpt：智能体后训练闭环环境优化",
+    "body": "EnvOpt通过可追踪的训练目标组织环境演化，结合可追踪行为图、迭代环境构建和目标条件上下文细化，将环境生成转化为闭环数据改进过程。"
+   },
+   "34b0e3d9222f": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Time to Ground：GUI定位能否匹配人类效率",
+    "body": "研究提出ScreenSpot-Efficiency基准，发现现有智能体在涉及小目标、复杂界面的任务上显著落后于人类专家。"
+   },
+   "322c72864294": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "教小模型写地下水流求解器",
+    "body": "研究显示小语言模型在经过程序化生成和验证的数据训练后，能够从自然语言描述中编写出正确的地下水流求解器。"
+   },
+   "756cb4352d3b": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 和 Anthropic 底层架构接近 Kimi",
+    "body": "前 OpenAI 核心研究员透露，开源模型 Kimi K3 已逼近 OpenAI 和 Anthropic 的水平。"
+   },
+   "3feb02090832": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 和 Anthropic 联合声明",
+    "body": "OpenAI 和 Anthropic 联合声明，AI 发现互联网密码学底层弱点。"
+   },
+   "c9afdd76f278": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 和 Anthropic 联合声明",
+    "body": "OpenAI 和 Anthropic 联合声明，AI 发现互联网密码学底层弱点。"
+   },
+   "f471c6dec63c": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic 公开预训练 Loss 曲线",
+    "body": "Anthropic 公开预训练 Loss 曲线，警告外界严重高估最强模型训练算力。"
+   },
+   "27ecb4aa99bb": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Motubrain 2.0 全家桶开源",
+    "body": "Motubrain 2.0 全家桶开源，包含模型、数据、代码和训练经验。"
+   },
+   "f12c255e2731": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Anthropic公开Claude预训练loss曲线",
+    "body": "Anthropic公开历代Claude预训练loss曲线，包括未公开的内部模型数据。"
+   },
+   "53c80d6b0da7": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "千诀PoliAct登顶LADDER-Lite榜单",
+    "body": "清华系具身大脑公司千诀PoliAct拿下LADDER-Lite最高公开成绩75.7%。"
+   },
+   "f4d725d7d4ca": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Xiaomi-Lens-0开源4B多模态模型",
+    "body": "小米开源4B多模态模型Xiaomi-Lens-0，支持指代定位、推理分割等六类视觉任务。"
+   },
+   "1585623252a4": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "亚马逊云科技发布Ergo模型",
+    "body": "亚马逊云科技发布首个开源大模型Ergo，采用1.1T参数MoE架构，上下文窗口100万Token。"
+   },
+   "903a942a6f1c": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "o1之父劝学生辍学",
+    "body": "OpenAI科学家Noam Brown在扑克机器人大赛上劝导学生辍学。"
+   },
+   "c58aad1ed70b": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "Manifold AI登顶RoboDojo主榜",
+    "body": "Manifold AI的WorldScape Policy 2.5-Preview在RoboDojo和Bench2Dex评测中均位列第一。"
+   },
+   "f4c3825a793d": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "谷歌更新SRE著作",
+    "body": "谷歌重写《网站可靠性工程》第二版，更新SRE方法论以适配云原生和AI负载。"
+   },
+   "f955f03e671e": {
+    "v": "4f7b2f10",
+    "cat": "policy",
+    "headline": "工信部启动智赋万企活动",
+    "body": "工信部组织开展“智赋万企”人工智能赋能中小企业全国行活动，拟服务超2万家中小企业。"
+   }
+  }
  }
 }
