@@ -1,0 +1,51 @@
+【每日科技快讯】12月7日 周一
+今日 AI 与开源要闻 17 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 2 个 PR、提交 5 次
+2. OpenAtomClub 合并 1 个 PR
+3. hustmirror-cli-pypi 合并 1 个 PR
+
+【国内动态】
+4. 腾讯开源数学研究助手
+→ 腾讯开源了让开源模型成为可靠数学研究助手的工具，旨在提升模型在数学领域的表现。
+5. 中电信发布基于昇腾的Xing4.1-Preview大模型
+→ Xing4.1-Preview是千亿参数MoE大模型，基于昇腾超节点训练，支持1M上下文窗口。
+
+【海外动态】
+6. OpenAI和Anthropic发现密码学缺陷
+→ OpenAI和Anthropic在测试未发布模型时发现密码技术缺陷，已向美国政府报告。
+7. DeepMind推出Gemini Robotics 2.5
+→ Gemini Robotics 2.5 VLA模型提升机器人灵巧度、可靠性和学习速度，任务成功率提升30%–100%。
+8. 美国国家安全局拟限制AI密码学研究
+→ 美国国家安全局拟限制商用AI搜索加密漏洞的能力，要求重大发现需经审阅。
+
+【开源项目】
+9. icm-architect：设计ICM工作区
+→ Agent 技能项目可将任何流程、想法或问题设计成 ICM 工作区，或将现有文件夹重构为 ICM。
+10. formal-papers：用AI验证数学论文
+→ 中山大学开源首个多智能体具身智能项目，推动多机器人协同技术发展。
+11. locally-uncensored：本地AI工作室
+→ 本地 AI 工作室提供聊天、图像和视频生成及编码代理，支持 Windows 和 Linux，无需云端。
+12. The unreasonable effectiveness of ticketing systems for agents
+→ Harrison Chase探讨工单系统为何对智能体有效，取决于人类或智能体创建工单。
+13. AI-For-Beginners：AI入门课程
+→ 微软开源的 AI 入门课程包含 12 周和 24 节课，旨在让所有人都能学习 AI 知识。
+
+【学术前沿】
+14. 大语言模型量化综述
+→ 综述文章提出统一框架，从表示、优化和系统视角刻画量化设计空间，为高效部署提供法则。
+15. LongMemOS：企业智能体长期记忆
+→ LongMemOS 是一个单可执行 Rust 确定性内存操作系统，采用零 LLM 写入路径实现高效持久化。
+16. LEAN：通过目标对齐训练实现高级上下文压缩的轻量级证据提取
+→ 检索增强生成（RAG）的上下文压缩需要在保留证据、减少上下文和最小化延迟之间取得平衡。LEAN是一个轻量级目标对齐的上下文压缩框架，通过定制奖励设计和文档级推理，在监督预热和目标对齐强化学习下，实现了高压缩率和极低延迟的RAG性能。
+17. Less Random, More Incoherent：LLM量化的贪婪哈达玛对齐
+→ 现有哈达玛预处理方法通常依赖随机符号翻转，未利用目标数据分布信息。本文提出贪婪哈达玛对齐（GHA），一种无需训练的简单方法，通过贪婪搜索构建有符号排列预处理器。GHA在KV缓存量化中效果最佳，在隐藏状态量化中有中等增益，且推理计算开销极小。
+
+【活动预告】
+· 12月12日 AAMAS 2027 论文截稿
+· 12月15日 ICAPS 2027 论文截稿
+
+上周快讯（11.30–12.06）已出：https://github.com/game-life04/weekly-tech-agent/blob/main/weekly/2026-W49.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-07-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。

@@ -1,0 +1,1438 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T01:12:11Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 417,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.8
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 3.2
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.9
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.9
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.7
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 43.2
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 3.2
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.9
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.0
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 39,
+   "error": "",
+   "seconds": 8.3
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 327,
+   "error": "",
+   "seconds": 23.8
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 19.1
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.9
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 34,
+   "error": "",
+   "seconds": 20.6
+  }
+ ],
+ "items": [
+  {
+   "title": "Making open-source models reliable research assistants for mathematicians",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-06T16:04:41Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 762.0,
+    "comments": 287.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50784883",
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "llm_done": true
+   },
+   "id": "8d22e897ee7f",
+   "score": 8.22,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Local models are good enough now",
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-06T12:32:50Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 510.0,
+    "comments": 404.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50783316",
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "llm_done": true
+   },
+   "id": "aa48eafdc7a5",
+   "score": 8.19,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic is not living up to its ideals",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-05T20:43:01Z",
+   "summary": "",
+   "heat": 0.964,
+   "weight": 0.6,
+   "metrics": {
+    "points": 400.0,
+    "comments": 283.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50777628",
+    "excerpt_tried": true,
+    "evidence": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm… Leaders of AI companies regularly acknowledge a sizable chance that superintelligent machines would destroy humanity. Their excuse for pursuing it anyway is that while they can’t stop the train , they can race more safely than the competition . Is it moral to build a technology that threatens everyone’s life, if you think you can do the job safer than the competition? Does it change the moral equation if you get paid billions of dollars along the way? I don’t have a confident answer about what the right thing to do is under these dire circumstances. But I am confident of this: if you wish to take the responsibility of building superintellig…",
+    "llm_done": true
+   },
+   "id": "cd7edfa49cc7",
+   "score": 7.95,
+   "title_zh": "Anthropic 未践行其理想",
+   "summary_zh": "文章质疑 Anthropic 在追求超级智能机器时，是否违背了其领导层所宣扬的道德理念。",
+   "tags": [
+    "行业动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-05T23:13:03Z",
+   "summary": "",
+   "heat": 0.927,
+   "weight": 0.6,
+   "metrics": {
+    "points": 318.0,
+    "comments": 119.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50778976",
+    "excerpt_tried": true,
+    "evidence": "Can Claude develop an \"Aerial Intelligence\" with the right harness? Small prelude I think a very obvious first instinct to these sorts of ideas is fear. Of course, there is huge potential for misuse. However, I don’t think we should let this fear blind us to the alternatives. Actually, I find this largely prevalent in AI discourse today. People do everything they can to drive fear into you, without really showing you how good things can get. Anyways, this is obviously a rudimentary project, more of a simple “proof of concept”, but I do think autonomous drones can have tremendous use cases in our society that should be thought about. The first that readily come to mind are autonomous and highly competent search and rescue missions, especially during disaster recovery - think hurricanes, ts…",
+    "llm_done": true
+   },
+   "id": "467b8b7b96d0",
+   "score": 7.81,
+   "title_zh": "Claude 驾驶无人机",
+   "summary_zh": "用户给 Claude 一架价值 100 美元的无人机，测试其是否能通过正确装备发展出“空中智能”。",
+   "tags": [
+    "智能体",
+    "行业动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "消息称美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+   "url": "https://www.ithome.com/1/037/798.htm",
+   "source": "rss",
+   "section": "news",
+   "via": "IT之家",
+   "published": "2026-12-06T22:56:58Z",
+   "summary": "IT之家 12 月 7 日消息，据路透社当地时间 12 月 6 日报道，两名知情人士透露，由于越来越担心人工智能能够找出支撑数字经济的加密算法漏洞，美国国家安全局（NSA）正考虑对 AI 企业开展的密码学研究推出大范围限制措施。 知情人士表示，潜在新规包括： 要求 AI 行业人员开展敏感密码学工作时必须持有美国政府核发的安全许可，同时采取措施限制商用 AI 用户搜寻加密算法漏洞的能力 。 知情人士称，配套方案里还计划要求：所有依托 AI 取得的重大密码破解相关发现，必须先交由该情报机构审阅。 消息人士透露，Alphabet 旗下谷歌、OpenAI 以及 Anthropic 已经应 NSA 的要求，暂停了由 AI 驱动的密码学研究。 消息称，谷歌在 11 月实质上叫停了这项密码学研究；另一名知情人士表示，Anthropic 自 10 月起就搁置了相关工作。 NSA 已经向各 AI 企业分享了这套拟议规则。路透社尚无法确认这些方案是否会成为美国政府正式强制要求；如果是强制规定，也不清楚由谁执行、由哪个机构负责监管。路透社同样未能核实 NSA 计划把这套规则的适用范围扩到多广。 强势机构…",
+   "heat": 0.4,
+   "weight": 0.4,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "e98b7d90e891",
+   "score": 7.45,
+   "title_zh": "美国国家安全局拟限制AI密码学研究，谷歌等暂停相关研究",
+   "summary_zh": "NSA担心AI能找出加密漏洞，拟限制商用AI搜索漏洞的能力，要求重大发现需经审阅。",
+   "tags": [
+    "行业动态",
+    "安全",
+    "密码学"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "突发！OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷",
+   "url": "https://zhidx.com/p/617698.html",
+   "source": "rss",
+   "section": "news",
+   "via": "智东西",
+   "published": "2026-12-06T01:44:46Z",
+   "summary": "智东西 编译 | 江宇 编辑 | 李水青 智东西12月6日消息，今日凌晨，美国两大AI巨头Anthropic和OpenAI再次在各自官网发布联合声明，进一步披露了近期引发美国政府及科技行业广泛关注的密码安全事件的起因。 ▲Anthropic发布联合声明（图源：Anthropic） ▲OpenAI发布联合声明（图源：OpenAI） 两家公司首次明确透露， 过去几个月，Anthropic和OpenAI的研究人员在测试各自尚未发布的AI模型时，分别发现了部分用于保护互联网安全的密码技术中存在的缺陷。 这些缺陷存在于相关密码技术的底层数学原理中，且一直存在。不过，两家公司强调，相关研究发现不会影响美国国家标准与技术研究院（NIST）制定的后量子密码标准，也不会对公众构成即时威胁。 发现这些缺陷后，OpenAI和Anthropic迅速向美国政府进行了报告，此后一直与美国政府保持密切合作，包括就应当公开哪些信息、何时公开等问题展开磋商。 12月2日，美国政府在公告中提及的研究发现，正是此次两家公司披露的密码技术缺陷。 OpenAI和Anthropic此次还专门澄清， 这些发现与Anthropic…",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "a59fcaa03a06",
+   "score": 7.41,
+   "title_zh": "OpenAI、Anthropic：新模型发现重大密码学缺陷",
+   "summary_zh": "两家公司称研究人员在测试未发布模型时发现密码技术缺陷，已向美国政府报告。",
+   "tags": [
+    "行业动态",
+    "安全",
+    "模型发布"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "世界首个！中山大学开源，多智能体具身智能迈入「后训练时代」",
+   "url": "https://aiera.com.cn/2026/12/07/other/admin/126983/%e4%b8%96%e7%95%8c%e9%a6%96%e4%b8%aa%ef%bc%81%e4%b8%ad%e5%b1%b1%e5%a4%a7%e5%ad%a6%e5%bc%80%e6%ba%90%ef%bc%8c%e5%a4%9a%e6%99%ba%e8%83%bd%e4%bd%93%e5%85%b7%e8%ba%ab%e6%99%ba%e8%83%bd%e8%bf%88%e5%85%a5/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-07T00:03:34Z",
+   "summary": "具身智能正从单个机器人走向多机器人协同：双臂协作装配、多机器人搬运、群体调度……当大语言模型凭借「预训练+强化学习后训练」实现能力跃迁，多智能体具身智能能否走通同样的道路？",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "ea0757cc4402",
+   "score": 7.35,
+   "title_zh": "中山大学开源多智能体具身智能项目",
+   "summary_zh": "中山大学开源首个多智能体具身智能项目，推动多机器人协同技术发展。",
+   "tags": [
+    "开源工具",
+    "具身智能",
+    "多智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "倒反天罡！谷歌AI狂查28000篇人类论文，重验2300年人类数学史",
+   "url": "https://aiera.com.cn/2026/12/07/other/admin/126969/%e5%80%92%e5%8f%8d%e5%a4%a9%e7%bd%a1%ef%bc%81%e8%b0%b7%e6%ad%8cai%e7%8b%82%e6%9f%a528000%e7%af%87%e4%ba%ba%e7%b1%bb%e8%ae%ba%e6%96%87%ef%bc%8c%e9%87%8d%e9%aa%8c2300%e5%b9%b4%e4%ba%ba%e7%b1%bb%e6%95%b0/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-07T00:03:02Z",
+   "summary": "AI给人类数学家「挑错」了？！ 今天，谷歌DeepMind悄无声息地甩出了一个名为「formal-papers」的开源项目。",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "f7eea162955f",
+   "score": 7.35,
+   "title_zh": "谷歌AI重验2300年人类数学史",
+   "summary_zh": "谷歌DeepMind开源项目formal-papers，旨在用AI验证人类数学论文和数学史。",
+   "tags": [
+    "开源工具",
+    "数学",
+    "AI验证"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+   "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+   "source": "rss",
+   "section": "news",
+   "via": "InfoQ 中文",
+   "published": "2026-12-06T03:00:00Z",
+   "summary": "",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "谷歌 DeepMind 推出 Gemini Robotics 2.5 VLA 模型，用以增强机器人的灵巧度、可靠性与学习效率，使其可在非结构化真实场景中更安全地工作。 Gemini Robotics 2.5 是 DeepMind 新发布的视觉-语言-动作（VLA）模型，聚焦真实环境下的灵巧操控、系统可靠性和运行安全性，任务成功率提升30%–100%。 灵巧性突破体现在多技能融合：高级工具使用、可变形物体操控、易碎物精细处理；原生支持 Apollo 2 人形与 Franka Duo 桌面机器人；工业实测中实现 96% 分拣分类成功率。 谷歌 DeepMind 发布 Gemini Robotics 2.5 ，这是一个视觉-语言-动作（VLA）模型，旨在提升机器人的灵巧性、可靠性和学习速度，同时让机器人能够在非结构化的真实环境中更安全地运行。 DeepMind 机器人副总裁兼负责人 Carolina Parada 表示，该模型“在三个关键领域实现了飞跃”：灵巧性、可靠性和安全性。模型已在 200 多项任务上进行了评估，成功率较之前的版本提升了 30% 至 100%，任务完成度提升 20% 至 30%。展示的能力包括用夹子盛取食物、在礼盒上系蝴蝶结，以及用移液管转移液体等。 这些任务代表着迈向人类级灵巧性迈出的一大步，融合了多项技能，包括使用高级工具、对可变形物体进行复杂操控，以及精细处理易碎物品。 该模型可原生适配不同类型的机器人，包括 Apptronik 的 Apollo 2 等人形平台，以及 Franka Duo 等桌面拾取放置系统。 Parada 重点介绍了与奔驰合作开展的工业试验：Apollo 2 人形机器人被部署到现有的工业产线上，在汽车套件分拣和混合金属支架分类任务中达到 96% 的成功率。在该试验中，Gemini Robotics ER 具身推理模型让机器人能够跨…",
+    "llm_done": true
+   },
+   "id": "7e936ee00228",
+   "score": 6.98,
+   "title_zh": "DeepMind推出Gemini Robotics 2.5",
+   "summary_zh": "Gemini Robotics 2.5 VLA模型提升机器人灵巧度、可靠性和学习速度，任务成功率提升30%–100%。",
+   "tags": [
+    "模型发布",
+    "机器人",
+    "DeepMind"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "华为计算：中电信发布基于昇腾超节点训练千亿参数 MoE 大模型 Xing4.1-Preview",
+   "url": "https://www.ithome.com/1/037/804.htm",
+   "source": "rss",
+   "section": "news",
+   "via": "IT之家",
+   "published": "2026-12-06T23:17:48Z",
+   "summary": "IT之家 12 月 7 日消息， 中国电信 12 月 4 日正式发布星辰大模型系列新成员 Xing4.1-Preview ，此前该模型已在各大平台开源。华为计算官方宣布， 千亿参数 MoE 大模型 Xing4.1-Preview 基于昇腾超节点训练 ，实现能力与效率双突破。 据介绍， Xing4.1-Preview 总参数规模达 285B，推理激活参数量 17B ，原生支持 1M 上下文窗口。该模型面向长上下文交互、复杂推理、代码生成与 AI 智能体工作流，应用场景覆盖智能体协同办公、深度研究、智能体编程与文档密集型业务。 华为官方透露， 中电信团队从模型设计之初便深入考虑昇腾 A3 超节点矩阵（Cube）和向量（Vector）算力占比特点 ，以及统一内存编址、高速卡间互联等硬件特性，围绕模型能力与软硬件亲和性开展三项架构创新： 一、稀疏注意力架构选型：优化计算与访存效率 采用 MoE+MLA+DSA 技术路线。相比 KDA、GDN 等混合线性注意力架构，DSA 以矩阵乘法为主要计算形式，更契合昇腾算力的 Cube 算力优势。同时，MLA 通过低秩压缩降低 KV Cache 存储规模…",
+   "heat": 0.4,
+   "weight": 0.4,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "59ae9eba83c0",
+   "score": 6.86,
+   "title_zh": "中电信发布基于昇腾的Xing4.1-Preview大模型",
+   "summary_zh": "Xing4.1-Preview是千亿参数MoE大模型，基于昇腾超节点训练，支持1M上下文窗口。",
+   "tags": [
+    "模型发布",
+    "大模型",
+    "昇腾"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "heat": 0.988,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 2723.0,
+    "stars": 7326.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "788e84c4ec27",
+   "score": 7.9,
+   "title_zh": "",
+   "summary_zh": "Agent 技能：将任何流程、想法或问题设计成 ICM 工作区，或将现有文件夹重构为 ICM。",
+   "tags": [
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "PurpleDoubleD/locally-uncensored",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "heat": 0.55,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 81.0,
+    "stars": 5135.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "fd5e3c16af22",
+   "score": 7.02,
+   "title_zh": "",
+   "summary_zh": "本地 AI 工作室：在桌面端提供聊天、图像和视频生成及编码代理，支持 Windows 和 Linux。",
+   "tags": [
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "The unreasonable effectiveness of ticketing systems for agents",
+   "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+   "source": "rss",
+   "section": "opensource",
+   "via": "LangChain 博客",
+   "published": "2026-12-06T22:21:11Z",
+   "summary": "Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them.",
+   "heat": 0.6,
+   "weight": 0.6,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "fdd1d51c7b0c",
+   "score": 6.89,
+   "title_zh": "",
+   "summary_zh": "Harrison Chase探讨工单系统为何对智能体有效，取决于人类或智能体创建工单。",
+   "tags": [
+    "开源工具",
+    "智能体",
+    "工单系统"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "microsoft/AI-For-Beginners",
+   "url": "https://github.com/microsoft/AI-For-Beginners",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "12 Weeks, 24 Lessons, AI for All!",
+   "heat": 0.458,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 38.0,
+    "stars": 71626.0
+   },
+   "extra": {
+    "language": "Jupyter Notebook",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "e6d710746d56",
+   "score": 6.84,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "ibelick/skills",
+   "url": "https://github.com/ibelick/skills",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Making things with agents.",
+   "heat": 0.778,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 1771.0
+   },
+   "extra": {
+    "language": "Markdown",
+    "age_days": 6,
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "dd5ad851f886",
+   "score": 6.76,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "jundot/omlx",
+   "url": "https://github.com/jundot/omlx",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "heat": 0.715,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 306.0,
+    "stars": 24761.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "da8bc3914a8c",
+   "score": 6.75,
+   "title_zh": "",
+   "summary_zh": "LLM 推理服务器：支持 Apple Silicon 的连续批处理和 SSD 缓存，通过 macOS 菜单栏管理。",
+   "tags": [
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "okimesem1983/blender-ai-mcp-addon",
+   "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+   "heat": 0.912,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 1576.0
+   },
+   "extra": {
+    "language": "",
+    "age_days": 2,
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "2ff15f0498f9",
+   "score": 6.42,
+   "title_zh": "",
+   "summary_zh": "Blender AI 插件：提供视觉聊天、场景工具和多智能体工作流，支持 ChatGPT、Claude 等集成。",
+   "tags": [
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Apache Casbin 发布 AI Agent 零信任授权白皮书",
+   "url": "https://www.oschina.net/news/504081",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-06T10:48:22Z",
+   "summary": "Apache Casbin 社区发布白皮书《Zero Trust Authorization for AI Agents》，面向安全负责人和架构师，讨论 AI Agent 进入生产后如何用零信任的方法做授权。 白皮书认为，Agent 在运行时自己决定调用哪些工具、带什么参数，而影响它决定的文本可能来自用户、网页、邮件、共享文档、其他工具的输出或其他 Agent。Agent 不...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "f5d3dff93451",
+   "score": 6.29,
+   "title_zh": "",
+   "summary_zh": "白皮书讨论AI Agent在生产环境中如何使用零信任方法进行授权。",
+   "tags": [
+    "开源工具",
+    "安全",
+    "授权"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier",
+   "url": "https://arxiv.org/abs/2612.04985",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-03T04:55:47Z",
+   "summary": "Large language models (LLMs) exhibit increasingly complex reasoning and agentic capabilities, broadening their applicability to diverse real-world tasks. Their increasing model sizes and computational demands of inference make efficient deployment more challenging. Quantization enables efficient deployment by representing model weights and activations at lower numerical precision, but may degrade model quality. Effective quantization therefore requires balancing model quality and resource efficiency for the target hardware and workload. In this survey, we introduce a unified, design-oriented framework that characterizes the LLM quantization design space from three complementary perspectives: representation, optimization, and system. The representation perspective examines what is quantized and how tensors are transformed, partitioned, and encoded into low-bit formats. The optimization perspective investigates how quantization designs are selected or learned, encompassing calibration data, optimization objectives, adjustable variables and solution strategies. The system perspective examines how low-bit representations achieve practical execution efficiency through deployment integration, operator optimization, kernel implementation, and hardware support. By describing each method across all three perspectives, the framework provides a common design law for comparing design choices and assessing their implications for model quality and deployment efficiency. We then review eva…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "6a205defe357",
+   "score": 5.97,
+   "title_zh": "大语言模型量化综述：表示、优化、系统、评测与应用",
+   "summary_zh": "大语言模型推理计算需求日益增长，量化技术通过降低数值精度实现高效部署，但可能影响模型质量。本文提出一个统一的设计导向框架，从表示、优化和系统三个互补视角对量化设计空间进行刻画，为比较设计选择和评估其对模型质量及部署效率的影响提供共同设计法则。",
+   "tags": [
+    "量化",
+    "综述",
+    "高效推理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+   "url": "https://arxiv.org/abs/2612.04831",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-12-03T02:11:19Z",
+   "summary": "Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke LLMs and dense embeddings at write time to extract facts or rewrite summaries, adding per-turn inference costs, endpoint coupling, and provenance loss. We present LongMemOS, a single-executable Rust deterministic memory operating system with a zero-LLM, zero-learned-embedding write path. Incoming turns are persisted offline in an encrypted, append-only local store split at 32 KiB UTF-8 boundaries, with server-assigned monotonic sequence numbers, SHA-256 verification, and an embedded lightweight graph index. Conflict tracking and multi-path retrieval are decoupled from writes via explicit supersedes chains and optional asynchronous consolidation. Using one frozen binary (SHA-256: 6fe5dc92...), we evaluate five public benchmarks across six sets (10,957 evaluations): 95.40% on LongMemEval-S (477/500), 92.40% on LongMemEval-M (462/500), 92.86% on LoCoMo Cat 1-4 (Cat 5: 65.02%), 71.22% pass on BEAM 1M/10M subsets (641/900; mean 65.24%), 75.92% mean (80.36% pass, 65.42% >= 0.9) on PersonaMem-v2 128k (5,000 items), and 75.92% micro-avg (66.96% four-cap pooled; 64.75% paper-grouped R@10; 63.64% R@5; 91.00% CR-SH; 10.00% CR-MH) on MemoryAgentBench (2,071 items). Frozen 6fe5dc92 reports 167 ms cold start, ~75 MB typical RSS, and ~195 MB peak on BEAM-10M (USD 0 write-time model fee); separate v2.…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "45f7d5d21a80",
+   "score": 5.96,
+   "title_zh": "LongMemOS：企业智能体的零LLM写入确定性长期记忆",
+   "summary_zh": "现有智能体记忆管道在写入时调用LLM和密集嵌入，增加了推理成本和耦合。LongMemOS是一个单可执行Rust确定性内存操作系统，采用零LLM和零学习嵌入的写入路径，通过加密追加存储和轻量级图索引实现高效持久化，在多个基准测试中表现优异。",
+   "tags": [
+    "智能体",
+    "长上下文",
+    "记忆管理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+   "url": "https://arxiv.org/abs/2612.03679",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-12-02T11:51:15Z",
+   "summary": "Effective context compression for Retrieval-Augmented Generation (RAG) requires a careful balance among three competing objectives: preserving evidence for accurate answer generation, achieving substantial context reduction, and minimizing latency introduced by the compression process. However, existing approaches struggle to harmonize these aspects, relying either on heuristic supervision or on large language models (LLMs), which fail to serve sufficient compression and incur considerable latency overhead. In this paper, we introduce LEAN, a lightweight, goal-aligned context compression framework that optimizes this triad of objectives through a tailored reward design and document-level inference. LEAN undergoes supervised warm-up to establish an evidence-aware policy and achieves a favorable balance through goal-aligned reinforcement learning, which employs answer quality and compression rate as a unified feedback signal. Empirical evaluations across various setups show that LEAN consistently achieves competitive RAG performance with high compression rates and extremely low compression latency compared to major baselines. Notably, these benefits become more evident as retrieval depth increases, as it discards a large portion of irrelevant content while maintaining essential cues. Furthermore, evidence-level analyses demonstrate LEAN's capacity to discriminate between supporting evidence and misleading distractors in noise-intensive environments. Our code and model are avai…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "161690779c9a",
+   "score": 5.92,
+   "title_zh": "LEAN：通过目标对齐训练实现高级上下文压缩的轻量级证据提取",
+   "summary_zh": "检索增强生成（RAG）的上下文压缩需要在保留证据、减少上下文和最小化延迟之间取得平衡。LEAN是一个轻量级目标对齐的上下文压缩框架，通过定制奖励设计和文档级推理，在监督预热和目标对齐强化学习下，实现了高压缩率和极低延迟的RAG性能。",
+   "tags": [
+    "RAG",
+    "上下文压缩",
+    "推理优化"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization",
+   "url": "https://arxiv.org/abs/2612.01389",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-01T09:35:35Z",
+   "summary": "Hadamard preprocessing is widely used in large language model (LLM) quantization to reduce activation coherence and suppress peaks. Existing methods typically rely on random sign flips before the Hadamard transform, which do not use information from the target data distribution. We propose Greedy Hadamard Alignment (GHA), a simple training-free method to build a signed-permutation preconditioner from calibration data. GHA uses a pooled representative activation, a greedy search over flat targets, and an efficient alignment step that is analytically optimal once the target is fixed. We also study when one shared GHA preconditioner can transfer across LLM activations. GHA works best when activations are directionally aligned and stable across calibration sources. Overall, GHA improves post-quantization model quality over randomized Hadamard baselines, with the strongest gains in KV-cache quantization, more moderate gains for hidden states, and little compute overhead during inference.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "218dd2bc869e",
+   "score": 5.87,
+   "title_zh": "Less Random, More Incoherent：LLM量化的贪婪哈达玛对齐",
+   "summary_zh": "现有哈达玛预处理方法通常依赖随机符号翻转，未利用目标数据分布信息。本文提出贪婪哈达玛对齐（GHA），一种无需训练的简单方法，通过贪婪搜索构建有符号排列预处理器。GHA在KV缓存量化中效果最佳，在隐藏状态量化中有中等增益，且推理计算开销极小。",
+   "tags": [
+    "量化",
+    "推理加速",
+    "哈达玛变换"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech",
+   "url": "https://arxiv.org/abs/2612.05410",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-03T10:17:30Z",
+   "summary": "Most text-to-speech systems are trained on read speech and sound like it: even, clean and a little too perfect. People talking to each other pause, hesitate, speed up and change pitch, and these habits are learned most easily from conversation, which rarely comes with transcripts. We present Caesura, an English text-to-speech model built in two stages. First, a 515M speech language model is pretrained without any text on about 96k hours of conversational speech, as Mimi codec tokens. Second, the same model is taught to read: the script, a voice prompt and an optional turn of the other speaker are placed before the target speech in one sequence, and the model is fine-tuned on 7,053 hours of transcribed speech. New inputs start at zero, so fine-tuning begins exactly from the pretrained model. With equal reading budgets, starting from the pretrained model gives a validation loss 0.19 nats lower on the first codebook and 0.86 nats lower on the acoustic codebooks than starting from scratch, and predicted naturalness (UTMOS) 0.9 higher, although single takes are not read more accurately. We find that text normalisation, not phoneme input or model changes, fixes most reading errors on hard words; that the model reads with a tempo close to real speech and adds fillers on its own; and that the voice prompt is used strongly while the other speaker's turn is hardly used, so the reply does not yet take its manner from it. A manner level from calm to lively, with guidance at inference, s…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 2.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/Manifestro/caesura"
+     ]
+    ],
+    "llm_score": 5.0,
+    "llm_done": true
+   },
+   "id": "558cc8f533ee",
+   "score": 4.79,
+   "title_zh": "先学会说话再学会阅读：对话语音预训练用于文本转语音",
+   "summary_zh": "大多数文本转语音系统在朗读语音上训练，听起来过于完美。Caesura模型分两阶段构建：首先在96k小时对话语音上预训练515M语音语言模型，其次在7,053小时转录语音上微调。预训练模型在验证损失和自然度上显著优于从头训练，并能模拟真实对话的停顿和语速变化。",
+   "tags": [
+    "语音",
+    "文本转语音",
+    "预训练"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-07",
+  "start": "2026-12-07",
+  "end": "2026-12-07",
+  "title": "腾讯开源数学研究助手",
+  "generated_at": "2026-12-07T01:12:11Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 7,
+  "club_period": {
+   "start": "2026-12-06",
+   "end": "2026-12-06"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 2 个 PR、提交 5 次",
+    "when": "12月6日",
+    "date": "2026-12-06",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 4 个有人参与开发，共新增 PR 2 个、合并 2 个，提交 5 次，新增代码 229 行、删除 19 行，5 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 合并 1 个 PR",
+    "when": "12月6日",
+    "date": "2026-12-06",
+    "body": "数字基础设施维护 SIG的 OpenAtomClub 仓库新增 PR 1 个、合并 1 个、提交 2 次、新增代码 4 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "hustmirror-cli-pypi 合并 1 个 PR",
+    "when": "12月6日",
+    "date": "2026-12-06",
+    "body": "镜像站运维 SIG的 hustmirror-cli-pypi 仓库合并 1 个，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/hustmirror-cli-pypi",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "腾讯开源数学研究助手",
+    "when": "12月7日",
+    "date": "2026-12-07",
+    "body": "腾讯开源了让开源模型成为可靠数学研究助手的工具，旨在提升模型在数学领域的表现。",
+    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "via": "Hacker News",
+    "id": "8d22e897ee7f",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "中电信发布基于昇腾的Xing4.1-Preview大模型",
+    "when": "12月7日",
+    "date": "2026-12-07",
+    "body": "Xing4.1-Preview是千亿参数MoE大模型，基于昇腾超节点训练，支持1M上下文窗口。",
+    "url": "https://www.ithome.com/1/037/804.htm",
+    "via": "IT之家",
+    "id": "59ae9eba83c0",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "OpenAI和Anthropic发现密码学缺陷",
+    "when": "12月6日",
+    "date": "2026-12-06",
+    "body": "OpenAI和Anthropic在测试未发布模型时发现密码技术缺陷，已向美国政府报告。",
+    "url": "https://zhidx.com/p/617698.html",
+    "via": "智东西",
+    "id": "a59fcaa03a06",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "DeepMind推出Gemini Robotics 2.5",
+    "when": "12月6日",
+    "date": "2026-12-06",
+    "body": "Gemini Robotics 2.5 VLA模型提升机器人灵巧度、可靠性和学习速度，任务成功率提升30%–100%。",
+    "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+    "via": "InfoQ 中文",
+    "id": "7e936ee00228",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "美国国家安全局拟限制AI密码学研究",
+    "when": "12月7日",
+    "date": "2026-12-07",
+    "body": "美国国家安全局拟限制商用AI搜索加密漏洞的能力，要求重大发现需经审阅。",
+    "url": "https://www.ithome.com/1/037/798.htm",
+    "via": "IT之家",
+    "id": "e98b7d90e891",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "icm-architect：设计ICM工作区",
+    "when": "12月7日消息",
+    "date": "2026-12-07",
+    "body": "Agent 技能项目可将任何流程、想法或问题设计成 ICM 工作区，或将现有文件夹重构为 ICM。",
+    "url": "https://github.com/RinDig/icm-architect",
+    "via": "GitHub Trending",
+    "id": "788e84c4ec27",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "formal-papers：用AI验证数学论文",
+    "when": "12月7日",
+    "date": "2026-12-07",
+    "body": "中山大学开源首个多智能体具身智能项目，推动多机器人协同技术发展。",
+    "url": "https://aiera.com.cn/2026/12/07/other/admin/126983/%e4%b8%96%e7%95%8c%e9%a6%96%e4%b8%aa%ef%bc%81%e4%b8%ad%e5%b1%b1%e5%a4%a7%e5%ad%a6%e5%bc%80%e6%ba%90%ef%bc%8c%e5%a4%9a%e6%99%ba%e8%83%bd%e4%bd%93%e5%85%b7%e8%ba%ab%e6%99%ba%e8%83%bd%e8%bf%88%e5%85%a5/",
+    "via": "新智元",
+    "id": "ea0757cc4402",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "locally-uncensored：本地AI工作室",
+    "when": "12月7日消息",
+    "date": "2026-12-07",
+    "body": "本地 AI 工作室提供聊天、图像和视频生成及编码代理，支持 Windows 和 Linux，无需云端。",
+    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "via": "GitHub Trending",
+    "id": "fd5e3c16af22",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "The unreasonable effectiveness of ticketing systems for agents",
+    "when": "12月7日",
+    "date": "2026-12-07",
+    "body": "Harrison Chase探讨工单系统为何对智能体有效，取决于人类或智能体创建工单。",
+    "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+    "via": "LangChain 博客",
+    "id": "fdd1d51c7b0c",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "AI-For-Beginners：AI入门课程",
+    "when": "12月7日消息",
+    "date": "2026-12-07",
+    "body": "微软开源的 AI 入门课程包含 12 周和 24 节课，旨在让所有人都能学习 AI 知识。",
+    "url": "https://github.com/microsoft/AI-For-Beginners",
+    "via": "GitHub Trending",
+    "id": "e6d710746d56",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "大语言模型量化综述",
+    "when": "12月7日消息",
+    "date": "2026-12-07",
+    "body": "综述文章提出统一框架，从表示、优化和系统视角刻画量化设计空间，为高效部署提供法则。",
+    "url": "https://arxiv.org/abs/2612.04985",
+    "via": "arXiv · 高效推理",
+    "id": "6a205defe357",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "LongMemOS：企业智能体长期记忆",
+    "when": "12月7日消息",
+    "date": "2026-12-07",
+    "body": "LongMemOS 是一个单可执行 Rust 确定性内存操作系统，采用零 LLM 写入路径实现高效持久化。",
+    "url": "https://arxiv.org/abs/2612.04831",
+    "via": "arXiv · 长上下文与检索",
+    "id": "45f7d5d21a80",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "LEAN：通过目标对齐训练实现高级上下文压缩的轻量级证据提取",
+    "when": "12月7日消息",
+    "date": "2026-12-07",
+    "body": "检索增强生成（RAG）的上下文压缩需要在保留证据、减少上下文和最小化延迟之间取得平衡。LEAN是一个轻量级目标对齐的上下文压缩框架，通过定制奖励设计和文档级推理，在监督预热和目标对齐强化学习下，实现了高压缩率和极低延迟的RAG性能。",
+    "url": "https://arxiv.org/abs/2612.03679",
+    "via": "arXiv · 长上下文与检索",
+    "id": "161690779c9a",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Less Random, More Incoherent：LLM量化的贪婪哈达玛对齐",
+    "when": "12月7日消息",
+    "date": "2026-12-07",
+    "body": "现有哈达玛预处理方法通常依赖随机符号翻转，未利用目标数据分布信息。本文提出贪婪哈达玛对齐（GHA），一种无需训练的简单方法，通过贪婪搜索构建有符号排列预处理器。GHA在KV缓存量化中效果最佳，在隐藏状态量化中有中等增益，且推理计算开销极小。",
+    "url": "https://arxiv.org/abs/2612.01389",
+    "via": "arXiv · 高效推理",
+    "id": "218dd2bc869e",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "AAMAS 2027 论文截稿",
+    "when": "12月12日",
+    "date": "2026-12-12",
+    "body": "International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。",
+    "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICAPS 2027 论文截稿",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。",
+    "url": "https://icaps27.icaps-conference.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "8d22e897ee7f": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "腾讯开源数学研究助手",
+    "body": "腾讯开源了让开源模型成为可靠数学研究助手的工具，旨在提升模型在数学领域的表现。"
+   },
+   "aa48eafdc7a5": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "本地模型已足够",
+    "body": "文章讨论了本地模型现在的性能表现，认为其已经足够满足许多使用场景。"
+   },
+   "cd7edfa49cc7": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic 未践行其理想",
+    "body": "文章质疑 Anthropic 在追求超级智能机器时，是否违背了其领导层所宣扬的道德理念。"
+   },
+   "467b8b7b96d0": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Claude 驾驶无人机",
+    "body": "用户给 Claude 一架价值 100 美元的无人机，测试其是否能通过正确装备发展出“空中智能”。"
+   },
+   "e98b7d90e891": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "美国国家安全局拟限制AI密码学研究",
+    "body": "美国国家安全局拟限制商用AI搜索加密漏洞的能力，要求重大发现需经审阅。"
+   },
+   "a59fcaa03a06": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "OpenAI和Anthropic发现密码学缺陷",
+    "body": "OpenAI和Anthropic在测试未发布模型时发现密码技术缺陷，已向美国政府报告。"
+   },
+   "ea0757cc4402": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "formal-papers：用AI验证数学论文",
+    "body": ""
+   },
+   "f7eea162955f": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "中山大学开源多智能体具身智能项目",
+    "body": "中山大学开源首个多智能体具身智能项目，推动多机器人协同技术发展。"
+   },
+   "788e84c4ec27": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "icm-architect：设计ICM工作区",
+    "body": "Agent 技能项目可将任何流程、想法或问题设计成 ICM 工作区，或将现有文件夹重构为 ICM。"
+   },
+   "fd5e3c16af22": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "locally-uncensored：本地AI工作室",
+    "body": "本地 AI 工作室提供聊天、图像和视频生成及编码代理，支持 Windows 和 Linux，无需云端。"
+   },
+   "e6d710746d56": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "AI-For-Beginners：AI入门课程",
+    "body": "微软开源的 AI 入门课程包含 12 周和 24 节课，旨在让所有人都能学习 AI 知识。"
+   },
+   "dd5ad851f886": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "skills：用智能体做东西",
+    "body": "项目旨在帮助用户利用智能体来制作各种东西，提供智能体技能相关的支持。"
+   },
+   "da8bc3914a8c": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "omlx：LLM推理服务器",
+    "body": "LLM 推理服务器支持 Apple Silicon 的连续批处理和 SSD 缓存，可通过 macOS 菜单栏管理。"
+   },
+   "2ff15f0498f9": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "blender-ai-mcp-addon：Blender AI插件",
+    "body": "Blender AI 插件提供视觉聊天、场景工具和多智能体工作流，支持与 ChatGPT、Claude 等集成。"
+   },
+   "6a205defe357": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "大语言模型量化综述",
+    "body": "综述文章提出统一框架，从表示、优化和系统视角刻画量化设计空间，为高效部署提供法则。"
+   },
+   "45f7d5d21a80": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "LongMemOS：企业智能体长期记忆",
+    "body": "LongMemOS 是一个单可执行 Rust 确定性内存操作系统，采用零 LLM 写入路径实现高效持久化。"
+   }
+  }
+ }
+}

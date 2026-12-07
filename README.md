@@ -12,48 +12,65 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.06（周日）
+## 每日快讯 · 12.07（周一）
 
-> 今日 AI 与开源要闻 **10** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-06-kuaixun.md) · [公众号排版版](daily/2026/2026-12-06-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-06.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **17** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-07-kuaixun.md) · [公众号排版版](daily/2026/2026-12-07-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-07.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月6日 周日
-今日 AI 与开源要闻 10 条，3 分钟速读
+【每日科技快讯】12月7日 周一
+今日 AI 与开源要闻 17 条，3 分钟速读
 
 【俱乐部动态】
-1. 俱乐部新建 dsh-plugin-weoa-cli 仓库
+1. 开放原子开源俱乐部合并 2 个 PR、提交 5 次
+2. OpenAtomClub 合并 1 个 PR
+3. hustmirror-cli-pypi 合并 1 个 PR
+
+【国内动态】
+4. 腾讯开源数学研究助手
+→ 腾讯开源了让开源模型成为可靠数学研究助手的工具，旨在提升模型在数学领域的表现。
+5. 中电信发布基于昇腾的Xing4.1-Preview大模型
+→ Xing4.1-Preview是千亿参数MoE大模型，基于昇腾超节点训练，支持1M上下文窗口。
+
+【海外动态】
+6. OpenAI和Anthropic发现密码学缺陷
+→ OpenAI和Anthropic在测试未发布模型时发现密码技术缺陷，已向美国政府报告。
+7. DeepMind推出Gemini Robotics 2.5
+→ Gemini Robotics 2.5 VLA模型提升机器人灵巧度、可靠性和学习速度，任务成功率提升30%–100%。
+8. 美国国家安全局拟限制AI密码学研究
+→ 美国国家安全局拟限制商用AI搜索加密漏洞的能力，要求重大发现需经审阅。
 
 【开源项目】
-2. Weavon 发布 3.13 版本
-→ Weavon 发布 3.13 版本，是一个安全的 Rust 实现的 Pandoc 替代品，支持 129 种格式。
-3. awesome-design-md：品牌设计系统分析集合
-→ awesome-design-md 是一个收集热门品牌设计系统 DESIGN.md 文件的分析集合，可帮助编码代理生成匹配的 UI。
-4. microsoft/FreeHand：模型决策代理框架
-→ microsoft/FreeHand 是一个模型决策代理框架，通过简短提示和 bash 工具，在多种设置中击败了 Codex 等竞品。
-5. MIT 免费 AI API 项目
-→ MIT Institute of AI 发布免费 AI API 项目，提供 Claude、GPT、GLM 等顶级模型。
-6. XorbitsAI推理引擎 发布 5.0.0 版本
-→ XorbitsAI推理引擎发布5.0.0版本，内置Xinference AI助手，支持在控制台使用自然语言交互。
+9. icm-architect：设计ICM工作区
+→ Agent 技能项目可将任何流程、想法或问题设计成 ICM 工作区，或将现有文件夹重构为 ICM。
+10. formal-papers：用AI验证数学论文
+→ 中山大学开源首个多智能体具身智能项目，推动多机器人协同技术发展。
+11. locally-uncensored：本地AI工作室
+→ 本地 AI 工作室提供聊天、图像和视频生成及编码代理，支持 Windows 和 Linux，无需云端。
+12. The unreasonable effectiveness of ticketing systems for agents
+→ Harrison Chase探讨工单系统为何对智能体有效，取决于人类或智能体创建工单。
+13. AI-For-Beginners：AI入门课程
+→ 微软开源的 AI 入门课程包含 12 周和 24 节课，旨在让所有人都能学习 AI 知识。
 
 【学术前沿】
-7. Looped Transformer：共享 Token 潜在变量
-→ Looped Transformer 提出共享 Token 潜在变量，实现约 12× 的 KV 缓存压缩和 28.4% 的训练 FLOPs 减少。
-8. DriveSink：视觉 Token 压缩框架
-→ DriveSink 是面向驾驶 MLLMs 的视觉 Token 压缩框架，通过注意力汇补偿提升推理效率。
-9. Ontology-RAG：零LLM索引本体与虚拟集遍历
-→ Ontology-RAG提出一种通用检索架构，基于可执行本体和代数实现多跳推理，在3000个查询上达到86.48%的召回率。
-10. CurveK：批量推测解码的吞吐量曲线估计
-→ CurveK将动态草稿长度选择建模为估计批量吞吐量曲线，在8B和70B模型上提升了推测解码的效率。
+14. 大语言模型量化综述
+→ 综述文章提出统一框架，从表示、优化和系统视角刻画量化设计空间，为高效部署提供法则。
+15. LongMemOS：企业智能体长期记忆
+→ LongMemOS 是一个单可执行 Rust 确定性内存操作系统，采用零 LLM 写入路径实现高效持久化。
+16. LEAN：通过目标对齐训练实现高级上下文压缩的轻量级证据提取
+→ 检索增强生成（RAG）的上下文压缩需要在保留证据、减少上下文和最小化延迟之间取得平衡。LEAN是一个轻量级目标对齐的上下文压缩框架，通过定制奖励设计和文档级推理，在监督预热和目标对齐强化学习下，实现了高压缩率和极低延迟的RAG性能。
+17. Less Random, More Incoherent：LLM量化的贪婪哈达玛对齐
+→ 现有哈达玛预处理方法通常依赖随机符号翻转，未利用目标数据分布信息。本文提出贪婪哈达玛对齐（GHA），一种无需训练的简单方法，通过贪婪搜索构建有符号排列预处理器。GHA在KV缓存量化中效果最佳，在隐藏状态量化中有中等增益，且推理计算开销极小。
 
 【活动预告】
 · 12月12日 AAMAS 2027 论文截稿
 · 12月15日 ICAPS 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-06-kuaixun.md
+上周快讯（11.30–12.06）已出：https://github.com/game-life04/weekly-tech-agent/blob/main/weekly/2026-W49.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-07-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -63,29 +80,47 @@
 
 #### 俱乐部动态
 
-**俱乐部新建 dsh-plugin-weoa-cli 仓库**<br>12月4日，俱乐部在 GitHub 上新建 dsh-plugin-weoa-cli 仓库，仓库简介：DeepSeek Harness plugin: read-only WeChat Official Account access through weoa-cli (status, whoami,…。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/dsh-plugin-weoa-cli)）</sub>
+**开放原子开源俱乐部合并 2 个 PR、提交 5 次**<br>12月6日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 4 个有人参与开发，共新增 PR 2 个、合并 2 个，提交 5 次，新增代码 229 行、删除 19 行，5 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+
+**OpenAtomClub 合并 1 个 PR**<br>12月6日，数字基础设施维护 SIG的 OpenAtomClub 仓库新增 PR 1 个、合并 1 个、提交 2 次、新增代码 4 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
+
+**hustmirror-cli-pypi 合并 1 个 PR**<br>12月6日，镜像站运维 SIG的 hustmirror-cli-pypi 仓库合并 1 个，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/hustmirror-cli-pypi)）</sub>
+
+#### 国内动态
+
+**腾讯开源数学研究助手**<br>12月7日，腾讯开源了让开源模型成为可靠数学研究助手的工具，旨在提升模型在数学领域的表现。<br><sub>（来源：[Hacker News](https://hy.tencent.ai/research/hymath?langVersion=en)）</sub>
+
+**中电信发布基于昇腾的Xing4.1-Preview大模型**<br>12月7日，Xing4.1-Preview是千亿参数MoE大模型，基于昇腾超节点训练，支持1M上下文窗口。<br><sub>（来源：[IT之家](https://www.ithome.com/1/037/804.htm)）</sub>
+
+#### 海外动态
+
+**OpenAI和Anthropic发现密码学缺陷**<br>12月6日，OpenAI和Anthropic在测试未发布模型时发现密码技术缺陷，已向美国政府报告。<br><sub>（来源：[智东西](https://zhidx.com/p/617698.html)）</sub>
+
+**DeepMind推出Gemini Robotics 2.5**<br>12月6日，Gemini Robotics 2.5 VLA模型提升机器人灵巧度、可靠性和学习速度，任务成功率提升30%–100%。<br><sub>（来源：[InfoQ 中文](https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article)）</sub>
+
+**美国国家安全局拟限制AI密码学研究**<br>12月7日，美国国家安全局拟限制商用AI搜索加密漏洞的能力，要求重大发现需经审阅。<br><sub>（来源：[IT之家](https://www.ithome.com/1/037/798.htm)）</sub>
 
 #### 开源项目
 
-**Weavon 发布 3.13 版本**<br>12月5日，Weavon 发布 3.13 版本，是一个安全的 Rust 实现的 Pandoc 替代品，支持 129 种格式。<br><sub>（来源：[Hacker News](https://github.com/weavon/weavon)）</sub>
+**icm-architect：设计ICM工作区**<br>12月7日消息，Agent 技能项目可将任何流程、想法或问题设计成 ICM 工作区，或将现有文件夹重构为 ICM。<br><sub>（来源：[GitHub Trending](https://github.com/RinDig/icm-architect)）</sub>
 
-**awesome-design-md：品牌设计系统分析集合**<br>12月6日消息，awesome-design-md 是一个收集热门品牌设计系统 DESIGN.md 文件的分析集合，可帮助编码代理生成匹配的 UI。<br><sub>（来源：[GitHub Trending](https://github.com/VoltAgent/awesome-design-md)）</sub>
+**formal-papers：用AI验证数学论文**<br>12月7日，中山大学开源首个多智能体具身智能项目，推动多机器人协同技术发展。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/12/07/other/admin/126983/%e4%b8%96%e7%95%8c%e9%a6%96%e4%b8%aa%ef%bc%81%e4%b8%ad%e5%b1%b1%e5%a4%a7%e5%ad%a6%e5%bc%80%e6%ba%90%ef%bc%8c%e5%a4%9a%e6%99%ba%e8%83%bd%e4%bd%93%e5%85%b7%e8%ba%ab%e6%99%ba%e8%83%bd%e8%bf%88%e5%85%a5/)）</sub>
 
-**microsoft/FreeHand：模型决策代理框架**<br>12月6日消息，microsoft/FreeHand 是一个模型决策代理框架，通过简短提示和 bash 工具，在多种设置中击败了 Codex 等竞品。<br><sub>（来源：[GitHub 新项目](https://github.com/microsoft/FreeHand)）</sub>
+**locally-uncensored：本地AI工作室**<br>12月7日消息，本地 AI 工作室提供聊天、图像和视频生成及编码代理，支持 Windows 和 Linux，无需云端。<br><sub>（来源：[GitHub Trending](https://github.com/PurpleDoubleD/locally-uncensored)）</sub>
 
-**MIT 免费 AI API 项目**<br>12月6日消息，MIT Institute of AI 发布免费 AI API 项目，提供 Claude、GPT、GLM 等顶级模型。<br><sub>（来源：[GitHub 新项目](https://github.com/rinbayconra1977/mit-institute-free-ai-api)）</sub>
+**The unreasonable effectiveness of ticketing systems for agents**<br>12月7日，Harrison Chase探讨工单系统为何对智能体有效，取决于人类或智能体创建工单。<br><sub>（来源：[LangChain 博客](https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents)）</sub>
 
-**XorbitsAI推理引擎 发布 5.0.0 版本**<br>12月6日，XorbitsAI推理引擎发布5.0.0版本，内置Xinference AI助手，支持在控制台使用自然语言交互。<br><sub>（来源：[GitHub 版本发布](https://github.com/xorbitsai/inference/releases/tag/v5.0.0)）</sub>
+**AI-For-Beginners：AI入门课程**<br>12月7日消息，微软开源的 AI 入门课程包含 12 周和 24 节课，旨在让所有人都能学习 AI 知识。<br><sub>（来源：[GitHub Trending](https://github.com/microsoft/AI-For-Beginners)）</sub>
 
 #### 学术前沿
 
-**Looped Transformer：共享 Token 潜在变量**<br>12月6日消息，Looped Transformer 提出共享 Token 潜在变量，实现约 12× 的 KV 缓存压缩和 28.4% 的训练 FLOPs 减少。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2611.39694)）</sub>
+**大语言模型量化综述**<br>12月7日消息，综述文章提出统一框架，从表示、优化和系统视角刻画量化设计空间，为高效部署提供法则。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.04985)）</sub>
 
-**DriveSink：视觉 Token 压缩框架**<br>12月6日消息，DriveSink 是面向驾驶 MLLMs 的视觉 Token 压缩框架，通过注意力汇补偿提升推理效率。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.05634)）</sub>
+**LongMemOS：企业智能体长期记忆**<br>12月7日消息，LongMemOS 是一个单可执行 Rust 确定性内存操作系统，采用零 LLM 写入路径实现高效持久化。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.04831)）</sub>
 
-**Ontology-RAG：零LLM索引本体与虚拟集遍历**<br>12月6日消息，Ontology-RAG提出一种通用检索架构，基于可执行本体和代数实现多跳推理，在3000个查询上达到86.48%的召回率。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.05414)）</sub>
+**LEAN：通过目标对齐训练实现高级上下文压缩的轻量级证据提取**<br>12月7日消息，检索增强生成（RAG）的上下文压缩需要在保留证据、减少上下文和最小化延迟之间取得平衡。LEAN是一个轻量级目标对齐的上下文压缩框架，通过定制奖励设计和文档级推理，在监督预热和目标对齐强化学习下，实现了高压缩率和极低延迟的RAG性能。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.03679)）</sub>
 
-**CurveK：批量推测解码的吞吐量曲线估计**<br>12月6日消息，CurveK将动态草稿长度选择建模为估计批量吞吐量曲线，在8B和70B模型上提升了推测解码的效率。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.05252)）</sub>
+**Less Random, More Incoherent：LLM量化的贪婪哈达玛对齐**<br>12月7日消息，现有哈达玛预处理方法通常依赖随机符号翻转，未利用目标数据分布信息。本文提出贪婪哈达玛对齐（GHA），一种无需训练的简单方法，通过贪婪搜索构建有符号排列预处理器。GHA在KV缓存量化中效果最佳，在隐藏状态量化中有中等增益，且推理计算开销极小。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.01389)）</sub>
 
 ### 活动预告
 
@@ -93,51 +128,57 @@
 
 **ICAPS 2027 论文截稿**<br>12月15日，International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。<br><sub>（来源：[会议官网](https://icaps27.icaps-conference.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月4日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-06 10:48（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月6日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-07 09:12（北京时间）自动生成。</sub>
 
-## 每周快讯 第 7 期 · 11.23–11.29
+## 每周快讯 第 8 期 · 11.30–12.06
 
-> 本期头条：OpenAI GPT-6展现内在蛋白质设计能力<br>
-> 上周 AI 与开源要闻 **24** 条，5 分钟速读。<br>
-> [阅读全文](weekly/2026-W48.md) · [公众号排版版](weekly/2026-W48.html) · [往期快讯](weekly/README.md)
+> 本期头条：WireGuard 项目关注 AI 对密码学的影响<br>
+> 上周 AI 与开源要闻 **30** 条，5 分钟速读。<br>
+> [阅读全文](weekly/2026-W49.md) · [公众号排版版](weekly/2026-W49.html) · [往期快讯](weekly/README.md)
 
 **俱乐部动态**<br>
-✨ [开放原子开源俱乐部一周合并 30 个 PR、提交 43 次](https://osd.openatom.club/)<br>
-✨ [homebrew-tap 一周合并 15 个 PR](https://github.com/hust-open-atom-club/homebrew-tap)<br>
-✨ [TranslateProject 一周合并 6 个 PR](https://github.com/hust-open-atom-club/TranslateProject)<br>
-✨ [AtomGit-Mobile4Android 一周合并 3 个 PR](https://github.com/hust-open-atom-club/AtomGit-Mobile4Android)<br>
-✨ [atomgit-cli 发布 v0.7.5](https://github.com/hust-open-atom-club/atomgit-cli/releases/tag/v0.7.5)
+✨ [开放原子开源俱乐部一周合并 88 个 PR、提交 125 次](https://osd.openatom.club/)<br>
+✨ [OpenAtomClub 一周合并 19 个 PR](https://github.com/hust-open-atom-club/OpenAtomClub)<br>
+✨ [dsh-plugin-atomgit-cli 一周合并 14 个 PR](https://github.com/hust-open-atom-club/dsh-plugin-atomgit-cli)<br>
+✨ [pwnhustcollege\_skill 一周合并 9 个 PR](https://github.com/hust-open-atom-club/pwnhustcollege_skill)<br>
+✨ [俱乐部新建 dsh-plugin-pwnhustcollege 仓库](https://github.com/hust-open-atom-club/dsh-plugin-pwnhustcollege)
+
+**政策动向**<br>
+✨ [图表：拟服务超2万家 人工智能赋能中小企业全国行启动](https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7087892.htm)
 
 **国内动态**<br>
-✨ [智谱AI发布GLM-5.4首个循环Transformer](https://z.ai/blog/glm-5.4)<br>
-✨ [蚂蚁开源Ling-3.2-air模型](https://www.ithome.com/1/031/426.htm)<br>
-✨ [蚂蚁开源LingBot-Map跨任务空间记忆基模](https://www.qbitai.com/2026/11/513227.html)<br>
-✨ [豆包工作接入剪映官方插件](https://zhidx.com/p/615139.html)<br>
-✨ [月之暗面向科学家提供最高2万美元Kimi API额度](https://www.solidot.org/story?sid=86015)
+✨ [小米开源 4B 多模态模型](https://zhidx.com/p/615566.html)<br>
+✨ [o1之父劝学生辍学：等毕业就来不及了](https://www.qbitai.com/2026/11/513767.html)<br>
+✨ [Motubrain 2.0 全家桶开源](https://aiera.com.cn/2026/12/02/other/admin/126202/motubrain-2-0-%e5%85%a8%e5%ae%b6%e6%a1%b6%e5%bc%80%e6%ba%90%ef%bc%8c%e6%a8%a1%e5%9e%8b%e3%80%81%e6%95%b0%e6%8d%ae%e3%80%81%e4%bb%a3%e7%a0%81%e3%80%81%e8%ae%ad%e7%bb%83%e7%bb%8f%e9%aa%8c%e4%b8%80/)<br>
+✨ [75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩](https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html)<br>
+✨ [刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了](https://www.qbitai.com/2026/12/514404.html)<br>
+✨ [AI巨头联合声明：找到加密算法漏洞](http://www.geekpark.net/news/374941)
 
 **海外动态**<br>
-✨ [Shirudo开源运行时帮助保护Linux系统](https://openai.com/index/introducing-shirudo)
+✨ [Anthropic 关于格密码的发现：初步评估](https://cirg.org/statements/1/)<br>
+✨ [Amazon Ergo：面向软件工程的开源模型](https://www.aboutamazon.com/amazon-ergo)<br>
+✨ [WireGuard 项目关注 AI 对密码学的影响](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)<br>
+✨ [Anthropic 和 OpenAI 应公开内部模型](https://www.dwarkesh.com/p/no-internal-external-gap)<br>
+✨ [我们如何衡量对齐](https://openai.com/index/how-we-measure-alignment)<br>
+✨ [AI是否重新发现了NSA自2015年就知晓的加密攻击？](https://an.dywa.ng/ecc.html)
 
 **开源项目**<br>
-✨ [MoRI UMBP在NVMe上运行智能体KV缓存](https://vllm.ai/blog/2026-11-23-skip-the-dram-tier)<br>
-✨ [llama.cpp发布1.1.0版本](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0)<br>
-✨ [llama-cpp-rdna-boosts 优化 AMD 显卡推理](https://devnull.land/amd-specific-llama-cpp)<br>
-✨ [llm.asm 实现 Qwen3-0.6B 推理](https://github.com/alesha-pro/llm.asm)
+✨ [opendatalab/MinerU mineru-4.3.0-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.3.0-released)<br>
+✨ [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)<br>
+✨ [wrong-nebula/forma](https://github.com/wrong-nebula/forma)<br>
+✨ [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
 
 **学术前沿**<br>
-✨ [OpenAI提出衡量AI进展的新指标Perplexity](https://openai.com/index/perplexity-and-intelligence)<br>
-✨ [OpenAI GPT-6展现内在蛋白质设计能力](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)<br>
-✨ [Google 发布 Cogentic 研究论文](https://github.com/google-research/google-research/tree/master/cogentic_research_papers)
-
-**产业纵横**<br>
-✨ [MiniMax内部模型MIM破译密码学悬案](https://www.leiphone.com/category/yanxishe/T2xmmiMAC6WbuuCM.html)
+✨ [Freehand：通用智能体框架](https://arxiv.org/abs/2612.02442)<br>
+✨ [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086)<br>
+✨ [智能体几何感知](https://arxiv.org/abs/2612.06322)
 
 **活动预告**<br>
-✨ [EuroVis 2027 论文截稿](https://eurovis27.github.io/web/)<br>
 ✨ [AAMAS 2027 论文截稿](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)<br>
 ✨ [ICAPS 2027 论文截稿](https://icaps27.icaps-conference.org/)<br>
 ✨ [COLING 2027 论文截稿](https://2027.coling-iccl.org/)<br>
-✨ [NAACL 2027 论文截稿](https://2027.naacl.org/)
+✨ [NAACL 2027 论文截稿](https://2027.naacl.org/)<br>
+✨ [ICME 2027 论文截稿](https://2027.ieeeicme.org/)
 
 <!-- wta:latest:end -->
 
