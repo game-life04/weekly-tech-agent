@@ -6,13 +6,13 @@
   "start": "2026-11-30",
   "end": "2026-12-06",
   "title": "Amazon Ergo：面向软件工程的开源模型",
-  "generated_at": "2026-12-07T02:54:31Z",
+  "generated_at": "2026-12-07T09:49:21Z",
   "models": [
    "glm-4.7-flash"
   ],
   "prompt": "4f7b2f10",
-  "tries": 2,
-  "pending": 1,
+  "tries": 3,
+  "pending": 0,
   "club_period": {
    "start": "2026-11-30",
    "end": "2026-12-06"
@@ -488,6 +488,12 @@
     "cat": "opensource",
     "headline": "",
     "body": ""
+   },
+   "688d5411f69f": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Amazon Ergo：长时程任务推理模型",
+    "body": "亚马逊发布首个开放权重模型 Amazon Ergo，拥有 1.1 万亿参数，专为长时程任务和企业智能体设计。"
    },
    "2d199ee37cee": {
     "v": "4f7b2f10",
