@@ -1,0 +1,1300 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-07T17:01:13Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 427,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 56,
+   "error": "",
+   "seconds": 10.2
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.5
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 10.3
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.2
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: 读取超时：https://www.geekpark.net/rss",
+   "seconds": 12.5
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 1.7
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 4.3
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.9
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 1.8
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 42,
+   "error": "",
+   "seconds": 10.7
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 329,
+   "error": "",
+   "seconds": 31.7
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 25.1
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 36,
+   "error": "",
+   "seconds": 40.1
+  }
+ ],
+ "items": [
+  {
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-06T22:53:09Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 538.0,
+    "comments": 156.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50788769",
+    "llm_done": true
+   },
+   "id": "a8f1f92913b6",
+   "score": 8.34,
+   "title_zh": "Claude 现在会消耗你自己的 token 来为 Anthropic 准备错误报告",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-06T20:29:13Z",
+   "summary": "",
+   "heat": 0.979,
+   "weight": 0.6,
+   "metrics": {
+    "points": 438.0,
+    "comments": 447.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50787397",
+    "excerpt_tried": true,
+    "llm_done": true
+   },
+   "id": "e437693f8665",
+   "score": 8.18,
+   "title_zh": "NSA 正在权衡对 AI 驱动的密码学工作的限制",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "LLM UI smells and how to avoid them",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-06T13:36:11Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 1046.0,
+    "comments": 341.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50783703",
+    "excerpt_tried": true,
+    "evidence": "LLM UI Smells. GitHub Gist: instantly share code, notes, and snippets. Instantly share code, notes, and snippets. \"The worst thing you can have in cinema is an unmotivated camera move. If you're panning across a scene, you better be following something moving through it, and that thing must have importance to the story. Otherwise, it's just 'Look at me, I'm a director' bullshit. A dolly-zoom that doesn't convey vertigo is just a director showing off a trick.\" The exact same sickness has infected AI-generated software. LLMs constantly inject the digital equivalent of unmotivated camera moves: scroll parallax for the sake of parallax, ambient glowing purple orbs, glassmorphism blur filters, and gratuitous metadata eyebrows. This guide outlines why models generate UI slop, catalogues the lou…",
+    "llm_done": true
+   },
+   "id": "ad96c8e2ea51",
+   "score": 8.15,
+   "title_zh": "LLM UI 的坏味道及如何避免",
+   "summary_zh": "LLM 生成的软件常出现无动机的代码插入，就像电影中无意义的运镜。",
+   "tags": [
+    "UI设计",
+    "LLM"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-06T00:06:28Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 675.0,
+    "comments": 200.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50779419",
+    "excerpt_tried": true,
+    "evidence": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence. In Christopher Nolan's Memento , Leonard Shelby is set upon a seemingly impossible task. To find the man who killed his wife, despite the anterograde amnesia caused by a blow to his head. To maintain context with a memory that resets every so often, he uses polaroids, notes and tattoos. This reminds me of how we do agent memory. Models have anterograde amnesia. They can't form long term memories, and their state of the world is frozen to a training cutoff. To maintain context across sessions, we engineer memory systems that encode and retrieve information from the past. But how much engineering does a memory system need? Richard Sutton famously stated in The Bitter Lesson t…",
+    "llm_done": true
+   },
+   "id": "cb7ca2e39207",
+   "score": 7.91,
+   "title_zh": "智能体记忆的苦涩教训",
+   "summary_zh": "让智能体查询自身事件日志可在主要记忆基准测试中达到 SOTA。",
+   "tags": [
+    "智能体",
+    "记忆"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "source": "rss",
+   "section": "news",
+   "via": "MIT 科技评论",
+   "published": "2026-12-07T11:21:08Z",
+   "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0
+   },
+   "id": "91817ebf66da",
+   "score": 7.3,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "突发！OpenAI、Anthropic紧急声明，内部AI或威胁全网安全，两家急锁模型",
+   "url": "https://aiera.com.cn/2026/12/07/other/admin/127013/%e7%aa%81%e5%8f%91%ef%bc%81openai%e3%80%81anthropic%e7%b4%a7%e6%80%a5%e5%a3%b0%e6%98%8e%ef%bc%8c%e5%86%85%e9%83%a8ai%e6%88%96%e5%a8%81%e8%83%81%e5%85%a8%e7%bd%91%e5%ae%89%e5%85%a8%ef%bc%8c%e4%b8%a4/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-07T00:04:12Z",
+   "summary": "就在刚刚，OpenAI和Anthropic罕见联手，在官网上挂出了一份措辞完全一致的联合声明。",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "excerpt_tried": true
+   },
+   "id": "a38be4d67db2",
+   "score": 7.19,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Rubrics as Privileged Information for Open-Ended Generation",
+   "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+   "source": "rss",
+   "section": "news",
+   "via": "Apple 机器学习研究",
+   "published": "2026-12-07T00:00:00Z",
+   "summary": "On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has shown promise in verifiable domains like math, where hard privileged information (PI) in the form of ground-truth answers structurally constrains valid continuations. We extend OPSD to open-ended generation using soft PI in the form of rubrics that guide preferences but admit many valid responses. Rubrics have served as scalar rewards for reinforcement learning (RL); we show th…",
+   "heat": 0.65,
+   "weight": 0.65,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0
+   },
+   "id": "7b9660796a89",
+   "score": 6.91,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+   "url": "https://www.qbitai.com/2026/12/515845.html",
+   "source": "qbitai",
+   "section": "news",
+   "via": "量子位",
+   "published": "2026-12-07T09:22:45Z",
+   "summary": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM 近期，Anthropic公布了一项借助Claude模型发现的量子算法研究成果，引发行业对现代互联网密码安全基础的担忧。由于RSA、椭圆曲线等主流密码算法均依赖特定代数结构的计算复杂性，一旦这些难题被有效攻破，现有互联网安全体系将面临根本性挑战。 在这一背景下，不依赖特定代数结构的纯哈希密码学技术路线受到关注。纯哈希密码学主要依赖哈希函数的抗碰撞等安全性质，即使量子计算取得突破，对哈希算法的攻击效率提升也相对有限，还可以通过增加哈希值长度等方式进一步提升安全强度。 12月6日，蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM，为后量子时代安全方向提供了新的工程化实践路径。零知识证明虚拟机是一种可以在保护数据隐私的前提下，保障计算可信、结果可验证的计算系统，可用于区块链交易记账、数字身份验证等场景。 蚂蚁数科zkDTVM基于纯哈希算法构建，与依赖椭圆曲线等代数结构的传统密码方案不同，具备安全假设更少、无代数结构，易于审计等优势，在应对AI和量子计算带来的新型安全挑战方面，具备更强的安全韧性。 值得一提的是，通常而言纯哈希算法的高安全性会以牺牲部分性能为代价，但蚂蚁数科zkDTVM则在这一领域取得了突破，通过算法创新和工程优化，zkDTVM不止有更高的安全性，还兼顾了证明效率、硬件成本和验证轻量化等实际应用需求。 在今年由以太坊基金会发起的全球公开基准评测EthProofs中，zkDTVM在统一硬件和测试规则下，将区块证明时间提升至3.7秒，刷新此前4.2秒的纪录。EthProofs通过公开测试环境和可复现的证明流程，对不同zkVM的性能进行比较，其评测结果能够为行业提供具有参考价值的技术指标。 在硬件适配方面，zkDTVM也是首个在单张消费级显卡RTX 5090上达到以太坊实时证明标准的zk…"
+   },
+   "id": "5338f8ce4980",
+   "score": 6.68,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "评测，正在成为端侧AI的“最后一公里”",
+   "url": "https://www.qbitai.com/2026/12/515814.html",
+   "source": "qbitai",
+   "section": "news",
+   "via": "量子位",
+   "published": "2026-12-07T08:03:39Z",
+   "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能 2025年，中国AI手机、AI电脑等智能终端的年出货量首次突破1亿台；国家发展改革委在2026年7月进一步预测，这两类AI产品的销量将首次超过对应的非AI产品。同期，我国大模型日均调用量已达到“数百万亿次”量级。按Counterpoint的统计口径，2025年全球具备生成式AI能力的手机占比约36%，2026年将升至45%。 一端是Token产量的指数级膨胀，一端是Token消费场景的全面铺开。产业的注意力大多还停在“每Token成本能不能再降一个数量级”，但一条更靠前的瓶颈正在浮出水面： Token要在端侧真正变成可交付的AI能力，必须先过“评测”这一关。 一个被反复验证的事实是：端侧AI的竞争，早已不是“模型能不能塞进去”的问题。3B–7B轻量模型配合INT4量化、结构化剪枝与知识蒸馏，已经让6TOPS级NPU、8GB内存的主流设备跑起本地深度推理，断网也能完成长文档总结、多模态创作等复杂任务；而在同一颗芯片上同时叠加检测、分类、追踪、手势、语音等多类算法业务，也已成为端侧产品的常态。真正稀缺的，是 把这些能力在每一代设备、每一个版本上快速验证一遍的产能 。 中兴通讯给出的判断是： 评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能。 它决定了算法多快能上量、端侧设备有多少资源真正留给用户，以及一条AI产品线的端到端TCO里有多少被“验证”吃掉。 第一把，算法供给与验证产能的剪刀差。 端侧模型正在快速瘦身：参数量级向下走，能力却在上行，量化与蒸馏让同一颗NPU能承载的业务越来越多，模型侧“小步快跑”的节奏已经是周级、甚至天级。而验证侧的主流方式仍是人工上样、人工判读、手工记录。算法以“周”迭代，验证以“人日”推进——这条差距不会自己收敛。 第二把，端侧预算与验证开窗的剪刀差。 端侧是一…"
+   },
+   "id": "e5b2c83249b6",
+   "score": 6.66,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+   "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+   "source": "rss",
+   "section": "news",
+   "via": "The Decoder",
+   "published": "2026-12-07T16:09:36Z",
+   "summary": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright. By his account, Anthropic pursued a compromise anyway and drew fire from both opponents of regulation and AI safety advocates. The article Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules appeared first on The Decoder .",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0
+   },
+   "id": "739f1a57b1f7",
+   "score": 6.59,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+   "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+   "source": "rss",
+   "section": "opensource",
+   "via": "vLLM 博客",
+   "published": "2026-12-07T00:00:00Z",
+   "summary": "A sleeping vLLM engine now leaves 3 MiB per GPU, down from 16,730 MiB, with sleep in 3–6 s and wake in 4–7 s after the first cycle and accuracy unchanged. Built with NVIDIA and Alibaba Cloud.",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0
+   },
+   "id": "f92de3b40b1a",
+   "score": 7.67,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "heat": 1.0,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 12434.0
+   },
+   "extra": {
+    "language": "Rust",
+    "age_days": 4,
+    "llm_done": true
+   },
+   "id": "07711d037794",
+   "score": 7.5,
+   "title_zh": "",
+   "summary_zh": "这是一个为 AI 智能体构建的 1.2 MB 纯 Rust 无头 Blender 重写版。",
+   "tags": [
+    "开源工具",
+    "3D建模"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "heat": 0.866,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 1026.0,
+    "stars": 11431.0
+   },
+   "extra": {
+    "language": "Rust",
+    "llm_done": true
+   },
+   "id": "2eefd8cd9e84",
+   "score": 7.13,
+   "title_zh": "",
+   "summary_zh": "开源推理引擎可将模型分布在 GPU、内存和 SSD 上，在普通电脑上运行。",
+   "tags": [
+    "推理加速",
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "infiniflow/ragflow v1.1.0",
+   "url": "https://github.com/infiniflow/ragflow/releases/tag/v1.1.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-07T11:54:31Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## v1.1.0 Released on Dec 7, 2026 ### Highlights 1. UI redesign: The redesigned interface is easier to use. 2. Model support: Added support for MiniMax M3.1-Flash, MiniMax M4, Unlimited-OCR-2, and PaddleOCR-VL-1.8. 3. Integrations: Added 12 model providers and 3 web search providers. 4. Deployment: Added a standalone single process mode that simplifies deployment and uses fewer resources. ## What's Changed * fix(web): add missing skill space dialog i18n strings by @severus0044 in https://github.com/infiniflow/ragflow/pull/22111 * fix(embedding): isolate dataset fallbacks from cached model lookups by @6ba3i in https://github.com/infiniflow/ragflow/pull/22103 * feat(config): add ingestion-log config hook for EE ClickHouse sink by @xugangqiang in https://github.com/infiniflow/ragflow/pull/22105 * fix(parser): support remove_toc and remove_header_footer in DOCParser by @ccclucky in https://github.com/infiniflow/ragflow/pull/21988 * perf(ingestion): batch PurgeTask cache reclaim into a single DEL by @xugangqiang in https://github.com/infiniflow/ragflow/pull/22080 * feat(llm): add Nace as a decision model provider by @saruar-dev in https://github.com/infiniflow/ragflow/pull/21501 * fix(models): drop Claude sampling parameters the model rejects in the Go chat drivers by @pcbeingused33 in https://github.com/infiniflow/ragflow/pull/21651 * feat(connector): encrypt connector credentials at rest by @devYRPauli in https://github.com/infiniflow/ragflow/pull/20241 * fix(parser): normalize…",
+    "level": "minor",
+    "llm_score": 7.0
+   },
+   "id": "d56bc51a97c3",
+   "score": 7.08,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Autonomous Hacking Agent for Red Team",
+   "heat": 0.827,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 751.0,
+    "stars": 8359.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_done": true
+   },
+   "id": "f9ef35e86365",
+   "score": 6.93,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "tt-a1i/archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+   "heat": 0.821,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 713.0,
+    "stars": 105126.0
+   },
+   "extra": {
+    "language": "JavaScript",
+    "llm_done": true
+   },
+   "id": "4c39e73047dd",
+   "score": 6.91,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "openai/mcpfs",
+   "url": "https://github.com/openai/mcpfs",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "MCP Filesystem Tools",
+   "heat": 0.87,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 2887.0
+   },
+   "extra": {
+    "language": "Rust",
+    "age_days": 5,
+    "llm_done": true
+   },
+   "id": "8549c3e43789",
+   "score": 6.85,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "heat": 0.795,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 582.0,
+    "stars": 32940.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_done": true
+   },
+   "id": "7aa1007df31b",
+   "score": 6.78,
+   "title_zh": "",
+   "summary_zh": "Infisical 是一个开源平台，用于保护密钥、证书、访问权限和 AI 智能体。",
+   "tags": [
+    "开源工具",
+    "安全"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+   "url": "https://arxiv.org/abs/2612.04464",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-02T17:29:39Z",
+   "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, requiring agents to carry company procedures through dependent steps and maintain progress across responsibilities as new events arrive. We combine expert review and solvability checks with programmatic verification of business outcomes, prohibited actions, and temporal constraints. A workday is solved only when all required responsibilities are completed and no prohibited action occurs. Across 18 frontier models, Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon solves 55.4%, while 13 models remain below 20%. These results reveal a substantial gap between current frontier agents and the reliability required to carry out organizational work autonomously.",
+   "heat": 0.742,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 68.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/SecondAct-AI/ORGWorld"
+     ]
+    ]
+   },
+   "id": "dfc784289601",
+   "score": 6.47,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+   "url": "https://arxiv.org/abs/2612.07395",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-12-04T12:44:38Z",
+   "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilization. For training, our context-parallel system, MagiSparse, balances causal workloads and overlaps mask-aware, hierarchical KV communication with computation at low compute-unit cost. Deployed in every attention layer of MiniMax-M4, MSA2 reduces the per-token, per-layer KV cache by 4 times over Min…",
+   "heat": 0.667,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 44.0
+   },
+   "extra": {},
+   "id": "5d73ab577a47",
+   "score": 6.4,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "VoXtream3: Efficient Streaming Multilingual TTS",
+   "url": "https://arxiv.org/abs/2612.07804",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-04T16:53:33Z",
+   "summary": "We present VoXtream3, a zero-shot text-to-speech (TTS) model that speaks 80 languages and streams both its text input and its audio output. It extends the full-stream VoXtream models in two ways. First, a hybrid head generates the 32 codebooks of the Mimi codec in four steps per frame, three autoregressive steps and one mixture-of-Gaussians step that predicts the continuous latent of the remaining 28 codebooks, instead of one autoregressive step per codebook. Second, text is represented by phonemes of the International Phonetic Alphabet rather than by subwords: every phoneme is decomposed into a root and its stress, length, tone and articulation attributes, so that 157 root phonemes are shared by all languages, and a language embedding is added to every phoneme. Trained on 103.3k hours of speech, against 0.6M to more than 10M hours for comparable systems, VoXtream3 is competitive with much larger models on English, Chinese, multilingual and cross-lingual zero-shot benchmarks, and its character error rate is below 10% in 71 of the 72 FLEURS languages it was evaluated on. It generates speech 11 times faster than real time with a first-packet latency of 20 ms on a consumer GPU, runs in real time on a single CPU core, and keeps both intelligibility and the voice of the prompt over several minutes of speech. The code https://github.com/herimor/voxtream and the model https://huggingface.co/herimor/voxtream3 are available.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {},
+   "id": "8134a6975bb6",
+   "score": 4.61,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS",
+   "url": "https://arxiv.org/abs/2612.07608",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-04T15:00:56Z",
+   "summary": "Uzbek has open speech corpora, but little is known about how much single-speaker data a modern text-to-speech (TTS) system requires. Fine-tuning the pre-trained flow-matching model F5-TTS is compared with training VITS from scratch on nested 1-30-hour subsets of the FeruzaSpeech corpus under an identical update budget, with intelligibility measured by an Uzbek speech recognizer on 200 held-out sentences. With one hour of speech, averaged over three random subsets, fine-tuned F5-TTS reaches a character error rate (CER) of 1.96% and a word error rate (WER) of 8.24%, against 1.44% and 7.16% with 30 hours. VITS requires at least 2.5 hours and remains significantly less intelligible at every size, by 2.3 to 7.1 WER points, although it synthesizes 19 times faster. F5-TTS at every size and VITS at 30 hours outperform the public MMS-TTS model. The default silence trimming of a widely used TTS toolkit is shown to truncate sentences at long pauses, inflating one CER from 2.40% to 28.62%. A letter-level error analysis and the implications of the 2026 Uzbek alphabet reform are also presented. In a listening test, 19 native speakers rated the three systems as equally natural (MOS 3.62-3.78; recordings 4.08). The focus is empirical and practical.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {},
+   "id": "979a567b2a35",
+   "score": 4.59,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG",
+   "url": "https://arxiv.org/abs/2612.07423",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-12-04T13:00:06Z",
+   "summary": "Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We present EdgeVDB, an open-source embedded vector database written in C++17 with a single C interface used by Kotlin, Swift and Python bindings. Around an HNSW index it packages lexical (BM25) and structural ranking signals, a rule-based entity graph, an object and relation store, and device-to-device replication, in a 324 KB library. We evaluate the index on real sentence embeddings on four Android devices with processors from two vendors: a flagship (Snapdragon 8 Gen 3) and three mid-range chips. On all four, EdgeVDB is the fastest engine we tested at high recall. Over 57,638 vectors it reaches 0.994 recall@10 at a median of 0.48 ms per query on the flagship and 0.61 to 0.72 ms on the mid-range devices, which is 1.7 to 2.3 times faster than hnswlib and zvec at the same recall, 6 to 12 times faster than an exhaustive scan, and roughly two orders of magnitude faster than sqlite-vec. Two things make this possible. First, we document and quantify a pitfall in HNSW construction that mature libraries avoid but that is easy to introduce: when over-full neighbour lists are trimmed by distance alone, the long-range links kept by diversity-based selection are lost, and on tightly clustered data recall plateaus regardless of search effort. Second, we describe a low-memory incremental way to kee…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {},
+   "id": "28d7690e0ea2",
+   "score": 4.57,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [
+    "arXiv · 高效推理"
+   ],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-08",
+  "start": "2026-12-08",
+  "end": "2026-12-08",
+  "title": "LLM UI 的坏味道及如何避免",
+  "generated_at": "2026-12-07T17:01:13Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "",
+  "tries": 0,
+  "pending": 23,
+  "club_period": {
+   "start": "2026-12-07",
+   "end": "2026-12-07"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 12 个 PR、提交 14 次",
+    "when": "12月7日",
+    "date": "2026-12-07",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 5 个有人参与开发，共新增 PR 10 个、合并 12 个，提交 14 次，新增代码 2917 行、删除 278 行，7 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "hustsync.rs 合并 5 个 PR",
+    "when": "12月7日",
+    "date": "2026-12-07",
+    "body": "镜像站运维 SIG的 hustsync.rs 仓库新增 PR 3 个、合并 5 个、提交 5 次、新增代码 566 行，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/hustsync.rs",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "Open-Source-Dashboard 合并 2 个 PR",
+    "when": "12月7日",
+    "date": "2026-12-07",
+    "body": "数字基础设施维护 SIG的 Open-Source-Dashboard 仓库新增 PR 2 个、合并 2 个、提交 5 次、新增代码 1293 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/Open-Source-Dashboard",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "突发！OpenAI、Anthropic紧急声明，内部AI或威胁全网安全，两家急锁模型",
+    "when": "12月7日",
+    "date": "2026-12-07",
+    "body": "就在刚刚，OpenAI和Anthropic罕见联手，在官网上挂出了一份措辞完全一致的联合声明。",
+    "url": "https://aiera.com.cn/2026/12/07/other/admin/127013/%e7%aa%81%e5%8f%91%ef%bc%81openai%e3%80%81anthropic%e7%b4%a7%e6%80%a5%e5%a3%b0%e6%98%8e%ef%bc%8c%e5%86%85%e9%83%a8ai%e6%88%96%e5%a8%81%e8%83%81%e5%85%a8%e7%bd%91%e5%ae%89%e5%85%a8%ef%bc%8c%e4%b8%a4/",
+    "via": "新智元",
+    "id": "a38be4d67db2",
+    "ai": false
+   },
+   {
+    "cat": "domestic",
+    "headline": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+    "when": "12月7日",
+    "date": "2026-12-07",
+    "body": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM。",
+    "url": "https://www.qbitai.com/2026/12/515845.html",
+    "via": "量子位",
+    "id": "5338f8ce4980",
+    "ai": false
+   },
+   {
+    "cat": "domestic",
+    "headline": "评测，正在成为端侧AI的“最后一公里”",
+    "when": "12月7日",
+    "date": "2026-12-07",
+    "body": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能。",
+    "url": "https://www.qbitai.com/2026/12/515814.html",
+    "via": "量子位",
+    "id": "e5b2c83249b6",
+    "ai": false
+   },
+   {
+    "cat": "overseas",
+    "headline": "LLM UI 的坏味道及如何避免",
+    "when": "12月6日",
+    "date": "2026-12-06",
+    "body": "LLM 生成的软件常出现无动机的代码插入，就像电影中无意义的运镜。",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "via": "Hacker News",
+    "id": "ad96c8e2ea51",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "智能体记忆的苦涩教训",
+    "when": "12月6日",
+    "date": "2026-12-06",
+    "body": "让智能体查询自身事件日志可在主要记忆基准测试中达到 SOTA。",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "via": "Hacker News",
+    "id": "cb7ca2e39207",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "when": "12月7日",
+    "date": "2026-12-07",
+    "body": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the…",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "via": "MIT 科技评论",
+    "id": "91817ebf66da",
+    "ai": false
+   },
+   {
+    "cat": "overseas",
+    "headline": "Rubrics as Privileged Information for Open-Ended Generation",
+    "when": "12月7日",
+    "date": "2026-12-07",
+    "body": "On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has…",
+    "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+    "via": "Apple 机器学习研究",
+    "id": "7b9660796a89",
+    "ai": false
+   },
+   {
+    "cat": "overseas",
+    "headline": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state…",
+    "when": "12月8日",
+    "date": "2026-12-08",
+    "body": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose…",
+    "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+    "via": "The Decoder",
+    "id": "739f1a57b1f7",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+    "when": "12月7日",
+    "date": "2026-12-07",
+    "body": "A sleeping vLLM engine now leaves 3 MiB per GPU, down from 16,730 MiB, with sleep in 3–6 s and wake in 4–7 s after the…",
+    "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+    "via": "vLLM 博客",
+    "id": "f92de3b40b1a",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "infiniflow/ragflow v1.1.0",
+    "when": "12月7日",
+    "date": "2026-12-07",
+    "body": "次版本更新。",
+    "url": "https://github.com/infiniflow/ragflow/releases/tag/v1.1.0",
+    "via": "GitHub 版本发布",
+    "id": "d56bc51a97c3",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "wrong-nebula/sculta",
+    "when": "12月8日消息",
+    "date": "2026-12-08",
+    "body": "这是一个为 AI 智能体构建的 1.2 MB 纯 Rust 无头 Blender 重写版。",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "via": "GitHub 新项目",
+    "id": "07711d037794",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "magnitudedev/magnitude",
+    "when": "12月8日消息",
+    "date": "2026-12-08",
+    "body": "开源推理引擎可将模型分布在 GPU、内存和 SSD 上，在普通电脑上运行。",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "via": "GitHub Trending",
+    "id": "2eefd8cd9e84",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "BitterSecurity/Decepticon",
+    "when": "12月8日消息",
+    "date": "2026-12-08",
+    "body": "Autonomous Hacking Agent for Red Team。",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "via": "GitHub Trending",
+    "id": "f9ef35e86365",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Compan…",
+    "when": "12月8日消息",
+    "date": "2026-12-08",
+    "body": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to…",
+    "url": "https://arxiv.org/abs/2612.04464",
+    "via": "arXiv · 智能体",
+    "id": "dfc784289601",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontie…",
+    "when": "12月8日消息",
+    "date": "2026-12-08",
+    "body": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatical…",
+    "url": "https://arxiv.org/abs/2612.07395",
+    "via": "arXiv · 长上下文与检索",
+    "id": "5d73ab577a47",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "VoXtream3: Efficient Streaming Multilingual TTS",
+    "when": "12月8日消息",
+    "date": "2026-12-08",
+    "body": "We present VoXtream3, a zero-shot text-to-speech (TTS) model that speaks 80 languages and streams both its text input a…",
+    "url": "https://arxiv.org/abs/2612.07804",
+    "via": "arXiv · 语音",
+    "id": "8134a6975bb6",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Train…",
+    "when": "12月8日消息",
+    "date": "2026-12-08",
+    "body": "Uzbek has open speech corpora, but little is known about how much single-speaker data a modern text-to-speech (TTS) sys…",
+    "url": "https://arxiv.org/abs/2612.07608",
+    "via": "arXiv · 语音",
+    "id": "979a567b2a35",
+    "ai": false
+   },
+   {
+    "cat": "events",
+    "headline": "AAMAS 2027 论文截稿",
+    "when": "12月12日",
+    "date": "2026-12-12",
+    "body": "International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。",
+    "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICAPS 2027 论文截稿",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。",
+    "url": "https://icaps27.icaps-conference.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {}
+ }
+}

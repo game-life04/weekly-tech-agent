@@ -12,65 +12,70 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.07（周一）
+## 每日快讯 · 12.08（周二）
 
-> 今日 AI 与开源要闻 **17** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-07-kuaixun.md) · [公众号排版版](daily/2026/2026-12-07-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-07.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **20** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-08-kuaixun.md) · [公众号排版版](daily/2026/2026-12-08-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-08.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月7日 周一
-今日 AI 与开源要闻 17 条，3 分钟速读
+【每日科技快讯】12月8日 周二
+今日 AI 与开源要闻 20 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 2 个 PR、提交 5 次
-2. OpenAtomClub 合并 1 个 PR
-3. hustmirror-cli-pypi 合并 1 个 PR
+1. 开放原子开源俱乐部合并 12 个 PR、提交 14 次
+2. hustsync.rs 合并 5 个 PR
+3. Open-Source-Dashboard 合并 2 个 PR
 
 【国内动态】
-4. 腾讯开源数学研究助手
-→ 腾讯开源了让开源模型成为可靠数学研究助手的工具，旨在提升模型在数学领域的表现。
-5. 中电信发布Xing4.1-Preview大模型
-→ 中国电信发布Xing4.1-Preview大模型，基于昇腾超节点训练，支持1M上下文窗口。
+4. 突发！OpenAI、Anthropic紧急声明，内部AI或威胁全网安全，两家急锁模型
+→ 就在刚刚，OpenAI和Anthropic罕见联手，在官网上挂出了一份措辞完全一致的联合声明。
+5. 一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机
+→ 蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM。
+6. 评测，正在成为端侧AI的“最后一公里”
+→ 评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能。
 
 【海外动态】
-6. OpenAI和Anthropic发现密码学缺陷
-→ OpenAI和Anthropic在测试未发布模型时发现密码技术缺陷，已向美国政府报告。
-7. DeepMind发布Gemini Robotics 2.5模型
-→ DeepMind发布Gemini Robotics 2.5 VLA模型，提升机器人灵巧度、可靠性和学习速度，任务成功率提升30%–100%。
-8. 美国国家安全局拟限制AI密码学研究
-→ 美国国家安全局拟限制商用AI搜索加密漏洞的能力，要求重大发现需经审阅。
+7. LLM UI 的坏味道及如何避免
+→ LLM 生成的软件常出现无动机的代码插入，就像电影中无意义的运镜。
+8. 智能体记忆的苦涩教训
+→ 让智能体查询自身事件日志可在主要记忆基准测试中达到 SOTA。
+9. OpenAI’s chief scientist: “We must establish a stopping point”
+→ Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the…
+10. Rubrics as Privileged Information for Open-Ended Generation
+→ On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has…
+11. Anthropic CEO Amodei says an investor used "mafia-style threats" to fight state…
+→ Anthropic CEO Dario Amodei writes that an investor made "mafia-style" threats in 2024 to pressure the company to oppose…
 
 【开源项目】
-9. icm-architect：设计ICM工作区
-→ Agent 技能项目可将任何流程、想法或问题设计成 ICM 工作区，或将现有文件夹重构为 ICM。
-10. formal-papers：用AI验证数学论文
-→ 中山大学开源首个多智能体具身智能项目，推动多机器人协同技术发展。
-11. locally-uncensored：本地AI工作室
-→ 本地 AI 工作室提供聊天、图像和视频生成及编码代理，支持 Windows 和 Linux，无需云端。
-12. LangChain博客探讨工单系统对智能体的有效性
-→ LangChain博客探讨工单系统为何对智能体有效，取决于创建工单的主体是智能体还是人类。
-13. AI-For-Beginners：AI入门课程
-→ 微软开源的 AI 入门课程包含 12 周和 24 节课，旨在让所有人都能学习 AI 知识。
+12. vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB
+→ A sleeping vLLM engine now leaves 3 MiB per GPU, down from 16,730 MiB, with sleep in 3–6 s and wake in 4–7 s after the…
+13. infiniflow/ragflow v1.1.0
+→ 次版本更新。
+14. wrong-nebula/sculta
+→ 这是一个为 AI 智能体构建的 1.2 MB 纯 Rust 无头 Blender 重写版。
+15. magnitudedev/magnitude
+→ 开源推理引擎可将模型分布在 GPU、内存和 SSD 上，在普通电脑上运行。
+16. BitterSecurity/Decepticon
+→ Autonomous Hacking Agent for Red Team。
 
 【学术前沿】
-14. 大语言模型量化综述
-→ 综述文章提出统一框架，从表示、优化和系统视角刻画量化设计空间，为高效部署提供法则。
-15. LongMemOS：企业智能体长期记忆
-→ LongMemOS 是一个单可执行 Rust 确定性内存操作系统，采用零 LLM 写入路径实现高效持久化。
-16. LEAN框架实现RAG上下文压缩
-→ LEAN是一个轻量级目标对齐的上下文压缩框架，通过定制奖励设计和文档级推理，实现了高压缩率和极低延迟的RAG性能。
-17. GHA方法提升LLM量化效果
-→ 贪婪哈达玛对齐（GHA）是一种无需训练的简单方法，通过贪婪搜索构建有符号排列预处理器，在KV缓存量化中效果最佳。
+17. ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Compan…
+→ Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to…
+18. MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontie…
+→ Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatical…
+19. VoXtream3: Efficient Streaming Multilingual TTS
+→ We present VoXtream3, a zero-shot text-to-speech (TTS) model that speaks 80 languages and streams both its text input a…
+20. How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Train…
+→ Uzbek has open speech corpora, but little is known about how much single-speaker data a modern text-to-speech (TTS) sys…
 
 【活动预告】
 · 12月12日 AAMAS 2027 论文截稿
 · 12月15日 ICAPS 2027 论文截稿
 
-上周快讯（11.30–12.06）已出：https://github.com/game-life04/weekly-tech-agent/blob/main/weekly/2026-W49.md
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-07-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-08-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -80,47 +85,53 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 2 个 PR、提交 5 次**<br>12月6日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 4 个有人参与开发，共新增 PR 2 个、合并 2 个，提交 5 次，新增代码 229 行、删除 19 行，5 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 12 个 PR、提交 14 次**<br>12月7日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 5 个有人参与开发，共新增 PR 10 个、合并 12 个，提交 14 次，新增代码 2917 行、删除 278 行，7 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**OpenAtomClub 合并 1 个 PR**<br>12月6日，数字基础设施维护 SIG的 OpenAtomClub 仓库新增 PR 1 个、合并 1 个、提交 2 次、新增代码 4 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
+**hustsync.rs 合并 5 个 PR**<br>12月7日，镜像站运维 SIG的 hustsync.rs 仓库新增 PR 3 个、合并 5 个、提交 5 次、新增代码 566 行，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/hustsync.rs)）</sub>
 
-**hustmirror-cli-pypi 合并 1 个 PR**<br>12月6日，镜像站运维 SIG的 hustmirror-cli-pypi 仓库合并 1 个，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/hustmirror-cli-pypi)）</sub>
+**Open-Source-Dashboard 合并 2 个 PR**<br>12月7日，数字基础设施维护 SIG的 Open-Source-Dashboard 仓库新增 PR 2 个、合并 2 个、提交 5 次、新增代码 1293 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/Open-Source-Dashboard)）</sub>
 
 #### 国内动态
 
-**腾讯开源数学研究助手**<br>12月7日，腾讯开源了让开源模型成为可靠数学研究助手的工具，旨在提升模型在数学领域的表现。<br><sub>（来源：[Hacker News](https://hy.tencent.ai/research/hymath?langVersion=en)）</sub>
+**突发！OpenAI、Anthropic紧急声明，内部AI或威胁全网安全，两家急锁模型**<br>12月7日，就在刚刚，OpenAI和Anthropic罕见联手，在官网上挂出了一份措辞完全一致的联合声明。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/12/07/other/admin/127013/%e7%aa%81%e5%8f%91%ef%bc%81openai%e3%80%81anthropic%e7%b4%a7%e6%80%a5%e5%a3%b0%e6%98%8e%ef%bc%8c%e5%86%85%e9%83%a8ai%e6%88%96%e5%a8%81%e8%83%81%e5%85%a8%e7%bd%91%e5%ae%89%e5%85%a8%ef%bc%8c%e4%b8%a4/)）</sub>
 
-**中电信发布Xing4.1-Preview大模型**<br>12月7日，中国电信发布Xing4.1-Preview大模型，基于昇腾超节点训练，支持1M上下文窗口。<br><sub>（来源：[IT之家](https://www.ithome.com/1/037/804.htm)）</sub>
+**一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机**<br>12月7日，蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/515845.html)）</sub>
+
+**评测，正在成为端侧AI的“最后一公里”**<br>12月7日，评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/515814.html)）</sub>
 
 #### 海外动态
 
-**OpenAI和Anthropic发现密码学缺陷**<br>12月6日，OpenAI和Anthropic在测试未发布模型时发现密码技术缺陷，已向美国政府报告。<br><sub>（来源：[智东西](https://zhidx.com/p/617698.html)）</sub>
+**LLM UI 的坏味道及如何避免**<br>12月6日，LLM 生成的软件常出现无动机的代码插入，就像电影中无意义的运镜。<br><sub>（来源：[Hacker News](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)）</sub>
 
-**DeepMind发布Gemini Robotics 2.5模型**<br>12月6日，DeepMind发布Gemini Robotics 2.5 VLA模型，提升机器人灵巧度、可靠性和学习速度，任务成功率提升30%–100%。<br><sub>（来源：[InfoQ 中文](https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article)）</sub>
+**智能体记忆的苦涩教训**<br>12月6日，让智能体查询自身事件日志可在主要记忆基准测试中达到 SOTA。<br><sub>（来源：[Hacker News](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)）</sub>
 
-**美国国家安全局拟限制AI密码学研究**<br>12月7日，美国国家安全局拟限制商用AI搜索加密漏洞的能力，要求重大发现需经审阅。<br><sub>（来源：[IT之家](https://www.ithome.com/1/037/798.htm)）</sub>
+**OpenAI’s chief scientist: “We must establish a stopping point”**<br>12月7日，Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the…<br><sub>（来源：[MIT 科技评论](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)）</sub>
+
+**Rubrics as Privileged Information for Open-Ended Generation**<br>12月7日，On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has…<br><sub>（来源：[Apple 机器学习研究](https://machinelearning.apple.com/research/rubrics-privileged-information)）</sub>
+
+**Anthropic CEO Amodei says an investor used "mafia-style threats" to fight state…**<br>12月8日，Anthropic CEO Dario Amodei writes that an investor made "mafia-style" threats in 2024 to pressure the company to oppose…<br><sub>（来源：[The Decoder](https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/)）</sub>
 
 #### 开源项目
 
-**icm-architect：设计ICM工作区**<br>12月7日消息，Agent 技能项目可将任何流程、想法或问题设计成 ICM 工作区，或将现有文件夹重构为 ICM。<br><sub>（来源：[GitHub Trending](https://github.com/RinDig/icm-architect)）</sub>
+**vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB**<br>12月7日，A sleeping vLLM engine now leaves 3 MiB per GPU, down from 16,730 MiB, with sleep in 3–6 s and wake in 4–7 s after the…<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-07-sleep-whole-gpu)）</sub>
 
-**formal-papers：用AI验证数学论文**<br>12月7日，中山大学开源首个多智能体具身智能项目，推动多机器人协同技术发展。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/12/07/other/admin/126983/%e4%b8%96%e7%95%8c%e9%a6%96%e4%b8%aa%ef%bc%81%e4%b8%ad%e5%b1%b1%e5%a4%a7%e5%ad%a6%e5%bc%80%e6%ba%90%ef%bc%8c%e5%a4%9a%e6%99%ba%e8%83%bd%e4%bd%93%e5%85%b7%e8%ba%ab%e6%99%ba%e8%83%bd%e8%bf%88%e5%85%a5/)）</sub>
+**infiniflow/ragflow v1.1.0**<br>12月7日，次版本更新。<br><sub>（来源：[GitHub 版本发布](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)）</sub>
 
-**locally-uncensored：本地AI工作室**<br>12月7日消息，本地 AI 工作室提供聊天、图像和视频生成及编码代理，支持 Windows 和 Linux，无需云端。<br><sub>（来源：[GitHub Trending](https://github.com/PurpleDoubleD/locally-uncensored)）</sub>
+**wrong-nebula/sculta**<br>12月8日消息，这是一个为 AI 智能体构建的 1.2 MB 纯 Rust 无头 Blender 重写版。<br><sub>（来源：[GitHub 新项目](https://github.com/wrong-nebula/sculta)）</sub>
 
-**LangChain博客探讨工单系统对智能体的有效性**<br>12月7日，LangChain博客探讨工单系统为何对智能体有效，取决于创建工单的主体是智能体还是人类。<br><sub>（来源：[LangChain 博客](https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents)）</sub>
+**magnitudedev/magnitude**<br>12月8日消息，开源推理引擎可将模型分布在 GPU、内存和 SSD 上，在普通电脑上运行。<br><sub>（来源：[GitHub Trending](https://github.com/magnitudedev/magnitude)）</sub>
 
-**AI-For-Beginners：AI入门课程**<br>12月7日消息，微软开源的 AI 入门课程包含 12 周和 24 节课，旨在让所有人都能学习 AI 知识。<br><sub>（来源：[GitHub Trending](https://github.com/microsoft/AI-For-Beginners)）</sub>
+**BitterSecurity/Decepticon**<br>12月8日消息，Autonomous Hacking Agent for Red Team。<br><sub>（来源：[GitHub Trending](https://github.com/BitterSecurity/Decepticon)）</sub>
 
 #### 学术前沿
 
-**大语言模型量化综述**<br>12月7日消息，综述文章提出统一框架，从表示、优化和系统视角刻画量化设计空间，为高效部署提供法则。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.04985)）</sub>
+**ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Compan…**<br>12月8日消息，Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.04464)）</sub>
 
-**LongMemOS：企业智能体长期记忆**<br>12月7日消息，LongMemOS 是一个单可执行 Rust 确定性内存操作系统，采用零 LLM 写入路径实现高效持久化。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.04831)）</sub>
+**MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontie…**<br>12月8日消息，Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatical…<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.07395)）</sub>
 
-**LEAN框架实现RAG上下文压缩**<br>12月7日消息，LEAN是一个轻量级目标对齐的上下文压缩框架，通过定制奖励设计和文档级推理，实现了高压缩率和极低延迟的RAG性能。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.03679)）</sub>
+**VoXtream3: Efficient Streaming Multilingual TTS**<br>12月8日消息，We present VoXtream3, a zero-shot text-to-speech (TTS) model that speaks 80 languages and streams both its text input a…<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.07804)）</sub>
 
-**GHA方法提升LLM量化效果**<br>12月7日消息，贪婪哈达玛对齐（GHA）是一种无需训练的简单方法，通过贪婪搜索构建有符号排列预处理器，在KV缓存量化中效果最佳。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.01389)）</sub>
+**How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Train…**<br>12月8日消息，Uzbek has open speech corpora, but little is known about how much single-speaker data a modern text-to-speech (TTS) sys…<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.07608)）</sub>
 
 ### 活动预告
 
@@ -128,7 +139,7 @@
 
 **ICAPS 2027 论文截稿**<br>12月15日，International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。<br><sub>（来源：[会议官网](https://icaps27.icaps-conference.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月6日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-07 10:54（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月7日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-08 01:01（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 8 期 · 11.30–12.06
 
