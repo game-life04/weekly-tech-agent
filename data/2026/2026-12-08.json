@@ -568,13 +568,18 @@
    "weight": 0.55,
    "metrics": {},
    "extra": {
-    "llm_score": 8.0
+    "llm_score": 8.0,
+    "llm_done": true
    },
    "id": "91817ebf66da",
    "score": 7.3,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "OpenAI首席科学家：必须设定停止点",
+   "summary_zh": "OpenAI首席科学家Jakub Pachocki担忧AI军备竞赛可能导致失控系统。",
+   "tags": [
+    "行业动态",
+    "安全",
+    "OpenAI"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -591,13 +596,18 @@
    "metrics": {},
    "extra": {
     "llm_score": 8.0,
-    "excerpt_tried": true
+    "excerpt_tried": true,
+    "llm_done": true
    },
    "id": "a38be4d67db2",
    "score": 7.19,
-   "title_zh": "",
+   "title_zh": "突发！OpenAI、Anthropic紧急声明，内部AI或威胁全网安全，两家急锁模型",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "行业动态",
+    "安全",
+    "OpenAI"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -613,13 +623,18 @@
    "weight": 0.65,
    "metrics": {},
    "extra": {
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "7b9660796a89",
    "score": 6.91,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "论文提出将Rubrics作为特权信息用于开放式生成，扩展了OPSD方法。",
+   "tags": [
+    "论文",
+    "Apple",
+    "生成式AI"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -637,13 +652,18 @@
    "extra": {
     "llm_score": 7.0,
     "excerpt_tried": true,
-    "evidence": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM 近期，Anthropic公布了一项借助Claude模型发现的量子算法研究成果，引发行业对现代互联网密码安全基础的担忧。由于RSA、椭圆曲线等主流密码算法均依赖特定代数结构的计算复杂性，一旦这些难题被有效攻破，现有互联网安全体系将面临根本性挑战。 在这一背景下，不依赖特定代数结构的纯哈希密码学技术路线受到关注。纯哈希密码学主要依赖哈希函数的抗碰撞等安全性质，即使量子计算取得突破，对哈希算法的攻击效率提升也相对有限，还可以通过增加哈希值长度等方式进一步提升安全强度。 12月6日，蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM，为后量子时代安全方向提供了新的工程化实践路径。零知识证明虚拟机是一种可以在保护数据隐私的前提下，保障计算可信、结果可验证的计算系统，可用于区块链交易记账、数字身份验证等场景。 蚂蚁数科zkDTVM基于纯哈希算法构建，与依赖椭圆曲线等代数结构的传统密码方案不同，具备安全假设更少、无代数结构，易于审计等优势，在应对AI和量子计算带来的新型安全挑战方面，具备更强的安全韧性。 值得一提的是，通常而言纯哈希算法的高安全性会以牺牲部分性能为代价，但蚂蚁数科zkDTVM则在这一领域取得了突破，通过算法创新和工程优化，zkDTVM不止有更高的安全性，还兼顾了证明效率、硬件成本和验证轻量化等实际应用需求。 在今年由以太坊基金会发起的全球公开基准评测EthProofs中，zkDTVM在统一硬件和测试规则下，将区块证明时间提升至3.7秒，刷新此前4.2秒的纪录。EthProofs通过公开测试环境和可复现的证明流程，对不同zkVM的性能进行比较，其评测结果能够为行业提供具有参考价值的技术指标。 在硬件适配方面，zkDTVM也是首个在单张消费级显卡RTX 5090上达到以太坊实时证明标准的zk…"
+    "evidence": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM 近期，Anthropic公布了一项借助Claude模型发现的量子算法研究成果，引发行业对现代互联网密码安全基础的担忧。由于RSA、椭圆曲线等主流密码算法均依赖特定代数结构的计算复杂性，一旦这些难题被有效攻破，现有互联网安全体系将面临根本性挑战。 在这一背景下，不依赖特定代数结构的纯哈希密码学技术路线受到关注。纯哈希密码学主要依赖哈希函数的抗碰撞等安全性质，即使量子计算取得突破，对哈希算法的攻击效率提升也相对有限，还可以通过增加哈希值长度等方式进一步提升安全强度。 12月6日，蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM，为后量子时代安全方向提供了新的工程化实践路径。零知识证明虚拟机是一种可以在保护数据隐私的前提下，保障计算可信、结果可验证的计算系统，可用于区块链交易记账、数字身份验证等场景。 蚂蚁数科zkDTVM基于纯哈希算法构建，与依赖椭圆曲线等代数结构的传统密码方案不同，具备安全假设更少、无代数结构，易于审计等优势，在应对AI和量子计算带来的新型安全挑战方面，具备更强的安全韧性。 值得一提的是，通常而言纯哈希算法的高安全性会以牺牲部分性能为代价，但蚂蚁数科zkDTVM则在这一领域取得了突破，通过算法创新和工程优化，zkDTVM不止有更高的安全性，还兼顾了证明效率、硬件成本和验证轻量化等实际应用需求。 在今年由以太坊基金会发起的全球公开基准评测EthProofs中，zkDTVM在统一硬件和测试规则下，将区块证明时间提升至3.7秒，刷新此前4.2秒的纪录。EthProofs通过公开测试环境和可复现的证明流程，对不同zkVM的性能进行比较，其评测结果能够为行业提供具有参考价值的技术指标。 在硬件适配方面，zkDTVM也是首个在单张消费级显卡RTX 5090上达到以太坊实时证明标准的zk…",
+    "llm_done": true
    },
    "id": "5338f8ce4980",
    "score": 6.68,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+   "summary_zh": "蚂蚁链开源zkDTVM虚拟机，基于纯哈希算法，兼顾安全性与性能。",
+   "tags": [
+    "开源工具",
+    "密码学",
+    "蚂蚁链"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -661,13 +681,18 @@
    "extra": {
     "llm_score": 7.0,
     "excerpt_tried": true,
-    "evidence": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能 2025年，中国AI手机、AI电脑等智能终端的年出货量首次突破1亿台；国家发展改革委在2026年7月进一步预测，这两类AI产品的销量将首次超过对应的非AI产品。同期，我国大模型日均调用量已达到“数百万亿次”量级。按Counterpoint的统计口径，2025年全球具备生成式AI能力的手机占比约36%，2026年将升至45%。 一端是Token产量的指数级膨胀，一端是Token消费场景的全面铺开。产业的注意力大多还停在“每Token成本能不能再降一个数量级”，但一条更靠前的瓶颈正在浮出水面： Token要在端侧真正变成可交付的AI能力，必须先过“评测”这一关。 一个被反复验证的事实是：端侧AI的竞争，早已不是“模型能不能塞进去”的问题。3B–7B轻量模型配合INT4量化、结构化剪枝与知识蒸馏，已经让6TOPS级NPU、8GB内存的主流设备跑起本地深度推理，断网也能完成长文档总结、多模态创作等复杂任务；而在同一颗芯片上同时叠加检测、分类、追踪、手势、语音等多类算法业务，也已成为端侧产品的常态。真正稀缺的，是 把这些能力在每一代设备、每一个版本上快速验证一遍的产能 。 中兴通讯给出的判断是： 评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能。 它决定了算法多快能上量、端侧设备有多少资源真正留给用户，以及一条AI产品线的端到端TCO里有多少被“验证”吃掉。 第一把，算法供给与验证产能的剪刀差。 端侧模型正在快速瘦身：参数量级向下走，能力却在上行，量化与蒸馏让同一颗NPU能承载的业务越来越多，模型侧“小步快跑”的节奏已经是周级、甚至天级。而验证侧的主流方式仍是人工上样、人工判读、手工记录。算法以“周”迭代，验证以“人日”推进——这条差距不会自己收敛。 第二把，端侧预算与验证开窗的剪刀差。 端侧是一…"
+    "evidence": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能 2025年，中国AI手机、AI电脑等智能终端的年出货量首次突破1亿台；国家发展改革委在2026年7月进一步预测，这两类AI产品的销量将首次超过对应的非AI产品。同期，我国大模型日均调用量已达到“数百万亿次”量级。按Counterpoint的统计口径，2025年全球具备生成式AI能力的手机占比约36%，2026年将升至45%。 一端是Token产量的指数级膨胀，一端是Token消费场景的全面铺开。产业的注意力大多还停在“每Token成本能不能再降一个数量级”，但一条更靠前的瓶颈正在浮出水面： Token要在端侧真正变成可交付的AI能力，必须先过“评测”这一关。 一个被反复验证的事实是：端侧AI的竞争，早已不是“模型能不能塞进去”的问题。3B–7B轻量模型配合INT4量化、结构化剪枝与知识蒸馏，已经让6TOPS级NPU、8GB内存的主流设备跑起本地深度推理，断网也能完成长文档总结、多模态创作等复杂任务；而在同一颗芯片上同时叠加检测、分类、追踪、手势、语音等多类算法业务，也已成为端侧产品的常态。真正稀缺的，是 把这些能力在每一代设备、每一个版本上快速验证一遍的产能 。 中兴通讯给出的判断是： 评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能。 它决定了算法多快能上量、端侧设备有多少资源真正留给用户，以及一条AI产品线的端到端TCO里有多少被“验证”吃掉。 第一把，算法供给与验证产能的剪刀差。 端侧模型正在快速瘦身：参数量级向下走，能力却在上行，量化与蒸馏让同一颗NPU能承载的业务越来越多，模型侧“小步快跑”的节奏已经是周级、甚至天级。而验证侧的主流方式仍是人工上样、人工判读、手工记录。算法以“周”迭代，验证以“人日”推进——这条差距不会自己收敛。 第二把，端侧预算与验证开窗的剪刀差。 端侧是一…",
+    "llm_done": true
    },
    "id": "e5b2c83249b6",
    "score": 6.66,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "评测，正在成为端侧AI的“最后一公里”",
+   "summary_zh": "评测已成为端侧AI的关键产能，决定算法上量和资源分配。",
+   "tags": [
+    "行业动态",
+    "端侧AI",
+    "评测"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -683,13 +708,18 @@
    "weight": 0.5,
    "metrics": {},
    "extra": {
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "739f1a57b1f7",
    "score": 6.59,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "Anthropic CEO Amodei称有投资者用“黑手党式威胁”施压公司反对加州SB 1047法案。",
+   "tags": [
+    "行业动态",
+    "Anthropic",
+    "监管"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -705,13 +735,18 @@
    "weight": 0.7,
    "metrics": {},
    "extra": {
-    "llm_score": 8.0
+    "llm_score": 8.0,
+    "llm_done": true
    },
    "id": "f92de3b40b1a",
    "score": 7.67,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "vLLM引擎休眠后每GPU仅留3 MiB，唤醒时间3-6秒，准确率不变。",
+   "tags": [
+    "开源工具",
+    "推理加速",
+    "vLLM"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -787,13 +822,18 @@
    "extra": {
     "evidence": "## v1.1.0 Released on Dec 7, 2026 ### Highlights 1. UI redesign: The redesigned interface is easier to use. 2. Model support: Added support for MiniMax M3.1-Flash, MiniMax M4, Unlimited-OCR-2, and PaddleOCR-VL-1.8. 3. Integrations: Added 12 model providers and 3 web search providers. 4. Deployment: Added a standalone single process mode that simplifies deployment and uses fewer resources. ## What's Changed * fix(web): add missing skill space dialog i18n strings by @severus0044 in https://github.com/infiniflow/ragflow/pull/22111 * fix(embedding): isolate dataset fallbacks from cached model lookups by @6ba3i in https://github.com/infiniflow/ragflow/pull/22103 * feat(config): add ingestion-log config hook for EE ClickHouse sink by @xugangqiang in https://github.com/infiniflow/ragflow/pull/22105 * fix(parser): support remove_toc and remove_header_footer in DOCParser by @ccclucky in https://github.com/infiniflow/ragflow/pull/21988 * perf(ingestion): batch PurgeTask cache reclaim into a single DEL by @xugangqiang in https://github.com/infiniflow/ragflow/pull/22080 * feat(llm): add Nace as a decision model provider by @saruar-dev in https://github.com/infiniflow/ragflow/pull/21501 * fix(models): drop Claude sampling parameters the model rejects in the Go chat drivers by @pcbeingused33 in https://github.com/infiniflow/ragflow/pull/21651 * feat(connector): encrypt connector credentials at rest by @devYRPauli in https://github.com/infiniflow/ragflow/pull/20241 * fix(parser): normalize…",
     "level": "minor",
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "d56bc51a97c3",
    "score": 7.08,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "RAGFlow v1.1.0发布，新增UI设计、MiniMax模型支持及单进程部署模式。",
+   "tags": [
+    "开源工具",
+    "RAG",
+    "版本发布"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -1059,7 +1099,7 @@
   "start": "2026-12-08",
   "end": "2026-12-08",
   "title": "智能体记忆的苦涩教训",
-  "generated_at": "2026-12-08T06:28:46Z",
+  "generated_at": "2026-12-08T07:18:30Z",
   "models": [
    "glm-4.7-flash"
   ],
