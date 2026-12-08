@@ -1,52 +1,32 @@
 【每日科技快讯】12月8日 周二
-今日 AI 与开源要闻 20 条，3 分钟速读
+今日 AI 与开源要闻 12 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 12 个 PR、提交 14 次
-2. hustsync.rs 合并 5 个 PR
+1. 开放原子开源俱乐部合并 19 个 PR、提交 14 次
+2. hustsync.rs 合并 12 个 PR
 3. Open-Source-Dashboard 合并 2 个 PR
 
-【国内动态】
-4. 突发！OpenAI、Anthropic紧急声明，内部AI或威胁全网安全，两家急锁模型
-→ 就在刚刚，OpenAI和Anthropic罕见联手，在官网上挂出了一份措辞完全一致的联合声明。
-5. 一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机
-→ 蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM。
-6. 评测，正在成为端侧AI的“最后一公里”
-→ 评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能。
-
-【海外动态】
-7. LLM UI 的坏味道及如何避免
-→ LLM 生成的软件常出现无动机的代码插入，就像电影中无意义的运镜。
-8. 智能体记忆的苦涩教训
-→ 让智能体查询自身事件日志可在主要记忆基准测试中达到 SOTA。
-9. OpenAI’s chief scientist: “We must establish a stopping point”
-→ Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the…
-10. Rubrics as Privileged Information for Open-Ended Generation
-→ On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has…
-11. Anthropic CEO Amodei says an investor used "mafia-style threats" to fight state…
-→ Anthropic CEO Dario Amodei writes that an investor made "mafia-style" threats in 2024 to pressure the company to oppose…
-
 【开源项目】
-12. vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB
-→ A sleeping vLLM engine now leaves 3 MiB per GPU, down from 16,730 MiB, with sleep in 3–6 s and wake in 4–7 s after the…
-13. infiniflow/ragflow v1.1.0
-→ 次版本更新。
-14. wrong-nebula/sculta
+4. vLLM Sleep Now 释放GPU资源
+→ vLLM引擎休眠后每GPU仅剩3 MiB内存，唤醒时间在4-7秒，准确率不变。
+5. ragflow 发布 1.1.0 版本
+→ ragflow 发布 1.1.0 版本，包含界面重设计、新增模型支持及部署模式。
+6. wrong-nebula/sculta
 → 这是一个为 AI 智能体构建的 1.2 MB 纯 Rust 无头 Blender 重写版。
-15. magnitudedev/magnitude
+7. magnitudedev/magnitude
 → 开源推理引擎可将模型分布在 GPU、内存和 SSD 上，在普通电脑上运行。
-16. BitterSecurity/Decepticon
+8. BitterSecurity/Decepticon
 → Autonomous Hacking Agent for Red Team。
 
 【学术前沿】
-17. ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Compan…
-→ Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to…
-18. MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontie…
-→ Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatical…
-19. VoXtream3: Efficient Streaming Multilingual TTS
-→ We present VoXtream3, a zero-shot text-to-speech (TTS) model that speaks 80 languages and streams both its text input a…
-20. How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Train…
-→ Uzbek has open speech corpora, but little is known about how much single-speaker data a modern text-to-speech (TTS) sys…
+9. 智能体记忆的苦涩教训
+→ 让智能体查询自身事件日志可在主要记忆基准测试中达到 SOTA。
+10. ORGWorld：在真实公司环境中评测协作型 AI 智能体
+→ 现有智能体基准测试难以评估其在复杂组织环境下的可靠性。本文提出 ORGWorld，包含 56 个模拟公司环境，每个环境有 9 小时工作日、9 个业务系统和 15 个模拟同事。评测结果显示，Claude Fable 5.2 解决了 69.6% 的工作日，而 13 个前沿模型解决率低于 20%。
+11. MiniMax Sparse Attention 2：前沿规模下的高效长上下文建模
+→ 稀疏注意力在 GPU 上的实际效率受算术强度和硬件吞吐量影响。本文提出 MSA2，通过共享 KV MQA 和索引分支优化硬件利用率。在 MiniMax-M4 模型中，MSA2 将每层每 token 的 KV 缓存减少 4 倍，并开发了高效的稀疏注意力内核。
+12. VoXtream3：高效流式多语言语音合成
+→ VoXtream3 是一个零样本文本转语音模型，支持 80 种语言流式输入输出。
 
 【活动预告】
 · 12月12日 AAMAS 2027 论文截稿

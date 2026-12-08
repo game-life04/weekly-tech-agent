@@ -923,13 +923,18 @@
       "代码",
       "https://github.com/SecondAct-AI/ORGWorld"
      ]
-    ]
+    ],
+    "llm_done": true
    },
    "id": "dfc784289601",
    "score": 6.47,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "ORGWorld：在真实公司环境中评测协作型 AI 智能体",
+   "summary_zh": "现有智能体基准测试难以评估其在复杂组织环境下的可靠性。本文提出 ORGWorld，包含 56 个模拟公司环境，每个环境有 9 小时工作日、9 个业务系统和 15 个模拟同事。评测结果显示，Claude Fable 5.2 解决了 69.6% 的工作日，而 13 个前沿模型解决率低于 20%。",
+   "tags": [
+    "智能体",
+    "评测",
+    "长上下文"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -946,12 +951,18 @@
    "metrics": {
     "upvotes": 44.0
    },
-   "extra": {},
+   "extra": {
+    "llm_done": true
+   },
    "id": "5d73ab577a47",
    "score": 6.4,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "MiniMax Sparse Attention 2：前沿规模下的高效长上下文建模",
+   "summary_zh": "稀疏注意力在 GPU 上的实际效率受算术强度和硬件吞吐量影响。本文提出 MSA2，通过共享 KV MQA 和索引分支优化硬件利用率。在 MiniMax-M4 模型中，MSA2 将每层每 token 的 KV 缓存减少 4 倍，并开发了高效的稀疏注意力内核。",
+   "tags": [
+    "长上下文",
+    "推理加速",
+    "硬件优化"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -968,12 +979,18 @@
    "metrics": {
     "upvotes": 0.0
    },
-   "extra": {},
+   "extra": {
+    "llm_done": true
+   },
    "id": "8134a6975bb6",
    "score": 4.61,
-   "title_zh": "",
+   "title_zh": "VoXtream3：高效流式多语言语音合成",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "语音",
+    "多模态",
+    "流式"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -990,12 +1007,18 @@
    "metrics": {
     "upvotes": 0.0
    },
-   "extra": {},
+   "extra": {
+    "llm_done": true
+   },
    "id": "979a567b2a35",
    "score": 4.59,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "乌兹别克斯坦语音合成需要多少数据？F5-TTS 微调与 VITS 训练对比",
+   "summary_zh": "本文对比了在 FeruzaSpeech 语料库上微调 F5-TTS 与从头训练 VITS 所需的数据量。在 1 小时语音数据上，微调的 F5-TTS 字符错误率为 1.96%，30 小时数据下为 1.44%。VITS 至少需要 2.5 小时数据，且在所有数据量下可理解性均低于 F5-TTS。",
+   "tags": [
+    "语音",
+    "数据效率",
+    "评测"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -1012,12 +1035,18 @@
    "metrics": {
     "upvotes": 0.0
    },
-   "extra": {},
+   "extra": {
+    "llm_done": true
+   },
    "id": "28d7690e0ea2",
    "score": 4.57,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "EdgeVDB：324 KB 的设备端向量数据库",
+   "summary_zh": "EdgeVDB 是一个开源嵌入式向量数据库，仅 324 KB，支持离线检索。它在四款 Android 设备上测试，在 57,638 个向量上达到 0.994 的召回率@10，查询延迟为 0.48 ms 至 0.72 ms，比 hnswlib 快 1.7 至 2.3 倍，比全量扫描快 6 至 12 倍。",
+   "tags": [
+    "向量数据库",
+    "边缘计算",
+    "RAG"
+   ],
    "also_in": [
     "arXiv · 高效推理"
    ],
@@ -1029,14 +1058,14 @@
   "day": "2026-12-08",
   "start": "2026-12-08",
   "end": "2026-12-08",
-  "title": "LLM UI 的坏味道及如何避免",
-  "generated_at": "2026-12-07T17:01:13Z",
+  "title": "智能体记忆的苦涩教训",
+  "generated_at": "2026-12-08T06:28:46Z",
   "models": [
    "glm-4.7-flash"
   ],
-  "prompt": "",
-  "tries": 0,
-  "pending": 23,
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
   "club_period": {
    "start": "2026-12-07",
    "end": "2026-12-07"
@@ -1064,19 +1093,19 @@
   "entries": [
    {
     "cat": "club",
-    "headline": "开放原子开源俱乐部合并 12 个 PR、提交 14 次",
+    "headline": "开放原子开源俱乐部合并 19 个 PR、提交 14 次",
     "when": "12月7日",
     "date": "2026-12-07",
-    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 5 个有人参与开发，共新增 PR 10 个、合并 12 个，提交 14 次，新增代码 2917 行、删除 278 行，7 位贡献者参与。",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 5 个有人参与开发，共新增 PR 12 个、合并 19 个，提交 14 次，新增代码 2917 行、删除 278 行，7 位贡献者参与。",
     "url": "https://osd.openatom.club/",
     "via": "俱乐部开源仪表盘"
    },
    {
     "cat": "club",
-    "headline": "hustsync.rs 合并 5 个 PR",
+    "headline": "hustsync.rs 合并 12 个 PR",
     "when": "12月7日",
     "date": "2026-12-07",
-    "body": "镜像站运维 SIG的 hustsync.rs 仓库新增 PR 3 个、合并 5 个、提交 5 次、新增代码 566 行，2 位贡献者参与。",
+    "body": "镜像站运维 SIG的 hustsync.rs 仓库新增 PR 5 个、合并 12 个、提交 5 次、新增代码 566 行，2 位贡献者参与。",
     "url": "https://github.com/hust-open-atom-club/hustsync.rs",
     "via": "GitHub"
    },
@@ -1090,114 +1119,26 @@
     "via": "GitHub"
    },
    {
-    "cat": "domestic",
-    "headline": "突发！OpenAI、Anthropic紧急声明，内部AI或威胁全网安全，两家急锁模型",
-    "when": "12月7日",
-    "date": "2026-12-07",
-    "body": "就在刚刚，OpenAI和Anthropic罕见联手，在官网上挂出了一份措辞完全一致的联合声明。",
-    "url": "https://aiera.com.cn/2026/12/07/other/admin/127013/%e7%aa%81%e5%8f%91%ef%bc%81openai%e3%80%81anthropic%e7%b4%a7%e6%80%a5%e5%a3%b0%e6%98%8e%ef%bc%8c%e5%86%85%e9%83%a8ai%e6%88%96%e5%a8%81%e8%83%81%e5%85%a8%e7%bd%91%e5%ae%89%e5%85%a8%ef%bc%8c%e4%b8%a4/",
-    "via": "新智元",
-    "id": "a38be4d67db2",
-    "ai": false
-   },
-   {
-    "cat": "domestic",
-    "headline": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-    "when": "12月7日",
-    "date": "2026-12-07",
-    "body": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM。",
-    "url": "https://www.qbitai.com/2026/12/515845.html",
-    "via": "量子位",
-    "id": "5338f8ce4980",
-    "ai": false
-   },
-   {
-    "cat": "domestic",
-    "headline": "评测，正在成为端侧AI的“最后一公里”",
-    "when": "12月7日",
-    "date": "2026-12-07",
-    "body": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能。",
-    "url": "https://www.qbitai.com/2026/12/515814.html",
-    "via": "量子位",
-    "id": "e5b2c83249b6",
-    "ai": false
-   },
-   {
-    "cat": "overseas",
-    "headline": "LLM UI 的坏味道及如何避免",
-    "when": "12月6日",
-    "date": "2026-12-06",
-    "body": "LLM 生成的软件常出现无动机的代码插入，就像电影中无意义的运镜。",
-    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-    "via": "Hacker News",
-    "id": "ad96c8e2ea51",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "智能体记忆的苦涩教训",
-    "when": "12月6日",
-    "date": "2026-12-06",
-    "body": "让智能体查询自身事件日志可在主要记忆基准测试中达到 SOTA。",
-    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-    "via": "Hacker News",
-    "id": "cb7ca2e39207",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "OpenAI’s chief scientist: “We must establish a stopping point”",
-    "when": "12月7日",
-    "date": "2026-12-07",
-    "body": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the…",
-    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-    "via": "MIT 科技评论",
-    "id": "91817ebf66da",
-    "ai": false
-   },
-   {
-    "cat": "overseas",
-    "headline": "Rubrics as Privileged Information for Open-Ended Generation",
-    "when": "12月7日",
-    "date": "2026-12-07",
-    "body": "On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has…",
-    "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
-    "via": "Apple 机器学习研究",
-    "id": "7b9660796a89",
-    "ai": false
-   },
-   {
-    "cat": "overseas",
-    "headline": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state…",
-    "when": "12月8日",
-    "date": "2026-12-08",
-    "body": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose…",
-    "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
-    "via": "The Decoder",
-    "id": "739f1a57b1f7",
-    "ai": false
-   },
-   {
     "cat": "opensource",
-    "headline": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+    "headline": "vLLM Sleep Now 释放GPU资源",
     "when": "12月7日",
     "date": "2026-12-07",
-    "body": "A sleeping vLLM engine now leaves 3 MiB per GPU, down from 16,730 MiB, with sleep in 3–6 s and wake in 4–7 s after the…",
+    "body": "vLLM引擎休眠后每GPU仅剩3 MiB内存，唤醒时间在4-7秒，准确率不变。",
     "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
     "via": "vLLM 博客",
     "id": "f92de3b40b1a",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "infiniflow/ragflow v1.1.0",
+    "headline": "ragflow 发布 1.1.0 版本",
     "when": "12月7日",
     "date": "2026-12-07",
-    "body": "次版本更新。",
+    "body": "ragflow 发布 1.1.0 版本，包含界面重设计、新增模型支持及部署模式。",
     "url": "https://github.com/infiniflow/ragflow/releases/tag/v1.1.0",
     "via": "GitHub 版本发布",
     "id": "d56bc51a97c3",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
@@ -1234,47 +1175,47 @@
    },
    {
     "cat": "papers",
-    "headline": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Compan…",
+    "headline": "智能体记忆的苦涩教训",
+    "when": "12月6日",
+    "date": "2026-12-06",
+    "body": "让智能体查询自身事件日志可在主要记忆基准测试中达到 SOTA。",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "via": "Hacker News",
+    "id": "cb7ca2e39207",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "ORGWorld：在真实公司环境中评测协作型 AI 智能体",
     "when": "12月8日消息",
     "date": "2026-12-08",
-    "body": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to…",
+    "body": "现有智能体基准测试难以评估其在复杂组织环境下的可靠性。本文提出 ORGWorld，包含 56 个模拟公司环境，每个环境有 9 小时工作日、9 个业务系统和 15 个模拟同事。评测结果显示，Claude Fable 5.2 解决了 69.6% 的工作日，而 13 个前沿模型解决率低于 20%。",
     "url": "https://arxiv.org/abs/2612.04464",
     "via": "arXiv · 智能体",
     "id": "dfc784289601",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontie…",
+    "headline": "MiniMax Sparse Attention 2：前沿规模下的高效长上下文建模",
     "when": "12月8日消息",
     "date": "2026-12-08",
-    "body": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatical…",
+    "body": "稀疏注意力在 GPU 上的实际效率受算术强度和硬件吞吐量影响。本文提出 MSA2，通过共享 KV MQA 和索引分支优化硬件利用率。在 MiniMax-M4 模型中，MSA2 将每层每 token 的 KV 缓存减少 4 倍，并开发了高效的稀疏注意力内核。",
     "url": "https://arxiv.org/abs/2612.07395",
     "via": "arXiv · 长上下文与检索",
     "id": "5d73ab577a47",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "VoXtream3: Efficient Streaming Multilingual TTS",
+    "headline": "VoXtream3：高效流式多语言语音合成",
     "when": "12月8日消息",
     "date": "2026-12-08",
-    "body": "We present VoXtream3, a zero-shot text-to-speech (TTS) model that speaks 80 languages and streams both its text input a…",
+    "body": "VoXtream3 是一个零样本文本转语音模型，支持 80 种语言流式输入输出。",
     "url": "https://arxiv.org/abs/2612.07804",
     "via": "arXiv · 语音",
     "id": "8134a6975bb6",
-    "ai": false
-   },
-   {
-    "cat": "papers",
-    "headline": "How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Train…",
-    "when": "12月8日消息",
-    "date": "2026-12-08",
-    "body": "Uzbek has open speech corpora, but little is known about how much single-speaker data a modern text-to-speech (TTS) sys…",
-    "url": "https://arxiv.org/abs/2612.07608",
-    "via": "arXiv · 语音",
-    "id": "979a567b2a35",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "events",
@@ -1295,6 +1236,145 @@
     "via": "会议官网"
    }
   ],
-  "written": {}
+  "written": {
+   "a8f1f92913b6": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "e437693f8665": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "ad96c8e2ea51": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "cb7ca2e39207": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "91817ebf66da": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI首席科学家担忧AI军备竞赛",
+    "body": "OpenAI首席科学家Jakub Pachocki表达了对AI军备竞赛的担忧，认为不受控制的开发可能导致危险系统。"
+   },
+   "a38be4d67db2": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI与Anthropic紧急声明",
+    "body": "OpenAI和Anthropic罕见联手发布联合声明，但未提及具体内容。"
+   },
+   "7b9660796a89": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Apple研究：Rubrics作为特权信息",
+    "body": "Apple机器学习研究团队将Rubrics作为特权信息用于开放式生成，扩展了在线策略自蒸馏方法。"
+   },
+   "5338f8ce4980": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "蚂蚁链开源零知识证明虚拟机",
+    "body": "蚂蚁链开源zkDTVM，基于纯哈希算法构建，具备更强的安全韧性。"
+   },
+   "e5b2c83249b6": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "评测成为端侧AI的瓶颈",
+    "body": "评测已从研发末端工序变为与算力、模型并列的第三种产能，决定算法上量和资源分配。"
+   },
+   "739f1a57b1f7": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic CEO称投资者威胁",
+    "body": "Anthropic CEO Amodei称投资者曾使用“黑手党式威胁”施压公司反对加州安全规则。"
+   },
+   "f92de3b40b1a": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "vLLM Sleep Now 释放GPU资源",
+    "body": "vLLM引擎休眠后每GPU仅剩3 MiB内存，唤醒时间在4-7秒，准确率不变。"
+   },
+   "07711d037794": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": ""
+   },
+   "2eefd8cd9e84": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": ""
+   },
+   "d56bc51a97c3": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "ragflow 发布 1.1.0 版本",
+    "body": "ragflow 发布 1.1.0 版本，包含界面重设计、新增模型支持及部署模式。"
+   },
+   "f9ef35e86365": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": ""
+   },
+   "4c39e73047dd": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": ""
+   },
+   "8549c3e43789": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": ""
+   },
+   "7aa1007df31b": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": ""
+   },
+   "dfc784289601": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "5d73ab577a47": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "8134a6975bb6": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "VoXtream3：高效流式多语言语音合成",
+    "body": "VoXtream3 是一个零样本文本转语音模型，支持 80 种语言流式输入输出。"
+   },
+   "979a567b2a35": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "F5-TTS 微调优于 VITS 训练",
+    "body": "在 FeruzaSpeech 语料库上，微调 F5-TTS 所需数据量少于从头训练 VITS。"
+   },
+   "28d7690e0ea2": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "EdgeVDB：324 KB 设备端向量数据库",
+    "body": "EdgeVDB 是一个开源嵌入式向量数据库，支持离线检索，查询延迟低至 0.48 ms。"
+   }
+  }
  }
 }
