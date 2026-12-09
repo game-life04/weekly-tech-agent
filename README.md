@@ -12,50 +12,60 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.08（周二）
+## 每日快讯 · 12.09（周三）
 
-> 今日 AI 与开源要闻 **12** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-08-kuaixun.md) · [公众号排版版](daily/2026/2026-12-08-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-08.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **15** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-09-kuaixun.md) · [公众号排版版](daily/2026/2026-12-09-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-09.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月8日 周二
-今日 AI 与开源要闻 12 条，3 分钟速读
+【每日科技快讯】12月9日 周三
+今日 AI 与开源要闻 15 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 19 个 PR、提交 14 次
-2. hustsync.rs 合并 12 个 PR
-3. Open-Source-Dashboard 合并 2 个 PR
+1. 开放原子开源俱乐部合并 10 个 PR、提交 16 次
+2. hustsync.rs 合并 8 个 PR
+3. Open-Source-Dashboard 合并 1 个 PR
+
+【国内动态】
+4. Niantic Spatial 推出 Vega 3D 地图模型
+→ Niantic Spatial 推出 Vega 模型，能将照片和传感器数据转化为高精度 3D 地图。
+
+【海外动态】
+5. Cohere 发布 Transcribe 2 模型
+→ Cohere 发布 Transcribe 2 模型，支持实时转录，开源授权。
+6. Meta 发布 Muse Ember 1.1 模型
+→ Meta 发布 Muse Ember 1.1，成本降至一半，性价比反超 GPT-6 Luna。
 
 【开源项目】
-4. vLLM Sleep Now 释放GPU资源
-→ vLLM引擎休眠后每GPU仅剩3 MiB内存，唤醒时间在4-7秒，准确率不变。
-5. ragflow 发布 1.1.0 版本
-→ ragflow 发布 1.1.0 版本，包含界面重设计、新增模型支持及部署模式。
-6. wrong-nebula/sculta
-→ 这是一个为 AI 智能体构建的 1.2 MB 纯 Rust 无头 Blender 重写版。
-7. magnitudedev/magnitude
-→ 开源推理引擎可将模型分布在 GPU、内存和 SSD 上，在普通电脑上运行。
-8. BitterSecurity/Decepticon
-→ Autonomous Hacking Agent for Red Team。
+7. vLLM 发布 v0.35.0 版本
+→ vLLM v0.35.0 发布，支持 Kimi K3.1 Pro 等新模型。
+8. MinerU 发布 4.4.0 版本
+→ MinerU 4.4.0 新增长图与长页面 PDF 自适应分页功能。
+9. zword：AI代理反向工程引擎
+→ zword是为AI代理构建的反向工程引擎，可在几秒钟内反编译整个二进制文件。
+10. basalt：NVIDIA Blackwell推理引擎
+→ basalt是针对NVIDIA Blackwell架构优化的本地推理引擎。
+11. OpenCLI：让网站成为CLI
+→ OpenCLI让任何网站成为命令行界面并自动化登录，支持Claude Code、Cursor等AI代理。
 
 【学术前沿】
-9. 智能体记忆的苦涩教训
-→ 让智能体查询自身事件日志可在主要记忆基准测试中达到 SOTA。
-10. ORGWorld：在真实公司环境中评测协作型 AI 智能体
-→ 现有智能体基准测试难以评估其在复杂组织环境下的可靠性。本文提出 ORGWorld，包含 56 个模拟公司环境，每个环境有 9 小时工作日、9 个业务系统和 15 个模拟同事。评测结果显示，Claude Fable 5.2 解决了 69.6% 的工作日，而 13 个前沿模型解决率低于 20%。
-11. MiniMax Sparse Attention 2：前沿规模下的高效长上下文建模
-→ 稀疏注意力在 GPU 上的实际效率受算术强度和硬件吞吐量影响。本文提出 MSA2，通过共享 KV MQA 和索引分支优化硬件利用率。在 MiniMax-M4 模型中，MSA2 将每层每 token 的 KV 缓存减少 4 倍，并开发了高效的稀疏注意力内核。
-12. VoXtream3：高效流式多语言语音合成
-→ VoXtream3 是一个零样本文本转语音模型，支持 80 种语言流式输入输出。
+12. LoopMax：循环Transformer激进推测解码
+→ LoopMax提出新的推测解码框架，在三个循环Transformer上平均加速9.9倍。
+13. 3AGameFactory-GameBench：游戏开发基准
+→ 3AGameFactory-GameBench是一个全周期游戏基准，用于评估LLM构建完整复杂游戏的能力。
+14. Ai2 发布 SPECTER3 嵌入模型
+→ Ai2 发布 SPECTER3 嵌入模型家族及 SPECTER-Bench 评测基准。
+15. LoEI：具身智能等级框架
+→ LoEI是一个六级框架，描述了具身系统如何获取和保留能力，评估持续自主改进。
 
 【活动预告】
 · 12月12日 AAMAS 2027 论文截稿
 · 12月15日 ICAPS 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-08-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-09-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -65,33 +75,43 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 19 个 PR、提交 14 次**<br>12月7日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 5 个有人参与开发，共新增 PR 12 个、合并 19 个，提交 14 次，新增代码 2917 行、删除 278 行，7 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 10 个 PR、提交 16 次**<br>12月8日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 4 个有人参与开发，共新增 PR 4 个、合并 10 个，提交 16 次，新增代码 3269 行、删除 1003 行，6 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**hustsync.rs 合并 12 个 PR**<br>12月7日，镜像站运维 SIG的 hustsync.rs 仓库新增 PR 5 个、合并 12 个、提交 5 次、新增代码 566 行，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/hustsync.rs)）</sub>
+**hustsync.rs 合并 8 个 PR**<br>12月8日，镜像站运维 SIG的 hustsync.rs 仓库新增 PR 1 个、合并 8 个、提交 11 次、新增代码 3173 行，4 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/hustsync.rs)）</sub>
 
-**Open-Source-Dashboard 合并 2 个 PR**<br>12月7日，数字基础设施维护 SIG的 Open-Source-Dashboard 仓库新增 PR 2 个、合并 2 个、提交 5 次、新增代码 1293 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/Open-Source-Dashboard)）</sub>
+**Open-Source-Dashboard 合并 1 个 PR**<br>12月8日，数字基础设施维护 SIG的 Open-Source-Dashboard 仓库新增 PR 1 个、合并 1 个、提交 3 次、新增代码 93 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/Open-Source-Dashboard)）</sub>
+
+#### 国内动态
+
+**Niantic Spatial 推出 Vega 3D 地图模型**<br>12月9日，Niantic Spatial 推出 Vega 模型，能将照片和传感器数据转化为高精度 3D 地图。<br><sub>（来源：[MIT 科技评论](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/)）</sub>
+
+#### 海外动态
+
+**Cohere 发布 Transcribe 2 模型**<br>12月8日，Cohere 发布 Transcribe 2 模型，支持实时转录，开源授权。<br><sub>（来源：[Simon Willison](https://simonwillison.net/2026/Dec/7/transcribe-2/)）</sub>
+
+**Meta 发布 Muse Ember 1.1 模型**<br>12月9日，Meta 发布 Muse Ember 1.1，成本降至一半，性价比反超 GPT-6 Luna。<br><sub>（来源：[智东西](https://zhidx.com/p/618654.html)）</sub>
 
 #### 开源项目
 
-**vLLM Sleep Now 释放GPU资源**<br>12月7日，vLLM引擎休眠后每GPU仅剩3 MiB内存，唤醒时间在4-7秒，准确率不变。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-07-sleep-whole-gpu)）</sub>
+**vLLM 发布 v0.35.0 版本**<br>12月8日，vLLM v0.35.0 发布，支持 Kimi K3.1 Pro 等新模型。<br><sub>（来源：[GitHub 版本发布](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)）</sub>
 
-**ragflow 发布 1.1.0 版本**<br>12月7日，ragflow 发布 1.1.0 版本，包含界面重设计、新增模型支持及部署模式。<br><sub>（来源：[GitHub 版本发布](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)）</sub>
+**MinerU 发布 4.4.0 版本**<br>12月8日，MinerU 4.4.0 新增长图与长页面 PDF 自适应分页功能。<br><sub>（来源：[GitHub 版本发布](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.0-released)）</sub>
 
-**wrong-nebula/sculta**<br>12月8日消息，这是一个为 AI 智能体构建的 1.2 MB 纯 Rust 无头 Blender 重写版。<br><sub>（来源：[GitHub 新项目](https://github.com/wrong-nebula/sculta)）</sub>
+**zword：AI代理反向工程引擎**<br>12月9日消息，zword是为AI代理构建的反向工程引擎，可在几秒钟内反编译整个二进制文件。<br><sub>（来源：[GitHub 新项目](https://github.com/sai2fast/zword)）</sub>
 
-**magnitudedev/magnitude**<br>12月8日消息，开源推理引擎可将模型分布在 GPU、内存和 SSD 上，在普通电脑上运行。<br><sub>（来源：[GitHub Trending](https://github.com/magnitudedev/magnitude)）</sub>
+**basalt：NVIDIA Blackwell推理引擎**<br>12月9日消息，basalt是针对NVIDIA Blackwell架构优化的本地推理引擎。<br><sub>（来源：[GitHub Trending](https://github.com/jesdga95/basalt)）</sub>
 
-**BitterSecurity/Decepticon**<br>12月8日消息，Autonomous Hacking Agent for Red Team。<br><sub>（来源：[GitHub Trending](https://github.com/BitterSecurity/Decepticon)）</sub>
+**OpenCLI：让网站成为CLI**<br>12月9日消息，OpenCLI让任何网站成为命令行界面并自动化登录，支持Claude Code、Cursor等AI代理。<br><sub>（来源：[GitHub Trending](https://github.com/jackwener/OpenCLI)）</sub>
 
 #### 学术前沿
 
-**智能体记忆的苦涩教训**<br>12月6日，让智能体查询自身事件日志可在主要记忆基准测试中达到 SOTA。<br><sub>（来源：[Hacker News](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)）</sub>
+**LoopMax：循环Transformer激进推测解码**<br>12月8日，LoopMax提出新的推测解码框架，在三个循环Transformer上平均加速9.9倍。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.11533)）</sub>
 
-**ORGWorld：在真实公司环境中评测协作型 AI 智能体**<br>12月8日消息，现有智能体基准测试难以评估其在复杂组织环境下的可靠性。本文提出 ORGWorld，包含 56 个模拟公司环境，每个环境有 9 小时工作日、9 个业务系统和 15 个模拟同事。评测结果显示，Claude Fable 5.2 解决了 69.6% 的工作日，而 13 个前沿模型解决率低于 20%。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.04464)）</sub>
+**3AGameFactory-GameBench：游戏开发基准**<br>12月9日消息，3AGameFactory-GameBench是一个全周期游戏基准，用于评估LLM构建完整复杂游戏的能力。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.01413)）</sub>
 
-**MiniMax Sparse Attention 2：前沿规模下的高效长上下文建模**<br>12月8日消息，稀疏注意力在 GPU 上的实际效率受算术强度和硬件吞吐量影响。本文提出 MSA2，通过共享 KV MQA 和索引分支优化硬件利用率。在 MiniMax-M4 模型中，MSA2 将每层每 token 的 KV 缓存减少 4 倍，并开发了高效的稀疏注意力内核。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.07395)）</sub>
+**Ai2 发布 SPECTER3 嵌入模型**<br>12月9日，Ai2 发布 SPECTER3 嵌入模型家族及 SPECTER-Bench 评测基准。<br><sub>（来源：[Hugging Face 博客](https://huggingface.co/blog/allenai/specter3)）</sub>
 
-**VoXtream3：高效流式多语言语音合成**<br>12月8日消息，VoXtream3 是一个零样本文本转语音模型，支持 80 种语言流式输入输出。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.07804)）</sub>
+**LoEI：具身智能等级框架**<br>12月9日消息，LoEI是一个六级框架，描述了具身系统如何获取和保留能力，评估持续自主改进。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.05701)）</sub>
 
 ### 活动预告
 
@@ -99,7 +119,7 @@
 
 **ICAPS 2027 论文截稿**<br>12月15日，International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。<br><sub>（来源：[会议官网](https://icaps27.icaps-conference.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月7日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-08 15:18（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月8日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-09 12:06（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 8 期 · 11.30–12.06
 

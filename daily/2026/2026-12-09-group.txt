@@ -1,0 +1,46 @@
+【每日科技快讯】12月9日 周三
+今日 AI 与开源要闻 15 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 10 个 PR、提交 16 次
+2. hustsync.rs 合并 8 个 PR
+3. Open-Source-Dashboard 合并 1 个 PR
+
+【国内动态】
+4. Niantic Spatial 推出 Vega 3D 地图模型
+→ Niantic Spatial 推出 Vega 模型，能将照片和传感器数据转化为高精度 3D 地图。
+
+【海外动态】
+5. Cohere 发布 Transcribe 2 模型
+→ Cohere 发布 Transcribe 2 模型，支持实时转录，开源授权。
+6. Meta 发布 Muse Ember 1.1 模型
+→ Meta 发布 Muse Ember 1.1，成本降至一半，性价比反超 GPT-6 Luna。
+
+【开源项目】
+7. vLLM 发布 v0.35.0 版本
+→ vLLM v0.35.0 发布，支持 Kimi K3.1 Pro 等新模型。
+8. MinerU 发布 4.4.0 版本
+→ MinerU 4.4.0 新增长图与长页面 PDF 自适应分页功能。
+9. zword：AI代理反向工程引擎
+→ zword是为AI代理构建的反向工程引擎，可在几秒钟内反编译整个二进制文件。
+10. basalt：NVIDIA Blackwell推理引擎
+→ basalt是针对NVIDIA Blackwell架构优化的本地推理引擎。
+11. OpenCLI：让网站成为CLI
+→ OpenCLI让任何网站成为命令行界面并自动化登录，支持Claude Code、Cursor等AI代理。
+
+【学术前沿】
+12. LoopMax：循环Transformer激进推测解码
+→ LoopMax提出新的推测解码框架，在三个循环Transformer上平均加速9.9倍。
+13. 3AGameFactory-GameBench：游戏开发基准
+→ 3AGameFactory-GameBench是一个全周期游戏基准，用于评估LLM构建完整复杂游戏的能力。
+14. Ai2 发布 SPECTER3 嵌入模型
+→ Ai2 发布 SPECTER3 嵌入模型家族及 SPECTER-Bench 评测基准。
+15. LoEI：具身智能等级框架
+→ LoEI是一个六级框架，描述了具身系统如何获取和保留能力，评估持续自主改进。
+
+【活动预告】
+· 12月12日 AAMAS 2027 论文截稿
+· 12月15日 ICAPS 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-09-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。

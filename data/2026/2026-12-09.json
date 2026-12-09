@@ -1,0 +1,1465 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T04:06:15Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 470,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 63,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.7
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.8
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 2.7
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.6
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 4.8
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 11.7
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.7
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 3.0
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 1.9
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 41,
+   "error": "",
+   "seconds": 9.2
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 330,
+   "error": "",
+   "seconds": 24.4
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 20.0
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.7
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 34,
+   "error": "",
+   "seconds": 21.9
+  }
+ ],
+ "items": [
+  {
+   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-08T18:09:27Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 552.0,
+    "comments": 287.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50812001",
+    "excerpt_tried": true,
+    "evidence": "Researcher Kevin Bass linked 19 senators at a Jensen Huang hearing to $1.2 million in Anthropic-related political contributions. Independent researcher Kevin Bass identified $1,205,740 (£928,000) in Anthropic-related political contributions associated with 19 of the 23 Senate Banking Committee members who spoke during a hearing with NVIDIA chief executive Jensen Huang on 3 December. Bass said he compared Federal Election Commission (FEC) campaign finance records with federal lobbying disclosures. He attributed the contributions to people who listed Anthropic as their employer, the company's political action committee, AnthroPAC, and lobbyists named in its federal lobbying disclosures. He said almost all the contributions had been made in the previous 12 months. Bass's 3 December breakdown…",
+    "llm_done": true
+   },
+   "id": "f487ee02b891",
+   "score": 8.53,
+   "title_zh": "参议员在黄仁勋听证会上获120万美元Anthropic相关捐款",
+   "summary_zh": "",
+   "tags": [
+    "行业动态",
+    "政治捐款"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-08T14:48:53Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 730.0,
+    "comments": 508.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50809071",
+    "excerpt_tried": true,
+    "evidence": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program… Donald Knuth , the gnomic craftsman of the Art of Programming , gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Programming” . I’ve watched a few of these lectures — honestly without understanding much. I have the same hubris as almost everyone else who owns his books: I plan to read them, honestly I do, but after a few pages, my eyes grow heavy. I’ll do an exercise or two, and promise to pick it up again, when I have more time. It’s Don’s curse, I think, to have so few peers who can truly understand him, but it must be a blessing to have so many who truly want to. Anyway, I enjoy his books for their incident…",
+    "llm_done": true
+   },
+   "id": "8c11e351e5f5",
+   "score": 8.45,
+   "title_zh": "关于Donald Knuth讲座“Claude与计算机程序设计艺术”",
+   "summary_zh": "计算机程序设计艺术作者Donald Knuth发表了题为“Claude与计算机程序设计艺术”的年度圣诞讲座。",
+   "tags": [
+    "行业动态",
+    "讲座"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-08T18:00:00Z",
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "8e967e5ced16",
+   "score": 8.37,
+   "title_zh": "",
+   "summary_zh": "OpenAI 使用 Codex 协调漏洞响应，在补丁发布前测试防御。",
+   "tags": [
+    "漏洞响应",
+    "安全",
+    "OpenAI"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "State of AI, 2026",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-08T17:00:16Z",
+   "summary": "",
+   "heat": 0.945,
+   "weight": 0.6,
+   "metrics": {
+    "points": 355.0,
+    "comments": 125.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50810899",
+    "excerpt_tried": true,
+    "evidence": "A study of 3.1 quadrillion tokens What 3.1 quadrillion tokens say about how the world used AI this year. Each dot ≈ 1.4T tokens, gathered by model author’s October share It's trite to say there are decades where nothing happens and weeks where decades happen. In the week of December 1, 2025, OpenRouter processed 5.4 trillion tokens, with Grok 4.1 Fast leading all models at 652 billion. In the last full week of November 2026, 250 trillion tokens flowed through the platform. In fact, in every full week since September 28, OpenRouter has processed more tokens than in the entire year from December 2024 through November 2025. This massive expansion in token usage came from a number of underlying factors, but the advent of truly autonomous agents is first among them. There were glimmers of this…",
+    "llm_done": true
+   },
+   "id": "53c681398378",
+   "score": 8.23,
+   "title_zh": "",
+   "summary_zh": "OpenRouter在2025年12月1日的一周内处理了5.4万亿tokens，2026年11月最后一周处理了250万亿tokens。",
+   "tags": [
+    "行业动态",
+    "数据统计"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-08T19:57:30Z",
+   "summary": "",
+   "heat": 0.89,
+   "weight": 0.6,
+   "metrics": {
+    "points": 252.0,
+    "comments": 91.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50813672",
+    "excerpt_tried": true,
+    "evidence": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad Large language models are proving to be extraordinarily powerful instruments of scientific and mathematical discovery. Cryptography, and in particular cryptanalysis, is no exception. The events of the past several months have made this abundantly clear: AI-assisted cryptanalytic discoveries have already been deemed sufficiently serious to prompt urgent calls from the US government for migration away from widely deployed cryptography. In the wake of these discoveries, there have been increasingly sweeping proposals to restrict the use of LLMs for cryptographic research. What appears to have begun as internal restrictions at frontier AI laboratories has evolved into a matter of increasing government involveme…",
+    "llm_done": true
+   },
+   "id": "7becff9554c8",
+   "score": 8.03,
+   "title_zh": "加密研究限制LLM使用是不好的",
+   "summary_zh": "LLM在科学和数学发现中表现出色，限制其在密码学研究中的使用是不好的。",
+   "tags": [
+    "行业动态",
+    "密码学"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-08T08:00:00Z",
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "8bfc40e44e17",
+   "score": 7.68,
+   "title_zh": "Perplexity 用 Codex 和 Daybreak 构建安全 AI 搜索",
+   "summary_zh": "Perplexity 用户借助 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务，工程师使用 Codex 和 Daybreak 构建软件。",
+   "tags": [
+    "AI 搜索",
+    "Perplexity",
+    "工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "source": "rss",
+   "section": "news",
+   "via": "MIT 科技评论",
+   "published": "2026-12-08T17:00:00Z",
+   "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "cf3499ff50b4",
+   "score": 7.24,
+   "title_zh": "Pokémon Go 创作者打造镜像真实世界的 AI 模型",
+   "summary_zh": "Niantic Spatial 推出 Vega 模型，能将照片和传感器数据转化为高精度 3D 地图。",
+   "tags": [
+    "3D 地图",
+    "Niantic",
+    "空间 AI"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Meta最小模型斩杀GPT-6 Luna！比DeepSeek更便宜，网友直呼能打",
+   "url": "https://zhidx.com/p/618654.html",
+   "source": "rss",
+   "section": "news",
+   "via": "智东西",
+   "published": "2026-12-09T03:40:08Z",
+   "summary": "智东西 作者 | 王涵 编辑 | 心缘 智东西12月9日报道，今天凌晨，Meta推出其 最小、效率最高模型Muse Ember 1.1 ，基于Muse Ember 1.0构建，采用更高效的架构。官方称，新版本可将单次任务成本 降至Muse Ember的一半左右 。 一个月前，2026年11月10日，Meta发布Muse Ember，该模型有 100万Token上下文窗口 。彼时Meta创始人兼CEO马克·扎克伯格（Mark Zuckerberg）称该模型为Meta目前最小的模型。 在Artificial Analysis Intelligence Index上，Muse Ember 1.1 得分41 ，较Muse Ember 提升了5分 ， 反超Claude Haiku 5.5并大幅领先GPT-6 Luna 。 在性价比方面，Muse Ember 1.1（max） 每任务成本0.08美元 （约合人民币0.53元），约为Ember 1.0的 1/1.75 ，位于Intelligence Index与每任务成本的帕累托前沿上。与其同分的GPT-6.2 Sol（low）每任务成本为0.18…",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "537c500c438e",
+   "score": 7.03,
+   "title_zh": "",
+   "summary_zh": "Meta 发布 Muse Ember 1.1，成本降至一半，性价比反超 GPT-6 Luna。",
+   "tags": [
+    "模型发布",
+    "Meta",
+    "性价比"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "url": "https://huggingface.co/blog/allenai/specter3",
+   "source": "rss",
+   "section": "news",
+   "via": "Hugging Face 博客",
+   "published": "2026-12-08T20:06:21Z",
+   "summary": "",
+   "heat": 0.65,
+   "weight": 0.65,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "A Blog post by Ai2 on Hugging Face 📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code | 📊 Experimental Results Today, we’re introducing SPECTER3 , a family of embedding models for scientific papers and patents, alongside SPECTER-Bench, a collection of datasets and tasks for training and evaluating scientific search and patent retrieval systems. Embedding models turn text into numerical vectors that search systems can compare across a large corpus of papers, patents, and other documents. The systems judge relevance based on proximity between the vectors, so better embeddings lead the systems to return more relevant documents. SPECTER3 adapts modern large language model–based embedders and their training approaches to the kinds of searches scientists – and the AI research agents they use – regularl…",
+    "llm_done": true
+   },
+   "id": "7b67e495f780",
+   "score": 6.99,
+   "title_zh": "SPECTER3：科学搜索与专利检索的嵌入模型",
+   "summary_zh": "Ai2 发布 SPECTER3 嵌入模型家族及 SPECTER-Bench 评测基准。",
+   "tags": [
+    "嵌入模型",
+    "科学检索",
+    "专利"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "source": "rss",
+   "section": "news",
+   "via": "Simon Willison",
+   "published": "2026-12-07T21:46:56Z",
+   "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone t…",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_done": true
+   },
+   "id": "1e0f6d22f6c1",
+   "score": 6.89,
+   "title_zh": "Cohere Transcribe 2 实时转录模型",
+   "summary_zh": "Cohere 发布 Transcribe 2 模型，支持实时转录，开源授权。",
+   "tags": [
+    "语音识别",
+    "Cohere",
+    "开源"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "sai2fast/zword",
+   "url": "https://github.com/sai2fast/zword",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "heat": 0.991,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 1404.0
+   },
+   "extra": {
+    "language": "Rust",
+    "age_days": 1,
+    "llm_done": true
+   },
+   "id": "5c548928143d",
+   "score": 7.45,
+   "title_zh": "",
+   "summary_zh": "为AI代理构建的反向工程引擎，可在几秒钟内反编译整个二进制文件。",
+   "tags": [
+    "开源工具",
+    "逆向工程"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "vllm-project/vllm v0.35.0",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-08T11:07:57Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "# v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701); Tencent HY4 and HY4 Flash with multimodal support, DFly speculative decoding, and ROCm MI355X enablement (#68296, #68875, #68839, #70300); Thinking Machines Inkling 2 Small (594B-A17B, 1M context, DSpark) and Inkling 2 Mini across Blackwell, Hopper, Ada, Ampere, and Rubin (#67325, #67880, #69028, #69165, #70185); NVIDIA Nemotron Shortcut (text, MTP, vision-language) (#68198) and Nemotron Labs Diffusion 3B/8B (#58387); Liquid AI LFM3-Omni (#65829); MiniCPM5-15B-A2.5B (#69127); IBM Granite Docling (#66581); ShieldGemma 2 for `/classify` (#68447); Base Labs mammoth-1 and elephant-1 (#63114); OmniASR (#69683) and Youtu-LLM (#69689) via the Transformers backend; plus DeepSeek-V4.1 support on A100 (SM80) and H100 (SM90) (#66497). * **Python 3.14, CUDA 13.2, and ROCm 10.1**: all release Docker images (CUDA, ROCm, XPU, CPU) move from Python 3.12 to Python 3.14 by default (#68457); the default CUDA build moves from CUDA 13.0 to CUDA 13.2.1 with FlashInfer 0.7.6.post1 (#55387, #70075, #71868); and ROCm release images and wheels upgrade to ROCm 10.1 with AITER v0.1.30.post2 and MORI v1.2.4 (#62536, #69442). * **Major NVIDIA decode and prefill speedups**: GLM-5.3-Flash enables `latency_special…",
+    "level": "minor",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "5e0cb130892f",
+   "score": 6.97,
+   "title_zh": "",
+   "summary_zh": "vLLM v0.35.0 发布，支持 Kimi K3.1 Pro 等新模型。",
+   "tags": [
+    "推理加速",
+    "vLLM",
+    "模型发布"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "opendatalab/MinerU mineru-4.4.0-released",
+   "url": "https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.0-released",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-08T08:17:33Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## 4.4.0 - **新增长图与长页面 PDF 自适应分页**：自动将网页长截图等纵向长图和超长 PDF 页面切分为接近常规页面比例的多页后再解析。原生 PDF 优先矢量切分，保留文字层与图形；超高表格在完整行边界处分割。命令行、WebUI、API 与 Doclib 统一使用分页结果，WebUI 的预览与双向溯源自动切换到实际解析的 PDF。 - **改善布局检测**：PP-DocLayoutV2 的 Torch 与 ONNX 后端统一使用 Pillow Lanczos 缩放，提高跨后端结果一致性；多个独立子表已覆盖整体表格框时过滤外层总框，减少表格重复输出。 - **修复公式定界符配对**：修复公式识别结果中 `\\left`/`\\right` 跨花括号分组的配对和数量失衡问题，保留可见分隔符及其上下标，减少公式渲染失败。 - **提升 Router 长时间运行稳定性**：修复任务租约续期导致的 HTTP 连接池耗尽，为续期请求设置读取期限，并将 worker 健康探测隔离到独立连接池，避免高负载下服务失去响应。API 客户端未指定页范围时不再提交空的 `page_range`。 - **兼容 Transformers 5.26+**：加载布局模型时关闭默认启用的 Hub kernels，避免离线或受限网络环境下在线校验失败。 - **改版文档站**：重新设计文档站主题，新增在线演示选择页，完善快速开始与 Windows 安装指南；WebUI 页头新增文档入口。 **依赖更新**：DocVortex 最低版本提升至 `0.8.1`；vLLM 版本范围调整为 `>=0.29.0,<0.31.0`，Docker 基础镜像更新至 `vllm/vllm-openai:v0.30.0`。 **兼容性提示**：长页面分页默认开启，可设置 `MINERU_LONG_PAGE_PAGINATION=off` 关闭，或通过 `MINERU_LONG_PAGE_MAX_HEIGHT_PX` 调整单页高度上限（默认 `3400`）。发生分页时，Tasks 默认结果包附带 `pagination/source.pdf` 与 `pagination/plan.json`，记录实际解析的 PDF 及其与源页的映射。Docker 镜像的 GPU 要求提升至 Turing 及以上架构（Compute Capability ≥ 7.5）。 --- ## 4.4.0 - **Adaptive pagination for long images and long PDF pages**: Automatically split tall images such as long web screenshots and overly long PDF pages into multiple pages with near-standard proportions before parsing. Native PDFs are split as vectors first, preserving the text layer and graphics, and very tall tables are split at complete row boundaries. The CLI, WebUI, API, and Doclib all use the paginated result, and WebUI preview and bidirectional source tra…",
+    "level": "minor",
+    "llm_done": true
+   },
+   "id": "640cc0ccaf39",
+   "score": 6.85,
+   "title_zh": "",
+   "summary_zh": "MinerU 4.4.0 新增长图与长页面 PDF 自适应分页功能。",
+   "tags": [
+    "开源工具",
+    "文档解析",
+    "PDF"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Local inference engine optimized for NVIDIA Blackwell",
+   "heat": 0.803,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 618.0,
+    "stars": 4669.0
+   },
+   "extra": {
+    "language": "C++",
+    "llm_done": true
+   },
+   "id": "84f2ab37d351",
+   "score": 6.81,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "jackwener/OpenCLI",
+   "url": "https://github.com/jackwener/OpenCLI",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+   "heat": 0.794,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 575.0,
+    "stars": 32854.0
+   },
+   "extra": {
+    "language": "JavaScript",
+    "llm_done": true
+   },
+   "id": "8ad71e0647e8",
+   "score": 6.77,
+   "title_zh": "",
+   "summary_zh": "让任何网站成为CLI并自动化登录的Chrome，支持Claude Code、Cursor、MCP等AI代理。",
+   "tags": [
+    "开源工具",
+    "浏览器自动化"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "QwinkleTee/fastsh",
+   "url": "https://github.com/QwinkleTee/fastsh",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+   "heat": 0.838,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 916.0
+   },
+   "extra": {
+    "language": "Rust",
+    "age_days": 2,
+    "llm_done": true
+   },
+   "id": "916bd92810c8",
+   "score": 6.69,
+   "title_zh": "",
+   "summary_zh": "Fast native Windows 10/11命令运行器、智能网页提取器和MCP服务器。",
+   "tags": [
+    "开源工具",
+    "命令行"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "open-webui/open-webui v0.14.0",
+   "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-07T23:23:39Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "### Added - **Sharing with teams.** Share a project folder, model or knowledge base with a team, then pin it on the team’s overview so members can find it. When an admin enables Teams and grants creation access, people can create public or invite-only teams. Owners can organize subteams. [#17858](https://github.com/open-webui/open-webui/issues/17858) - **Programmable automations.** Set up a scheduled check that only calls a model when something changes. Its Python action can read a value with an approved tool, compare it with the last run and save the new value for next time. A run triggered by an external service through a webhook uses the owner’s access too. [#35382](https://github.com/open-webui/open-webui/pull/35382), [#35384](https://github.com/open-webui/open-webui/pull/35384), [#35378](https://github.com/open-webui/open-webui/issues/35378), [#35379](https://github.com/open-webui/open-webui/issues/35379) - **Faster chat tabs in Safari.** Folder chats appear sooner in Safari when you already have several tabs open. In testing, the first frame of the third through eighth chat appeared in 0.6–0.8 seconds, down from 1.1–2.0. With eight tabs open, putting the cursor in the message box took 1–4 milliseconds, down from 227–410. [#35696](https://github.com/open-webui/open-webui/pull/35696), [#35703](https://github.com/open-webui/open-webui/pull/35703), [#35689](https://github.com/open-webui/open-webui/pull/35689), [#35205](https://github.com/open-webui/open-webui/pull/35205),…",
+    "level": "minor",
+    "llm_done": true
+   },
+   "id": "eb350dddac22",
+   "score": 6.67,
+   "title_zh": "",
+   "summary_zh": "Open WebUI v0.14.0 新增团队共享和可编程自动化功能。",
+   "tags": [
+    "开源工具",
+    "协作",
+    "自动化"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Building Persistent Agents",
+   "url": "https://www.langchain.com/blog/building-persistent-agents",
+   "source": "rss",
+   "section": "opensource",
+   "via": "LangChain 博客",
+   "published": "2026-12-08T19:24:53Z",
+   "summary": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.",
+   "heat": 0.6,
+   "weight": 0.6,
+   "metrics": {},
+   "extra": {
+    "llm_done": true
+   },
+   "id": "f28a57e6ab2e",
+   "score": 6.56,
+   "title_zh": "",
+   "summary_zh": "LangChain 探讨如何构建持久化智能体。",
+   "tags": [
+    "智能体",
+    "LangChain",
+    "持久化"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+   "url": "https://arxiv.org/abs/2612.11533",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-07T17:23:36Z",
+   "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding can mitigate this bottleneck by using a fast draft model whose outputs are verified in parallel by the target LLM, but mismatches between draft predictions and the full-depth target can shorten the accepted prefix and limit speedups. In this paper, we introduce LoopMax, a new speculative decoding framework designed specifically for looped Transformers. Our core idea is to reuse the target model's pretrained weights and final-loop prefix KV cache to draft multiple tokens in parallel at shallow depth. We also introduce speculative verification across recurrent depths in looped transformers, which allows the drafter to propose several blocks for a single full-depth verification pass and substantially increases the mean acceptance length. Across three looped transformers and seven benchmarks, LoopMax accelerates auto-regressive decoding by 9.9x on average, achieving 1.9x the speedup of DFlash and 2.8x that of LoopSpec. Its mean acceptance length exceeds 16 tokens, 2.8x and 3.5x those of DFlash and LoopSpec, respectively.",
+   "heat": 0.734,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 65.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/haiquanlu/LoopMax"
+     ]
+    ],
+    "llm_done": true
+   },
+   "id": "1bed599da106",
+   "score": 7.28,
+   "title_zh": "LoopMax：循环Transformer的激进推测解码",
+   "summary_zh": "LoopMax针对循环Transformer解码延迟高的问题，提出一种新的推测解码框架。它利用目标模型的预训练权重和最终循环前缀KV缓存并行生成多个标记，并通过跨循环深度的推测验证提高接受长度。实验显示，LoopMax在三个循环Transformer和七个基准测试上平均加速9.9倍。",
+   "tags": [
+    "推理加速",
+    "Transformer"
+   ],
+   "also_in": [
+    "Hugging Face 热门论文"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+   "url": "https://arxiv.org/abs/2612.01413",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-01T00:00:00Z",
+   "summary": "Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation increasingly promising. However, whether current systems can build a complete, complex game remains unclear, as the long production pipeline makes end-to-end evaluation difficult and existing benchmarks cover only short or narrowly scoped game-generation tasks. We present 3AGameFactory-GameBench, a full-cycle game benchmark and, to our knowledge, the first to evaluate the capability of current models to build games across the entire production pipeline. Rather than judging only the final outcome, 3AGameFactory-GameBench decomposes game production into three stages: white-box construction, standalone asset generation, and playtesting with refinement. This design enables stage-level diagnosis while retaining the final integrated game as the ultimate evaluation target. We construct multiple complex game-production cases that cover a wide range of assets and refinement tests, and evaluate LLM-based agents and state-of-the-art generative models at each stage. Our results show that current systems remain far from reliably producing complete games: reference consistency remains generally weak, while white-box quality varies substantially across models. Moreover, high-quality standalone assets do not guarantee successful integration into a playable game. We hope 3AGameFactory-GameBench provides a foundation for diagnosing bottlenecks and guiding future research on full-…",
+   "heat": 0.72,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 60.0
+   },
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "663e50656fd5",
+   "score": 7.01,
+   "title_zh": "3AGameFactory-GameBench：评估LLM游戏开发能力的基准",
+   "summary_zh": "3AGameFactory-GameBench是一个全周期游戏基准，旨在评估当前模型构建完整复杂游戏的能力。它将游戏生产分解为白盒构建、独立资产生成和带精炼的测试三个阶段。结果显示，当前系统在生成完整游戏方面仍存在困难，参考一致性较弱，且高质量独立资产不一定能成功集成到可玩游戏中。",
+   "tags": [
+    "游戏开发",
+    "评测"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+   "url": "https://arxiv.org/abs/2612.05701",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-03T00:00:00Z",
+   "summary": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later behavior even when the underlying model weights stay fixed. Our evaluation protocol measures gains on tasks held out from practice across operating periods, using a matched control with the updated weights, skills, or memory held fixed to estimate the effect of the update. A reporting template traces each retained update to its source and records the human effort involved in practice, resets, and approval. We audited public evidence for 24 selected systems. The reports document different parts of the learning cycle, from months of experience collection to skill gains within individual sessions. No system in the sample had public evidence that met the full criteria for sustained autonomous improvement, mainly because physical runs were short or lacked matched controls. The roadmap proposes experiments to compare learning in service with further offline training, test retention of earlier skills through self-initiated learning cycles, and assess revised learning procedures on fresh learners facing unfamiliar tasks. The comparisons account for computation, robot time, an…",
+   "heat": 0.883,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 153.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/Roban-AI/levels-of-embodied-intelligence"
+     ]
+    ],
+    "llm_done": true
+   },
+   "id": "22c282178632",
+   "score": 6.45,
+   "title_zh": "具身智能等级：迈向自进化机器人的愿景与路线图",
+   "summary_zh": "LoEI是一个六级框架，描述了部署的具身系统如何获取和保留能力。它评估了操作经验如何改变策略、可执行技能或持久记忆，并提出了实验来比较服务中的学习与离线训练的效果。审计显示，样本中没有任何系统满足持续自主改进的完全标准。",
+   "tags": [
+    "具身智能",
+    "机器人"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
+   "url": "https://arxiv.org/abs/2612.13543",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-08T17:20:20Z",
+   "summary": "This paper investigates the uneven utilization of speech and nonspeech (sound and music) audio in large audio-language models (LALMs). Existing studies primarily evaluate audio understanding through task accuracy or examine audio-text reliance at an aggregate level, leaving audio-type-specific utilization mechanisms largely unexplored. However, high accuracy on nonspeech tasks may reflect reliance on textual priors rather than audio evidence, potentially overstating audio utilization. In this work, we investigate the speech-nonspeech utilization gap by tracing audio information from encoding to final predictions through representation probing and causal information-flow analysis in LALMs. We find that nonspeech information remains decodable after audio encoding but encounters distinct bottlenecks during language-model processing: insufficient audio-to-text integration for music and ineffective answer readout for sound. Based on these findings, we propose bottleneck-targeted adaptation (BTA), which jointly adapts early and late language-model layers using LoRA and diagnosis-guided training objectives to address the corresponding bottlenecks. Experiments across three LALMs show that BTA improves average in-distribution nonspeech accuracy and audio contribution on MMAU-Pro and MMAR by 7.0 and 3.9 percentage points, while also achieving out-of-distribution accuracy gains on AIR-Bench and largely preserving speech performance with only 43-55% of the trainable parameters required…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "62660bd254a6",
+   "score": 6.44,
+   "title_zh": "并非所有音频都重要：诊断并缓解大音频-语言模型中的语音-非语音差距",
+   "summary_zh": "该研究调查了大音频-语言模型中语音和非语音音频利用不均的问题。通过表示探测和因果信息流分析，发现非语音信息在编码后仍可解码，但在语言模型处理中遇到瓶颈。提出的瓶颈针对性适应（BTA）通过联合适配早期和晚期语言模型层，提高了非语音准确性和音频贡献。",
+   "tags": [
+    "语音",
+    "多模态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+   "url": "https://arxiv.org/abs/2612.12517",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-08T05:43:01Z",
+   "summary": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions. We build this division of labour into one full-duplex audio-language model: in Sophon-Realtime v2, a single 27B model on one GPU judges when the user has finished, reasons privately from the user's audio as the EP, and speaks as the anchor, clause by clause, reading whatever reasoning has arrived. The central question is when a spoken utterance may commit to an answer, since once heard it can only be retracted. Our commitment policy lets the anchor talk freely but not state a verdict or a number until the EP supports it. On the same weights and 1,000 Big Bench Audio questions, with thinking while speaking already in place, this policy alone raises the accuracy of the spoken answer from 83.1% to 97.6% and cuts retractions from 11.6% to 2.2% (159 questions corrected, 14 lost), for 0.34 s of extra delay to the first sound. Pacing, which lets the anchor write its next clause only when the queued speech is about to run out, holds its output to the speed of speech and leaves the compute to the EP. Against answering directly, the full structure raises Big Bench Audio from 52.7% to 97.6% (+40 to +51 points in each question type), VoiceBench BBH from 68.0 to 88.5 and MMSU from 59.2 to 82.…",
+   "heat": 0.341,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 6.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/adventists-ai/sophon-realtime"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "917e8403c841",
+   "score": 6.42,
+   "title_zh": "早说晚定：全双工语音模型中的思考与说话架构",
+   "summary_zh": "该研究提出了一种锚点-生产者架构，用于在语音模型中实现边思考边说话。通过将角色分为主播和执行制片人（EP），模型在用户音频上推理并逐句说话。实验显示，这种架构在保持延迟增加0.34秒的同时，将回答准确率从83.1%提高到97.6%，并大幅减少了撤回次数。",
+   "tags": [
+    "语音",
+    "全双工"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-09",
+  "start": "2026-12-09",
+  "end": "2026-12-09",
+  "title": "zword：AI代理反向工程引擎",
+  "generated_at": "2026-12-09T04:06:15Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 1,
+  "club_period": {
+   "start": "2026-12-08",
+   "end": "2026-12-08"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 10 个 PR、提交 16 次",
+    "when": "12月8日",
+    "date": "2026-12-08",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 4 个有人参与开发，共新增 PR 4 个、合并 10 个，提交 16 次，新增代码 3269 行、删除 1003 行，6 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "hustsync.rs 合并 8 个 PR",
+    "when": "12月8日",
+    "date": "2026-12-08",
+    "body": "镜像站运维 SIG的 hustsync.rs 仓库新增 PR 1 个、合并 8 个、提交 11 次、新增代码 3173 行，4 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/hustsync.rs",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "Open-Source-Dashboard 合并 1 个 PR",
+    "when": "12月8日",
+    "date": "2026-12-08",
+    "body": "数字基础设施维护 SIG的 Open-Source-Dashboard 仓库新增 PR 1 个、合并 1 个、提交 3 次、新增代码 93 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/Open-Source-Dashboard",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "Niantic Spatial 推出 Vega 3D 地图模型",
+    "when": "12月9日",
+    "date": "2026-12-09",
+    "body": "Niantic Spatial 推出 Vega 模型，能将照片和传感器数据转化为高精度 3D 地图。",
+    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "via": "MIT 科技评论",
+    "id": "cf3499ff50b4",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Cohere 发布 Transcribe 2 模型",
+    "when": "12月8日",
+    "date": "2026-12-08",
+    "body": "Cohere 发布 Transcribe 2 模型，支持实时转录，开源授权。",
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "via": "Simon Willison",
+    "id": "1e0f6d22f6c1",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Meta 发布 Muse Ember 1.1 模型",
+    "when": "12月9日",
+    "date": "2026-12-09",
+    "body": "Meta 发布 Muse Ember 1.1，成本降至一半，性价比反超 GPT-6 Luna。",
+    "url": "https://zhidx.com/p/618654.html",
+    "via": "智东西",
+    "id": "537c500c438e",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "vLLM 发布 v0.35.0 版本",
+    "when": "12月8日",
+    "date": "2026-12-08",
+    "body": "vLLM v0.35.0 发布，支持 Kimi K3.1 Pro 等新模型。",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "via": "GitHub 版本发布",
+    "id": "5e0cb130892f",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "MinerU 发布 4.4.0 版本",
+    "when": "12月8日",
+    "date": "2026-12-08",
+    "body": "MinerU 4.4.0 新增长图与长页面 PDF 自适应分页功能。",
+    "url": "https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.0-released",
+    "via": "GitHub 版本发布",
+    "id": "640cc0ccaf39",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "zword：AI代理反向工程引擎",
+    "when": "12月9日消息",
+    "date": "2026-12-09",
+    "body": "zword是为AI代理构建的反向工程引擎，可在几秒钟内反编译整个二进制文件。",
+    "url": "https://github.com/sai2fast/zword",
+    "via": "GitHub 新项目",
+    "id": "5c548928143d",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "basalt：NVIDIA Blackwell推理引擎",
+    "when": "12月9日消息",
+    "date": "2026-12-09",
+    "body": "basalt是针对NVIDIA Blackwell架构优化的本地推理引擎。",
+    "url": "https://github.com/jesdga95/basalt",
+    "via": "GitHub Trending",
+    "id": "84f2ab37d351",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "OpenCLI：让网站成为CLI",
+    "when": "12月9日消息",
+    "date": "2026-12-09",
+    "body": "OpenCLI让任何网站成为命令行界面并自动化登录，支持Claude Code、Cursor等AI代理。",
+    "url": "https://github.com/jackwener/OpenCLI",
+    "via": "GitHub Trending",
+    "id": "8ad71e0647e8",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "LoopMax：循环Transformer激进推测解码",
+    "when": "12月8日",
+    "date": "2026-12-08",
+    "body": "LoopMax提出新的推测解码框架，在三个循环Transformer上平均加速9.9倍。",
+    "url": "https://arxiv.org/abs/2612.11533",
+    "via": "arXiv · 高效推理",
+    "id": "1bed599da106",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "3AGameFactory-GameBench：游戏开发基准",
+    "when": "12月9日消息",
+    "date": "2026-12-09",
+    "body": "3AGameFactory-GameBench是一个全周期游戏基准，用于评估LLM构建完整复杂游戏的能力。",
+    "url": "https://arxiv.org/abs/2612.01413",
+    "via": "Hugging Face 热门论文",
+    "id": "663e50656fd5",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Ai2 发布 SPECTER3 嵌入模型",
+    "when": "12月9日",
+    "date": "2026-12-09",
+    "body": "Ai2 发布 SPECTER3 嵌入模型家族及 SPECTER-Bench 评测基准。",
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "via": "Hugging Face 博客",
+    "id": "7b67e495f780",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "LoEI：具身智能等级框架",
+    "when": "12月9日消息",
+    "date": "2026-12-09",
+    "body": "LoEI是一个六级框架，描述了具身系统如何获取和保留能力，评估持续自主改进。",
+    "url": "https://arxiv.org/abs/2612.05701",
+    "via": "Hugging Face 热门论文",
+    "id": "22c282178632",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "AAMAS 2027 论文截稿",
+    "when": "12月12日",
+    "date": "2026-12-12",
+    "body": "International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。",
+    "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICAPS 2027 论文截稿",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。",
+    "url": "https://icaps27.icaps-conference.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "f487ee02b891": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "参议员获120万美元Anthropic相关捐款",
+    "body": "研究显示23名参议员中有19人在与黄仁勋的听证会上获得120万美元Anthropic相关捐款。"
+   },
+   "8c11e351e5f5": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Knuth发表Claude与计算机程序设计艺术讲座",
+    "body": "计算机程序设计艺术作者Donald Knuth发表了题为“Claude与计算机程序设计艺术”的年度圣诞讲座。"
+   },
+   "8e967e5ced16": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 使用 Codex 协调漏洞响应",
+    "body": "OpenAI 使用 Codex 协调漏洞响应，在补丁发布前测试防御。"
+   },
+   "53c681398378": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "2026年AI使用状态报告",
+    "body": "OpenRouter在2026年11月最后一周处理了250万亿tokens，较2025年12月大幅增长。"
+   },
+   "7becff9554c8": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "限制LLM用于密码学研究是不好的",
+    "body": "研究指出限制大语言模型在密码学分析中的使用是不好的，AI辅助的密码分析已引发关注。"
+   },
+   "8bfc40e44e17": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": "Perplexity 用户借助 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务，工程师使用 Codex 和 Daybreak 构建软件。"
+   },
+   "cf3499ff50b4": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "Niantic Spatial 推出 Vega 3D 地图模型",
+    "body": "Niantic Spatial 推出 Vega 模型，能将照片和传感器数据转化为高精度 3D 地图。"
+   },
+   "537c500c438e": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "Meta 发布 Muse Ember 1.1 模型",
+    "body": "Meta 发布 Muse Ember 1.1，成本降至一半，性价比反超 GPT-6 Luna。"
+   },
+   "7b67e495f780": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Ai2 发布 SPECTER3 嵌入模型",
+    "body": "Ai2 发布 SPECTER3 嵌入模型家族及 SPECTER-Bench 评测基准。"
+   },
+   "1e0f6d22f6c1": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Cohere 发布 Transcribe 2 模型",
+    "body": "Cohere 发布 Transcribe 2 模型，支持实时转录，开源授权。"
+   },
+   "5c548928143d": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "zword：AI代理反向工程引擎",
+    "body": "zword是为AI代理构建的反向工程引擎，可在几秒钟内反编译整个二进制文件。"
+   },
+   "5e0cb130892f": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "vLLM 发布 v0.35.0 版本",
+    "body": "vLLM v0.35.0 发布，支持 Kimi K3.1 Pro 等新模型。"
+   },
+   "640cc0ccaf39": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "MinerU 发布 4.4.0 版本",
+    "body": "MinerU 4.4.0 新增长图与长页面 PDF 自适应分页功能。"
+   },
+   "84f2ab37d351": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "basalt：NVIDIA Blackwell推理引擎",
+    "body": "basalt是针对NVIDIA Blackwell架构优化的本地推理引擎。"
+   },
+   "8ad71e0647e8": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "OpenCLI：让网站成为CLI",
+    "body": "OpenCLI让任何网站成为命令行界面并自动化登录，支持Claude Code、Cursor等AI代理。"
+   },
+   "916bd92810c8": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "fastsh：Windows命令运行器",
+    "body": "fastsh是Rust编写的独立可执行文件，提供Windows命令运行、智能网页提取和MCP服务器功能。"
+   },
+   "eb350dddac22": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Open WebUI 发布 v0.14.0 版本",
+    "body": "Open WebUI v0.14.0 新增团队共享和可编程自动化功能。"
+   },
+   "f28a57e6ab2e": {
+    "v": "4f7b2f10",
+    "cat": "",
+    "headline": "LangChain 探讨构建持久化智能体",
+    "body": "LangChain 探讨如何构建持久化智能体。"
+   },
+   "1bed599da106": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "LoopMax：循环Transformer激进推测解码",
+    "body": "LoopMax提出新的推测解码框架，在三个循环Transformer上平均加速9.9倍。"
+   },
+   "663e50656fd5": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "3AGameFactory-GameBench：游戏开发基准",
+    "body": "3AGameFactory-GameBench是一个全周期游戏基准，用于评估LLM构建完整复杂游戏的能力。"
+   },
+   "22c282178632": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "LoEI：具身智能等级框架",
+    "body": "LoEI是一个六级框架，描述了具身系统如何获取和保留能力，评估持续自主改进。"
+   },
+   "62660bd254a6": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "大音频-语言模型语音-非语音差距研究",
+    "body": "研究提出瓶颈针对性适应方法，通过联合适配早期和晚期语言模型层提高非语音准确性。"
+   }
+  }
+ }
+}
