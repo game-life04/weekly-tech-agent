@@ -1141,13 +1141,13 @@
   "start": "2026-12-10",
   "end": "2026-12-10",
   "title": "Weight Space Labs 发布神经网络权重基础模型 Theta",
-  "generated_at": "2026-12-10T08:16:51Z",
+  "generated_at": "2026-12-10T09:59:09Z",
   "models": [
    "glm-4.7-flash"
   ],
   "prompt": "4f7b2f10",
-  "tries": 1,
-  "pending": 6,
+  "tries": 2,
+  "pending": 0,
   "club_period": {
    "start": "2026-12-09",
    "end": "2026-12-09"
@@ -1246,10 +1246,10 @@
    },
    {
     "cat": "opensource",
-    "headline": "erkamyaman/sleepytoken",
+    "headline": "SleepyToken：睡觉时消耗AI代币",
     "when": "12月10日消息",
     "date": "2026-12-10",
-    "body": "SleepyToken 在你睡觉时消耗剩余的 AI 代币，将笔记中的想法转化为项目。",
+    "body": "SleepyToken在用户睡觉时消耗剩余的AI代币，将笔记中的想法转化为项目。",
     "url": "https://github.com/erkamyaman/sleepytoken",
     "via": "GitHub 新项目",
     "id": "70b1010146ef",
@@ -1257,14 +1257,14 @@
    },
    {
     "cat": "opensource",
-    "headline": "openbmb/MiniCPM5-15B-A2.5B",
+    "headline": "MiniCPM5-15B-A2.5B：文本生成模型",
     "when": "12月10日消息",
     "date": "2026-12-10",
-    "body": "文本生成模型，许可证 apache-2.0。",
+    "body": "MiniCPM5-15B-A2.5B是一个文本生成模型，许可证为apache-2.0。",
     "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
     "via": "Hugging Face 热门模型",
     "id": "bf9d0229240e",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
@@ -1408,11 +1408,47 @@
     "headline": "vLLM 与 NVIDIA NIM 加速开源模型推理",
     "body": "vLLM 与 NVIDIA NIM 加速开源模型推理，提供经过验证的 GPU 配置和 Kubernetes 部署选项。"
    },
+   "70b1010146ef": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "SleepyToken：睡觉时消耗AI代币",
+    "body": "SleepyToken在用户睡觉时消耗剩余的AI代币，将笔记中的想法转化为项目。"
+   },
    "82db3d363e14": {
     "v": "4f7b2f10",
     "cat": "opensource",
     "headline": "",
     "body": "huggingface/transformers v5.27.0 发布，新增 Cohere ASR v2 语音识别模型。"
+   },
+   "bf9d0229240e": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "MiniCPM5-15B-A2.5B：文本生成模型",
+    "body": "MiniCPM5-15B-A2.5B是一个文本生成模型，许可证为apache-2.0。"
+   },
+   "0a35230d8199": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Monid：智能体工具的OpenRouter",
+    "body": "Monid是智能体工具的OpenRouter，提供社区Discord。"
+   },
+   "c1cef8ac9ff4": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "OpenMAIC：一键沉浸式多智能体课堂",
+    "body": "OpenMAIC提供一键沉浸式多智能体互动课堂体验。"
+   },
+   "79247171d510": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OpticsLab：LLM智能体能做实验吗？",
+    "body": "OpticsLab基准测试模拟桌面光学实验，评估LLM智能体在实验科学中的能力。"
+   },
+   "e4021eec4810": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "RSI-Exam 1.0：评测递归自我改进",
+    "body": "RSI-Exam 1.0基准测试要求智能体在有限时间内改进方法，并验证改进是否泛化。"
    },
    "0eb0eb63d4a9": {
     "v": "4f7b2f10",

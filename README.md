@@ -40,10 +40,10 @@
 → vLLM 与 NVIDIA NIM 加速开源模型推理，提供经过验证的 GPU 配置和 Kubernetes 部署选项。
 7. hindsightai/hindsight：智能体记忆学习
 → Hindsight 项目提供智能体记忆学习功能，帮助智能体从过往经验中学习。
-8. erkamyaman/sleepytoken
-→ SleepyToken 在你睡觉时消耗剩余的 AI 代币，将笔记中的想法转化为项目。
-9. openbmb/MiniCPM5-15B-A2.5B
-→ 文本生成模型，许可证 apache-2.0。
+8. SleepyToken：睡觉时消耗AI代币
+→ SleepyToken在用户睡觉时消耗剩余的AI代币，将笔记中的想法转化为项目。
+9. MiniCPM5-15B-A2.5B：文本生成模型
+→ MiniCPM5-15B-A2.5B是一个文本生成模型，许可证为apache-2.0。
 
 【学术前沿】
 10. Weight Space Labs 发布神经网络权重基础模型 Theta
@@ -87,9 +87,9 @@
 
 **hindsightai/hindsight：智能体记忆学习**<br>12月10日消息，Hindsight 项目提供智能体记忆学习功能，帮助智能体从过往经验中学习。<br><sub>（来源：[GitHub Trending](https://github.com/hindsightai/hindsight)）</sub>
 
-**erkamyaman/sleepytoken**<br>12月10日消息，SleepyToken 在你睡觉时消耗剩余的 AI 代币，将笔记中的想法转化为项目。<br><sub>（来源：[GitHub 新项目](https://github.com/erkamyaman/sleepytoken)）</sub>
+**SleepyToken：睡觉时消耗AI代币**<br>12月10日消息，SleepyToken在用户睡觉时消耗剩余的AI代币，将笔记中的想法转化为项目。<br><sub>（来源：[GitHub 新项目](https://github.com/erkamyaman/sleepytoken)）</sub>
 
-**openbmb/MiniCPM5-15B-A2.5B**<br>12月10日消息，文本生成模型，许可证 apache-2.0。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B)）</sub>
+**MiniCPM5-15B-A2.5B：文本生成模型**<br>12月10日消息，MiniCPM5-15B-A2.5B是一个文本生成模型，许可证为apache-2.0。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B)）</sub>
 
 #### 学术前沿
 
@@ -107,7 +107,7 @@
 
 **ICAPS 2027 论文截稿**<br>12月15日，International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。<br><sub>（来源：[会议官网](https://icaps27.icaps-conference.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月9日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-10 16:16（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月9日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-10 17:59（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 8 期 · 11.30–12.06
 
