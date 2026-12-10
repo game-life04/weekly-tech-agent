@@ -1,0 +1,40 @@
+【每日科技快讯】12月10日 周四
+今日 AI 与开源要闻 13 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 32 个 PR、提交 14 次
+2. hustsync.rs 合并 26 个 PR
+3. Open-Source-Dashboard 合并 3 个 PR
+
+【国内动态】
+4. Kimi K3.1 Pro 在新网络靶场表现媲美 Claude Mythos 5
+→ 月之暗面 Kimi K3.1 Pro 是首个达到该能力的开源权重模型，使开源模型在攻击性网络任务上与闭源前沿的差距从 6-10 个月缩短至 4-7 个月。
+
+【开源项目】
+5. huggingface/transformers v5.27.0
+→ huggingface/transformers v5.27.0 发布，新增 Cohere ASR v2 语音识别模型。
+6. vLLM 与 NVIDIA NIM 加速开源模型推理
+→ vLLM 与 NVIDIA NIM 加速开源模型推理，提供经过验证的 GPU 配置和 Kubernetes 部署选项。
+7. hindsightai/hindsight：智能体记忆学习
+→ Hindsight 项目提供智能体记忆学习功能，帮助智能体从过往经验中学习。
+8. erkamyaman/sleepytoken
+→ SleepyToken 在你睡觉时消耗剩余的 AI 代币，将笔记中的想法转化为项目。
+9. openbmb/MiniCPM5-15B-A2.5B
+→ 文本生成模型，许可证 apache-2.0。
+
+【学术前沿】
+10. Weight Space Labs 发布神经网络权重基础模型 Theta
+→ Weight Space Labs 发布的 Theta 模型在 50,000 个训练模型中，94% 的时间能找到同领域最近邻。经 10 步潜在空间优化，ResNet-50 图像识别准确率提升至 67.4%。
+11. OpenAI 估算 AI 查询的用水量和耗电量
+→ OpenAI 新研究估算回答 ChatGPT 和 Codex 查询所需的能源、水和排放量。
+12. Anthropic 分析多智能体系统中的集体行动失败
+→ Anthropic 研究团队分析了多智能体系统中的集体行动失败案例，并提出缓解策略。
+13. 苹果提出智能体需要持续感知而非仅外部记忆
+→ 苹果研究团队提出，智能体需要一种机制来维护对过往交互的持续感知。
+
+【活动预告】
+· 12月12日 AAMAS 2027 论文截稿
+· 12月15日 ICAPS 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-10-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。

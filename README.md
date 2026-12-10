@@ -12,60 +12,54 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.09（周三）
+## 每日快讯 · 12.10（周四）
 
-> 今日 AI 与开源要闻 **15** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-09-kuaixun.md) · [公众号排版版](daily/2026/2026-12-09-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-09.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **13** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-10-kuaixun.md) · [公众号排版版](daily/2026/2026-12-10-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-10.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月9日 周三
-今日 AI 与开源要闻 15 条，3 分钟速读
+【每日科技快讯】12月10日 周四
+今日 AI 与开源要闻 13 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 10 个 PR、提交 16 次
-2. hustsync.rs 合并 8 个 PR
-3. Open-Source-Dashboard 合并 1 个 PR
+1. 开放原子开源俱乐部合并 32 个 PR、提交 14 次
+2. hustsync.rs 合并 26 个 PR
+3. Open-Source-Dashboard 合并 3 个 PR
 
 【国内动态】
-4. Niantic Spatial 推出 Vega 3D 地图模型
-→ Niantic Spatial 推出 Vega 模型，能将照片和传感器数据转化为高精度 3D 地图。
-
-【海外动态】
-5. Cohere 发布 Transcribe 2 模型
-→ Cohere 发布 Transcribe 2 模型，支持实时转录，开源授权。
-6. Meta 发布 Muse Ember 1.1 模型
-→ Meta 发布 Muse Ember 1.1，成本降至一半，性价比反超 GPT-6 Luna。
+4. Kimi K3.1 Pro 在新网络靶场表现媲美 Claude Mythos 5
+→ 月之暗面 Kimi K3.1 Pro 是首个达到该能力的开源权重模型，使开源模型在攻击性网络任务上与闭源前沿的差距从 6-10 个月缩短至 4-7 个月。
 
 【开源项目】
-7. vLLM 发布 v0.35.0 版本
-→ vLLM v0.35.0 发布，支持 Kimi K3.1 Pro 等新模型。
-8. MinerU 发布 4.4.0 版本
-→ MinerU 4.4.0 新增长图与长页面 PDF 自适应分页功能。
-9. zword：AI代理反向工程引擎
-→ zword是为AI代理构建的反向工程引擎，可在几秒钟内反编译整个二进制文件。
-10. basalt：NVIDIA Blackwell推理引擎
-→ basalt是针对NVIDIA Blackwell架构优化的本地推理引擎。
-11. OpenCLI：让网站成为CLI
-→ OpenCLI让任何网站成为命令行界面并自动化登录，支持Claude Code、Cursor等AI代理。
+5. huggingface/transformers v5.27.0
+→ huggingface/transformers v5.27.0 发布，新增 Cohere ASR v2 语音识别模型。
+6. vLLM 与 NVIDIA NIM 加速开源模型推理
+→ vLLM 与 NVIDIA NIM 加速开源模型推理，提供经过验证的 GPU 配置和 Kubernetes 部署选项。
+7. hindsightai/hindsight：智能体记忆学习
+→ Hindsight 项目提供智能体记忆学习功能，帮助智能体从过往经验中学习。
+8. erkamyaman/sleepytoken
+→ SleepyToken 在你睡觉时消耗剩余的 AI 代币，将笔记中的想法转化为项目。
+9. openbmb/MiniCPM5-15B-A2.5B
+→ 文本生成模型，许可证 apache-2.0。
 
 【学术前沿】
-12. LoopMax：循环Transformer激进推测解码
-→ LoopMax提出新的推测解码框架，在三个循环Transformer上平均加速9.9倍。
-13. 3AGameFactory-GameBench：游戏开发基准
-→ 3AGameFactory-GameBench是一个全周期游戏基准，用于评估LLM构建完整复杂游戏的能力。
-14. Ai2 发布 SPECTER3 嵌入模型
-→ Ai2 发布 SPECTER3 嵌入模型家族及 SPECTER-Bench 评测基准。
-15. LoEI：具身智能等级框架
-→ LoEI是一个六级框架，描述了具身系统如何获取和保留能力，评估持续自主改进。
+10. Weight Space Labs 发布神经网络权重基础模型 Theta
+→ Weight Space Labs 发布的 Theta 模型在 50,000 个训练模型中，94% 的时间能找到同领域最近邻。经 10 步潜在空间优化，ResNet-50 图像识别准确率提升至 67.4%。
+11. OpenAI 估算 AI 查询的用水量和耗电量
+→ OpenAI 新研究估算回答 ChatGPT 和 Codex 查询所需的能源、水和排放量。
+12. Anthropic 分析多智能体系统中的集体行动失败
+→ Anthropic 研究团队分析了多智能体系统中的集体行动失败案例，并提出缓解策略。
+13. 苹果提出智能体需要持续感知而非仅外部记忆
+→ 苹果研究团队提出，智能体需要一种机制来维护对过往交互的持续感知。
 
 【活动预告】
 · 12月12日 AAMAS 2027 论文截稿
 · 12月15日 ICAPS 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-09-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-10-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -75,43 +69,37 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 10 个 PR、提交 16 次**<br>12月8日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 4 个有人参与开发，共新增 PR 4 个、合并 10 个，提交 16 次，新增代码 3269 行、删除 1003 行，6 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 32 个 PR、提交 14 次**<br>12月9日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 6 个有人参与开发，共新增 PR 7 个、合并 32 个，提交 14 次，新增代码 5707 行、删除 3162 行，6 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**hustsync.rs 合并 8 个 PR**<br>12月8日，镜像站运维 SIG的 hustsync.rs 仓库新增 PR 1 个、合并 8 个、提交 11 次、新增代码 3173 行，4 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/hustsync.rs)）</sub>
+**hustsync.rs 合并 26 个 PR**<br>12月9日，镜像站运维 SIG的 hustsync.rs 仓库合并 26 个、提交 3 次、新增代码 3137 行，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/hustsync.rs)）</sub>
 
-**Open-Source-Dashboard 合并 1 个 PR**<br>12月8日，数字基础设施维护 SIG的 Open-Source-Dashboard 仓库新增 PR 1 个、合并 1 个、提交 3 次、新增代码 93 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/Open-Source-Dashboard)）</sub>
+**Open-Source-Dashboard 合并 3 个 PR**<br>12月9日，数字基础设施维护 SIG的 Open-Source-Dashboard 仓库新增 PR 6 个、合并 3 个、提交 7 次、新增代码 564 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/Open-Source-Dashboard)）</sub>
 
 #### 国内动态
 
-**Niantic Spatial 推出 Vega 3D 地图模型**<br>12月9日，Niantic Spatial 推出 Vega 模型，能将照片和传感器数据转化为高精度 3D 地图。<br><sub>（来源：[MIT 科技评论](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/)）</sub>
-
-#### 海外动态
-
-**Cohere 发布 Transcribe 2 模型**<br>12月8日，Cohere 发布 Transcribe 2 模型，支持实时转录，开源授权。<br><sub>（来源：[Simon Willison](https://simonwillison.net/2026/Dec/7/transcribe-2/)）</sub>
-
-**Meta 发布 Muse Ember 1.1 模型**<br>12月9日，Meta 发布 Muse Ember 1.1，成本降至一半，性价比反超 GPT-6 Luna。<br><sub>（来源：[智东西](https://zhidx.com/p/618654.html)）</sub>
+**Kimi K3.1 Pro 在新网络靶场表现媲美 Claude Mythos 5**<br>12月10日，月之暗面 Kimi K3.1 Pro 是首个达到该能力的开源权重模型，使开源模型在攻击性网络任务上与闭源前沿的差距从 6-10 个月缩短至 4-7 个月。<br><sub>（来源：[Hacker News](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)）</sub>
 
 #### 开源项目
 
-**vLLM 发布 v0.35.0 版本**<br>12月8日，vLLM v0.35.0 发布，支持 Kimi K3.1 Pro 等新模型。<br><sub>（来源：[GitHub 版本发布](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)）</sub>
+**huggingface/transformers v5.27.0**<br>12月8日，huggingface/transformers v5.27.0 发布，新增 Cohere ASR v2 语音识别模型。<br><sub>（来源：[GitHub 版本发布](https://github.com/huggingface/transformers/releases/tag/v5.27.0)）</sub>
 
-**MinerU 发布 4.4.0 版本**<br>12月8日，MinerU 4.4.0 新增长图与长页面 PDF 自适应分页功能。<br><sub>（来源：[GitHub 版本发布](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.0-released)）</sub>
+**vLLM 与 NVIDIA NIM 加速开源模型推理**<br>12月9日，vLLM 与 NVIDIA NIM 加速开源模型推理，提供经过验证的 GPU 配置和 Kubernetes 部署选项。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference)）</sub>
 
-**zword：AI代理反向工程引擎**<br>12月9日消息，zword是为AI代理构建的反向工程引擎，可在几秒钟内反编译整个二进制文件。<br><sub>（来源：[GitHub 新项目](https://github.com/sai2fast/zword)）</sub>
+**hindsightai/hindsight：智能体记忆学习**<br>12月10日消息，Hindsight 项目提供智能体记忆学习功能，帮助智能体从过往经验中学习。<br><sub>（来源：[GitHub Trending](https://github.com/hindsightai/hindsight)）</sub>
 
-**basalt：NVIDIA Blackwell推理引擎**<br>12月9日消息，basalt是针对NVIDIA Blackwell架构优化的本地推理引擎。<br><sub>（来源：[GitHub Trending](https://github.com/jesdga95/basalt)）</sub>
+**erkamyaman/sleepytoken**<br>12月10日消息，SleepyToken 在你睡觉时消耗剩余的 AI 代币，将笔记中的想法转化为项目。<br><sub>（来源：[GitHub 新项目](https://github.com/erkamyaman/sleepytoken)）</sub>
 
-**OpenCLI：让网站成为CLI**<br>12月9日消息，OpenCLI让任何网站成为命令行界面并自动化登录，支持Claude Code、Cursor等AI代理。<br><sub>（来源：[GitHub Trending](https://github.com/jackwener/OpenCLI)）</sub>
+**openbmb/MiniCPM5-15B-A2.5B**<br>12月10日消息，文本生成模型，许可证 apache-2.0。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B)）</sub>
 
 #### 学术前沿
 
-**LoopMax：循环Transformer激进推测解码**<br>12月8日，LoopMax提出新的推测解码框架，在三个循环Transformer上平均加速9.9倍。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.11533)）</sub>
+**Weight Space Labs 发布神经网络权重基础模型 Theta**<br>12月9日，Weight Space Labs 发布的 Theta 模型在 50,000 个训练模型中，94% 的时间能找到同领域最近邻。经 10 步潜在空间优化，ResNet-50 图像识别准确率提升至 67.4%。<br><sub>（来源：[Hacker News](https://weightspacelabs.ai/theta/)）</sub>
 
-**3AGameFactory-GameBench：游戏开发基准**<br>12月9日消息，3AGameFactory-GameBench是一个全周期游戏基准，用于评估LLM构建完整复杂游戏的能力。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.01413)）</sub>
+**OpenAI 估算 AI 查询的用水量和耗电量**<br>12月9日，OpenAI 新研究估算回答 ChatGPT 和 Codex 查询所需的能源、水和排放量。<br><sub>（来源：[OpenAI](https://openai.com/index/how-much-water-and-electricity-does-ai-use)）</sub>
 
-**Ai2 发布 SPECTER3 嵌入模型**<br>12月9日，Ai2 发布 SPECTER3 嵌入模型家族及 SPECTER-Bench 评测基准。<br><sub>（来源：[Hugging Face 博客](https://huggingface.co/blog/allenai/specter3)）</sub>
+**Anthropic 分析多智能体系统中的集体行动失败**<br>12月9日，Anthropic 研究团队分析了多智能体系统中的集体行动失败案例，并提出缓解策略。<br><sub>（来源：[Anthropic 研究](https://www.anthropic.com/research/multi-agent-governance)）</sub>
 
-**LoEI：具身智能等级框架**<br>12月9日消息，LoEI是一个六级框架，描述了具身系统如何获取和保留能力，评估持续自主改进。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.05701)）</sub>
+**苹果提出智能体需要持续感知而非仅外部记忆**<br>12月9日，苹果研究团队提出，智能体需要一种机制来维护对过往交互的持续感知。<br><sub>（来源：[Apple 机器学习研究](https://machinelearning.apple.com/research/persistent-awareness-external-memory)）</sub>
 
 ### 活动预告
 
@@ -119,7 +107,7 @@
 
 **ICAPS 2027 论文截稿**<br>12月15日，International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。<br><sub>（来源：[会议官网](https://icaps27.icaps-conference.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月8日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-09 14:13（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月9日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-10 16:16（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 8 期 · 11.30–12.06
 

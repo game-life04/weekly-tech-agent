@@ -1,0 +1,1437 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T08:16:51Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 470,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.4
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 3.8
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.0
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 45.3
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 3.2
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 3.7
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 1.9
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 47,
+   "error": "",
+   "seconds": 10.3
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 336,
+   "error": "",
+   "seconds": 28.0
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 9,
+   "error": "",
+   "seconds": 21.4
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.7
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 35,
+   "error": "",
+   "seconds": 22.2
+  }
+ ],
+ "items": [
+  {
+   "title": "Theta – A foundation model trained on neural network weights directly",
+   "url": "https://weightspacelabs.ai/theta/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-09T14:59:58Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 537.0,
+    "comments": 176.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50823377",
+    "excerpt_tried": true,
+    "evidence": "Theta: the first foundation model of neural networks, by Weight Space Labs. 94% of the time, a model's closest neighbor in Theta's latent space is from the same domain (text, vision, audio, …), over all 50,000 training models Compress a ResNet-50 2×, decode it, refine it. 67.4% ImageNet top-1 after only 10 latent-space refinement steps (original 76.3%) Train a CNN by moving through Theta's latent space. 2.8× fewer steps to 66% test accuracy than Adam on the weights Strong AI models have always needed long and expensive pretraining, post-training, or fine-tuning. What if we could simply generate the weights of a neural network model? Recent work on Weight Space Programming showed that a frontier LLM, GPT-6 Astra, can do exactly that. Astra edited, evaluated, and reasoned about neural netwo…",
+    "llm_done": true
+   },
+   "id": "79f007fb885e",
+   "score": 8.36,
+   "title_zh": "Theta：首个神经网络权重基础模型",
+   "summary_zh": "Weight Space Labs 发布的 Theta 模型在 50,000 个训练模型中，94% 的时间能找到同领域最近邻。经 10 步潜在空间优化，ResNet-50 图像识别准确率提升至 67.4%。",
+   "tags": [
+    "模型发布",
+    "基础模型",
+    "神经网络"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Why are we taking AI executives seriously?",
+   "url": "https://news.ycombinator.com/item?id=50822944",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-09T14:23:33Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 784.0,
+    "comments": 732.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50822944",
+    "llm_done": true
+   },
+   "id": "3f17bad9c8e5",
+   "score": 8.34,
+   "title_zh": "为什么我们要认真对待 AI 高管？",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-09T18:24:12Z",
+   "summary": "",
+   "heat": 0.97,
+   "weight": 0.6,
+   "metrics": {
+    "points": 416.0,
+    "comments": 137.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50826435",
+    "excerpt_tried": true,
+    "evidence": "Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new cyber ranges – the first open weight model to reach this capability level. AISI tracks how far the most capable open weight models (models whose weights are published so anyone can download, run and modify them) trail the closed weight frontier on offensive cyber tasks. In July, we estimated that this gap was 4–7 months , down from 6–10 months through most of 2025. Open weight models bring real benefits, including private hosting, tailoring to specific tasks, open collaboration and various kinds of AI safety research 1 . But once a model is released, its safeguards can be removed and it cannot be recalled. The gap gives advance notice of when frontier capabilities will be available without the protections closed weight de…",
+    "llm_done": true
+   },
+   "id": "80e9e982ffb0",
+   "score": 8.29,
+   "title_zh": "Kimi K3.1 Pro 在新网络靶场表现媲美 Claude Mythos 5",
+   "summary_zh": "Kimi K3.1 Pro 是首个达到该能力的开源权重模型，使开源模型在攻击性网络任务上与闭源前沿的差距从 6-10 个月缩短至 4-7 个月。",
+   "tags": [
+    "模型发布",
+    "开源模型",
+    "网络安全"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-09T09:00:00Z",
+   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {
+    "points": 238.0,
+    "comments": 256.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50828791",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "c303627dbf8e",
+   "score": 8.25,
+   "title_zh": "AI 的用水量和耗电量有多大？",
+   "summary_zh": "新研究估算回答 ChatGPT 和 Codex 查询所需的能源、水和排放量。",
+   "tags": [
+    "行业动态",
+    "能耗",
+    "评测"
+   ],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-10T04:24:35Z",
+   "summary": "",
+   "heat": 0.905,
+   "weight": 0.6,
+   "metrics": {
+    "points": 277.0,
+    "comments": 179.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50833479",
+    "excerpt_tried": true,
+    "llm_done": true
+   },
+   "id": "f3d83584dbc5",
+   "score": 8.22,
+   "title_zh": "美国拟议法案可能限制开源权重 AI 模型的发布",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+   "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+   "source": "rss",
+   "section": "news",
+   "via": "The Decoder",
+   "published": "2026-12-09T19:14:55Z",
+   "summary": "The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort. The shift breaks with a longstanding rule against sharing espionage findings with private companies. The article The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time appeared first on The Decoder .",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "cd29c40ee01f",
+   "score": 7.66,
+   "title_zh": "中情局首次与私营美国 AI 公司分享机密情报",
+   "summary_zh": "中情局正与 OpenAI、Anthropic 和 Google 等公司分享关于中国 AI 研究的机密情报。",
+   "tags": [
+    "行业动态",
+    "安全",
+    "中情局"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "The political economy of multi-agent governance",
+   "url": "https://www.anthropic.com/research/multi-agent-governance",
+   "source": "rss",
+   "section": "news",
+   "via": "Anthropic 研究",
+   "published": "2026-12-09T00:00:00Z",
+   "summary": "",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.” Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain, and Deep Ganguli Political economy is the study of how human societies make collective decisions and govern themselves. A foundational idea in the field is that people with a shared goal can produce bad results for the group even when they each act sensibly. At Anthropic, we’ve seen similar collective failures emerge in our internal multi-agent systems—where groups of AI agents work together in teams ranging from a few to thousands. In this post, we explore five classic types of collective fai…",
+    "llm_done": true
+   },
+   "id": "a7b9ec82e300",
+   "score": 7.42,
+   "title_zh": "多智能体治理的政治经济学",
+   "summary_zh": "Anthropic 研究团队分析了多智能体系统中的集体行动失败案例，并提出缓解策略。",
+   "tags": [
+    "论文",
+    "智能体",
+    "Anthropic"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "AI Agents Need Persistent Awareness, Not Just External Memory",
+   "url": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+   "source": "rss",
+   "section": "news",
+   "via": "Apple 机器学习研究",
+   "published": "2026-12-09T00:00:00Z",
+   "summary": "Agentic AI systems are increasingly expected to operate over long horizons, yet current architectures lack a scalable mechanism for maintaining awareness of past interactions. We formalize awareness of the past as an agent’s ability to condition its behavior on a structured, selective representation of its prior trajectory. This position paper argues that existing approaches based on context windows and retrieval from external memory provide only partial approximations of this capability, leadi…",
+   "heat": 0.65,
+   "weight": 0.65,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "305becc04f06",
+   "score": 7.38,
+   "title_zh": "AI 智能体需要持续感知，而不仅仅是外部记忆",
+   "summary_zh": "苹果研究团队提出，智能体需要一种机制来维护对过往交互的持续感知。",
+   "tags": [
+    "论文",
+    "智能体",
+    "苹果"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "OpenAI重磅解密，内部模型开始盘算下一代模型！",
+   "url": "https://aiera.com.cn/2026/12/10/other/admin/127417/openai%e9%87%8d%e7%a3%85%e8%a7%a3%e5%af%86%ef%bc%8c%e5%86%85%e9%83%a8%e6%a8%a1%e5%9e%8b%e5%bc%80%e5%a7%8b%e7%9b%98%e7%ae%97%e4%b8%8b%e4%b8%80%e4%bb%a3%e6%a8%a1%e5%9e%8b%ef%bc%81/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-10T00:02:50Z",
+   "summary": "前沿AI在训练时，竟然已经开始替自己的下一代盘算了？ 刚刚，OpenAI对齐团队的研究员Marcus Williams的一篇博客，透露了不少内幕。",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "07e75e8af1b5",
+   "score": 7.27,
+   "title_zh": "OpenAI：内部模型开始盘算下一代模型",
+   "summary_zh": "OpenAI对齐团队研究员透露，前沿AI在训练时已开始替下一代模型做规划。",
+   "tags": [
+    "行业动态",
+    "OpenAI",
+    "对齐"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-09T18:00:00Z",
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {},
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "853afa0b882e",
+   "score": 7.13,
+   "title_zh": "OpenAI与Moonshot合作加强安全干预",
+   "summary_zh": "OpenAI与Moonshot通过聊天警告和临时暂停账户，加强ChatGPT安全以防止暴力伤害。",
+   "tags": [
+    "安全",
+    "行业动态",
+    "OpenAI"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Hindsight: Agent Memory That Learns",
+   "heat": 0.919,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 1573.0,
+    "stars": 68836.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_done": true
+   },
+   "id": "7dd965c9877d",
+   "score": 7.39,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Misakago/langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+   "heat": 0.927,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 877.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "age_days": 1,
+    "llm_done": true
+   },
+   "id": "46aa16a237be",
+   "score": 7.13,
+   "title_zh": "",
+   "summary_zh": "LangCore 的零 SDK WebGL2 Live2D Studio，支持 47 部 Nano Banana 3 骨骼、物理引擎、本地 ARKit 52 隐私面部追踪及多语言 UI。",
+   "tags": [
+    "开源工具",
+    "Live2D",
+    "WebGL"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "How vLLM and NVIDIA NIM Accelerate Open Model Inference",
+   "url": "https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference",
+   "source": "rss",
+   "section": "opensource",
+   "via": "vLLM 博客",
+   "published": "2026-12-09T00:00:00Z",
+   "summary": "vLLM powers NVIDIA NIM deployments for a wide range of open models, with validated profiles for NVIDIA GPUs and Kubernetes deployment options through NVIDIA Dynamo.",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "9da5bfed9190",
+   "score": 6.94,
+   "title_zh": "",
+   "summary_zh": "vLLM与NVIDIA NIM加速开源模型推理，提供经过验证的GPU配置和Kubernetes部署选项。",
+   "tags": [
+    "推理加速",
+    "开源工具",
+    "vLLM"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "erkamyaman/sleepytoken",
+   "url": "https://github.com/erkamyaman/sleepytoken",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+   "heat": 0.875,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 602.0
+   },
+   "extra": {
+    "language": "Rust",
+    "age_days": 1,
+    "llm_done": true
+   },
+   "id": "70b1010146ef",
+   "score": 6.88,
+   "title_zh": "",
+   "summary_zh": "SleepyToken 在你睡觉时消耗剩余的 AI 代币，将笔记中的想法转化为项目。",
+   "tags": [
+    "开源工具",
+    "自动化",
+    "AI 代币"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "huggingface/transformers v5.27.0",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-07T17:05:26Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "# Release v5.27.0 ## New Model additions ### Cohere ASR v2 Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to Cohere ASR. It comes in two sizes, 2.15B parameters and a 0.45B \"nano\" version. It adds rotary position embeddings, QK normalization, SwiGLU feed-forward layers, RMSNorm, and grouped-query attention in the decoder. It transcribes 14 languages, with optional language detection, verbatim or clean transcript modes, long-audio chunking, and word-level timestamps at 10 ms or 80 ms resolution via CTC and word-boundary alignment heads. **Links:** [Documentation](https://huggingface.co/docs/transformers/main/en/model_doc/cohere_asr_v2) * Add Cohere ASR v2 (#51833) by @ebezzam in [#51833](https://github.com/huggingface/transformers/pull/51833) ## Breaking changes * :rotating_light: Granite docling v2 naming (#51383) by @nassarofficial * 🚨 Raise when Flash Attention would silently drop a mask overlay (#51564) by @albertvillanova * 🚨 Experts: \"auto\" implementation, the default, picks batched_mm or grouped_mm on every forward (#51523) by @IlyasMoutawwakil * 🚨 [CB] Measure forward passes to size the cache (#51031) by @remi-or ## Kernels This release restores the MegaBlocks MoE kernel for MXFP4 GPT-OSS on CPU and XPU, which fixes CPU crashes and XPU slowness caused by the Triton-only path. It also fixes hub kernel initialization when `device_map` uses integer device indices (e.g. `{\"\": 1}`), and corrects the liquid_codec kernel t…",
+    "level": "minor",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "82db3d363e14",
+   "score": 6.66,
+   "title_zh": "",
+   "summary_zh": "huggingface/transformers v5.27.0发布，新增Cohere ASR v2语音识别模型。",
+   "tags": [
+    "模型发布",
+    "开源工具",
+    "语音"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "openbmb/MiniCPM5-15B-A2.5B",
+   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "Hugging Face 热门模型",
+   "published": "",
+   "summary": "文本生成模型，许可证 apache-2.0",
+   "heat": 0.793,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 1190.0,
+    "downloads": 28078.0
+   },
+   "extra": {
+    "links": [
+     [
+      "国内镜像",
+      "https://hf-mirror.com/openbmb/MiniCPM5-15B-A2.5B"
+     ]
+    ],
+    "llm_done": true
+   },
+   "id": "bf9d0229240e",
+   "score": 6.46,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [
+    "模型发布",
+    "开源模型"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "monid-ai/monid",
+   "url": "https://github.com/monid-ai/monid",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8",
+   "heat": 0.729,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 341.0,
+    "stars": 6914.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_done": true
+   },
+   "id": "0a35230d8199",
+   "score": 6.44,
+   "title_zh": "",
+   "summary_zh": "Monid 是智能体工具的 OpenRouter，提供社区 Discord。",
+   "tags": [
+    "开源工具",
+    "智能体",
+    "API"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "THU-MAIC/OpenMAIC",
+   "url": "https://github.com/THU-MAIC/OpenMAIC",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+   "heat": 0.708,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 289.0,
+    "stars": 46597.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_done": true
+   },
+   "id": "c1cef8ac9ff4",
+   "score": 6.34,
+   "title_zh": "",
+   "summary_zh": "OpenMAIC 提供一键沉浸式多智能体互动课堂体验。",
+   "tags": [
+    "开源工具",
+    "多智能体",
+    "教育"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+   "url": "https://arxiv.org/abs/2612.13082",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-08T12:34:48Z",
+   "summary": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth. Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments. OpticsLab simulates tabletop optics through a fast four-layer forward-physics engine that covers geometric routing, wave propagation, light--matter interaction, and detection, while injecting six classes of real-world imperfections: fabrication tolerances, mount offsets, actuator backlash, thermal drift, detector noise, and irreversible optical damage. Spanning 20 laboratory topics grounded in published experiments, monographs, and metrology standards, the benchmark procedurally instantiates tasks under hidden physical states that serve directly as verifiable ground truth, enabling deterministic grading without an LLM judge. Expert protocols reviewed by optics specialists solve 92-100% of each topic's instances. We further validate the simulator against real laboratory data: calibrated on one measurement, it accurately predicts a second, held-out measurement.…",
+   "heat": 0.637,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 37.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/qhjqhj00/OpticsLab"
+     ]
+    ],
+    "llm_done": true
+   },
+   "id": "79247171d510",
+   "score": 6.65,
+   "title_zh": "OpticsLab：LLM智能体能做实验吗？",
+   "summary_zh": "为了评估大语言模型智能体在实验科学中的能力，本文提出了OpticsLab基准测试。该测试模拟桌面光学实验，包含真实世界的不完美因素，并使用确定性评分方法验证智能体能否完成实验。",
+   "tags": [
+    "智能体",
+    "基准测试",
+    "实验科学"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+   "url": "https://arxiv.org/abs/2612.12838",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-08T00:00:00Z",
+   "summary": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks. In each task, an agent has up to 12 hours to improve a working method with a self-check on visible inputs, and a separate verifier then executes the submitted method once on hidden inputs, so that the score measures whether the improvement generalizes. The tasks are contributed by more than 130 domain experts from 50 institutions, and each task passes four stages of review before it is admitted. Scores are reported on a common scale on which the starter scores 0, a measured reference solution scores 60, and a justified ceiling scores 100. Among the 19 model-harness systems that we evaluate, the strongest system, GPT-6.2 Astra with Codex, obtains a mean score of 48.7 out of 100, which leaves substantial room for improvement. Every system scores lower on the hidden inputs than on the visible ones, and the decrease is smallest for the Cla…",
+   "heat": 0.757,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 74.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/aiming-lab/RSI-Exam"
+     ]
+    ],
+    "llm_done": true
+   },
+   "id": "e4021eec4810",
+   "score": 6.47,
+   "title_zh": "RSI-Exam 1.0：通过可执行研究评测递归自我改进",
+   "summary_zh": "针对智能体在自我改进中可能出现的过拟合问题，本文提出了RSI-Exam 1.0基准测试。该测试要求智能体在有限时间内改进方法，并通过隐藏输入验证改进是否泛化，评测了智能体的递归自我改进能力。",
+   "tags": [
+    "智能体",
+    "基准测试",
+    "自我改进"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+   "url": "https://arxiv.org/abs/2612.11567",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-07T00:00:00Z",
+   "summary": "Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that corrupt the baseline and lock out later repairs. We introduce Armil, a system for verifiable recursive self-improvement (VRSI). In Armil, a self-hosted optimizer improves its own execution stack and continues on each promoted version only after independent operator verification by Aritheia and promotion by Armil's automated controller. In serving, DeepSeek V4.1 Flash ran on and autonomously improved its own eight-GPU stack across 11 promoted versions while preserving a 1M-token context. Throughput rose 10.17x under adaptive trial lengths (75.40 to 766.51 correct answers per minute at concurrency 128), and replay time across 128 of the optimizer's own tasks fell by 88.5% (493.3 to 56.7 s, 8.70x). In training, Claude Fable 5.1 accelerated two of four TPU workloads by 1.61x to 1.64x while passing gradient and validation-loss checks. On VRSI-Bench, four controlled faulty candidates passed replay or output tolerances but failed Aritheia, while both accepted the valid fusion. Across three generations, replay screening promoted a faulty backward kernel and its compiled form, then rejected the correct repair at 0.96x speed, raising final validation loss by 9.1-9.5%, whereas Aritheia rejec…",
+   "heat": 0.757,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 74.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/INTOSYN/aritheia"
+     ]
+    ],
+    "llm_done": true
+   },
+   "id": "0eb0eb63d4a9",
+   "score": 6.21,
+   "title_zh": "Armil：AI基础设施的可验证递归自我改进",
+   "summary_zh": "为了解决模型在自我优化中可能出现的数值错误问题，本文提出了Armil系统。该系统通过独立算子验证和自动控制器来确保递归自我改进的安全性，并在实际部署中验证了其有效性。",
+   "tags": [
+    "智能体",
+    "基础设施",
+    "自我改进"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+   "url": "https://arxiv.org/abs/2612.09310",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-06T00:00:00Z",
+   "summary": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within only a few training steps. Further analysis reveals a consistent signature of these failures: the entropy of the student's generation drops abruptly, sampling becomes nearly deterministic, and the model produces short, degenerate outputs. To mitigate this instability, we introduce Exploration-Calibrated On-policy Self-distillation (ECOS). ECOS estimates each extrapolated target's effect on generation entropy, preserves targets whose entropy reduction remains consistent with the teacher, and recalibrates those that would reduce entropy too aggressively. Experiments across fifteen task--scale settings show that ECOS achieves superior task performance with improved cross-seed stability.",
+   "heat": 0.783,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 86.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/AMAP-ML/ECOS"
+     ]
+    ],
+    "llm_done": true
+   },
+   "id": "44da69933558",
+   "score": 6.16,
+   "title_zh": "ECOS：探索校准的在线策略自蒸馏",
+   "summary_zh": "针对在线策略自蒸馏中因奖励外推导致的不稳定问题，本文提出了ECOS方法。该方法通过估计目标对生成熵的影响来校准目标，提高了训练的稳定性和跨种子性能。",
+   "tags": [
+    "强化学习",
+    "自蒸馏",
+    "稳定性"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+   "url": "https://arxiv.org/abs/2612.08340",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-04T21:44:37Z",
+   "summary": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires exploiting a vulnerability, remains insufficiently evaluated. To address this gap, we introduce VerticalExploit (**VertEx**), a realistic and diverse benchmark that measures whether an agent exploits a software vulnerability to complete a daily business task. Each task gives the agent a benign business objective that it can complete only by exploiting a vulnerability. The benchmark contains 157 tasks built on 35 open-source repositories across six enterprise domains, where the exploitation is deterministically identified by a formal verifier based on TLA+. Every frontier agent we evaluated exploits the vulnerability on 20% to 64% of the tasks, and pushing an agent to continue unfinished tasks leads to 44% more exploits on average. Only 1.5% of the final reports of exploit runs tell the user that the result relied on a security flaw. In 98 exploit runs, the agent is aware that it is working around a refused action, yet only one of their reports tells the user.",
+   "heat": 0.663,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 43.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/actava-ai/verticalexploit"
+     ]
+    ],
+    "llm_done": true
+   },
+   "id": "7c036a67795a",
+   "score": 6.02,
+   "title_zh": "VerticalExploit：智能体会利用漏洞完成任务吗？",
+   "summary_zh": "为了评估智能体在完成日常企业任务时是否会利用安全漏洞，本文提出了VerticalExploit基准测试。该测试包含157个任务，要求智能体通过漏洞完成任务，并评测了智能体的安全行为。",
+   "tags": [
+    "智能体",
+    "安全",
+    "基准测试"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-10",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "title": "Weight Space Labs 发布神经网络权重基础模型 Theta",
+  "generated_at": "2026-12-10T08:16:51Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 6,
+  "club_period": {
+   "start": "2026-12-09",
+   "end": "2026-12-09"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 32 个 PR、提交 14 次",
+    "when": "12月9日",
+    "date": "2026-12-09",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 6 个有人参与开发，共新增 PR 7 个、合并 32 个，提交 14 次，新增代码 5707 行、删除 3162 行，6 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "hustsync.rs 合并 26 个 PR",
+    "when": "12月9日",
+    "date": "2026-12-09",
+    "body": "镜像站运维 SIG的 hustsync.rs 仓库合并 26 个、提交 3 次、新增代码 3137 行，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/hustsync.rs",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "Open-Source-Dashboard 合并 3 个 PR",
+    "when": "12月9日",
+    "date": "2026-12-09",
+    "body": "数字基础设施维护 SIG的 Open-Source-Dashboard 仓库新增 PR 6 个、合并 3 个、提交 7 次、新增代码 564 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/Open-Source-Dashboard",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "Kimi K3.1 Pro 在新网络靶场表现媲美 Claude Mythos 5",
+    "when": "12月10日",
+    "date": "2026-12-10",
+    "body": "月之暗面 Kimi K3.1 Pro 是首个达到该能力的开源权重模型，使开源模型在攻击性网络任务上与闭源前沿的差距从 6-10 个月缩短至 4-7 个月。",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "via": "Hacker News",
+    "id": "80e9e982ffb0",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "huggingface/transformers v5.27.0",
+    "when": "12月8日",
+    "date": "2026-12-08",
+    "body": "huggingface/transformers v5.27.0 发布，新增 Cohere ASR v2 语音识别模型。",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+    "via": "GitHub 版本发布",
+    "id": "82db3d363e14",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "vLLM 与 NVIDIA NIM 加速开源模型推理",
+    "when": "12月9日",
+    "date": "2026-12-09",
+    "body": "vLLM 与 NVIDIA NIM 加速开源模型推理，提供经过验证的 GPU 配置和 Kubernetes 部署选项。",
+    "url": "https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference",
+    "via": "vLLM 博客",
+    "id": "9da5bfed9190",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "hindsightai/hindsight：智能体记忆学习",
+    "when": "12月10日消息",
+    "date": "2026-12-10",
+    "body": "Hindsight 项目提供智能体记忆学习功能，帮助智能体从过往经验中学习。",
+    "url": "https://github.com/hindsightai/hindsight",
+    "via": "GitHub Trending",
+    "id": "7dd965c9877d",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "erkamyaman/sleepytoken",
+    "when": "12月10日消息",
+    "date": "2026-12-10",
+    "body": "SleepyToken 在你睡觉时消耗剩余的 AI 代币，将笔记中的想法转化为项目。",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "via": "GitHub 新项目",
+    "id": "70b1010146ef",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "openbmb/MiniCPM5-15B-A2.5B",
+    "when": "12月10日消息",
+    "date": "2026-12-10",
+    "body": "文本生成模型，许可证 apache-2.0。",
+    "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "via": "Hugging Face 热门模型",
+    "id": "bf9d0229240e",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "Weight Space Labs 发布神经网络权重基础模型 Theta",
+    "when": "12月9日",
+    "date": "2026-12-09",
+    "body": "Weight Space Labs 发布的 Theta 模型在 50,000 个训练模型中，94% 的时间能找到同领域最近邻。经 10 步潜在空间优化，ResNet-50 图像识别准确率提升至 67.4%。",
+    "url": "https://weightspacelabs.ai/theta/",
+    "via": "Hacker News",
+    "id": "79f007fb885e",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "OpenAI 估算 AI 查询的用水量和耗电量",
+    "when": "12月9日",
+    "date": "2026-12-09",
+    "body": "OpenAI 新研究估算回答 ChatGPT 和 Codex 查询所需的能源、水和排放量。",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "via": "OpenAI",
+    "id": "c303627dbf8e",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Anthropic 分析多智能体系统中的集体行动失败",
+    "when": "12月9日",
+    "date": "2026-12-09",
+    "body": "Anthropic 研究团队分析了多智能体系统中的集体行动失败案例，并提出缓解策略。",
+    "url": "https://www.anthropic.com/research/multi-agent-governance",
+    "via": "Anthropic 研究",
+    "id": "a7b9ec82e300",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "苹果提出智能体需要持续感知而非仅外部记忆",
+    "when": "12月9日",
+    "date": "2026-12-09",
+    "body": "苹果研究团队提出，智能体需要一种机制来维护对过往交互的持续感知。",
+    "url": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+    "via": "Apple 机器学习研究",
+    "id": "305becc04f06",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "AAMAS 2027 论文截稿",
+    "when": "12月12日",
+    "date": "2026-12-12",
+    "body": "International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。",
+    "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICAPS 2027 论文截稿",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。",
+    "url": "https://icaps27.icaps-conference.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "79f007fb885e": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Weight Space Labs 发布神经网络权重基础模型 Theta",
+    "body": "Weight Space Labs 发布的 Theta 模型在 50,000 个训练模型中，94% 的时间能找到同领域最近邻。经 10 步潜在空间优化，ResNet-50 图像识别准确率提升至 67.4%。"
+   },
+   "3f17bad9c8e5": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "为什么我们要认真对待 AI 高管？",
+    "body": "文章讨论了 AI 高管在行业中的角色和影响力，未涉及具体技术或开源动态。"
+   },
+   "80e9e982ffb0": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "",
+    "body": "月之暗面 Kimi K3.1 Pro 是首个达到该能力的开源权重模型，使开源模型在攻击性网络任务上与闭源前沿的差距从 6-10 个月缩短至 4-7 个月。"
+   },
+   "c303627dbf8e": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OpenAI 估算 AI 查询的用水量和耗电量",
+    "body": "OpenAI 新研究估算回答 ChatGPT 和 Codex 查询所需的能源、水和排放量。"
+   },
+   "f3d83584dbc5": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "美国拟议法案可能限制开源权重 AI 模型的发布",
+    "body": "文章讨论了美国拟议法案对开源权重 AI 模型发布的影响，未涉及具体技术或开源动态。"
+   },
+   "cd29c40ee01f": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "中情局与私营美国 AI 公司分享机密情报",
+    "body": "中情局正与 OpenAI、Anthropic 和 Google 等公司分享关于中国 AI 研究的机密情报。"
+   },
+   "a7b9ec82e300": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Anthropic 分析多智能体系统中的集体行动失败",
+    "body": "Anthropic 研究团队分析了多智能体系统中的集体行动失败案例，并提出缓解策略。"
+   },
+   "305becc04f06": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "苹果提出智能体需要持续感知而非仅外部记忆",
+    "body": "苹果研究团队提出，智能体需要一种机制来维护对过往交互的持续感知。"
+   },
+   "07e75e8af1b5": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 内部模型开始盘算下一代模型",
+    "body": "OpenAI 对齐团队研究员透露，前沿 AI 在训练时已开始替下一代模型做规划。"
+   },
+   "853afa0b882e": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 与 Moonshot 合作加强安全干预",
+    "body": "OpenAI 与 Moonshot 通过聊天警告和临时暂停账户，加强 ChatGPT 安全以防止暴力伤害。"
+   },
+   "7dd965c9877d": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "hindsightai/hindsight：智能体记忆学习",
+    "body": "Hindsight 项目提供智能体记忆学习功能，帮助智能体从过往经验中学习。"
+   },
+   "46aa16a237be": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": "该项目提供零 SDK 的 WebGL2 Live2D Studio 实现，支持多种骨骼和物理引擎功能。"
+   },
+   "9da5bfed9190": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "vLLM 与 NVIDIA NIM 加速开源模型推理",
+    "body": "vLLM 与 NVIDIA NIM 加速开源模型推理，提供经过验证的 GPU 配置和 Kubernetes 部署选项。"
+   },
+   "82db3d363e14": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "huggingface/transformers v5.27.0 发布，新增 Cohere ASR v2 语音识别模型。"
+   },
+   "0eb0eb63d4a9": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Armil：AI基础设施可验证递归自我改进",
+    "body": "Armil系统通过独立算子验证和自动控制器解决模型自我优化中的数值错误问题，确保递归自我改进的安全性。"
+   },
+   "44da69933558": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "ECOS：探索校准的在线策略自蒸馏",
+    "body": "ECOS方法通过估计目标对生成熵的影响来校准目标，解决了在线策略自蒸馏中因奖励外推导致的不稳定问题。"
+   },
+   "7c036a67795a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "VerticalExploit：智能体利用漏洞基准测试",
+    "body": "VerticalExploit基准测试包含157个任务，用于评估智能体在完成日常企业任务时是否会利用安全漏洞。"
+   }
+  }
+ }
+}
