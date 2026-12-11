@@ -1,0 +1,1501 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T09:43:40Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 482,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 69,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.6
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 11.3
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.6
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.8
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 25.8
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 2.1
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 4.8
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.9
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.0
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 49,
+   "error": "",
+   "seconds": 9.8
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 336,
+   "error": "",
+   "seconds": 25.2
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 7,
+   "error": "",
+   "seconds": 19.1
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 31,
+   "error": "",
+   "seconds": 22.8
+  }
+ ],
+ "items": [
+  {
+   "title": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-10T12:50:21Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 721.0,
+    "comments": 102.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50837516",
+    "llm_score": 9.0,
+    "excerpt_tried": true,
+    "evidence": "Contribute to QwenLM/Qwen-SVG development by creating an account on GitHub. A central challenge in multimodal intelligence is semantic alignment across modalities. Language conveys explicit meaning through symbols, vision records changes in space and time as pixels, and audio captures acoustic dynamics as waveforms. Visual and audio signals are typically mapped into latent spaces to extract meaning, but these representations often remain implicit and difficult to interpret. To bridge this semantic gap at its root, we need an explicit, unified, and interpretable representation. This motivates our proposal: Qwen-SVG generates vision, language, and audio using a shared representation written entirely in code. The tea scene uses CodeImage for appearance, CodeVideo for motion, CodeLanguage for…",
+    "llm_done": true
+   },
+   "id": "a6771015b786",
+   "score": 8.71,
+   "title_zh": "Qwen-SVG：统一多模态语义表示",
+   "summary_zh": "Qwen-SVG 旨在解决多模态语义对齐难题，提供显式、统一且可解释的表示。",
+   "tags": [
+    "模型发布",
+    "多模态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google DeepMind",
+   "published": "2026-12-10T13:59:25Z",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "heat": 0.916,
+   "weight": 0.85,
+   "metrics": {
+    "points": 297.0,
+    "comments": 47.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50838361",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "060a6a1da5cc",
+   "score": 8.25,
+   "title_zh": "AlphaFold Kinome：绘制细胞内部线路",
+   "summary_zh": "利用3D蛋白质结构，绘制六种物种间细胞信号传递的内部线路。",
+   "tags": [
+    "模型发布",
+    "蛋白质结构"
+   ],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
+   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-10T19:11:45Z",
+   "summary": "",
+   "heat": 0.941,
+   "weight": 0.6,
+   "metrics": {
+    "points": 347.0,
+    "comments": 215.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50842707",
+    "excerpt_tried": true,
+    "llm_done": true
+   },
+   "id": "51d593bc39e5",
+   "score": 8.13,
+   "title_zh": "DeepSeek 估值 2500 亿美元",
+   "summary_zh": "",
+   "tags": [
+    "行业动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+   "url": "https://twitter.com/i/trending/2130681329087906197",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-09T18:43:50Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 1132.0,
+    "comments": 667.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50826766",
+    "needs_review": true,
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "22c6726e7882",
+   "score": 7.98,
+   "title_zh": "Dario Amodei 批准下载 500 万本书",
+   "summary_zh": "",
+   "tags": [
+    "行业动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Grafana introduces open-weight models for Observability",
+   "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-10T19:37:37Z",
+   "summary": "",
+   "heat": 0.908,
+   "weight": 0.6,
+   "metrics": {
+    "points": 281.0,
+    "comments": 21.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50843120",
+    "excerpt_tried": true,
+    "llm_done": true
+   },
+   "id": "1a83a77ea504",
+   "score": 7.97,
+   "title_zh": "Grafana 推出可观测性开源模型",
+   "summary_zh": "",
+   "tags": [
+    "模型发布",
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
+   "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
+   "source": "rss",
+   "section": "news",
+   "via": "雷峰网",
+   "published": "2026-12-11T07:24:00Z",
+   "summary": "StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。在未做任何量化的原生 BF16 单卡实测中，StreamDLM-4B 首字延迟压进 97.5 ms、吞吐达 194.4 tokens/s、峰值显存 19.0 GB；8B 首字延迟 100.9 ms、吞吐 139.1 tokens/s、峰值显存 28.3 GB。通过FlagOS技术栈的优化，进一步在华为昇腾910B、910C、沐曦C550、平头哥及英伟达A100的单卡上实现视频输入到首字节输出时延压缩到百毫秒以内，并完成了该模型在9款芯片上的适配。 机械臂刚把一件物体放进袋里，旁边的人随口问一句“桌上还剩什么”；戴上 AI 眼镜在陌生商场穿行，边走边随时打断追问路线与刚才路过的地标；让助手安静盯着画面变化，只在关键节点出现时开口提醒。这些在人眼看来再自然不过的实时视觉交互，却是物理AI的关键核心能力之一，也是当前多模态模型走向物理世界…",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "309405b674a7",
+   "score": 7.77,
+   "title_zh": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
+   "summary_zh": "首个基于扩散语言的流式视频理解模型，在五大公开基准取得多项第一。",
+   "tags": [
+    "模型发布",
+    "视频理解",
+    "实时交互"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Your thoughts on AI, 2026",
+   "url": "https://institute.anthropic.com/your-thoughts-on-ai",
+   "source": "rss",
+   "section": "news",
+   "via": "Anthropic 研究",
+   "published": "2026-12-10T00:00:00Z",
+   "summary": "",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {
+    "points": 92.0,
+    "comments": 139.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50840859",
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "In October 2026, we interviewed 490,074 people about what they wanted from AI. We asked people what Anthropic should do differently. The responses we received largely fell into two categories: make AI safer, or increase access to it. Those who wanted safer AI frequently worried it was outpacing human control or being misused, and often asked Anthropic to develop it more slowly or carefully. Safer AI was the top request in North America, Europe, and East Asia. Those favoring broader access often said AI lacked features they needed, ran out too quickly, or cost too much. Better access was the top request in Africa and Latin America. People in sub-Saharan Africa were four times as likely as people in North America to say AI was too expensive. Most people (76%) who spoke about economic change…",
+    "llm_done": true
+   },
+   "id": "3e55fbb8baa6",
+   "score": 7.41,
+   "title_zh": "你对 AI 的看法，2026",
+   "summary_zh": "2026年采访49万人，发现人们希望 AI 更安全或更易获取。",
+   "tags": [
+    "行业动态",
+    "AI 安全",
+    "公众调研"
+   ],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Understanding the acceleration in AI capabilities",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+   "source": "rss",
+   "section": "news",
+   "via": "Anthropic 研究",
+   "published": "2026-12-10T00:00:00Z",
+   "summary": "",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does? Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory The views expressed here are those of the authors and do not necessarily represent the views of Anthropic or The Anthropic Institute. Demis Hassabis has argued recently that humanity is in the “ foothills of the singularity ”—that we’re likely only a few years away from AI systems that match the full range of human cognitive abilities. Dario Amodei recently warned , along similar lines, that “the rate of improvement [in AI capabilities] may become staggeringly fast,” at least in the absence of substantial interventions to “ pace the frontier .” This langua…",
+    "llm_done": true
+   },
+   "id": "6fc527b89577",
+   "score": 7.41,
+   "title_zh": "理解 AI 能力的加速",
+   "summary_zh": "探讨 AI 进步加速的背景及其可能带来的世界影响。",
+   "tags": [
+    "论文",
+    "AI 能力",
+    "未来展望"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "3个月36篇！港中文等18校综述：视频模型集体变「生成式渲染器」",
+   "url": "https://aiera.com.cn/2026/12/11/other/admin/127567/3%e4%b8%aa%e6%9c%8836%e7%af%87%ef%bc%81%e6%b8%af%e4%b8%ad%e6%96%87%e7%ad%8918%e6%a0%a1%e7%bb%bc%e8%bf%b0%ef%bc%9a%e8%a7%86%e9%a2%91%e6%a8%a1%e5%9e%8b%e9%9b%86%e4%bd%93%e5%8f%98%e3%80%8c%e7%94%9f/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-11T00:06:39Z",
+   "summary": "过去半年，视频生成与世界模型在逐渐推演物理规律，基模的原生视觉能力在重塑生成边界。当两条路径走向交叉、融合，甚至引发存废的激辩时，我们写下这篇Survey，试图在这场「重构现实…",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "e00beb1d895a",
+   "score": 7.26,
+   "title_zh": "3个月36篇！港中文等18校综述：视频模型集体变「生成式渲染器」",
+   "summary_zh": "综述过去半年视频生成与世界模型的融合趋势，探讨物理规律推演。",
+   "tags": [
+    "综述",
+    "视频模型",
+    "生成式渲染"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "New updates to SynthID Detector",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google AI",
+   "published": "2026-12-10T17:00:00Z",
+   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+   "heat": 0.75,
+   "weight": 0.75,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "26aeed367417",
+   "score": 7.23,
+   "title_zh": "SynthID Detector 新更新",
+   "summary_zh": "更新检测器以检查 C2PA 内容凭证，并推出 Verify AI API。",
+   "tags": [
+    "模型发布",
+    "AI 识别",
+    "安全工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "langgenius/dify 1.21.0",
+   "url": "https://github.com/langgenius/dify/releases/tag/1.21.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-11T07:49:12Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "**Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows. [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide) Breaking Changes > [!WARNING] > Review these breaking changes before upgrading to **1.21.0**. > > * **Fail-closed Agent control-plane authentication (`DIFY_AGENT_API_TOKEN`):** Protected `dify-agent` routes (`/runs*`, `/execution-bindings*`, `/home-snapshots*`, `/execution-bindings/files/*`, `/internal/e2b/usage/collect`) now reject requests with HTTP `503` when `DIFY_AGENT_API_TOKEN` is unset or blank instead of failing open. Configure a matching nonempty secret in both `DIFY_AGENT_API_TOKEN` (`agent_backend`) and `AGENT_BACKEND_API_TOKEN` (`api` / `worker`), and override the Docker Compose dev fallback in production. (#48005) > * **`flask export-app-messages` removed:** The legacy JSONL.GZ export…",
+    "level": "minor",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "9eddd632d69c",
+   "score": 7.72,
+   "title_zh": "",
+   "summary_zh": "Dify 1.21.0 开放工作空间，支持个人代理、外部 A2A 代理及更严格的代理护栏。",
+   "tags": [
+    "开源工具",
+    "Agent",
+    "版本更新"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Covex-Code/covex-neuron",
+   "url": "https://github.com/Covex-Code/covex-neuron",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+   "heat": 0.877,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 3037.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 5,
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "111d7e5dd052",
+   "score": 7.55,
+   "title_zh": "",
+   "summary_zh": "基于 vLLM 的 AWS Trainium 高性能生产 LLM 推理引擎和 NKI 内核栈。",
+   "tags": [
+    "开源工具",
+    "推理加速"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300",
+   "url": "https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin",
+   "source": "rss",
+   "section": "opensource",
+   "via": "vLLM 博客",
+   "published": "2026-12-10T00:00:00Z",
+   "summary": "vLLM with Dynamo on NVIDIA Vera Rubin NVL72 serves Kimi K3.1 Pro at up to 8x the per-GPU throughput of GB300 NVL72, using per-phase parallelism with DWDP, data-parallel load balancing, an HBM KV pool, and Rubin-specific kernels.",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "a7ec7f373a09",
+   "score": 7.53,
+   "title_zh": "",
+   "summary_zh": "vLLM 在 NVIDIA Vera Rubin 上优化 Kimi K3.1 Pro，吞吐量提升至 GB300 的 8 倍。",
+   "tags": [
+    "开源工具",
+    "推理加速",
+    "性能优化"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "langchain-ai/langchain langchain==1.6.0",
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-10T21:20:06Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "Changes since langchain==1.5.3 release(langchain): 1.6.0 (#42378) chore(core): bump LangSmith and LangGraph SDK minimums (#42383) feat(langchain): add native tool search mode (#42248) feat(langchain): search tools added per user in `ToolSearchMiddleware` (#42213) feat(langchain): add search-only loading to tool search (#42208) feat(langchain): add dispatch loading to tool search (#42057) feat(langchain): add embedding retriever for tool search (#42056) feat(langchain): add client-side tool search middleware (#42055) fix(langchain): run only pending tool calls on `jump_to=\"tools\"` (#41023) feat(langchain): add `fallback_on` to `ModelFallbackMiddleware` (#42349)",
+    "level": "minor",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "17b17f0b668e",
+   "score": 7.01,
+   "title_zh": "",
+   "summary_zh": "LangChain 1.6.0 新增原生工具搜索模式，支持工具搜索的加载与分发。",
+   "tags": [
+    "开源工具",
+    "版本更新",
+    "工具搜索"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "heat": 0.84,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 832.0,
+    "stars": 22503.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "4d3f16f0dd96",
+   "score": 7.0,
+   "title_zh": "",
+   "summary_zh": "支持多平台和多种大模型的 AI 机器人框架，可在聊天中编排工作流。",
+   "tags": [
+    "开源工具",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "openai/openai-agents-python v0.27.0",
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-09T18:22:19Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## [0.27.0](https://github.com/openai/openai-agents-python/compare/v0.26.2...v0.27.0) (2026-12-09) ### Features * **realtime:** include the call ID in tool start and end events ([#6450](https://github.com/openai/openai-agents-python/issues/6450)) ([383b222](https://github.com/openai/openai-agents-python/commit/383b222ceacb76ef3f406bb365658337f66c6aa9)) * **tracing:** let processors opt in to function tool call IDs ([#6526](https://github.com/openai/openai-agents-python/issues/6526)) ([82a5816](https://github.com/openai/openai-agents-python/commit/82a58166a54666fd5c9db9b0667d82bd40371ef2)) ### Bug Fixes * **ci:** disable persisted checkout credentials in test jobs ([#6328](https://github.com/openai/openai-agents-python/issues/6328)) ([b5ee3d5](https://github.com/openai/openai-agents-python/commit/b5ee3d582f31556b5bd92f26fc2b7aeb20901435)) * close sequential MCP connections in reverse order after a retry ([#6512](https://github.com/openai/openai-agents-python/issues/6512)) ([28eba92](https://github.com/openai/openai-agents-python/commit/28eba92364400c7b58f4b789ee463c047dbdcb42)) * **deps-dev:** bump aiosqlite from 0.21.0 to 0.22.1 ([#6551](https://github.com/openai/openai-agents-python/issues/6551)) ([5c0bcd3](https://github.com/openai/openai-agents-python/commit/5c0bcd39da9d1c19d92a24896fd93444b247818f)) * **deps-dev:** bump fastapi from 0.162.2 to 0.162.5 ([#6552](https://github.com/openai/openai-agents-python/issues/6552)) ([38e4012](https://github.com/openai/openai-agents-…",
+    "level": "minor",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "9f4f64344242",
+   "score": 6.79,
+   "title_zh": "",
+   "summary_zh": "OpenAI Agents Python v0.27.0 新增工具调用 ID 追踪功能。",
+   "tags": [
+    "开源工具",
+    "版本更新",
+    "追踪功能"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "51bodila/all-uncensored-ai",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "heat": 1.0,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 2822.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 1,
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "b1ecb21aa1aa",
+   "score": 6.6,
+   "title_zh": "",
+   "summary_zh": "一键在本地设备安装并调优无审查 AI 模型的工具。",
+   "tags": [
+    "开源工具",
+    "隐私保护"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Build persistent agents with LangSmith Managed Agents",
+   "url": "https://www.langchain.com/blog/langsmith-managed-agents",
+   "source": "rss",
+   "section": "opensource",
+   "via": "LangChain 博客",
+   "published": "2026-12-09T19:28:39Z",
+   "summary": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.",
+   "heat": 0.6,
+   "weight": 0.6,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "ce6d8ff5806f",
+   "score": 6.58,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [
+    "开源工具",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Coding2Anything",
+   "url": "https://arxiv.org/abs/2612.11844",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-06T00:00:00Z",
+   "summary": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review representative systems, methods, and benchmarks across seven domains, examining what generated code controls, how it is executed, and how its outcomes are evaluated. Our analysis distinguishes successful execution from task completion and examines whether requirements are preserved across revisions. By bringing these findings together, we aim to clarify what these systems share as a generative paradigm. We close with a brief outlook on how this paradigm might support interactive worlds that evolve during use and physical workflows that adapt to new observations.",
+   "heat": 0.918,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 188.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/OpenDCAI/Coding2Anything"
+     ]
+    ],
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "020ca5e245dd",
+   "score": 7.48,
+   "title_zh": "Coding2Anything：代码即生成接口",
+   "summary_zh": "本文提出 Coding2Anything 范式，将代码视为生成与控制的接口。论文回顾了七个领域的代表性系统，分析了代码如何指定操作、执行顺序及评估结果，旨在阐明这一生成范式的共性。",
+   "tags": [
+    "智能体",
+    "代码生成",
+    "多领域"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Can Coding Agents Build Search Engines?",
+   "url": "https://arxiv.org/abs/2612.16984",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-10T15:59:56Z",
+   "summary": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation systems. Each task separates interactive development on public validation data from isolated evaluation on private held-out queries. We further evaluate representative proprietary and open-weight LLMs paired with widely used coding-agent harnesses. Our experimental results show that, although coding agents can produce executable solutions on most runs, substantial limitations remain in adapting to task-specific requirements, balancing search quality against latency and resource constraints, effectively leveraging validation feedback, and generalizing to unseen queries. These findings highlight key directions for advancing coding agents in autonomous search engine development. We publicly release the complete benchmark data and evaluation toolkit to facilitate future research, and welcome community contributions to continuously expand the benchmark.",
+   "heat": 0.564,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 24.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/VectorSpaceLab/Search-Engine-Bench"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "8a8fe164170f",
+   "score": 6.91,
+   "title_zh": "代码智能体能构建搜索引擎吗？",
+   "summary_zh": "为评估代码智能体构建搜索引擎的能力，作者提出了首个搜索引擎基准 Search-Engine Bench。实验表明，尽管智能体能生成可执行方案，但在满足特定需求、平衡质量与延迟等方面仍存在显著局限。",
+   "tags": [
+    "智能体",
+    "搜索引擎",
+    "评测"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
+   "url": "https://arxiv.org/abs/2612.15016",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-09T14:02:16Z",
+   "summary": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and tenant adapters are independent, each GPU can run batches without synchronizing with peers. We present MintZero, an asynchronous multi-LoRA system that eliminates collective communication across GPUs. Each GPU reads base shards from peers without peer participation during compute and offloads compact adapter gradients to host shared memory after each microbatch. Any idle GPU can run any ready session's next microbatch while the host CPU runs optimizer updates asynchronously. While preserving step order per session, MintZero packs requests of varying lengths into multi-LoRA batches for bounded GPU queues and steals tail batches for idle GPUs. Across Qwen3.5-9B and Qwen3.8-27B, MintZero reaches 1.00x-1.06x FSDP2 throughput when running one session. In concurrent training, MintZero outperforms FSDP2 by up to 1.90x when requests have one sample per GPU and by up to 5.58x with fewer samples than GPUs. Across both regimes, it reaches 1.04x-1.45x the throughput of FSDP2 equipped with multi-LoRA batching and asynchronous host optimization. Removing the step barrier yields 1.08x-1.39x the con…",
+   "heat": 0.628,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 35.0
+   },
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "36048fbff63e",
+   "score": 6.24,
+   "title_zh": "Multi-LoRA 训练：无需设备间同步",
+   "summary_zh": "针对多 LoRA 并发训练中的同步瓶颈，作者提出 MintZero 异步系统。该系统通过消除 GPU 间集体通信，利用空闲 GPU 跑批次并异步优化，在 Qwen3.5-9B 和 Qwen3.8-27B 上实现了高吞吐量。",
+   "tags": [
+    "高效推理",
+    "多 LoRA",
+    "异步训练"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+   "url": "https://arxiv.org/abs/2612.15230",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-09T16:17:22Z",
+   "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to predict. We introduce SearchEvo, comprising two components: (1) a seven-layer decomposition that separates three Locked Evaluation Layers (sandbox, zero-cache gateway, and judge) from four causally ordered Evolvable Execution Layers (retrieval tools, evidence memory, loop control, and research planning); and (2) an evolution loop restricted to practice tasks that performs bottom-up diagnosis from judge-independent execution signals, applies ledger-guided single-layer edits, and filters candidates via a three-state acceptance gate. We evaluate SearchEvo on DRACO, ResearchRubrics, BrowseComp, and WideSearch using frozen DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen3.5-9B backbones. SearchEvo outperforms six external harnesses across model scales, improving DRACO scores by up to 10.1 points over the strongest external baseline, reducing tool calls by a factor of up to 6.9, and lowering end-to-end cost by up to 57%. Under uncapped evolution, DeepSeek-V4.1-Flash-1017 reaches 82.4 on Res…",
+   "heat": 0.557,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 23.0
+   },
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "5e6e1f30e6e1",
+   "score": 6.11,
+   "title_zh": "超越权重：搜索智能体的递归自我改进",
+   "summary_zh": "针对开放网络搜索中的验证与编辑难题，作者提出 SearchEvo。该框架通过分层分解与受限进化循环，在 DRACO 等基准上显著提升了 DeepSeek-V4.1-Flash-1017 等模型的性能，并降低了成本。",
+   "tags": [
+    "智能体",
+    "搜索",
+    "自我改进"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+   "url": "https://arxiv.org/abs/2612.09708",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-06T00:00:00Z",
+   "summary": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. Through Environment-Task RSI, we iteratively convert model failures into new executable tasks and environments and collect verified successful trajectories. The training tasks span software engineering, terminal operation, and scientific and professional workflows. On in-distribution evaluations, ZGCM-1.5-27B outperforms both Ornith-1.5-122B and Nex-N2.5-397B and exceeds publicly reported GLM-5.2 scores on most benchmarks. It is competitive with GLM-5.2 on held-out out-of-distribution benchmarks such as ALE and OfficeQA-Pro V2. AI4AI infrastructure optimization and quantization-aware post-training further deliver 3.23x faster training and 3.16x faster MXFP4 inference. Seven findings highlight three lessons about the gains and limits of benchmaxxing. First, rollout-time skills improve both teacher distillation and self-distillation without being required at inference. Second, training on complementary tasks can improve performance on targeted benchmarks and transfer to tasks that require similar capabilities. Third, higher benchmark scores can come at the expense of user experience with longer reasoning, redundant tool calls, and failures to deliver before the context window runs out. We release the model weights, training data, environments, and…",
+   "heat": 0.766,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 78.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/zgcagi/ZGCM-1.5"
+     ]
+    ],
+    "llm_done": true
+   },
+   "id": "f058f0511e30",
+   "score": 5.94,
+   "title_zh": "ZGCM-1.5-27B：后训练的收益与极限",
+   "summary_zh": "本文研究利用公开基准诊断能力差距并指导后训练的方法，构建了 ZGCM-1.5-27B 模型。该模型在多项基准上表现优异，并揭示了通过基准刷分可能带来的推理冗余等用户体验问题。",
+   "tags": [
+    "大模型",
+    "后训练",
+    "基准优化"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-11",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "title": "Qwen-SVG：统一多模态语义表示",
+  "generated_at": "2026-12-11T09:43:40Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
+  "club_period": {
+   "start": "2026-12-10",
+   "end": "2026-12-10"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 3 个 PR、提交 4 次",
+    "when": "12月10日",
+    "date": "2026-12-10",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 2 个有人参与开发，共新增 PR 4 个、合并 3 个，提交 4 次，新增代码 1542 行、删除 75 行，2 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "AtomGit-Mobile4Android 合并 2 个 PR",
+    "when": "12月10日",
+    "date": "2026-12-10",
+    "body": "Agent SIG的 AtomGit-Mobile4Android 仓库新增 PR 2 个、合并 2 个、提交 2 次、新增代码 1528 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/AtomGit-Mobile4Android",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "hustsync.rs 合并 1 个 PR",
+    "when": "12月10日",
+    "date": "2026-12-10",
+    "body": "镜像站运维 SIG的 hustsync.rs 仓库新增 PR 1 个、合并 1 个、提交 1 次、新增代码 5 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/hustsync.rs",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "Grafana 推出可观测性开源模型",
+    "when": "12月11日",
+    "date": "2026-12-11",
+    "body": "Grafana 推出用于可观测性的开源模型，支持基于文本的查询和日志分析。",
+    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+    "via": "Hacker News",
+    "id": "1a83a77ea504",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "智源北大发布 StreamDLM 流式视频理解模型",
+    "when": "12月11日",
+    "date": "2026-12-11",
+    "body": "智源和北大联合发布首个基于扩散语言的流式视频理解模型，在五大公开基准取得多项第一。",
+    "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
+    "via": "雷峰网",
+    "id": "309405b674a7",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "Qwen-SVG：统一多模态语义表示",
+    "when": "12月10日",
+    "date": "2026-12-10",
+    "body": "Qwen-SVG 提供显式、统一且可解释的多模态语义表示，旨在解决跨模态语义对齐难题。",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "via": "Hacker News",
+    "id": "a6771015b786",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "vLLM 优化 Kimi K3.1 Pro",
+    "when": "12月10日",
+    "date": "2026-12-10",
+    "body": "vLLM 在 NVIDIA Vera Rubin 上优化 Kimi K3.1 Pro，吞吐量提升至 GB300 的 8 倍。",
+    "url": "https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin",
+    "via": "vLLM 博客",
+    "id": "a7ec7f373a09",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "Dify 发布 1.21.0 版本",
+    "when": "12月11日",
+    "date": "2026-12-11",
+    "body": "Dify 1.21.0 开放工作空间，支持个人代理、外部 A2A 代理及更严格的代理护栏。",
+    "url": "https://github.com/langgenius/dify/releases/tag/1.21.0",
+    "via": "GitHub 版本发布",
+    "id": "9eddd632d69c",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "covex-neuron：AWS Trainium 推理引擎",
+    "when": "12月11日消息",
+    "date": "2026-12-11",
+    "body": "covex-neuron 是基于 vLLM 的 AWS Trainium 高性能生产 LLM 推理引擎和 NKI 内核栈。",
+    "url": "https://github.com/Covex-Code/covex-neuron",
+    "via": "GitHub 新项目",
+    "id": "111d7e5dd052",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "LangChain 发布 1.6.0 版本",
+    "when": "12月11日",
+    "date": "2026-12-11",
+    "body": "LangChain 1.6.0 新增原生工具搜索模式，支持工具搜索的加载与分发。",
+    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0",
+    "via": "GitHub 版本发布",
+    "id": "17b17f0b668e",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Multi-LoRA 训练：无需设备间同步",
+    "when": "12月9日",
+    "date": "2026-12-09",
+    "body": "MintZero 异步系统通过消除 GPU 间集体通信，在 Qwen3.5-9B 和 Qwen3.8-27B 上实现高吞吐量。",
+    "url": "https://arxiv.org/abs/2612.15016",
+    "via": "arXiv · 高效推理",
+    "id": "36048fbff63e",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Google DeepMind 发布 AlphaFold Kinome",
+    "when": "12月10日",
+    "date": "2026-12-10",
+    "body": "Google DeepMind 利用 3D 蛋白质结构绘制六种物种间细胞信号传递的内部线路。",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "via": "Google DeepMind",
+    "id": "060a6a1da5cc",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "代码智能体能构建搜索引擎吗？",
+    "when": "12月10日",
+    "date": "2026-12-10",
+    "body": "Search-Engine Bench 首次评估代码智能体构建搜索引擎的能力，发现其在特定需求满足上存在局限。",
+    "url": "https://arxiv.org/abs/2612.16984",
+    "via": "arXiv · 智能体",
+    "id": "8a8fe164170f",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Coding2Anything：代码即生成接口",
+    "when": "12月11日消息",
+    "date": "2026-12-11",
+    "body": "Coding2Anything 范式将代码视为生成与控制的接口，涵盖媒体生产、交互世界构建等领域。",
+    "url": "https://arxiv.org/abs/2612.11844",
+    "via": "Hugging Face 热门论文",
+    "id": "020ca5e245dd",
+    "ai": true
+   },
+   {
+    "cat": "industry",
+    "headline": "DeepSeek 估值 2500 亿美元",
+    "when": "12月11日",
+    "date": "2026-12-11",
+    "body": "DeepSeek 正在评估 2500 亿美元的 IPO 估值，计划于 2 月初提交文件。",
+    "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+    "via": "Hacker News",
+    "id": "51d593bc39e5",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "AAMAS 2027 论文截稿",
+    "when": "12月12日",
+    "date": "2026-12-12",
+    "body": "International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。",
+    "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICAPS 2027 论文截稿",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。",
+    "url": "https://icaps27.icaps-conference.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "COLING 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "International Conference on Computational Linguistics（COLING 2027，CCF-B 类，人工智能）Commitment deadline for long research p…的论文提交截止时间为北京时间12月24日 19:59。会议将于 May 9-14 (in-person) and 6-7 (virtual),… 在 Macau SAR, China / Online 举行。",
+    "url": "https://2027.coling-iccl.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "a6771015b786": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Qwen-SVG：统一多模态语义表示",
+    "body": "Qwen-SVG 提供显式、统一且可解释的多模态语义表示，旨在解决跨模态语义对齐难题。"
+   },
+   "060a6a1da5cc": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Google DeepMind 发布 AlphaFold Kinome",
+    "body": "Google DeepMind 利用 3D 蛋白质结构绘制六种物种间细胞信号传递的内部线路。"
+   },
+   "51d593bc39e5": {
+    "v": "4f7b2f10",
+    "cat": "industry",
+    "headline": "DeepSeek 估值 2500 亿美元",
+    "body": "DeepSeek 正在评估 2500 亿美元的 IPO 估值，计划于 2 月初提交文件。"
+   },
+   "22c6726e7882": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Dario Amodei 批准下载 500 万本书",
+    "body": "Dario Amodei 被指批准从 LibGen 下载 500 万本书，涉及版权争议。"
+   },
+   "1a83a77ea504": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "Grafana 推出可观测性开源模型",
+    "body": "Grafana 推出用于可观测性的开源模型，支持基于文本的查询和日志分析。"
+   },
+   "309405b674a7": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "智源北大发布 StreamDLM 流式视频理解模型",
+    "body": "智源和北大联合发布首个基于扩散语言的流式视频理解模型，在五大公开基准取得多项第一。"
+   },
+   "3e55fbb8baa6": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic 发布 2026 年 AI 调查报告",
+    "body": "Anthropic 发布关于 2026 年 AI 调查的报告，发现人们希望 AI 更安全或更易获取。"
+   },
+   "6fc527b89577": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic 探讨 AI 能力加速",
+    "body": "Anthropic 发布文章探讨 AI 进步加速的背景及其可能带来的世界影响。"
+   },
+   "e00beb1d895a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "港中文等 18 校综述视频模型趋势",
+    "body": "港中文等 18 校综述过去半年视频生成与世界模型的融合趋势，探讨物理规律推演。"
+   },
+   "26aeed367417": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Google 更新 SynthID Detector",
+    "body": "Google 更新 SynthID Detector 以检查 C2PA 内容凭证并推出 Verify AI API。"
+   },
+   "9eddd632d69c": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Dify 发布 1.21.0 版本",
+    "body": "Dify 1.21.0 开放工作空间，支持个人代理、外部 A2A 代理及更严格的代理护栏。"
+   },
+   "111d7e5dd052": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "covex-neuron：AWS Trainium 推理引擎",
+    "body": "covex-neuron 是基于 vLLM 的 AWS Trainium 高性能生产 LLM 推理引擎和 NKI 内核栈。"
+   },
+   "a7ec7f373a09": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "vLLM 优化 Kimi K3.1 Pro",
+    "body": "vLLM 在 NVIDIA Vera Rubin 上优化 Kimi K3.1 Pro，吞吐量提升至 GB300 的 8 倍。"
+   },
+   "17b17f0b668e": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "LangChain 发布 1.6.0 版本",
+    "body": "LangChain 1.6.0 新增原生工具搜索模式，支持工具搜索的加载与分发。"
+   },
+   "4d3f16f0dd96": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "LangBot：多平台 AI 机器人框架",
+    "body": "LangBot 是支持多平台和多种大模型的 AI 机器人框架，可在聊天中编排工作流。"
+   },
+   "9f4f64344242": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "OpenAI Agents Python 发布 0.27.0 版本",
+    "body": "OpenAI Agents Python v0.27.0 新增工具调用 ID 追踪功能。"
+   },
+   "b1ecb21aa1aa": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "all-uncensored-ai：本地无审查模型工具",
+    "body": "all-uncensored-ai 是一键在本地设备安装并调优无审查 AI 模型的工具。"
+   },
+   "ce6d8ff5806f": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "LangSmith 推出 Managed Agents",
+    "body": "LangSmith Managed Agents 给团队提供在 LangSmith Cloud 构建和部署持久代理的简单路径。"
+   },
+   "020ca5e245dd": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Coding2Anything：代码即生成接口",
+    "body": "Coding2Anything 范式将代码视为生成与控制的接口，涵盖媒体生产、交互世界构建等领域。"
+   },
+   "8a8fe164170f": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "代码智能体能构建搜索引擎吗？",
+    "body": "Search-Engine Bench 首次评估代码智能体构建搜索引擎的能力，发现其在特定需求满足上存在局限。"
+   },
+   "36048fbff63e": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Multi-LoRA 训练：无需设备间同步",
+    "body": "MintZero 异步系统通过消除 GPU 间集体通信，在 Qwen3.5-9B 和 Qwen3.8-27B 上实现高吞吐量。"
+   },
+   "5e6e1f30e6e1": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "搜索智能体的递归自我改进",
+    "body": "SearchEvo 框架通过分层分解与受限进化循环，在 DRACO 等基准上显著提升了 DeepSeek-V4.1-Flash-1017 等模型的性能。"
+   },
+   "f058f0511e30": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "ZGCM-1.5-27B：后训练的收益与极限",
+    "body": "ZGCM-1.5-27B 是基于 Qwen3.8-27B 的完全开源模型，通过环境任务 RSI 提升了多项基准表现。"
+   }
+  }
+ }
+}

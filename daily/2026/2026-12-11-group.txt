@@ -1,0 +1,47 @@
+【每日科技快讯】12月11日 周五
+今日 AI 与开源要闻 15 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 3 个 PR、提交 4 次
+2. AtomGit-Mobile4Android 合并 2 个 PR
+3. hustsync.rs 合并 1 个 PR
+
+【国内动态】
+4. Grafana 推出可观测性开源模型
+→ Grafana 推出用于可观测性的开源模型，支持基于文本的查询和日志分析。
+5. 智源北大发布 StreamDLM 流式视频理解模型
+→ 智源和北大联合发布首个基于扩散语言的流式视频理解模型，在五大公开基准取得多项第一。
+
+【开源项目】
+6. Qwen-SVG：统一多模态语义表示
+→ Qwen-SVG 提供显式、统一且可解释的多模态语义表示，旨在解决跨模态语义对齐难题。
+7. vLLM 优化 Kimi K3.1 Pro
+→ vLLM 在 NVIDIA Vera Rubin 上优化 Kimi K3.1 Pro，吞吐量提升至 GB300 的 8 倍。
+8. Dify 发布 1.21.0 版本
+→ Dify 1.21.0 开放工作空间，支持个人代理、外部 A2A 代理及更严格的代理护栏。
+9. covex-neuron：AWS Trainium 推理引擎
+→ covex-neuron 是基于 vLLM 的 AWS Trainium 高性能生产 LLM 推理引擎和 NKI 内核栈。
+10. LangChain 发布 1.6.0 版本
+→ LangChain 1.6.0 新增原生工具搜索模式，支持工具搜索的加载与分发。
+
+【学术前沿】
+11. Multi-LoRA 训练：无需设备间同步
+→ MintZero 异步系统通过消除 GPU 间集体通信，在 Qwen3.5-9B 和 Qwen3.8-27B 上实现高吞吐量。
+12. Google DeepMind 发布 AlphaFold Kinome
+→ Google DeepMind 利用 3D 蛋白质结构绘制六种物种间细胞信号传递的内部线路。
+13. 代码智能体能构建搜索引擎吗？
+→ Search-Engine Bench 首次评估代码智能体构建搜索引擎的能力，发现其在特定需求满足上存在局限。
+14. Coding2Anything：代码即生成接口
+→ Coding2Anything 范式将代码视为生成与控制的接口，涵盖媒体生产、交互世界构建等领域。
+
+【产业纵横】
+15. DeepSeek 估值 2500 亿美元
+→ DeepSeek 正在评估 2500 亿美元的 IPO 估值，计划于 2 月初提交文件。
+
+【活动预告】
+· 12月12日 AAMAS 2027 论文截稿
+· 12月15日 ICAPS 2027 论文截稿
+· 12月24日 COLING 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-11-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。
