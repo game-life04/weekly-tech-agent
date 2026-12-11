@@ -1,0 +1,1455 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-11T16:23:03Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 459,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 68,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.8
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.9
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 3.2
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.6
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 4.6
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 2.1
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 4.6
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.9
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 1.8
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 46,
+   "error": "",
+   "seconds": 9.8
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 334,
+   "error": "",
+   "seconds": 25.1
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 6,
+   "error": "",
+   "seconds": 19.6
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 2.0
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 32,
+   "error": "",
+   "seconds": 20.5
+  }
+ ],
+ "items": [
+  {
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google DeepMind",
+   "published": "2026-12-11T14:59:34Z",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "llm_done": true
+   },
+   "id": "bfb1a22ce8cf",
+   "score": 8.76,
+   "title_zh": "",
+   "summary_zh": "Google DeepMind 发布 CANOS-PST 和 CANOS-Switch，帮助电网运营商在毫秒级缓解电网拥堵。",
+   "tags": [
+    "行业动态",
+    "能源"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-11T12:28:05Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 1257.0,
+    "comments": 557.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50852005",
+    "excerpt_tried": true,
+    "llm_done": true
+   },
+   "id": "a90c386a9ae2",
+   "score": 8.69,
+   "title_zh": "Dario Amodei 想通过 TRACE 法案摧毁开源大模型？",
+   "summary_zh": "",
+   "tags": [
+    "行业动态",
+    "政策法规"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-10T15:00:00Z",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {},
+   "extra": {
+    "llm_done": true
+   },
+   "id": "45bf070855aa",
+   "score": 8.59,
+   "title_zh": "OpenAI 向旧金山住房加速基金投资",
+   "summary_zh": "OpenAI 承诺向 Housing Accelerator Fund 提供高达 1 亿美元的贷款，以帮助旧金山搁置的住房项目动工。",
+   "tags": [
+    "行业动态",
+    "投资"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-10T14:00:00Z",
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {},
+   "extra": {
+    "llm_done": true
+   },
+   "id": "e5dcd9e42e77",
+   "score": 8.57,
+   "title_zh": "OpenAI 致敬人权捍卫者",
+   "summary_zh": "在人权日，OpenAI 分享了使用 AI 的人权捍卫者的资源，包括如何保护账户、管理数据和报告担忧。",
+   "tags": [
+    "行业动态",
+    "人权"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Is your son an open source AI hacker?",
+   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-11T05:00:21Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 858.0,
+    "comments": 150.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50848787",
+    "excerpt_tried": true,
+    "evidence": "A fictional satirical homage to Adequacy.org’s 2001 article, reimagined for the open-weight AI era. Last Christmas my wife Carol and I decided that the children ought to have some experience with technology that would prepare them for the jobs of tomorrow. On the advice of a gentleman at the Apple store, I bought them a new Macintush computer. I also purchased several reputable AI subscriptions, including OpenAI 's Chat GTP and Anthropic 's Clod . Peter, our eldest son, showed a remarkable aptitude for using them. He even taught himself to write little computer programs. I had assumed he was using the remaining credits I had purchased for him, until last Tuesday when his sister Cindy came downstairs to inform us : \"Peter's running AI in his bedroom!\" It is difficult to describe the shame…",
+    "llm_done": true
+   },
+   "id": "1b0daa63533a",
+   "score": 8.5,
+   "title_zh": "你的儿子是开源 AI 黑客吗？",
+   "summary_zh": "一篇讽刺文章，讲述家长为孩子购买 AI 工具后，儿子展现出编程天赋的故事。",
+   "tags": [
+    "行业动态",
+    "讽刺文章"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-11T02:39:54Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 863.0,
+    "comments": 438.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50847856",
+    "llm_done": true
+   },
+   "id": "74ab480e6024",
+   "score": 8.44,
+   "title_zh": "美国政府与前沿 AI 实验室密谋扼杀开源权重模型？",
+   "summary_zh": "",
+   "tags": [
+    "行业动态",
+    "政策法规"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "source": "rss",
+   "section": "news",
+   "via": "Anthropic",
+   "published": "2026-12-10T00:00:00Z",
+   "summary": "",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {
+    "points": 110.0,
+    "comments": 92.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50850547",
+    "excerpt_tried": true,
+    "evidence": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development. In August 2026, we published our most recent Risk Report , a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it. Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D). 1 Alignment. Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August. In August, we thought the evidence suggested “very low” risk, although we rated it “low” as a precaution while we analyzed several cybersecurity…",
+    "llm_done": true
+   },
+   "id": "e2dd2d553a04",
+   "score": 8.32,
+   "title_zh": "",
+   "summary_zh": "Anthropic 发布了对 2026 年风险评估报告的更新，涵盖对齐风险和自动化 AI 研发风险的评估。",
+   "tags": [
+    "行业动态",
+    "安全"
+   ],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "OpenFace – a permanent archive for open-source AI models",
+   "url": "https://openface.co/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-11T08:57:01Z",
+   "summary": "",
+   "heat": 0.944,
+   "weight": 0.6,
+   "metrics": {
+    "points": 353.0,
+    "comments": 83.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50850418",
+    "excerpt_tried": true,
+    "evidence": "Censorship-resistant archival for open-source AI models and datasets. Deterministic BitTorrent v2 swarms, BEP-19 HTTP WebSeeds, zero-copy HF cache seeding, and drop-in HF_ENDPOINT compatibility. Open models and datasets archived across BitTorrent v2 swarms, direct HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors. Not a company, commercial product, or HF rival — an MIT-licensed open archive nobody controls and anyone can mirror. Volunteer nodes continuously monitor which archived models have the fewest active copies and replicate them automatically within each operator's disk budget. Pick how much spare storage you want to allocate. Your node immediately seeds verified archives that fit and automatically grows into upcoming Tier-0 releases up to your disk cap. Submit any public model or data…",
+    "llm_done": true
+   },
+   "id": "e11251256435",
+   "score": 8.32,
+   "title_zh": "OpenFace – 开源 AI 模型的永久归档",
+   "summary_zh": "一个抗审查的开源 AI 模型和数据集归档平台，支持 BitTorrent v2 和 HTTP WebSeeds。",
+   "tags": [
+    "开源工具",
+    "归档平台"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google DeepMind",
+   "published": "2026-12-10T17:06:40Z",
+   "summary": "",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "excerpt_tried": true,
+    "evidence": "Google releases Gemini Transcribe 1 and Live 1, offering high-accuracy streaming, 8-hour batch audio, and custom biasing. Get the details. Gemini Transcribe Live 1 and Gemini Transcribe 1 bring higher-accuracy speech-to-text to real-time voice agents, long-form audio, and everyday Google products. We're launching Gemini Transcribe Live 1 and Gemini Transcribe 1, our latest speech-to-text models built for real-time streaming and long-form batch audio. Both models deliver higher accuracy across dozens of languages, handle background noise on phone calls, and let you add up to 1,000 custom terms to capture specialized vocabulary correctly. Developers and businesses can start building with both models today through Google AI Studio and the Gemini API. We launched two new speech-to-text models…",
+    "llm_done": true
+   },
+   "id": "ea02deb5ce0d",
+   "score": 8.23,
+   "title_zh": "",
+   "summary_zh": "Google 发布 Gemini Transcribe 1 和 Live 1，提供高精度的语音转文字、流式处理和自定义术语功能。",
+   "tags": [
+    "模型发布",
+    "语音"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+   "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+   "source": "rss",
+   "section": "news",
+   "via": "The Decoder",
+   "published": "2026-12-11T12:29:30Z",
+   "summary": "Anthropic says observed progress from its internal Model 7 confirms that AI research has crossed the company’s warning threshold. With models already building production-ready improvements on their own and defenses still falling short against well-equipped attackers, Anthropic is delaying pretraining for its next flagship model. The article Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold appeared first on The Decoder .",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "344bcfc7d427",
+   "score": 7.76,
+   "title_zh": "Anthropic 将自动化 AI 研发风险评估为不确定",
+   "summary_zh": "Anthropic 表示内部 Model 7 的进展已越过警告阈值，将下一代旗舰模型的预训练推迟。",
+   "tags": [
+    "行业动态",
+    "安全"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "XiaomingX/ai-money-maker-handbook",
+   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+   "heat": 0.897,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 1312.0,
+    "stars": 11959.0
+   },
+   "extra": {
+    "language": "CSS",
+    "llm_done": true
+   },
+   "id": "b1e3a0508123",
+   "score": 7.29,
+   "title_zh": "",
+   "summary_zh": "AI 副业赚钱指南，教你利用 AI 开展副业项目赚取额外收益。",
+   "tags": [
+    "开源工具",
+    "副业指南"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "pingdotgg/t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "heat": 0.887,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 1216.0,
+    "stars": 96716.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_done": true
+   },
+   "id": "d652a80c20b9",
+   "score": 7.23,
+   "title_zh": "",
+   "summary_zh": "从任何电脑或手机控制 Claude Code、Codex 等工具的最佳方式。",
+   "tags": [
+    "开源工具",
+    "代码控制"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "maobao-ai/banana3-25d-parallax",
+   "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+   "heat": 0.919,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 830.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 1,
+    "llm_done": true
+   },
+   "id": "df9c1cf17459",
+   "score": 7.1,
+   "title_zh": "",
+   "summary_zh": "利用 Nano Banana 3 将单张平面图像转换为 60fps 2.5D 视差视频。",
+   "tags": [
+    "开源工具",
+    "图像处理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "openai/codex rust-v0.177.0",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-11T00:32:06Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## New Features - Search installed ChatGPT plugins with `/plugins` in Cloud and mention them using autocomplete. (#66558, #66567, #66589) - Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. (#66555, #66565, #66586, #66599) - Use numeric counts such as `3w` and `2dd` in Vim mode, alongside new `P`, `X`, and `S` bindings. (#66562, #66588) - View automation review cards and task statuses in Dot conversations. (#66536) - Export OpenTelemetry signals through your managed gateway using existing credentials. (#66513) ## Bug Fixes - Ensure steering messages sent during automatic compaction reach the next model request. (#66531) - Preserve plugin mentions when recalling, editing, and resubmitting prompts. (#66559) - Allow five minutes for loading project instructions, preventing premature timeouts on slow environments. (#66604) - Prevent hook-controlled shell and patch arguments from leaking into model metadata. (#66517) - Preserve sandbox protections for workspace metadata when resuming workers. (#66576) - Fix copied clipboard contents disappearing on OpenBSD. (#66545) ## Changelog Full Changelog: https://github.com/openai/codex/compare/rust-v0.176.0...rust-v0.177.0 - #66513 Export OpenTelemetry signals through the managed gateway @abhinav-oai - #66514 Keep the `never` approval warning when network access is restricted @goodman-oai - #66517 Omit hook-controlled shell and patch arguments from model metadata @Aismit - #66…",
+    "level": "minor",
+    "llm_done": true
+   },
+   "id": "9f17c3a4ef69",
+   "score": 6.94,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "usemoss/moss",
+   "url": "https://github.com/usemoss/moss",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+   "heat": 0.78,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 516.0,
+    "stars": 4457.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_done": true
+   },
+   "id": "84d770e54af2",
+   "score": 6.7,
+   "title_zh": "",
+   "summary_zh": "内置检索功能的低延迟 LLM 推理引擎，支持语音、网页和长期运行智能体。",
+   "tags": [
+    "开源工具",
+    "推理加速"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Jaksenc/icon-design",
+   "url": "https://github.com/Jaksenc/icon-design",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+   "heat": 0.817,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 393.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 1,
+    "llm_done": true
+   },
+   "id": "3a16e928728d",
+   "score": 6.58,
+   "title_zh": "",
+   "summary_zh": "为 Claude Code、Codex 和 Cursor 提供图标设计技能。",
+   "tags": [
+    "开源工具",
+    "图标设计"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "MiniMax-AI/minimax-code",
+   "url": "https://github.com/MiniMax-AI/minimax-code",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+   "heat": 0.753,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 413.0,
+    "stars": 3263.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_done": true
+   },
+   "id": "b020d411e4f5",
+   "score": 6.56,
+   "title_zh": "",
+   "summary_zh": "MiniMax Code：在成本和注意力约束下提供智能的代码生成。",
+   "tags": [
+    "开源工具",
+    "代码生成"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "ideogram-ai/Ideogram-4.6-dev",
+   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "Hugging Face 热门模型",
+   "published": "",
+   "summary": "图像编辑模型，许可证 other",
+   "heat": 0.8,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 761.0,
+    "downloads": 3749.0
+   },
+   "extra": {
+    "links": [
+     [
+      "国内镜像",
+      "https://hf-mirror.com/ideogram-ai/Ideogram-4.6-dev"
+     ]
+    ],
+    "llm_done": true
+   },
+   "id": "0c6e8f8049ac",
+   "score": 6.5,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [
+    "魔搭 ModelScope 热门模型"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+   "url": "https://arxiv.org/abs/2612.15097",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-09T00:00:00Z",
+   "summary": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into the same bi-encoder model. WeMM-Embedding-Omni achieves state-of-the-art performance across extensive public evaluations. Our 35B-A3B model reaches 65.4 on MMEB-v3, significantly surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on the MAEB audio and MVEB audio--visual video benchmarks, with joint audio--visual encoding consistently improving over visual-only representations. It also leads omnimodal models on MIEB-lite and MTEB retrieval, and shows solid generalization in our initial exploration of closed-set decision-making. On in-house tasks across real-world WeChat applications, the models deliver substantial gains over strong baselines. We release the model weights and code to facilitate future research.",
+   "heat": 0.714,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 58.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/Tencent/WeMM-Embedding"
+     ]
+    ],
+    "llm_done": true
+   },
+   "id": "7beab385553a",
+   "score": 6.16,
+   "title_zh": "WeMM-Embedding-Omni：跨模态、任务与规模的嵌入模型",
+   "summary_zh": "论文提出 WeMM-Embedding-Omni，一种通用的多模态嵌入模型家族，支持文本、图像、音频等多种输入。通过大规模对齐和多教师蒸馏训练，该模型在 MMEB-v3 等基准上达到最先进性能。",
+   "tags": [
+    "多模态",
+    "嵌入模型",
+    "大模型"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+   "url": "https://arxiv.org/abs/2612.10884",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-07T11:44:52Z",
+   "summary": "We present a large-scale study of agentic memory on $\\textbf{DejaVuBench}$, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic optimization, and software engineering. We evaluate two forms of experience transfer: $\\textbf{continual learning}$ across streams of related tasks that process 6--35M new tokens per run (far exceeding a 1M-token context window), with mid-stream policy changes and irrelevant interruptions; and $\\textbf{self-improvement}$ through repeated attempts at the same task. We compare in-context learning against external memory systems across nine frontier and open-weight models. Our findings are sobering. $\\textbf{The memory mechanisms that we evaluated are unreliable for long-running task streams}$: success rates vary widely across seeds, as differences in retained lessons lead to persistent performance gaps across runs. External memory reduces exploration cost but does not consistently improve task success. And $\\textbf{memory-based self-improvement is not guaranteed}$: retaining experience does not consistently outperform independent sampling, and its benefits depend on model capability and on the detail and frequency of verifier feedback.",
+   "heat": 0.613,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 32.0
+   },
+   "extra": {
+    "llm_done": true
+   },
+   "id": "7593b4d777d2",
+   "score": 5.93,
+   "title_zh": "DejaVuBench：智能体能否从超长时域的经验中学习？",
+   "summary_zh": "论文提出 DejaVuBench 基准，评估智能体在超长时域任务中的记忆机制。研究发现，现有记忆机制在长时任务流中不可靠，外部记忆虽降低探索成本但未显著提升成功率。",
+   "tags": [
+    "智能体",
+    "评测",
+    "记忆机制"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+   "url": "https://arxiv.org/abs/2612.13684",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-08T18:56:50Z",
+   "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, $τ$-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io",
+   "heat": 0.525,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 19.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/AmphionTeam/AmphionLive"
+     ]
+    ],
+    "llm_done": true
+   },
+   "id": "ed0aa388f6d4",
+   "score": 5.76,
+   "title_zh": "AmphionLive：开源全双工语音交互智能体",
+   "summary_zh": "论文介绍 AmphionLive，一个开源的全双工语音交互智能体，支持实时对话和工具调用。通过异步后端 LLM 和快速前端，该模型在多个基准上实现了低延迟和自然交互。",
+   "tags": [
+    "语音",
+    "全双工",
+    "交互"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+   "url": "https://arxiv.org/abs/2612.10395",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-07T05:56:09Z",
+   "summary": "AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow. Unlike evaluations that rely heavily on fixed baselines, our suite includes four from-scratch tasks and one with PPO starter code, preserving each framework's native workflow. The benchmark reports final-artifact scores, trajectories from logged measurements, and six-dimensional process assessments grounded in plans, experiment traces, reports, and execution logs. Across seven frameworks and four model configurations, 125 of 140 evaluation conditions yielded valid task scores. Where scores were comparable, the leading framework varied by task and model. An audit of one run uncovered an unsupported sensitivity claim and a change to the final estimator with no recorded retest. Separate measurement audits found that trajectory metrics were sensitive to logging choices and that agreement between two judges varied by process dimension. Code and benchmark results are available in the GitHub repository and on the live leaderboard.",
+   "heat": 0.564,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 24.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/agentos-openlab/researchclaweval-arena"
+     ]
+    ],
+    "llm_done": true
+   },
+   "id": "6b6143d1f386",
+   "score": 5.65,
+   "title_zh": "AutoResearch Arena：基于证据链接的自动研究智能体评测",
+   "summary_zh": "论文提出 AutoResearch Arena 基准，评估端到端计算研究任务。该基准包含从零开始的任务和 PPO 启动代码，报告最终得分和过程评估，支持多种智能体框架的对比。",
+   "tags": [
+    "智能体",
+    "评测",
+    "自动化研究"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "From Contrastive Embeddings to Generative Manifolds: Vocabulary-Free Output Heads for Small Language Models",
+   "url": "https://arxiv.org/abs/2612.17062",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-10T16:38:07Z",
+   "summary": "Small Language Models (SLMs) with large word vocabularies spend 50%-94% of parameters on learned embedding and unembedding matrices (V x d), inflating footprints and starving rare tail words. We introduce IsoLM (Isotropic Language Model), replacing free lexical lookup tables with a frozen semantic manifold extracted from a contrastive encoder (google/embeddinggemma-2). Because raw contrastive vectors collapse into a narrow anisotropic cone, naive cosine prediction lags; float32 ZCA whitening with L2 hypersphere normalization, learned logit temperature, a lightweight residual adapter, and an embedding-conditioned bias MLP convert the static geometry into a generative manifold. Across TinyStories (1M-180M tokens, V=24k), a 4.77M-parameter IsoLM Pure 2L outperforms a 4.6x larger Scratch 2L baseline (22.00M) on validation PPL (5.53 vs. 5.60), top-1 accuracy (58.25% vs. 57.57%), and rare-word PPL (21,440.8 vs. 32,060,876.2; 1,495x better). On WikiText-103 (V=100k, 40M tokens), Pure IsoLM stays fixed at 4.77M params (16.9x smaller than 80.44M Scratch) while improving top-1 accuracy (32.67% vs. 31.94%) and rare PPL by 75.5x. In controlled 4-layer (d=512, V=30k) tests, InOutStruct128 (15.67M) narrows the closed test gap to 1.77 PPL (56.14 vs. 54.37) with 2.8x fewer params, while a rank-32 lexical residual (HybridLex32, 16.66M) beats Scratch (43.60M) on WikiText-103 official test (47.14 vs. 54.37 PPL; 31.01 at 40M tokens). Dynamic zero-shot OOV encoding also lifts BLiMP 6-suite synta…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_done": true
+   },
+   "id": "4459a67ede3d",
+   "score": 5.32,
+   "title_zh": "从对比嵌入到生成流形：小语言模型的词汇无关输出头",
+   "summary_zh": "论文提出 IsoLM，通过冻结语义流形替代词汇表，减少小语言模型的参数开销。在多个数据集上，IsoLM 在保持参数量更少的同时，显著提升了罕见词的预测性能。",
+   "tags": [
+    "高效推理",
+    "小语言模型",
+    "生成模型"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-12",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "title": "OpenFace：开源 AI 模型归档平台",
+  "generated_at": "2026-12-11T16:23:03Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 3,
+  "club_period": {
+   "start": "2026-12-11",
+   "end": "2026-12-11"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 2 个 PR、提交 3 次",
+    "when": "12月11日",
+    "date": "2026-12-11",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 2 个有人参与开发，共新增 PR 0 个、合并 2 个，提交 3 次，新增代码 542 行、删除 810 行，2 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "wechat-office-account-cli 合并 1 个 PR",
+    "when": "12月11日",
+    "date": "2026-12-11",
+    "body": "数字基础设施维护 SIG的 wechat-office-account-cli 仓库合并 1 个、提交 1 次，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/wechat-office-account-cli",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 合并 1 个 PR",
+    "when": "12月11日",
+    "date": "2026-12-11",
+    "body": "数字基础设施维护 SIG的 OpenAtomClub 仓库合并 1 个、提交 1 次，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
+   },
+   {
+    "cat": "overseas",
+    "headline": "Accurate, robust transcription for real-world audio",
+    "when": "12月11日",
+    "date": "2026-12-11",
+    "body": "Google 发布 Gemini Transcribe 1 和 Live 1，提供高精度的语音转文字、流式处理和自定义术语功能。",
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "via": "Google DeepMind",
+    "id": "ea02deb5ce0d",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Anthropic 将自动化 AI 研发风险评估为不确定",
+    "when": "12月11日",
+    "date": "2026-12-11",
+    "body": "Anthropic 表示内部 Model 7 的进展已越过警告阈值，将下一代旗舰模型的预训练推迟。",
+    "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+    "via": "The Decoder",
+    "id": "344bcfc7d427",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "OpenFace：开源 AI 模型归档平台",
+    "when": "12月11日",
+    "date": "2026-12-11",
+    "body": "OpenFace 是一个抗审查的开源 AI 模型和数据集归档平台，支持 BitTorrent v2 和 HTTP WebSeeds。",
+    "url": "https://openface.co/",
+    "via": "Hacker News",
+    "id": "e11251256435",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "openai/codex rust-v0.177.0",
+    "when": "12月11日",
+    "date": "2026-12-11",
+    "body": "次版本更新。",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+    "via": "GitHub 版本发布",
+    "id": "9f17c3a4ef69",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "ai-money-maker-handbook：AI 副业赚钱指南",
+    "when": "12月12日消息",
+    "date": "2026-12-12",
+    "body": "ai-money-maker-handbook 是一个 AI 副业赚钱指南，教你利用 AI 开展副业项目赚取额外收益。",
+    "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+    "via": "GitHub Trending",
+    "id": "b1e3a0508123",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "t3code：远程控制 Claude Code 等工具",
+    "when": "12月12日消息",
+    "date": "2026-12-12",
+    "body": "t3code 提供从任何电脑或手机控制 Claude Code、Codex 等工具的最佳方式。",
+    "url": "https://github.com/pingdotgg/t3code",
+    "via": "GitHub Trending",
+    "id": "d652a80c20b9",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "banana3-25d-parallax：2.5D 视差视频生成",
+    "when": "12月12日消息",
+    "date": "2026-12-12",
+    "body": "maobao-ai/banana3-25d-parallax 利用 Nano Banana 3 将单张平面图像转换为 60fps 2.5D 视差视频。",
+    "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+    "via": "GitHub 新项目",
+    "id": "df9c1cf17459",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "WeMM-Embedding-Omni：跨模态嵌入模型",
+    "when": "12月12日消息",
+    "date": "2026-12-12",
+    "body": "WeMM-Embedding-Omni 是一种通用的多模态嵌入模型家族，支持文本、图像、音频等多种输入。",
+    "url": "https://arxiv.org/abs/2612.15097",
+    "via": "Hugging Face 热门论文",
+    "id": "7beab385553a",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "DejaVuBench：评估智能体超长时域记忆机制",
+    "when": "12月12日消息",
+    "date": "2026-12-12",
+    "body": "论文提出 DejaVuBench 基准，评估智能体在超长时域任务中的记忆机制。研究发现现有记忆机制在长时任务流中不可靠，外部记忆虽降低探索成本但未显著提升成功率。",
+    "url": "https://arxiv.org/abs/2612.10884",
+    "via": "arXiv · 智能体",
+    "id": "7593b4d777d2",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "AmphionLive：开源全双工语音交互智能体",
+    "when": "12月12日消息",
+    "date": "2026-12-12",
+    "body": "论文介绍 AmphionLive，一个开源的全双工语音交互智能体，支持实时对话和工具调用。通过异步后端 LLM 和快速前端，该模型在多个基准上实现了低延迟和自然交互。",
+    "url": "https://arxiv.org/abs/2612.13684",
+    "via": "arXiv · 语音",
+    "id": "ed0aa388f6d4",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "AutoResearch Arena：自动研究智能体评测基准",
+    "when": "12月12日消息",
+    "date": "2026-12-12",
+    "body": "论文提出 AutoResearch Arena 基准，评估端到端计算研究任务。该基准包含从零开始的任务和 PPO 启动代码，报告最终得分和过程评估，支持多种智能体框架的对比。",
+    "url": "https://arxiv.org/abs/2612.10395",
+    "via": "arXiv · 智能体",
+    "id": "6b6143d1f386",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "AAMAS 2027 论文截稿",
+    "when": "12月12日",
+    "date": "2026-12-12",
+    "body": "International Conference on Autonomous Agents and Multiagent Systems（AAMAS 2027，CCF-B 类，人工智能）AAAI fast track; eligible AAAI-27 Main…的论文提交截止时间为北京时间12月12日 19:59。会议将于 May 3-7, 2027 在 Hanoi, Vietnam 举行。",
+    "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICAPS 2027 论文截稿",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。",
+    "url": "https://icaps27.icaps-conference.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "COLING 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "International Conference on Computational Linguistics（COLING 2027，CCF-B 类，人工智能）Commitment deadline for long research p…的论文提交截止时间为北京时间12月24日 19:59。会议将于 May 9-14 (in-person) and 6-7 (virtual),… 在 Macau SAR, China / Online 举行。",
+    "url": "https://2027.coling-iccl.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "bfb1a22ce8cf": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "a90c386a9ae2": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "45bf070855aa": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "e5dcd9e42e77": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "1b0daa63533a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "74ab480e6024": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "e2dd2d553a04": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "e11251256435": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "OpenFace：开源 AI 模型归档平台",
+    "body": "OpenFace 是一个抗审查的开源 AI 模型和数据集归档平台，支持 BitTorrent v2 和 HTTP WebSeeds。"
+   },
+   "b1e3a0508123": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "ai-money-maker-handbook：AI 副业赚钱指南",
+    "body": "ai-money-maker-handbook 是一个 AI 副业赚钱指南，教你利用 AI 开展副业项目赚取额外收益。"
+   },
+   "d652a80c20b9": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "t3code：远程控制 Claude Code 等工具",
+    "body": "t3code 提供从任何电脑或手机控制 Claude Code、Codex 等工具的最佳方式。"
+   },
+   "df9c1cf17459": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "banana3-25d-parallax：2.5D 视差视频生成",
+    "body": "maobao-ai/banana3-25d-parallax 利用 Nano Banana 3 将单张平面图像转换为 60fps 2.5D 视差视频。"
+   },
+   "84d770e54af2": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "moss：内置检索功能的 LLM 推理引擎",
+    "body": "usemoss/moss 是一个内置检索功能的低延迟 LLM 推理引擎，支持语音、网页和长期运行智能体。"
+   },
+   "3a16e928728d": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "icon-design：Claude Code 图标设计技能",
+    "body": "Jaksenc/icon-design 为 Claude Code、Codex 和 Cursor 提供图标设计技能。"
+   },
+   "b020d411e4f5": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "minimax-code：智能代码生成",
+    "body": "MiniMax-AI/minimax-code 在成本和注意力约束下提供智能的代码生成。"
+   },
+   "0c6e8f8049ac": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Ideogram-4.6-dev：图像编辑模型",
+    "body": "ideogram-ai/Ideogram-4.6-dev 是一个图像编辑模型。"
+   },
+   "7beab385553a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "WeMM-Embedding-Omni：跨模态嵌入模型",
+    "body": "WeMM-Embedding-Omni 是一种通用的多模态嵌入模型家族，支持文本、图像、音频等多种输入。"
+   },
+   "7593b4d777d2": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "DejaVuBench：评估智能体超长时域记忆机制",
+    "body": "论文提出 DejaVuBench 基准，评估智能体在超长时域任务中的记忆机制。研究发现现有记忆机制在长时任务流中不可靠，外部记忆虽降低探索成本但未显著提升成功率。"
+   },
+   "ed0aa388f6d4": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "AmphionLive：开源全双工语音交互智能体",
+    "body": "论文介绍 AmphionLive，一个开源的全双工语音交互智能体，支持实时对话和工具调用。通过异步后端 LLM 和快速前端，该模型在多个基准上实现了低延迟和自然交互。"
+   },
+   "6b6143d1f386": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "AutoResearch Arena：自动研究智能体评测基准",
+    "body": "论文提出 AutoResearch Arena 基准，评估端到端计算研究任务。该基准包含从零开始的任务和 PPO 启动代码，报告最终得分和过程评估，支持多种智能体框架的对比。"
+   },
+   "4459a67ede3d": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "IsoLM：小语言模型词汇无关输出头",
+    "body": "论文提出 IsoLM，通过冻结语义流形替代词汇表，减少小语言模型的参数开销。在多个数据集上，IsoLM 在保持参数量更少的同时，显著提升了罕见词的预测性能。"
+   }
+  }
+ }
+}
