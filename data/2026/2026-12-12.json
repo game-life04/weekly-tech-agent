@@ -1121,13 +1121,13 @@
   "start": "2026-12-12",
   "end": "2026-12-12",
   "title": "OpenFace：开源 AI 模型归档平台",
-  "generated_at": "2026-12-11T16:23:03Z",
+  "generated_at": "2026-12-12T10:06:48Z",
   "models": [
    "glm-4.7-flash"
   ],
   "prompt": "4f7b2f10",
-  "tries": 1,
-  "pending": 3,
+  "tries": 2,
+  "pending": 0,
   "club_period": {
    "start": "2026-12-11",
    "end": "2026-12-11"
@@ -1158,9 +1158,18 @@
     "headline": "开放原子开源俱乐部合并 2 个 PR、提交 3 次",
     "when": "12月11日",
     "date": "2026-12-11",
-    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 2 个有人参与开发，共新增 PR 0 个、合并 2 个，提交 3 次，新增代码 542 行、删除 810 行，2 位贡献者参与。",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 2 个有人参与开发，共新增 PR 1 个、合并 2 个，提交 3 次，新增代码 542 行、删除 810 行，2 位贡献者参与。",
     "url": "https://osd.openatom.club/",
     "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 合并 1 个 PR",
+    "when": "12月11日",
+    "date": "2026-12-11",
+    "body": "数字基础设施维护 SIG的 OpenAtomClub 仓库新增 PR 1 个、合并 1 个、提交 1 次，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
    },
    {
     "cat": "club",
@@ -1172,34 +1181,14 @@
     "via": "GitHub"
    },
    {
-    "cat": "club",
-    "headline": "OpenAtomClub 合并 1 个 PR",
-    "when": "12月11日",
-    "date": "2026-12-11",
-    "body": "数字基础设施维护 SIG的 OpenAtomClub 仓库合并 1 个、提交 1 次，1 位贡献者参与。",
-    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
-    "via": "GitHub"
-   },
-   {
     "cat": "overseas",
     "headline": "Accurate, robust transcription for real-world audio",
     "when": "12月11日",
     "date": "2026-12-11",
-    "body": "Google 发布 Gemini Transcribe 1 和 Live 1，提供高精度的语音转文字、流式处理和自定义术语功能。",
+    "body": "Google DeepMind发布Gemini Transcribe 1和Live 1，提供高精度的语音转文字、流式处理和自定义术语功能。",
     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
     "via": "Google DeepMind",
     "id": "ea02deb5ce0d",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "Anthropic 将自动化 AI 研发风险评估为不确定",
-    "when": "12月11日",
-    "date": "2026-12-11",
-    "body": "Anthropic 表示内部 Model 7 的进展已越过警告阈值，将下一代旗舰模型的预训练推迟。",
-    "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-    "via": "The Decoder",
-    "id": "344bcfc7d427",
     "ai": true
    },
    {
@@ -1212,17 +1201,6 @@
     "via": "Hacker News",
     "id": "e11251256435",
     "ai": true
-   },
-   {
-    "cat": "opensource",
-    "headline": "openai/codex rust-v0.177.0",
-    "when": "12月11日",
-    "date": "2026-12-11",
-    "body": "次版本更新。",
-    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
-    "via": "GitHub 版本发布",
-    "id": "9f17c3a4ef69",
-    "ai": false
    },
    {
     "cat": "opensource",
@@ -1255,6 +1233,17 @@
     "url": "https://github.com/maobao-ai/banana3-25d-parallax",
     "via": "GitHub 新项目",
     "id": "df9c1cf17459",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "moss：内置检索功能的 LLM 推理引擎",
+    "when": "12月12日消息",
+    "date": "2026-12-12",
+    "body": "usemoss/moss 是一个内置检索功能的低延迟 LLM 推理引擎，支持语音、网页和长期运行智能体。",
+    "url": "https://github.com/usemoss/moss",
+    "via": "GitHub Trending",
+    "id": "84d770e54af2",
     "ai": true
    },
    {
@@ -1378,6 +1367,18 @@
     "headline": "OpenFace：开源 AI 模型归档平台",
     "body": "OpenFace 是一个抗审查的开源 AI 模型和数据集归档平台，支持 BitTorrent v2 和 HTTP WebSeeds。"
    },
+   "ea02deb5ce0d": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "",
+    "body": "Google DeepMind发布Gemini Transcribe 1和Live 1，提供高精度的语音转文字、流式处理和自定义术语功能。"
+   },
+   "344bcfc7d427": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic推迟下一代旗舰模型预训练",
+    "body": "Anthropic表示内部Model 7的进展已越过警告阈值，将下一代旗舰模型的预训练推迟。"
+   },
    "b1e3a0508123": {
     "v": "4f7b2f10",
     "cat": "opensource",
@@ -1395,6 +1396,12 @@
     "cat": "opensource",
     "headline": "banana3-25d-parallax：2.5D 视差视频生成",
     "body": "maobao-ai/banana3-25d-parallax 利用 Nano Banana 3 将单张平面图像转换为 60fps 2.5D 视差视频。"
+   },
+   "9f17c3a4ef69": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "openai/codex rust发布v0.177.0版本",
+    "body": "openai/codex rust发布v0.177.0版本，包含搜索ChatGPT插件、切换对话模式等新功能。"
    },
    "84d770e54af2": {
     "v": "4f7b2f10",
