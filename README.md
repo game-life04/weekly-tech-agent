@@ -14,7 +14,7 @@
 
 ## 每日快讯 · 12.13（周日）
 
-> 今日 AI 与开源要闻 **20** 条，3 分钟速读。<br>
+> 今日 AI 与开源要闻 **13** 条，3 分钟速读。<br>
 > [单独打开](daily/2026/2026-12-13-kuaixun.md) · [公众号排版版](daily/2026/2026-12-13-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-13.md) · [往期日报](daily/README.md)
 
 <details>
@@ -22,55 +22,41 @@
 
 ```text
 【每日科技快讯】12月13日 周日
-今日 AI 与开源要闻 20 条，3 分钟速读
+今日 AI 与开源要闻 13 条，3 分钟速读
 
 【俱乐部动态】
 1. 开放原子开源俱乐部合并 1 个 PR、提交 2 次
 2. OpenAtomClub 合并 1 个 PR
 
-【国内动态】
-3. GPT-6.3 Astra：编程视觉设计突破，首次具备感知动态画面和声音能力
-→ OpenAI推出GPT-6.3 Astra，称其能完成此前模型无法完成的任务，首次具备直接感知动态画面和声音的能力。
-4. AI 证明升级版黎曼猜想
-→ OpenAI 公开 12 篇数学手稿，内部 AI 模型声称给出了扩展黎曼猜想等多项难题的证明。
-5. 商汤大装置：采用异构混推方案，性价比最高达海外主流算力方案的3倍
-→ 商汤采用混合异构PD分离架构，以较少的高阶卡扩大Token产能，性价比最高能达到海外主流算力方案的3倍。
-
 【海外动态】
-6. GPT‑6.3 Astra 模型发布
-→ OpenAI 推出 GPT‑6.3 Astra，作为处理最困难任务的旗舰模型。
-7. AI 搜索数据过滤问题
-→ AI 在回答需要收集分析数据的问题时，超过一半的运行会在用户看到前悄悄过滤数据。
-8. GPT-6.3 Astra 性价比高
-→ GPT-6.3 Astra 在 Intelligence Index 上仅次于 Claude Fable 5.2，但成本仅为后者的 1/4。
-9. 机器学习筛查糖尿病视网膜病变十年回顾
-→ Google 研究回顾十年前机器学习检测糖尿病视网膜病变的研究，该技术已发展为在印度、泰国和澳大利亚进行超过一百万次筛查的授权 AI 模型。
-10. 美中 LLM 架构组件的来源与交流
-→ 探讨现代 LLM 架构中的组件来源，以及这些想法如何在研究实验室之间传播。
-11. OpenAI 证明黎曼猜想扩展
-→ OpenAI 的数学库 Lean 代码验证了 Dedekind zeta 函数的黎曼猜想扩展，在 192 核 AWS 机器上运行。
+3. OpenAI发布GPT-6.3 Astra旗舰模型
+→ OpenAI推出GPT-6.3 Astra，作为处理最困难任务的旗舰模型。
 
 【开源项目】
-12. BaaRai/ARTEX
-→ ARTEX 是一个自托管、模型无关的 AI 自动化渗透测试系统。
-13. 51bodila/awesome-chatgpt-trading
-→ 这个仓库提供量化交易学习路径，或使用 AI 交易代理和 GPT-6.3 Astra 进行实盘交易。
-14. ACE-Music/ACE-Music-V1-Flash
-→ ACE Music V1 Flash 是一个能在本地生成整首歌曲的文本转音乐模型。
-15. CohereLabs/cohere-transcribe-2.0
-→ 语音识别模型，许可证 apache-2.0。
-16. What It Actually Takes to Build on the Second Frontier of Intelligence
+4. ARTEX：AI 自动化渗透测试系统
+→ ARTEX 是一个自托管、模型无关的 AI 自动化渗透测试系统，提供证据支持的发现。
+5. awesome-chatgpt-trading：量化交易学习路径
+→ 该仓库提供量化交易学习路径，或使用 AI 交易代理和 GPT-6.3 Astra 进行实盘交易。
+6. ACE-Music-V1-Flash：本地文本转音乐模型
+→ ACE Music V1 Flash 是一个能在本地生成整首歌曲的文本转音乐模型，生成速度快于播放速度。
+7. cohere-transcribe-2.0：语音识别模型
+→ CohereLabs 发布了 cohere-transcribe-2.0 语音识别模型，许可证为 apache-2.0。
+8. LangChain博客：构建智能体
 → 使用LangSmith将智能体成本降低42%且不牺牲质量。
 
 【学术前沿】
-17. 自适应刷新记忆：长上下文训练
-→ 针对Transformer记忆被动保留导致内存和延迟增长的问题，提出可刷新记忆方法。通过每层每头在窗口边界重新评估键值对，实现自适应大小循环状态。实验表明，该方法在长上下文基准测试中准确性与全记忆相当，同时提升了训练吞吐量。
-18. Nanolize：代码压缩与代理
-→ 针对开源库膨胀导致认知负荷和token成本高的问题，提出Nanolize方法。通过代理重写代码库为紧凑实现，保留行为并减少下游token成本。实验显示，代码大小平均减少45.3%至58.8%，且通过所有行为检查，下游任务token使用减少36.5%。
-19. 确定性治理：智能体图RAG
-→ 针对大模型非确定性在金融、法律等高精度领域的部署障碍，提出确定性治理框架。通过分离生成与验证的两层架构，实现稳定超越专家的准确率。实验表明，确定性治理将准确率从90.9%提升至100%，独立验证提供信任保障。
-20. Outlier-Preserved Quantization for Speculative Decoding
-→ 针对量化降低推测接受率的问题，提出OPQSpec框架。通过激活加权重建和特征分布KL代理，保护敏感子层并压缩草稿模型。实验显示，端到端加速最高达6.06倍，接受token数从5.76提升至6.48。
+9. Google回顾AI筛查糖尿病视网膜病变十年
+→ Google研究回顾十年前机器学习检测糖尿病视网膜病变的研究，该技术已发展为在印度、泰国和澳大利亚进行超过一百万次筛查的授权AI模型。
+10. OpenAI 证明黎曼猜想扩展
+→ OpenAI 在 Lean 代码验证中证明了 Dedekind zeta 函数的黎曼猜想扩展，涉及 199,784 行 Lean 代码。
+11. OpenAI公开12篇数学手稿
+→ OpenAI公开12篇数学手稿及Lean形式化证明材料，声称内部AI模型给出了扩展黎曼猜想等多项数学难题的证明。
+12. 自适应刷新记忆：长上下文训练
+→ 研究提出 Refreshable Memory 方法，通过每层每头重新评估键值对，在长上下文基准测试中提升训练吞吐量。
+
+【产业纵横】
+13. 商汤大装置采用异构混推方案
+→ 商汤采用混合异构PD分离架构，以较少的高阶卡扩大Token产能，性价比最高能达到海外主流算力方案的3倍。
 
 【活动预告】
 · 12月15日 ICAPS 2027 论文截稿
@@ -91,49 +77,35 @@
 
 **OpenAtomClub 合并 1 个 PR**<br>12月12日，数字基础设施维护 SIG的 OpenAtomClub 仓库新增 PR 1 个、合并 1 个、提交 2 次、新增代码 3 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
 
-#### 国内动态
-
-**GPT-6.3 Astra：编程视觉设计突破，首次具备感知动态画面和声音能力**<br>12月12日，OpenAI推出GPT-6.3 Astra，称其能完成此前模型无法完成的任务，首次具备直接感知动态画面和声音的能力。<br><sub>（来源：[智东西](https://zhidx.com/p/619745.html)）</sub>
-
-**AI 证明升级版黎曼猜想**<br>12月13日，OpenAI 公开 12 篇数学手稿，内部 AI 模型声称给出了扩展黎曼猜想等多项难题的证明。<br><sub>（来源：[智东西](https://zhidx.com/p/619812.html)）</sub>
-
-**商汤大装置：采用异构混推方案，性价比最高达海外主流算力方案的3倍**<br>12月13日，商汤采用混合异构PD分离架构，以较少的高阶卡扩大Token产能，性价比最高能达到海外主流算力方案的3倍。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/516849.html)）</sub>
-
 #### 海外动态
 
-**GPT‑6.3 Astra 模型发布**<br>12月12日，OpenAI 推出 GPT‑6.3 Astra，作为处理最困难任务的旗舰模型。<br><sub>（来源：[OpenAI](https://openai.com/index/introducing-gpt-6-3-astra)）</sub>
-
-**AI 搜索数据过滤问题**<br>12月12日，AI 在回答需要收集分析数据的问题时，超过一半的运行会在用户看到前悄悄过滤数据。<br><sub>（来源：[Hacker News](https://www.danshapiro.com/blog/2026/12/search-smuggling/)）</sub>
-
-**GPT-6.3 Astra 性价比高**<br>12月12日，GPT-6.3 Astra 在 Intelligence Index 上仅次于 Claude Fable 5.2，但成本仅为后者的 1/4。<br><sub>（来源：[Hacker News](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)）</sub>
-
-**机器学习筛查糖尿病视网膜病变十年回顾**<br>12月12日，Google 研究回顾十年前机器学习检测糖尿病视网膜病变的研究，该技术已发展为在印度、泰国和澳大利亚进行超过一百万次筛查的授权 AI 模型。<br><sub>（来源：[Google Research](https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/)）</sub>
-
-**美中 LLM 架构组件的来源与交流**<br>12月12日，探讨现代 LLM 架构中的组件来源，以及这些想法如何在研究实验室之间传播。<br><sub>（来源：[Ahead of AI](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on)）</sub>
-
-**OpenAI 证明黎曼猜想扩展**<br>12月13日，OpenAI 的数学库 Lean 代码验证了 Dedekind zeta 函数的黎曼猜想扩展，在 192 核 AWS 机器上运行。<br><sub>（来源：[Hacker News](https://math.mit.edu/~drew/erh/)）</sub>
+**OpenAI发布GPT-6.3 Astra旗舰模型**<br>12月12日，OpenAI推出GPT-6.3 Astra，作为处理最困难任务的旗舰模型。<br><sub>（来源：[OpenAI](https://openai.com/index/introducing-gpt-6-3-astra)）</sub>
 
 #### 开源项目
 
-**BaaRai/ARTEX**<br>12月13日消息，ARTEX 是一个自托管、模型无关的 AI 自动化渗透测试系统。<br><sub>（来源：[GitHub Trending](https://github.com/BaaRai/ARTEX)）</sub>
+**ARTEX：AI 自动化渗透测试系统**<br>12月13日消息，ARTEX 是一个自托管、模型无关的 AI 自动化渗透测试系统，提供证据支持的发现。<br><sub>（来源：[GitHub Trending](https://github.com/BaaRai/ARTEX)）</sub>
 
-**51bodila/awesome-chatgpt-trading**<br>12月13日消息，这个仓库提供量化交易学习路径，或使用 AI 交易代理和 GPT-6.3 Astra 进行实盘交易。<br><sub>（来源：[GitHub 新项目](https://github.com/51bodila/awesome-chatgpt-trading)）</sub>
+**awesome-chatgpt-trading：量化交易学习路径**<br>12月13日消息，该仓库提供量化交易学习路径，或使用 AI 交易代理和 GPT-6.3 Astra 进行实盘交易。<br><sub>（来源：[GitHub 新项目](https://github.com/51bodila/awesome-chatgpt-trading)）</sub>
 
-**ACE-Music/ACE-Music-V1-Flash**<br>12月13日消息，ACE Music V1 Flash 是一个能在本地生成整首歌曲的文本转音乐模型。<br><sub>（来源：[GitHub 新项目](https://github.com/ACE-Music/ACE-Music-V1-Flash)）</sub>
+**ACE-Music-V1-Flash：本地文本转音乐模型**<br>12月13日消息，ACE Music V1 Flash 是一个能在本地生成整首歌曲的文本转音乐模型，生成速度快于播放速度。<br><sub>（来源：[GitHub 新项目](https://github.com/ACE-Music/ACE-Music-V1-Flash)）</sub>
 
-**CohereLabs/cohere-transcribe-2.0**<br>12月13日消息，语音识别模型，许可证 apache-2.0。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)）</sub>
+**cohere-transcribe-2.0：语音识别模型**<br>12月13日消息，CohereLabs 发布了 cohere-transcribe-2.0 语音识别模型，许可证为 apache-2.0。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)）</sub>
 
-**What It Actually Takes to Build on the Second Frontier of Intelligence**<br>12月13日，使用LangSmith将智能体成本降低42%且不牺牲质量。<br><sub>（来源：[LangChain 博客](https://www.langchain.com/blog/second-frontier-of-intelligence)）</sub>
+**LangChain博客：构建智能体**<br>12月13日，使用LangSmith将智能体成本降低42%且不牺牲质量。<br><sub>（来源：[LangChain 博客](https://www.langchain.com/blog/second-frontier-of-intelligence)）</sub>
 
 #### 学术前沿
 
-**自适应刷新记忆：长上下文训练**<br>12月13日消息，针对Transformer记忆被动保留导致内存和延迟增长的问题，提出可刷新记忆方法。通过每层每头在窗口边界重新评估键值对，实现自适应大小循环状态。实验表明，该方法在长上下文基准测试中准确性与全记忆相当，同时提升了训练吞吐量。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.10052)）</sub>
+**Google回顾AI筛查糖尿病视网膜病变十年**<br>12月12日，Google研究回顾十年前机器学习检测糖尿病视网膜病变的研究，该技术已发展为在印度、泰国和澳大利亚进行超过一百万次筛查的授权AI模型。<br><sub>（来源：[Google Research](https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/)）</sub>
 
-**Nanolize：代码压缩与代理**<br>12月13日消息，针对开源库膨胀导致认知负荷和token成本高的问题，提出Nanolize方法。通过代理重写代码库为紧凑实现，保留行为并减少下游token成本。实验显示，代码大小平均减少45.3%至58.8%，且通过所有行为检查，下游任务token使用减少36.5%。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.10354)）</sub>
+**OpenAI 证明黎曼猜想扩展**<br>12月13日，OpenAI 在 Lean 代码验证中证明了 Dedekind zeta 函数的黎曼猜想扩展，涉及 199,784 行 Lean 代码。<br><sub>（来源：[Hacker News](https://math.mit.edu/~drew/erh/)）</sub>
 
-**确定性治理：智能体图RAG**<br>12月13日消息，针对大模型非确定性在金融、法律等高精度领域的部署障碍，提出确定性治理框架。通过分离生成与验证的两层架构，实现稳定超越专家的准确率。实验表明，确定性治理将准确率从90.9%提升至100%，独立验证提供信任保障。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.16401)）</sub>
+**OpenAI公开12篇数学手稿**<br>12月13日，OpenAI公开12篇数学手稿及Lean形式化证明材料，声称内部AI模型给出了扩展黎曼猜想等多项数学难题的证明。<br><sub>（来源：[智东西](https://zhidx.com/p/619812.html)）</sub>
 
-**Outlier-Preserved Quantization for Speculative Decoding**<br>12月13日消息，针对量化降低推测接受率的问题，提出OPQSpec框架。通过激活加权重建和特征分布KL代理，保护敏感子层并压缩草稿模型。实验显示，端到端加速最高达6.06倍，接受token数从5.76提升至6.48。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.16478)）</sub>
+**自适应刷新记忆：长上下文训练**<br>12月13日消息，研究提出 Refreshable Memory 方法，通过每层每头重新评估键值对，在长上下文基准测试中提升训练吞吐量。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.10052)）</sub>
+
+#### 产业纵横
+
+**商汤大装置采用异构混推方案**<br>12月13日，商汤采用混合异构PD分离架构，以较少的高阶卡扩大Token产能，性价比最高能达到海外主流算力方案的3倍。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/516849.html)）</sub>
 
 ### 活动预告
 
@@ -143,7 +115,7 @@
 
 **NAACL 2027 论文截稿**<br>12月24日，The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。<br><sub>（来源：[会议官网](https://2027.naacl.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月12日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-13 15:58（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月12日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-13 17:18（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 8 期 · 11.30–12.06
 

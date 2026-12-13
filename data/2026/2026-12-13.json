@@ -1135,14 +1135,14 @@
   "day": "2026-12-13",
   "start": "2026-12-13",
   "end": "2026-12-13",
-  "title": "GPT‑6.3 Astra 模型发布",
-  "generated_at": "2026-12-13T07:58:06Z",
+  "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
+  "generated_at": "2026-12-13T09:18:19Z",
   "models": [
    "glm-4.7-flash"
   ],
-  "prompt": "",
-  "tries": 0,
-  "pending": 23,
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
   "club_period": {
    "start": "2026-12-12",
    "end": "2026-12-12"
@@ -1187,110 +1187,22 @@
     "via": "GitHub"
    },
    {
-    "cat": "domestic",
-    "headline": "GPT-6.3 Astra：编程视觉设计突破，首次具备感知动态画面和声音能力",
-    "when": "12月12日",
-    "date": "2026-12-12",
-    "body": "OpenAI推出GPT-6.3 Astra，称其能完成此前模型无法完成的任务，首次具备直接感知动态画面和声音的能力。",
-    "url": "https://zhidx.com/p/619745.html",
-    "via": "智东西",
-    "id": "3992988b446f",
-    "ai": true
-   },
-   {
-    "cat": "domestic",
-    "headline": "AI 证明升级版黎曼猜想",
-    "when": "12月13日",
-    "date": "2026-12-13",
-    "body": "OpenAI 公开 12 篇数学手稿，内部 AI 模型声称给出了扩展黎曼猜想等多项难题的证明。",
-    "url": "https://zhidx.com/p/619812.html",
-    "via": "智东西",
-    "id": "1f5eccf9d159",
-    "ai": true
-   },
-   {
-    "cat": "domestic",
-    "headline": "商汤大装置：采用异构混推方案，性价比最高达海外主流算力方案的3倍",
-    "when": "12月13日",
-    "date": "2026-12-13",
-    "body": "商汤采用混合异构PD分离架构，以较少的高阶卡扩大Token产能，性价比最高能达到海外主流算力方案的3倍。",
-    "url": "https://www.qbitai.com/2026/12/516849.html",
-    "via": "量子位",
-    "id": "fd5e01d89a3a",
-    "ai": true
-   },
-   {
     "cat": "overseas",
-    "headline": "GPT‑6.3 Astra 模型发布",
+    "headline": "OpenAI发布GPT-6.3 Astra旗舰模型",
     "when": "12月12日",
     "date": "2026-12-12",
-    "body": "OpenAI 推出 GPT‑6.3 Astra，作为处理最困难任务的旗舰模型。",
+    "body": "OpenAI推出GPT-6.3 Astra，作为处理最困难任务的旗舰模型。",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
     "via": "OpenAI",
     "id": "794fe3a92423",
     "ai": true
    },
    {
-    "cat": "overseas",
-    "headline": "AI 搜索数据过滤问题",
-    "when": "12月12日",
-    "date": "2026-12-12",
-    "body": "AI 在回答需要收集分析数据的问题时，超过一半的运行会在用户看到前悄悄过滤数据。",
-    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-    "via": "Hacker News",
-    "id": "687b37e12459",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "GPT-6.3 Astra 性价比高",
-    "when": "12月12日",
-    "date": "2026-12-12",
-    "body": "GPT-6.3 Astra 在 Intelligence Index 上仅次于 Claude Fable 5.2，但成本仅为后者的 1/4。",
-    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-    "via": "Hacker News",
-    "id": "44bc093467b0",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "机器学习筛查糖尿病视网膜病变十年回顾",
-    "when": "12月12日",
-    "date": "2026-12-12",
-    "body": "Google 研究回顾十年前机器学习检测糖尿病视网膜病变的研究，该技术已发展为在印度、泰国和澳大利亚进行超过一百万次筛查的授权 AI 模型。",
-    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-    "via": "Google Research",
-    "id": "988f5d234f13",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "美中 LLM 架构组件的来源与交流",
-    "when": "12月12日",
-    "date": "2026-12-12",
-    "body": "探讨现代 LLM 架构中的组件来源，以及这些想法如何在研究实验室之间传播。",
-    "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-    "via": "Ahead of AI",
-    "id": "061bdd9cb16b",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "OpenAI 证明黎曼猜想扩展",
-    "when": "12月13日",
-    "date": "2026-12-13",
-    "body": "OpenAI 的数学库 Lean 代码验证了 Dedekind zeta 函数的黎曼猜想扩展，在 192 核 AWS 机器上运行。",
-    "url": "https://math.mit.edu/~drew/erh/",
-    "via": "Hacker News",
-    "id": "7167f0328afd",
-    "ai": true
-   },
-   {
     "cat": "opensource",
-    "headline": "BaaRai/ARTEX",
+    "headline": "ARTEX：AI 自动化渗透测试系统",
     "when": "12月13日消息",
     "date": "2026-12-13",
-    "body": "ARTEX 是一个自托管、模型无关的 AI 自动化渗透测试系统。",
+    "body": "ARTEX 是一个自托管、模型无关的 AI 自动化渗透测试系统，提供证据支持的发现。",
     "url": "https://github.com/BaaRai/ARTEX",
     "via": "GitHub Trending",
     "id": "8f3bd799f1bb",
@@ -1298,10 +1210,10 @@
    },
    {
     "cat": "opensource",
-    "headline": "51bodila/awesome-chatgpt-trading",
+    "headline": "awesome-chatgpt-trading：量化交易学习路径",
     "when": "12月13日消息",
     "date": "2026-12-13",
-    "body": "这个仓库提供量化交易学习路径，或使用 AI 交易代理和 GPT-6.3 Astra 进行实盘交易。",
+    "body": "该仓库提供量化交易学习路径，或使用 AI 交易代理和 GPT-6.3 Astra 进行实盘交易。",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
     "via": "GitHub 新项目",
     "id": "cf489ee3666d",
@@ -1309,10 +1221,10 @@
    },
    {
     "cat": "opensource",
-    "headline": "ACE-Music/ACE-Music-V1-Flash",
+    "headline": "ACE-Music-V1-Flash：本地文本转音乐模型",
     "when": "12月13日消息",
     "date": "2026-12-13",
-    "body": "ACE Music V1 Flash 是一个能在本地生成整首歌曲的文本转音乐模型。",
+    "body": "ACE Music V1 Flash 是一个能在本地生成整首歌曲的文本转音乐模型，生成速度快于播放速度。",
     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "via": "GitHub 新项目",
     "id": "8896a7b49f98",
@@ -1320,18 +1232,18 @@
    },
    {
     "cat": "opensource",
-    "headline": "CohereLabs/cohere-transcribe-2.0",
+    "headline": "cohere-transcribe-2.0：语音识别模型",
     "when": "12月13日消息",
     "date": "2026-12-13",
-    "body": "语音识别模型，许可证 apache-2.0。",
+    "body": "CohereLabs 发布了 cohere-transcribe-2.0 语音识别模型，许可证为 apache-2.0。",
     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
     "via": "Hugging Face 热门模型",
     "id": "06a66a2b60f5",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+    "headline": "LangChain博客：构建智能体",
     "when": "12月13日",
     "date": "2026-12-13",
     "body": "使用LangSmith将智能体成本降低42%且不牺牲质量。",
@@ -1342,46 +1254,57 @@
    },
    {
     "cat": "papers",
+    "headline": "Google回顾AI筛查糖尿病视网膜病变十年",
+    "when": "12月12日",
+    "date": "2026-12-12",
+    "body": "Google研究回顾十年前机器学习检测糖尿病视网膜病变的研究，该技术已发展为在印度、泰国和澳大利亚进行超过一百万次筛查的授权AI模型。",
+    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "via": "Google Research",
+    "id": "988f5d234f13",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "OpenAI 证明黎曼猜想扩展",
+    "when": "12月13日",
+    "date": "2026-12-13",
+    "body": "OpenAI 在 Lean 代码验证中证明了 Dedekind zeta 函数的黎曼猜想扩展，涉及 199,784 行 Lean 代码。",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "via": "Hacker News",
+    "id": "7167f0328afd",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "OpenAI公开12篇数学手稿",
+    "when": "12月13日",
+    "date": "2026-12-13",
+    "body": "OpenAI公开12篇数学手稿及Lean形式化证明材料，声称内部AI模型给出了扩展黎曼猜想等多项数学难题的证明。",
+    "url": "https://zhidx.com/p/619812.html",
+    "via": "智东西",
+    "id": "1f5eccf9d159",
+    "ai": true
+   },
+   {
+    "cat": "papers",
     "headline": "自适应刷新记忆：长上下文训练",
     "when": "12月13日消息",
     "date": "2026-12-13",
-    "body": "针对Transformer记忆被动保留导致内存和延迟增长的问题，提出可刷新记忆方法。通过每层每头在窗口边界重新评估键值对，实现自适应大小循环状态。实验表明，该方法在长上下文基准测试中准确性与全记忆相当，同时提升了训练吞吐量。",
+    "body": "研究提出 Refreshable Memory 方法，通过每层每头重新评估键值对，在长上下文基准测试中提升训练吞吐量。",
     "url": "https://arxiv.org/abs/2612.10052",
     "via": "arXiv · 长上下文与检索",
     "id": "d57115fdb2f7",
     "ai": true
    },
    {
-    "cat": "papers",
-    "headline": "Nanolize：代码压缩与代理",
-    "when": "12月13日消息",
+    "cat": "industry",
+    "headline": "商汤大装置采用异构混推方案",
+    "when": "12月13日",
     "date": "2026-12-13",
-    "body": "针对开源库膨胀导致认知负荷和token成本高的问题，提出Nanolize方法。通过代理重写代码库为紧凑实现，保留行为并减少下游token成本。实验显示，代码大小平均减少45.3%至58.8%，且通过所有行为检查，下游任务token使用减少36.5%。",
-    "url": "https://arxiv.org/abs/2612.10354",
-    "via": "arXiv · 智能体",
-    "id": "912075787234",
-    "ai": true
-   },
-   {
-    "cat": "papers",
-    "headline": "确定性治理：智能体图RAG",
-    "when": "12月13日消息",
-    "date": "2026-12-13",
-    "body": "针对大模型非确定性在金融、法律等高精度领域的部署障碍，提出确定性治理框架。通过分离生成与验证的两层架构，实现稳定超越专家的准确率。实验表明，确定性治理将准确率从90.9%提升至100%，独立验证提供信任保障。",
-    "url": "https://arxiv.org/abs/2612.16401",
-    "via": "arXiv · 长上下文与检索",
-    "id": "0c0f3c3da2a9",
-    "ai": true
-   },
-   {
-    "cat": "papers",
-    "headline": "Outlier-Preserved Quantization for Speculative Decoding",
-    "when": "12月13日消息",
-    "date": "2026-12-13",
-    "body": "针对量化降低推测接受率的问题，提出OPQSpec框架。通过激活加权重建和特征分布KL代理，保护敏感子层并压缩草稿模型。实验显示，端到端加速最高达6.06倍，接受token数从5.76提升至6.48。",
-    "url": "https://arxiv.org/abs/2612.16478",
-    "via": "arXiv · 高效推理",
-    "id": "017ae7210ea8",
+    "body": "商汤采用混合异构PD分离架构，以较少的高阶卡扩大Token产能，性价比最高能达到海外主流算力方案的3倍。",
+    "url": "https://www.qbitai.com/2026/12/516849.html",
+    "via": "量子位",
+    "id": "fd5e01d89a3a",
     "ai": true
    },
    {
@@ -1412,6 +1335,145 @@
     "via": "会议官网"
    }
   ],
-  "written": {}
+  "written": {
+   "794fe3a92423": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "OpenAI发布GPT-6.3 Astra旗舰模型",
+    "body": "OpenAI推出GPT-6.3 Astra，作为处理最困难任务的旗舰模型。"
+   },
+   "7167f0328afd": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OpenAI 证明黎曼猜想扩展",
+    "body": "OpenAI 在 Lean 代码验证中证明了 Dedekind zeta 函数的黎曼猜想扩展，涉及 199,784 行 Lean 代码。"
+   },
+   "687b37e12459": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "AI 搜索数据过滤问题",
+    "body": "AI 在回答需要收集分析数据的问题时，超过一半的运行会在用户看到前悄悄过滤数据。"
+   },
+   "44bc093467b0": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "GPT-6.3 Astra 性价比高",
+    "body": "GPT-6.3 Astra 在 Intelligence Index 上仅次于 Claude Fable 5.2，但成本仅为后者的 1/4。"
+   },
+   "a941e818da40": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Claude 担心 DRM 问题",
+    "body": "Claude 担心用户移除 Kindle 书籍的 DRM 而关闭自身。"
+   },
+   "988f5d234f13": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Google回顾AI筛查糖尿病视网膜病变十年",
+    "body": "Google研究回顾十年前机器学习检测糖尿病视网膜病变的研究，该技术已发展为在印度、泰国和澳大利亚进行超过一百万次筛查的授权AI模型。"
+   },
+   "061bdd9cb16b": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "美中LLM架构组件的来源与交流",
+    "body": "探讨现代LLM架构中的组件来源，以及这些想法如何在研究实验室之间传播。"
+   },
+   "1f5eccf9d159": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OpenAI公开12篇数学手稿",
+    "body": "OpenAI公开12篇数学手稿及Lean形式化证明材料，声称内部AI模型给出了扩展黎曼猜想等多项数学难题的证明。"
+   },
+   "3992988b446f": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "OpenAI推出GPT-6.3 Astra",
+    "body": "OpenAI推出GPT-6.3 Astra，首次具备直接感知动态画面和声音的能力，在编程、视觉设计和专业工作等领域实现突破。"
+   },
+   "fd5e01d89a3a": {
+    "v": "4f7b2f10",
+    "cat": "industry",
+    "headline": "商汤大装置采用异构混推方案",
+    "body": "商汤采用混合异构PD分离架构，以较少的高阶卡扩大Token产能，性价比最高能达到海外主流算力方案的3倍。"
+   },
+   "8f3bd799f1bb": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "ARTEX：AI 自动化渗透测试系统",
+    "body": "ARTEX 是一个自托管、模型无关的 AI 自动化渗透测试系统，提供证据支持的发现。"
+   },
+   "cf489ee3666d": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "awesome-chatgpt-trading：量化交易学习路径",
+    "body": "该仓库提供量化交易学习路径，或使用 AI 交易代理和 GPT-6.3 Astra 进行实盘交易。"
+   },
+   "8896a7b49f98": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "ACE-Music-V1-Flash：本地文本转音乐模型",
+    "body": "ACE Music V1 Flash 是一个能在本地生成整首歌曲的文本转音乐模型，生成速度快于播放速度。"
+   },
+   "06a66a2b60f5": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "cohere-transcribe-2.0：语音识别模型",
+    "body": "CohereLabs 发布了 cohere-transcribe-2.0 语音识别模型，许可证为 apache-2.0。"
+   },
+   "a0fc2fbcd341": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "LangChain博客：构建智能体",
+    "body": "使用LangSmith将智能体成本降低42%且不牺牲质量。"
+   },
+   "4b41e865082d": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "hermes-agent：成长型智能体",
+    "body": "NousResearch 发布了 hermes-agent，这是一个能随着用户成长而进化的智能体。"
+   },
+   "bb3ebfccbde1": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "khazix-skills：AI Skills 合集",
+    "body": "数字生命卡兹克开源了包含多模型协作、存储分析等功能的 AI Skills 合集。"
+   },
+   "3625997afadd": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "weave-os/router：智能体模型路由",
+    "body": "weave-os/router 为智能体系统提供模型路由，响应时间小于 50 毫秒，可降低 40-70% 成本。"
+   },
+   "d57115fdb2f7": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "自适应刷新记忆：长上下文训练",
+    "body": "研究提出 Refreshable Memory 方法，通过每层每头重新评估键值对，在长上下文基准测试中提升训练吞吐量。"
+   },
+   "912075787234": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Nanolize：代码压缩与代理",
+    "body": "Nanolize提出一种代理重写方法，将代码库压缩为紧凑实现，保留行为并减少下游token成本。"
+   },
+   "0c0f3c3da2a9": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "确定性治理：智能体图RAG",
+    "body": "确定性治理框架通过分离生成与验证的两层架构，实现稳定超越专家的准确率。"
+   },
+   "017ae7210ea8": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Outlier-Preserved Quantization用于推测解码",
+    "body": "OPQSpec框架通过激活加权重建保护敏感子层，实现端到端加速最高达6.06倍。"
+   },
+   "a016ceb7f1ed": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "FastRound：视觉Transformer量化加速",
+    "body": "FastRound通过基于符号的优化减少迭代次数，在ImageNet和COCO上加速13.5至21.3倍。"
+   }
+  }
  }
 }
