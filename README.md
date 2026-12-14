@@ -14,7 +14,7 @@
 
 ## 每日快讯 · 12.14（周一）
 
-> 今日 AI 与开源要闻 **18** 条，3 分钟速读。<br>
+> 今日 AI 与开源要闻 **12** 条，3 分钟速读。<br>
 > [单独打开](daily/2026/2026-12-14-kuaixun.md) · [公众号排版版](daily/2026/2026-12-14-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-14.md) · [往期日报](daily/README.md)
 
 <details>
@@ -22,50 +22,34 @@
 
 ```text
 【每日科技快讯】12月14日 周一
-今日 AI 与开源要闻 18 条，3 分钟速读
+今日 AI 与开源要闻 12 条，3 分钟速读
 
 【俱乐部动态】
 1. 开放原子开源俱乐部合并 5 个 PR、提交 8 次
 2. pwn.hust.college 合并 3 个 PR
 3. dsh-plugin-pwnhustcollege 合并 1 个 PR
 
-【国内动态】
-4. GPT-6.3 Astra流量爆表，OpenAI紧急调算力
-→ GPT-6.3 Astra使用量激增，OpenAI紧急调配算力应对。
-5. Think Tasks, Not Tokens：重新思考Agent时代的云计算
-→ Marc Brooker分享AI编程Agent对开发者产出的跃升效应。
-6. AI大模型周榜：GPT-6.3 Astra登顶前端榜，MiniMax M4首秀杀入第13名
-→ Arena平台更新榜单，GPT-6.3 Astra首秀登顶前端开发榜，MiniMax M4位列第13。
-
-【海外动态】
-7. Nvidia Nanolize：用AI代理重构代码库
-→ Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 per…
-8. GPT-6.3 Astra：视频与3D建模能力惊艳
-→ OpenAI新模型GPT-6.3 Astra在视频和3D建模方面表现卓越。
-9. Claude用户最大诉求是AI安全
-→ Anthropic调查了49万用户，了解AI对其生活的影响及需求。
-
 【开源项目】
-10. Exploit-Garbage/Plumb
-→ Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, l…
-11. hejingzhouai/geminidock
-→ GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn…
-12. VectifyAI/PageIndex
-→ 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG。
-13. Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend
+4. pirateface_cli 发布 BitTorrent 标准规范
+→ 该项目为开源模型P2P分享提供瑞士军刀，确保不同工具从同一模型文件夹生成相同的种子文件。
+5. Exploit-Garbage/Plumb：自主多智能体漏洞研究系统
+→ Exploit-Garbage/Plumb是一个针对闭源软件的自主多智能体0-day漏洞研究系统，支持实时部署和RCE验证。
+6. hejingzhouai/geminidock
+→ hejingzhouai/geminidock把macOS本机Gemini.app（任务模式）变成纯后台、零弹窗的CLI与MCP子代理。
+7. VectifyAI/PageIndex：无向量文档索引
+→ VectifyAI/PageIndex是一个基于推理的文档索引工具，旨在实现无向量的文档检索。
+8. Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend
 → vLLM在Atlas 950 SuperPoD上评估DeepSeek-V4.1-Flash的解码性能。
-14. karpathy/nn-zero-to-hero
-→ Neural Networks: Zero to Hero。
 
 【学术前沿】
-15. LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence
-→ We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated…
-16. Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation
-→ Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio recor…
-17. Agentic Video Motion Editing with Point Tracks
-→ Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should…
-18. AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models
-→ As audio-language models move from classification toward open-ended clinical text generation, reliability becomes centr…
+9. LingSante-3.1-flash：医疗智能前沿探索
+→ LingSante-3.1-flash是一个包含560B总参数的混合专家模型，旨在强化医疗推理能力。
+10. Qwen-SVG：基于纯代码表示的统一多模态生成
+→ Qwen-SVG利用可执行代码作为视觉、语言和音频的共享表示，以统一多模态生成任务。
+11. 基于点轨迹的智能体视频运动编辑
+→ 该研究提出了一种基于文本驱动的视频运动编辑框架，通过编码代理测量运动轨迹并生成目标轨迹。
+12. AuscultSafe：医疗音频语言模型学会何时不回答
+→ AuscultSafe框架通过结合输入异常、音频锚定和输出不确定性信号来估计响应级别的正确性，提高医疗听诊场景下音频语言模型的可靠性。
 
 【活动预告】
 · 12月15日 ICAPS 2027 论文截稿
@@ -89,43 +73,27 @@
 
 **dsh-plugin-pwnhustcollege 合并 1 个 PR**<br>12月13日，Agent SIG的 dsh-plugin-pwnhustcollege 仓库合并 1 个、提交 1 次，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/dsh-plugin-pwnhustcollege)）</sub>
 
-#### 国内动态
-
-**GPT-6.3 Astra流量爆表，OpenAI紧急调算力**<br>12月14日，GPT-6.3 Astra使用量激增，OpenAI紧急调配算力应对。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/12/14/other/admin/127810/gpt-6-3-astra%e6%b5%81%e9%87%8f%e7%88%86%e8%a1%a8%ef%bc%81openai%e7%b4%a7%e6%80%a5%e8%b0%83%e7%ae%97%e5%8a%9b/)）</sub>
-
-**Think Tasks, Not Tokens：重新思考Agent时代的云计算**<br>12月14日，Marc Brooker分享AI编程Agent对开发者产出的跃升效应。<br><sub>（来源：[InfoQ 中文](https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1?utm_source=rss&utm_medium=article)）</sub>
-
-**AI大模型周榜：GPT-6.3 Astra登顶前端榜，MiniMax M4首秀杀入第13名**<br>12月14日，Arena平台更新榜单，GPT-6.3 Astra首秀登顶前端开发榜，MiniMax M4位列第13。<br><sub>（来源：[IT之家](https://www.ithome.com/1/041/580.htm)）</sub>
-
-#### 海外动态
-
-**Nvidia Nanolize：用AI代理重构代码库**<br>12月13日，Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 per…<br><sub>（来源：[The Decoder](https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/)）</sub>
-
-**GPT-6.3 Astra：视频与3D建模能力惊艳**<br>12月14日，OpenAI新模型GPT-6.3 Astra在视频和3D建模方面表现卓越。<br><sub>（来源：[Simon Willison](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)）</sub>
-
-**Claude用户最大诉求是AI安全**<br>12月14日，Anthropic调查了49万用户，了解AI对其生活的影响及需求。<br><sub>（来源：[TechCrunch](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)）</sub>
-
 #### 开源项目
 
-**Exploit-Garbage/Plumb**<br>12月14日消息，Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, l…<br><sub>（来源：[GitHub 新项目](https://github.com/Exploit-Garbage/Plumb)）</sub>
+**pirateface\_cli 发布 BitTorrent 标准规范**<br>12月13日，该项目为开源模型P2P分享提供瑞士军刀，确保不同工具从同一模型文件夹生成相同的种子文件。<br><sub>（来源：[Hacker News](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)）</sub>
 
-**hejingzhouai/geminidock**<br>12月14日消息，GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 \| Turn…<br><sub>（来源：[GitHub 新项目](https://github.com/hejingzhouai/geminidock)）</sub>
+**Exploit-Garbage/Plumb：自主多智能体漏洞研究系统**<br>12月14日消息，Exploit-Garbage/Plumb是一个针对闭源软件的自主多智能体0-day漏洞研究系统，支持实时部署和RCE验证。<br><sub>（来源：[GitHub 新项目](https://github.com/Exploit-Garbage/Plumb)）</sub>
 
-**VectifyAI/PageIndex**<br>12月14日消息，📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG。<br><sub>（来源：[GitHub Trending](https://github.com/VectifyAI/PageIndex)）</sub>
+**hejingzhouai/geminidock**<br>12月14日消息，hejingzhouai/geminidock把macOS本机Gemini.app（任务模式）变成纯后台、零弹窗的CLI与MCP子代理。<br><sub>（来源：[GitHub 新项目](https://github.com/hejingzhouai/geminidock)）</sub>
+
+**VectifyAI/PageIndex：无向量文档索引**<br>12月14日消息，VectifyAI/PageIndex是一个基于推理的文档索引工具，旨在实现无向量的文档检索。<br><sub>（来源：[GitHub Trending](https://github.com/VectifyAI/PageIndex)）</sub>
 
 **Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend**<br>12月14日，vLLM在Atlas 950 SuperPoD上评估DeepSeek-V4.1-Flash的解码性能。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash)）</sub>
 
-**karpathy/nn-zero-to-hero**<br>12月14日消息，Neural Networks: Zero to Hero。<br><sub>（来源：[GitHub Trending](https://github.com/karpathy/nn-zero-to-hero)）</sub>
-
 #### 学术前沿
 
-**LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence**<br>12月14日消息，We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated…<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.16318)）</sub>
+**LingSante-3.1-flash：医疗智能前沿探索**<br>12月14日消息，LingSante-3.1-flash是一个包含560B总参数的混合专家模型，旨在强化医疗推理能力。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.16318)）</sub>
 
-**Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation**<br>12月14日消息，Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio recor…<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.15631)）</sub>
+**Qwen-SVG：基于纯代码表示的统一多模态生成**<br>12月14日消息，Qwen-SVG利用可执行代码作为视觉、语言和音频的共享表示，以统一多模态生成任务。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.15631)）</sub>
 
-**Agentic Video Motion Editing with Point Tracks**<br>12月14日消息，Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.17336)）</sub>
+**基于点轨迹的智能体视频运动编辑**<br>12月14日消息，该研究提出了一种基于文本驱动的视频运动编辑框架，通过编码代理测量运动轨迹并生成目标轨迹。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.17336)）</sub>
 
-**AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models**<br>12月14日消息，As audio-language models move from classification toward open-ended clinical text generation, reliability becomes centr…<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.18411)）</sub>
+**AuscultSafe：医疗音频语言模型学会何时不回答**<br>12月14日消息，AuscultSafe框架通过结合输入异常、音频锚定和输出不确定性信号来估计响应级别的正确性，提高医疗听诊场景下音频语言模型的可靠性。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.18411)）</sub>
 
 ### 活动预告
 
@@ -135,12 +103,12 @@
 
 **NAACL 2027 论文截稿**<br>12月24日，The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。<br><sub>（来源：[会议官网](https://2027.naacl.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月13日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-14 16:35（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月13日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-14 17:45（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 9 期 · 12.07–12.13
 
-> 本期头条：GPT‑6.3 Astra 模型发布<br>
-> 上周 AI 与开源要闻 **28** 条，5 分钟速读。<br>
+> 本期头条：OpenAI 发布 GPT‑6.3 Astra 模型<br>
+> 上周 AI 与开源要闻 **24** 条，5 分钟速读。<br>
 > [阅读全文](weekly/2026-W50.md) · [公众号排版版](weekly/2026-W50.html) · [往期快讯](weekly/README.md)
 
 **俱乐部动态**<br>
@@ -150,31 +118,29 @@
 ✨ [AtomGit-Mobile4Android 一周合并 5 个 PR](https://github.com/hust-open-atom-club/AtomGit-Mobile4Android)
 
 **国内动态**<br>
-✨ [美国国家安全局拟限制AI密码学研究，谷歌等暂停相关研究](https://www.ithome.com/1/037/798.htm)<br>
-✨ [中山大学开源多智能体具身智能项目](https://aiera.com.cn/2026/12/07/other/admin/126983/%e4%b8%96%e7%95%8c%e9%a6%96%e4%b8%aa%ef%bc%81%e4%b8%ad%e5%b1%b1%e5%a4%a7%e5%ad%a6%e5%bc%80%e6%ba%90%ef%bc%8c%e5%a4%9a%e6%99%ba%e8%83%bd%e4%bd%93%e5%85%b7%e8%ba%ab%e6%99%ba%e8%83%bd%e8%bf%88%e5%85%a5/)<br>
-✨ [突发！OpenAI、Anthropic紧急声明，内部AI或威胁全网安全，两家急锁模型](https://aiera.com.cn/2026/12/07/other/admin/127013/%e7%aa%81%e5%8f%91%ef%bc%81openai%e3%80%81anthropic%e7%b4%a7%e6%80%a5%e5%a3%b0%e6%98%8e%ef%bc%8c%e5%86%85%e9%83%a8ai%e6%88%96%e5%a8%81%e8%83%81%e5%85%a8%e7%bd%91%e5%ae%89%e5%85%a8%ef%bc%8c%e4%b8%a4/)<br>
+✨ [中国电信发布Xing4.1-Preview大模型](https://www.ithome.com/1/037/804.htm)<br>
 ✨ [Kimi K3.1 Pro 在新网络靶场表现媲美 Claude Mythos 5](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)<br>
-✨ [智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型](https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html)<br>
-✨ [3个月36篇！港中文等18校综述：视频模型集体变「生成式渲染器」](https://aiera.com.cn/2026/12/11/other/admin/127567/3%e4%b8%aa%e6%9c%8836%e7%af%87%ef%bc%81%e6%b8%af%e4%b8%ad%e6%96%87%e7%ad%8918%e6%a0%a1%e7%bb%bc%e8%bf%b0%ef%bc%9a%e8%a7%86%e9%a2%91%e6%a8%a1%e5%9e%8b%e9%9b%86%e4%bd%93%e5%8f%98%e3%80%8c%e7%94%9f/)
+✨ [智源、北大发布 StreamDLM 模型](https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html)
 
 **海外动态**<br>
-✨ [Qwen-SVG：统一多模态语义表示](https://github.com/QwenLM/Qwen-SVG)<br>
-✨ [OpenAI 向旧金山住房加速基金投资](https://openai.com/index/investing-in-san-francisco-housing)<br>
-✨ [OpenAI 致敬人权捍卫者](https://openai.com/index/honoring-human-rights-defenders)<br>
-✨ [Easing power grid congestion](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/)<br>
-✨ [你的儿子是开源 AI 黑客吗？](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)<br>
-✨ [GPT‑6.3 Astra 模型发布](https://openai.com/index/introducing-gpt-6-3-astra)
+✨ [DeepMind 推出 Gemini Robotics 2.5 模型](https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article)<br>
+✨ [Meta 发布 Muse Ember 1.1 模型](https://zhidx.com/p/618654.html)<br>
+✨ [OpenAI 发布 GPT‑6.3 Astra 模型](https://openai.com/index/introducing-gpt-6-3-astra)
 
 **开源项目**<br>
-✨ [RinDig/icm-architect](https://github.com/RinDig/icm-architect)<br>
-✨ [vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB](https://vllm.ai/blog/2026-12-07-sleep-whole-gpu)<br>
-✨ [langgenius/dify 1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0)<br>
-✨ [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron)
+✨ [icm-architect：将流程设计成 ICM 工作区](https://github.com/RinDig/icm-architect)<br>
+✨ [Qwen-SVG：统一多模态语义表示](https://github.com/QwenLM/Qwen-SVG)<br>
+✨ [OpenFace：开源 AI 模型的永久归档](https://openface.co/)<br>
+✨ [Dify 发布 1.21.0 版本](https://github.com/langgenius/dify/releases/tag/1.21.0)
 
 **学术前沿**<br>
-✨ [LoopMax：循环Transformer的激进推测解码](https://arxiv.org/abs/2612.11533)<br>
-✨ [3AGameFactory-GameBench：评估LLM游戏开发能力的基准](https://arxiv.org/abs/2612.01413)<br>
-✨ [Coding2Anything：代码即生成接口](https://arxiv.org/abs/2612.11844)
+✨ [Theta：首个神经网络权重基础模型](https://weightspacelabs.ai/theta/)<br>
+✨ [Coding2Anything：代码即生成接口](https://arxiv.org/abs/2612.11844)<br>
+✨ [OpenAI 证明黎曼猜想扩展](https://math.mit.edu/~drew/erh/)
+
+**产业纵横**<br>
+✨ [State of AI, 2026](https://openrouter.ai/state-of-ai/2026)<br>
+✨ [DeepSeek 估值 2500 亿美元](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
 
 **活动预告**<br>
 ✨ [ICAPS 2027 论文截稿](https://icaps27.icaps-conference.org/)<br>

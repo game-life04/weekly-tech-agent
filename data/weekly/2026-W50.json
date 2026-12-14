@@ -5,14 +5,14 @@
   "number": 9,
   "start": "2026-12-07",
   "end": "2026-12-13",
-  "title": "GPT‑6.3 Astra 模型发布",
-  "generated_at": "2026-12-14T08:35:36Z",
+  "title": "OpenAI 发布 GPT‑6.3 Astra 模型",
+  "generated_at": "2026-12-14T09:45:23Z",
   "models": [
    "glm-4.7-flash"
   ],
-  "prompt": "",
-  "tries": 0,
-  "pending": 70,
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
   "club_period": {
    "start": "2026-12-07",
    "end": "2026-12-13"
@@ -52,7 +52,7 @@
     "headline": "hustsync.rs 一周合并 47 个 PR",
     "when": "12月7日至13日",
     "date": "2026-12-13",
-    "body": "镜像站运维 SIG的 hustsync.rs 仓库新增 PR 7 个、合并 47 个、提交 20 次、新增代码 6881 行，4 位贡献者参与。",
+    "body": "HUST OS Infra SIG的 hustsync.rs 仓库新增 PR 7 个、合并 47 个、提交 20 次、新增代码 6881 行，4 位贡献者参与。",
     "url": "https://github.com/hust-open-atom-club/hustsync.rs",
     "via": "GitHub"
    },
@@ -61,7 +61,7 @@
     "headline": "Open-Source-Dashboard 一周合并 6 个 PR",
     "when": "12月7日至13日",
     "date": "2026-12-13",
-    "body": "数字基础设施维护 SIG的 Open-Source-Dashboard 仓库新增 PR 9 个、合并 6 个、提交 15 次、新增代码 1950 行，1 位贡献者参与。",
+    "body": "HUST OS Infra SIG的 Open-Source-Dashboard 仓库新增 PR 9 个、合并 6 个、提交 15 次、新增代码 1950 行，1 位贡献者参与。",
     "url": "https://github.com/hust-open-atom-club/Open-Source-Dashboard",
     "via": "GitHub"
    },
@@ -76,35 +76,13 @@
    },
    {
     "cat": "domestic",
-    "headline": "美国国家安全局拟限制AI密码学研究，谷歌等暂停相关研究",
+    "headline": "中国电信发布Xing4.1-Preview大模型",
     "when": "12月7日",
     "date": "2026-12-07",
-    "body": "NSA担心AI能找出加密漏洞，拟限制商用AI搜索漏洞的能力，要求重大发现需经审阅。",
-    "url": "https://www.ithome.com/1/037/798.htm",
+    "body": "中国电信发布千亿参数MoE大模型Xing4.1-Preview，基于昇腾超节点训练，支持1M上下文窗口。",
+    "url": "https://www.ithome.com/1/037/804.htm",
     "via": "IT之家",
-    "id": "e98b7d90e891",
-    "ai": true
-   },
-   {
-    "cat": "domestic",
-    "headline": "中山大学开源多智能体具身智能项目",
-    "when": "12月7日",
-    "date": "2026-12-07",
-    "body": "中山大学开源首个多智能体具身智能项目，推动多机器人协同技术发展。",
-    "url": "https://aiera.com.cn/2026/12/07/other/admin/126983/%e4%b8%96%e7%95%8c%e9%a6%96%e4%b8%aa%ef%bc%81%e4%b8%ad%e5%b1%b1%e5%a4%a7%e5%ad%a6%e5%bc%80%e6%ba%90%ef%bc%8c%e5%a4%9a%e6%99%ba%e8%83%bd%e4%bd%93%e5%85%b7%e8%ba%ab%e6%99%ba%e8%83%bd%e8%bf%88%e5%85%a5/",
-    "via": "新智元",
-    "id": "ea0757cc4402",
-    "ai": true
-   },
-   {
-    "cat": "domestic",
-    "headline": "突发！OpenAI、Anthropic紧急声明，内部AI或威胁全网安全，两家急锁模型",
-    "when": "12月7日",
-    "date": "2026-12-07",
-    "body": "就在刚刚，OpenAI和Anthropic罕见联手，在官网上挂出了一份措辞完全一致的联合声明。",
-    "url": "https://aiera.com.cn/2026/12/07/other/admin/127013/%e7%aa%81%e5%8f%91%ef%bc%81openai%e3%80%81anthropic%e7%b4%a7%e6%80%a5%e5%a3%b0%e6%98%8e%ef%bc%8c%e5%86%85%e9%83%a8ai%e6%88%96%e5%a8%81%e8%83%81%e5%85%a8%e7%bd%91%e5%ae%89%e5%85%a8%ef%bc%8c%e4%b8%a4/",
-    "via": "新智元",
-    "id": "a38be4d67db2",
+    "id": "59ae9eba83c0",
     "ai": true
    },
    {
@@ -112,7 +90,7 @@
     "headline": "Kimi K3.1 Pro 在新网络靶场表现媲美 Claude Mythos 5",
     "when": "12月10日",
     "date": "2026-12-10",
-    "body": "Kimi K3.1 Pro 是首个达到该能力的开源权重模型，使开源模型在攻击性网络任务上与闭源前沿的差距从 6-10 个月缩短至 4-7 个月。",
+    "body": "Kimi K3.1 Pro 是首个达到该能力的开源权重模型，使开源模型在攻击性网络任务上与闭源前沿的差距缩短至 4-7 个月。",
     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
     "via": "Hacker News",
     "id": "80e9e982ffb0",
@@ -120,84 +98,40 @@
    },
    {
     "cat": "domestic",
-    "headline": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
+    "headline": "智源、北大发布 StreamDLM 模型",
     "when": "12月11日",
     "date": "2026-12-11",
-    "body": "首个基于扩散语言的流式视频理解模型，在五大公开基准取得多项第一。",
+    "body": "智源和北京大学联合发布 StreamDLM 模型，这是首个基于扩散语言的实时流式视频理解模型。",
     "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
     "via": "雷峰网",
     "id": "309405b674a7",
     "ai": true
    },
    {
-    "cat": "domestic",
-    "headline": "3个月36篇！港中文等18校综述：视频模型集体变「生成式渲染器」",
-    "when": "12月11日",
-    "date": "2026-12-11",
-    "body": "综述过去半年视频生成与世界模型的融合趋势，探讨物理规律推演。",
-    "url": "https://aiera.com.cn/2026/12/11/other/admin/127567/3%e4%b8%aa%e6%9c%8836%e7%af%87%ef%bc%81%e6%b8%af%e4%b8%ad%e6%96%87%e7%ad%8918%e6%a0%a1%e7%bb%bc%e8%bf%b0%ef%bc%9a%e8%a7%86%e9%a2%91%e6%a8%a1%e5%9e%8b%e9%9b%86%e4%bd%93%e5%8f%98%e3%80%8c%e7%94%9f/",
-    "via": "新智元",
-    "id": "e00beb1d895a",
+    "cat": "overseas",
+    "headline": "DeepMind 推出 Gemini Robotics 2.5 模型",
+    "when": "12月7日消息",
+    "date": "2026-12-07",
+    "body": "DeepMind 推出 Gemini Robotics 2.5 VLA 模型，提升机器人灵巧度、可靠性和学习速度。",
+    "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+    "via": "InfoQ 中文",
+    "id": "7e936ee00228",
     "ai": true
    },
    {
     "cat": "overseas",
-    "headline": "Qwen-SVG：统一多模态语义表示",
-    "when": "12月10日",
-    "date": "2026-12-10",
-    "body": "Qwen-SVG 旨在解决多模态语义对齐难题，提供显式、统一且可解释的表示。",
-    "url": "https://github.com/QwenLM/Qwen-SVG",
-    "via": "Hacker News",
-    "id": "a6771015b786",
+    "headline": "Meta 发布 Muse Ember 1.1 模型",
+    "when": "12月9日",
+    "date": "2026-12-09",
+    "body": "Meta 发布 Muse Ember 1.1 模型，成本降至一半，性价比反超 GPT-6 Luna。",
+    "url": "https://zhidx.com/p/618654.html",
+    "via": "智东西",
+    "id": "537c500c438e",
     "ai": true
    },
    {
     "cat": "overseas",
-    "headline": "OpenAI 向旧金山住房加速基金投资",
-    "when": "12月10日",
-    "date": "2026-12-10",
-    "body": "OpenAI 承诺向 Housing Accelerator Fund 提供高达 1 亿美元的贷款，以帮助旧金山搁置的住房项目动工。",
-    "url": "https://openai.com/index/investing-in-san-francisco-housing",
-    "via": "OpenAI",
-    "id": "45bf070855aa",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "OpenAI 致敬人权捍卫者",
-    "when": "12月10日",
-    "date": "2026-12-10",
-    "body": "在人权日，OpenAI 分享了使用 AI 的人权捍卫者的资源，包括如何保护账户、管理数据和报告担忧。",
-    "url": "https://openai.com/index/honoring-human-rights-defenders",
-    "via": "OpenAI",
-    "id": "e5dcd9e42e77",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "Easing power grid congestion",
-    "when": "12月11日",
-    "date": "2026-12-11",
-    "body": "Google DeepMind 发布 CANOS-PST 和 CANOS-Switch，帮助电网运营商在毫秒级缓解电网拥堵。",
-    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "via": "Google DeepMind",
-    "id": "bfb1a22ce8cf",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "你的儿子是开源 AI 黑客吗？",
-    "when": "12月11日",
-    "date": "2026-12-11",
-    "body": "一篇讽刺文章，讲述家长为孩子购买 AI 工具后，儿子展现出编程天赋的故事。",
-    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-    "via": "Hacker News",
-    "id": "1b0daa63533a",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "GPT‑6.3 Astra 模型发布",
+    "headline": "OpenAI 发布 GPT‑6.3 Astra 模型",
     "when": "12月12日",
     "date": "2026-12-12",
     "body": "OpenAI 推出 GPT‑6.3 Astra，作为处理最困难任务的旗舰模型。",
@@ -208,10 +142,10 @@
    },
    {
     "cat": "opensource",
-    "headline": "RinDig/icm-architect",
+    "headline": "icm-architect：将流程设计成 ICM 工作区",
     "when": "12月7日消息",
     "date": "2026-12-07",
-    "body": "Agent 技能：将任何流程、想法或问题设计成 ICM 工作区，或将现有文件夹重构为 ICM。",
+    "body": "icm-architect 是一个 Agent 技能，可以将任何流程、想法或问题设计成 ICM 工作区。",
     "url": "https://github.com/RinDig/icm-architect",
     "via": "GitHub Trending",
     "id": "788e84c4ec27",
@@ -219,18 +153,29 @@
    },
    {
     "cat": "opensource",
-    "headline": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
-    "when": "12月7日",
-    "date": "2026-12-07",
-    "body": "vLLM引擎休眠后每GPU仅留3 MiB，唤醒时间3-6秒，准确率不变。",
-    "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
-    "via": "vLLM 博客",
-    "id": "f92de3b40b1a",
+    "headline": "Qwen-SVG：统一多模态语义表示",
+    "when": "12月10日",
+    "date": "2026-12-10",
+    "body": "Qwen-SVG 提供显式、统一且可解释的多模态语义表示，旨在解决跨模态语义对齐难题。",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "via": "Hacker News",
+    "id": "a6771015b786",
     "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "langgenius/dify 1.21.0",
+    "headline": "OpenFace：开源 AI 模型的永久归档",
+    "when": "12月11日",
+    "date": "2026-12-11",
+    "body": "OpenFace 是一个抗审查的开源 AI 模型和数据集归档平台，支持 BitTorrent v2 和 HTTP WebSeeds。",
+    "url": "https://openface.co/",
+    "via": "Hacker News",
+    "id": "e11251256435",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "Dify 发布 1.21.0 版本",
     "when": "12月11日",
     "date": "2026-12-11",
     "body": "Dify 1.21.0 开放工作空间，支持个人代理、外部 A2A 代理及更严格的代理护栏。",
@@ -240,36 +185,14 @@
     "ai": true
    },
    {
-    "cat": "opensource",
-    "headline": "Covex-Code/covex-neuron",
-    "when": "12月11日消息",
-    "date": "2026-12-11",
-    "body": "基于 vLLM 的 AWS Trainium 高性能生产 LLM 推理引擎和 NKI 内核栈。",
-    "url": "https://github.com/Covex-Code/covex-neuron",
-    "via": "GitHub 新项目",
-    "id": "111d7e5dd052",
-    "ai": true
-   },
-   {
     "cat": "papers",
-    "headline": "LoopMax：循环Transformer的激进推测解码",
-    "when": "12月8日",
-    "date": "2026-12-08",
-    "body": "LoopMax针对循环Transformer解码延迟高的问题，提出一种新的推测解码框架。它利用目标模型的预训练权重和最终循环前缀KV缓存并行生成多个标记，并通过跨循环深度的推测验证提高接受长度。实验显示，LoopMax在三个循环Transformer和七个基准测试上平均加速9.9倍。",
-    "url": "https://arxiv.org/abs/2612.11533",
-    "via": "arXiv · 高效推理",
-    "id": "1bed599da106",
-    "ai": true
-   },
-   {
-    "cat": "papers",
-    "headline": "3AGameFactory-GameBench：评估LLM游戏开发能力的基准",
-    "when": "12月9日消息",
+    "headline": "Theta：首个神经网络权重基础模型",
+    "when": "12月9日",
     "date": "2026-12-09",
-    "body": "3AGameFactory-GameBench是一个全周期游戏基准，旨在评估当前模型构建完整复杂游戏的能力。它将游戏生产分解为白盒构建、独立资产生成和带精炼的测试三个阶段。结果显示，当前系统在生成完整游戏方面仍存在困难，参考一致性较弱，且高质量独立资产不一定能成功集成到可玩游戏中。",
-    "url": "https://arxiv.org/abs/2612.01413",
-    "via": "Hugging Face 热门论文",
-    "id": "663e50656fd5",
+    "body": "Weight Space Labs 发布的 Theta 模型在 50,000 个训练模型中，94% 的时间能找到同领域最近邻。",
+    "url": "https://weightspacelabs.ai/theta/",
+    "via": "Hacker News",
+    "id": "79f007fb885e",
     "ai": true
    },
    {
@@ -277,10 +200,43 @@
     "headline": "Coding2Anything：代码即生成接口",
     "when": "12月11日消息",
     "date": "2026-12-11",
-    "body": "本文提出 Coding2Anything 范式，将代码视为生成与控制的接口。论文回顾了七个领域的代表性系统，分析了代码如何指定操作、执行顺序及评估结果，旨在阐明这一生成范式的共性。",
+    "body": "论文提出Coding2Anything范式，将代码视为生成与控制的接口，旨在阐明这一生成范式的共性。",
     "url": "https://arxiv.org/abs/2612.11844",
     "via": "Hugging Face 热门论文",
     "id": "020ca5e245dd",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "OpenAI 证明黎曼猜想扩展",
+    "when": "12月13日",
+    "date": "2026-12-13",
+    "body": "OpenAI 的数学库 Lean 代码验证了 Dedekind zeta 函数的黎曼猜想扩展，在 192 核 AWS 机器上运行。",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "via": "Hacker News",
+    "id": "7167f0328afd",
+    "ai": true
+   },
+   {
+    "cat": "industry",
+    "headline": "State of AI, 2026",
+    "when": "12月9日",
+    "date": "2026-12-09",
+    "body": "OpenRouter 在 2026 年 11 月最后一周处理了 250 万亿 tokens，显示出 AI 使用量的巨大增长。",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "via": "Hacker News",
+    "id": "53c681398378",
+    "ai": true
+   },
+   {
+    "cat": "industry",
+    "headline": "DeepSeek 估值 2500 亿美元",
+    "when": "12月11日",
+    "date": "2026-12-11",
+    "body": "DeepSeek 正在权衡 2500 亿美元的 IPO 估值，计划在二月初提交文件。",
+    "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+    "via": "Hacker News",
+    "id": "51d593bc39e5",
     "ai": true
    },
    {
@@ -329,6 +285,427 @@
     "via": "会议官网"
    }
   ],
-  "written": {}
+  "written": {
+   "794fe3a92423": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "OpenAI 发布 GPT‑6.3 Astra 模型",
+    "body": "OpenAI 推出 GPT‑6.3 Astra，作为处理最困难任务的旗舰模型。"
+   },
+   "bfb1a22ce8cf": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Google DeepMind 发布 CANOS 工具",
+    "body": "Google DeepMind 发布 CANOS-PST 和 CANOS-Switch，帮助电网运营商在毫秒级缓解电网拥堵。"
+   },
+   "a6771015b786": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Qwen-SVG：统一多模态语义表示",
+    "body": "Qwen-SVG 提供显式、统一且可解释的多模态语义表示，旨在解决跨模态语义对齐难题。"
+   },
+   "a90c386a9ae2": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Dario Amodei 想通过 TRACE 法案摧毁开源大模型？",
+    "body": "文章讨论了关于 Dario Amodei 提议的 TRACE 法案可能对开源大模型产生的影响。"
+   },
+   "45bf070855aa": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 投资 1 亿美元住房基金",
+    "body": "OpenAI 承诺向 Housing Accelerator Fund 提供高达 1 亿美元的贷款，以帮助旧金山搁置的住房项目动工。"
+   },
+   "e5dcd9e42e77": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 分享人权捍卫者资源",
+    "body": "OpenAI 分享了使用 AI 的人权捍卫者的资源，包括如何保护账户、管理数据和报告担忧。"
+   },
+   "f487ee02b891": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "参议员在黄仁勋听证会上获120万美元Anthropic相关捐款",
+    "body": "报道指19名参议员在听证会上获得了总计120万美元与Anthropic相关的政治捐款。"
+   },
+   "1b0daa63533a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "你的儿子是开源 AI 黑客吗？",
+    "body": "这是一篇讽刺文章，讲述家长为孩子购买 AI 工具后，儿子展现编程天赋的故事。"
+   },
+   "8c11e351e5f5": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "关于Donald Knuth讲座“Claude与计算机程序设计艺术”",
+    "body": "文章讨论了计算机程序设计艺术作者 Donald Knuth 发表的题为“Claude与计算机程序设计艺术”的讲座。"
+   },
+   "74ab480e6024": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "美国政府与前沿 AI 实验室密谋扼杀开源权重模型？",
+    "body": "文章探讨了美国政府与前沿 AI 实验室可能密谋扼杀开源权重模型的传闻。"
+   },
+   "8e967e5ced16": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 使用 Codex 协调漏洞响应",
+    "body": "OpenAI 使用 Codex 协调漏洞响应，在补丁发布前测试防御。"
+   },
+   "79f007fb885e": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Theta：首个神经网络权重基础模型",
+    "body": "Weight Space Labs 发布的 Theta 模型在 50,000 个训练模型中，94% 的时间能找到同领域最近邻。"
+   },
+   "a8f1f92913b6": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": "报道指出 Claude 现在会消耗用户自己的 token 来为 Anthropic 准备错误报告。"
+   },
+   "3f17bad9c8e5": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "为什么我们要认真对待 AI 高管？",
+    "body": "文章探讨了为什么公众和媒体要认真对待 AI 领域的高管及其言论。"
+   },
+   "e2dd2d553a04": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic 更新风险评估报告",
+    "body": "Anthropic 发布了对 2026 年风险评估报告的更新，涵盖对齐风险和自动化 AI 研发风险的评估。"
+   },
+   "e11251256435": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "OpenFace：开源 AI 模型的永久归档",
+    "body": "OpenFace 是一个抗审查的开源 AI 模型和数据集归档平台，支持 BitTorrent v2 和 HTTP WebSeeds。"
+   },
+   "80e9e982ffb0": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "",
+    "body": "Kimi K3.1 Pro 是首个达到该能力的开源权重模型，使开源模型在攻击性网络任务上与闭源前沿的差距缩短至 4-7 个月。"
+   },
+   "c303627dbf8e": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 发布 AI 用能研究报告",
+    "body": "新研究估算回答 ChatGPT 和 Codex 查询所需的能源、水和排放量。"
+   },
+   "060a6a1da5cc": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Google DeepMind 发布 AlphaFold Kinome",
+    "body": "利用 3D 蛋白质结构，绘制六种物种间细胞信号传递的内部线路。"
+   },
+   "53c681398378": {
+    "v": "4f7b2f10",
+    "cat": "industry",
+    "headline": "",
+    "body": "OpenRouter 在 2026 年 11 月最后一周处理了 250 万亿 tokens，显示出 AI 使用量的巨大增长。"
+   },
+   "ea02deb5ce0d": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Google 发布 Gemini Transcribe 模型",
+    "body": "Google 发布 Gemini Transcribe 1 和 Live 1，提供高精度的语音转文字、流式处理和自定义术语功能。"
+   },
+   "8d22e897ee7f": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "f3d83584dbc5": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "美国拟议法案限制开源权重 AI 模型发布",
+    "body": "美国拟议法案可能限制开源权重 AI 模型的发布。"
+   },
+   "7167f0328afd": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OpenAI 证明黎曼猜想扩展",
+    "body": "OpenAI 的数学库 Lean 代码验证了 Dedekind zeta 函数的黎曼猜想扩展，在 192 核 AWS 机器上运行。"
+   },
+   "aa48eafdc7a5": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "本地模型足够好了",
+    "body": "本地模型足够好了。"
+   },
+   "e437693f8665": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "NSA 权衡对 AI 驱动的密码学工作的限制",
+    "body": "NSA 正在权衡对 AI 驱动的密码学工作的限制。"
+   },
+   "687b37e12459": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "AI 搜索数据过滤问题",
+    "body": "AI 在回答需要收集分析数据的问题时，超过一半的运行会在用户看到前悄悄过滤数据。"
+   },
+   "ad96c8e2ea51": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "LLM UI 的坏味道及如何避免",
+    "body": "LLM 生成的软件常出现无动机的代码插入，就像电影中无意义的运镜。"
+   },
+   "51d593bc39e5": {
+    "v": "4f7b2f10",
+    "cat": "industry",
+    "headline": "DeepSeek 估值 2500 亿美元",
+    "body": "DeepSeek 正在权衡 2500 亿美元的 IPO 估值，计划在二月初提交文件。"
+   },
+   "7becff9554c8": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "加密研究限制 LLM 使用是不好的",
+    "body": "LLM 在科学和数学发现中表现出色，限制其在密码学研究中的使用是不好的。"
+   },
+   "788e84c4ec27": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "icm-architect：将流程设计成 ICM 工作区",
+    "body": "icm-architect 是一个 Agent 技能，可以将任何流程、想法或问题设计成 ICM 工作区。"
+   },
+   "9eddd632d69c": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Dify 发布 1.21.0 版本",
+    "body": "Dify 1.21.0 开放工作空间，支持个人代理、外部 A2A 代理及更严格的代理护栏。"
+   },
+   "f92de3b40b1a": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "vLLM 引擎休眠优化",
+    "body": "vLLM 引擎休眠后每 GPU 仅留 3 MiB，唤醒时间 3-6 秒，准确率不变。"
+   },
+   "111d7e5dd052": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "covex-neuron 是一个基于 vLLM 的 AWS Trainium 高性能生产 LLM 推理引擎和 NKI 内核栈。"
+   },
+   "a7ec7f373a09": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "vLLM 优化 Kimi K3.1 Pro 性能",
+    "body": "vLLM 在 NVIDIA Vera Rubin 上优化 Kimi K3.1 Pro，吞吐量提升至 GB300 的 8 倍。"
+   },
+   "07711d037794": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "sculta：纯 Rust 无头 Blender 重写版",
+    "body": "sculta 是一个为 AI 智能体构建的 1.2 MB 纯 Rust 无头 Blender 重写版。"
+   },
+   "5c548928143d": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "sai2fast/zword：AI代理反向工程引擎",
+    "body": "sai2fast/zword 是为 AI 代理构建的反向工程引擎，可在几秒钟内反编译整个二进制文件。"
+   },
+   "7dd965c9877d": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "hindsightai/hindsight：Agent记忆系统",
+    "body": "hindsightai/hindsight 是一个 Agent 记忆系统，能够从过去的交互中学习。"
+   },
+   "b1e3a0508123": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "AI副业赚钱指南",
+    "body": "该仓库提供 AI 副业赚钱指南，教你利用 AI 开展副业项目赚取额外收益。"
+   },
+   "d652a80c20b9": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "pingdotgg/t3code：远程控制工具",
+    "body": "pingdotgg/t3code 是从任何电脑或手机控制 Claude Code、Codex 等工具的最佳方式。"
+   },
+   "8f3bd799f1bb": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "BaaRai/ARTEX：AI渗透测试系统",
+    "body": "BaaRai/ARTEX 是一个自托管、模型无关的 AI 自动化渗透测试系统。"
+   },
+   "cf489ee3666d": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "AI量化交易指南",
+    "body": "该仓库提供量化交易学习路径，或使用 AI 交易代理进行实盘交易。"
+   },
+   "2eefd8cd9e84": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "magnitude：开源推理引擎",
+    "body": "magnitude 是一个开源推理引擎，可将模型分布在 GPU、内存和 SSD 上。"
+   },
+   "46aa16a237be": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "Misakago/langcore-live2d-studio 是零 SDK WebGL2 Live2D Studio，支持多语言 UI。"
+   },
+   "df9c1cf17459": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "banana3-25d-parallax：2.5D视频生成",
+    "body": "maobao-ai/banana3-25d-parallax 利用 Nano Banana 3 将单张平面图像转换为 60fps 2.5D 视差视频。"
+   },
+   "d56bc51a97c3": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "RAGFlow 发布 v1.1.0 版本",
+    "body": "RAGFlow 发布 v1.1.0 版本，新增 UI 设计、MiniMax 模型支持及单进程部署模式。"
+   },
+   "fd5e3c16af22": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "locally-uncensored：本地AI工作室",
+    "body": "PurpleDoubleD/locally-uncensored 是桌面端本地 AI 工作室，提供聊天、图像和视频生成功能。"
+   },
+   "8896a7b49f98": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "ACE-Music-V1-Flash：文本转音乐模型",
+    "body": "ACE-Music/ACE-Music-V1-Flash 是一个能在本地生成整首歌曲的文本转音乐模型。"
+   },
+   "17b17f0b668e": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "LangChain 发布 1.6.0 版本",
+    "body": "LangChain 发布 1.6.0 版本，新增原生工具搜索模式，支持工具搜索的加载与分发。"
+   },
+   "4d3f16f0dd96": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "LangBot：多平台AI机器人框架",
+    "body": "langbot-app/LangBot 是支持多平台和多种大模型的 AI 机器人框架，可在聊天中编排工作流。"
+   },
+   "020ca5e245dd": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Coding2Anything：代码即生成接口",
+    "body": "论文提出Coding2Anything范式，将代码视为生成与控制的接口，旨在阐明这一生成范式的共性。"
+   },
+   "1bed599da106": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "LoopMax：循环Transformer的激进推测解码",
+    "body": "LoopMax针对循环Transformer解码延迟高的问题，提出新的推测解码框架，平均加速9.9倍。"
+   },
+   "663e50656fd5": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": "3AGameFactory-GameBench是一个全周期游戏基准，旨在评估当前模型构建完整复杂游戏的能力。"
+   },
+   "8a8fe164170f": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "代码智能体能构建搜索引擎吗？",
+    "body": "作者提出首个搜索引擎基准Search-Engine Bench，评估代码智能体构建搜索引擎的能力。"
+   },
+   "79247171d510": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OpticsLab：LLM智能体能做实验吗？",
+    "body": "OpticsLab基准测试模拟桌面光学实验，包含真实世界的不完美因素，验证智能体能否完成实验。"
+   },
+   "dfc784289601": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "ORGWorld：在真实公司环境中评测协作型AI智能体",
+    "body": "ORGWorld包含56个模拟公司环境，评测结果显示Claude Fable 5.2解决了69.6%的工作日。"
+   },
+   "e4021eec4810": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "RSI-Exam 1.0：通过可执行研究评测递归自我改进",
+    "body": "RSI-Exam 1.0基准测试要求智能体在有限时间内改进方法，并通过隐藏输入验证改进是否泛化。"
+   },
+   "22c282178632": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "具身智能等级：迈向自进化机器人的愿景与路线图",
+    "body": "LoEI是一个六级框架，描述了部署的具身系统如何获取和保留能力，评估操作经验对策略的影响。"
+   },
+   "309405b674a7": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "智源、北大发布 StreamDLM 模型",
+    "body": "智源和北京大学联合发布 StreamDLM 模型，这是首个基于扩散语言的实时流式视频理解模型。"
+   },
+   "e98b7d90e891": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "美国国家安全局拟限制 AI 密码学研究",
+    "body": "美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究。"
+   },
+   "a59fcaa03a06": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI、Anthropic 联发声明",
+    "body": "OpenAI 和 Anthropic 联合发布声明，称新模型发现重大密码学缺陷，已向美国政府报告。"
+   },
+   "ea0757cc4402": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "中山大学开源多智能体具身智能项目",
+    "body": "中山大学开源首个多智能体具身智能项目，推动多机器人协同技术发展。"
+   },
+   "f7eea162955f": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "谷歌 DeepMind 开源 formal-papers 项目",
+    "body": "谷歌 DeepMind 开源 formal-papers 项目，旨在用 AI 验证人类数学论文和数学史。"
+   },
+   "07e75e8af1b5": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 内部模型开始盘算下一代模型",
+    "body": "OpenAI 对齐团队研究员透露，前沿 AI 在训练时已开始替下一代模型做规划。"
+   },
+   "e00beb1d895a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "港中文等 18 校综述视频模型",
+    "body": "港中文等 18 校综述过去半年视频生成与世界模型的融合趋势，探讨物理规律推演。"
+   },
+   "a38be4d67db2": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI、Anthropic 紧急声明",
+    "body": "OpenAI 和 Anthropic 紧急发布联合声明，称内部 AI 或威胁全网安全，两家急锁模型。"
+   },
+   "537c500c438e": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "Meta 发布 Muse Ember 1.1 模型",
+    "body": "Meta 发布 Muse Ember 1.1 模型，成本降至一半，性价比反超 GPT-6 Luna。"
+   },
+   "7e936ee00228": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "DeepMind 推出 Gemini Robotics 2.5 模型",
+    "body": "DeepMind 推出 Gemini Robotics 2.5 VLA 模型，提升机器人灵巧度、可靠性和学习速度。"
+   },
+   "1f5eccf9d159": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OpenAI公开12篇数学手稿",
+    "body": "OpenAI公开12篇数学手稿，声称内部AI模型给出了扩展黎曼猜想等数学难题的证明。"
+   },
+   "59ae9eba83c0": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "中国电信发布Xing4.1-Preview大模型",
+    "body": "中国电信发布千亿参数MoE大模型Xing4.1-Preview，基于昇腾超节点训练，支持1M上下文窗口。"
+   }
+  }
  }
 }

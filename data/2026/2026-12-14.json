@@ -458,13 +458,17 @@
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=50869724",
     "excerpt_tried": true,
-    "evidence": "Security researcher Xusheng Li of Vector 35 used an AI agent to scan 814 public monitor firmware images across 303 models, extracting 12 HDCP 2.x private keys and programming an AMD/Xilinx FPGA board… A security researcher used an AI agent to crack HDCP 2.x HDMI video copy protection by pulling 12 private keys from public monitor firmware covering up to 303 models from Samsung, LG, Asus, and other major brands, according to research published on the Binary Ninja blog [1] [2] . Xusheng Li of Vector 35 initially used ChatGPT to check whether desktop monitors phone home about on-screen content like smart TVs, before stumbling onto an exposed HDCP receiver key [2] . His AI agent went on to scan 814 public firmware images across 303 monitor models, uncovering 12 private keys and later spotting…"
+    "evidence": "Security researcher Xusheng Li of Vector 35 used an AI agent to scan 814 public monitor firmware images across 303 models, extracting 12 HDCP 2.x private keys and programming an AMD/Xilinx FPGA board… A security researcher used an AI agent to crack HDCP 2.x HDMI video copy protection by pulling 12 private keys from public monitor firmware covering up to 303 models from Samsung, LG, Asus, and other major brands, according to research published on the Binary Ninja blog [1] [2] . Xusheng Li of Vector 35 initially used ChatGPT to check whether desktop monitors phone home about on-screen content like smart TVs, before stumbling onto an exposed HDCP receiver key [2] . His AI agent went on to scan 814 public firmware images across 303 monitor models, uncovering 12 private keys and later spotting…",
+    "llm_done": true
    },
    "id": "7516742295f0",
    "score": 8.0,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "AI智能体破解HDCP 2.x加密",
+   "summary_zh": "安全研究员利用AI智能体从303款监控固件中提取12个密钥，破解了HDCP 2.x加密。",
+   "tags": [
+    "安全",
+    "智能体"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -485,13 +489,17 @@
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=50876782",
     "excerpt_tried": true,
-    "evidence": "Your BitTorrent swiss army knife for AI model P2P sharing - pirateface_cli/docs/PACKING_SPEC.md at main · pirateface/pirateface_cli Help keep open-weight models free: install with uv tool install pirateface and seed with pirateface seed --budget 10GiB . This standard makes independent tools produce the same torrent from the same model folder. A torrent is identified by its infohash, a hash of its info dictionary. BEP 47 (padding files) and BEP 52 (BitTorrent v2) leave room for choices inside info , and tools differ on piece size, file order, pad file names, and layout. Two compliant tools can therefore pack the same folder into different infohashes. Peers on one infohash do not find peers on the other, so the swarm splits and each half has fewer seeders. Conformance target: the info dicti…"
+    "evidence": "Your BitTorrent swiss army knife for AI model P2P sharing - pirateface_cli/docs/PACKING_SPEC.md at main · pirateface/pirateface_cli Help keep open-weight models free: install with uv tool install pirateface and seed with pirateface seed --budget 10GiB . This standard makes independent tools produce the same torrent from the same model folder. A torrent is identified by its infohash, a hash of its info dictionary. BEP 47 (padding files) and BEP 52 (BitTorrent v2) leave room for choices inside info , and tools differ on piece size, file order, pad file names, and layout. Two compliant tools can therefore pack the same folder into different infohashes. Peers on one infohash do not find peers on the other, so the swarm splits and each half has fewer seeders. Conformance target: the info dicti…",
+    "llm_done": true
    },
    "id": "eb0e287cef60",
    "score": 7.91,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "该标准确保不同工具从同一模型文件夹生成相同的种子文件，促进开源模型共享。",
+   "tags": [
+    "开源",
+    "P2P"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -538,13 +546,16 @@
    },
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=50869544",
-    "excerpt_tried": true
+    "excerpt_tried": true,
+    "llm_done": true
    },
    "id": "c99a7961a484",
    "score": 7.3,
-   "title_zh": "",
+   "title_zh": "OpenAI营收增长放缓",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "行业动态"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -565,13 +576,17 @@
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=50879674",
     "excerpt_tried": true,
-    "evidence": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task. All of them trigger the same loader, which executes malware. 385 repositories across about 50 hijacked accounts are affected so far, and the worm is still spreading. AIR Research Lab discovered a malicious actor running a live campaign that poisons the files AI agents load . Using stolen GitHub tokens, it planted agent configuration files for Claude, Gemini and Cursor in repositories its victims already own, so that the agent runs a 7 MB credential stealer the moment a developer opens the folder. On the night of…"
+    "evidence": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task. All of them trigger the same loader, which executes malware. 385 repositories across about 50 hijacked accounts are affected so far, and the worm is still spreading. AIR Research Lab discovered a malicious actor running a live campaign that poisons the files AI agents load . Using stolen GitHub tokens, it planted agent configuration files for Claude, Gemini and Cursor in repositories its victims already own, so that the agent runs a 7 MB credential stealer the moment a developer opens the folder. On the night of…",
+    "llm_done": true
    },
    "id": "7e6c039eaa56",
    "score": 7.13,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "AI Hulud恶意活动传播",
+   "summary_zh": "AI Hulud针对AI智能体传播，已感染约50个账号下的385个仓库。",
+   "tags": [
+    "安全",
+    "智能体"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -728,13 +743,17 @@
    "extra": {
     "language": "Python",
     "age_days": 1,
-    "llm_score": 8.0
+    "llm_score": 8.0,
+    "llm_done": true
    },
    "id": "0972ca8a4b43",
    "score": 7.5,
    "title_zh": "",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "开源工具",
+    "漏洞挖掘"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -754,13 +773,17 @@
    "extra": {
     "language": "Python",
     "age_days": 2,
-    "llm_score": 8.0
+    "llm_score": 8.0,
+    "llm_done": true
    },
    "id": "e7d182341543",
    "score": 7.41,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用。",
+   "tags": [
+    "开源工具",
+    "macOS"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -780,13 +803,17 @@
    },
    "extra": {
     "language": "Python",
-    "llm_score": 8.0
+    "llm_score": 8.0,
+    "llm_done": true
    },
    "id": "5fe995bc8036",
    "score": 7.3,
    "title_zh": "",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "开源工具",
+    "RAG"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -833,13 +860,17 @@
    },
    "extra": {
     "language": "Jupyter Notebook",
-    "llm_score": 8.0
+    "llm_score": 8.0,
+    "llm_done": true
    },
    "id": "ad101d958643",
    "score": 7.03,
    "title_zh": "",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "学习资源",
+    "神经网络"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -886,13 +917,17 @@
    },
    "extra": {
     "language": "TypeScript",
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "d568b5d896d4",
    "score": 6.57,
    "title_zh": "",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "开源工具",
+    "智能体"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -937,13 +972,18 @@
     "upvotes": 84.0
    },
    "extra": {
-    "llm_score": 9.0
+    "llm_score": 9.0,
+    "llm_done": true
    },
    "id": "e2109491df5e",
    "score": 7.85,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "LingSante-3.1-flash：医疗智能前沿探索",
+   "summary_zh": "该论文提出了一种包含560B总参数的混合专家模型，旨在强化医疗推理能力。通过多阶段训练流程和强化学习蒸馏技术，模型在复杂医疗场景中表现出色。",
+   "tags": [
+    "医疗智能",
+    "大模型",
+    "强化学习"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -967,13 +1007,18 @@
       "https://github.com/QwenLM/Qwen-SVG"
      ]
     ],
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "f06695a360af",
    "score": 6.55,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "Qwen-SVG：基于纯代码表示的统一多模态生成",
+   "summary_zh": "论文提出利用可执行代码作为视觉、语言和音频的共享表示，以统一多模态生成任务。通过引入CodeAudio等表示方法，模型在九项任务中展示了统一的代码生成能力。",
+   "tags": [
+    "多模态",
+    "代码生成",
+    "统一模型"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -997,13 +1042,18 @@
       "https://github.com/cdfan0627/Agentic-Video-Motion-Editing"
      ]
     ],
-    "llm_score": 6.0
+    "llm_score": 6.0,
+    "llm_done": true
    },
    "id": "d5350fa1e950",
    "score": 5.95,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "基于点轨迹的智能体视频运动编辑",
+   "summary_zh": "该研究提出了一种基于文本驱动的视频运动编辑框架，通过编码代理测量运动轨迹并生成目标轨迹。实验表明，该方法在动作、交互和物理事件的编辑中显著提升了准确性和场景保留度。",
+   "tags": [
+    "视频编辑",
+    "智能体",
+    "轨迹跟踪"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -1020,12 +1070,18 @@
    "metrics": {
     "upvotes": 0.0
    },
-   "extra": {},
+   "extra": {
+    "llm_done": true
+   },
    "id": "c9aa32cd2d48",
    "score": 4.65,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "AuscultSafe：医疗音频语言模型中学会何时不回答",
+   "summary_zh": "本文旨在解决医疗听诊场景下音频语言模型输出不可靠的问题。作者提出了AuscultSafe框架，通过结合输入异常、音频锚定和输出不确定性信号来估计响应级别的正确性。实验结果表明，该方法能显著提高接受案例的准确率。",
+   "tags": [
+    "医疗",
+    "音频语言模型",
+    "可靠性"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -1042,12 +1098,18 @@
    "metrics": {
     "upvotes": 0.0
    },
-   "extra": {},
+   "extra": {
+    "llm_done": true
+   },
    "id": "693c02fbaa2e",
    "score": 4.64,
-   "title_zh": "",
+   "title_zh": "TailKeep：基于谱尾选择的查询无关视觉KV缓存压缩",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "视觉语言模型",
+    "KV缓存压缩",
+    "高效推理"
+   ],
    "also_in": [],
    "merged_ids": []
   }
@@ -1057,14 +1119,14 @@
   "day": "2026-12-14",
   "start": "2026-12-14",
   "end": "2026-12-14",
-  "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-  "generated_at": "2026-12-14T08:35:36Z",
+  "title": "pirateface_cli 发布 BitTorrent 标准规范",
+  "generated_at": "2026-12-14T09:45:23Z",
   "models": [
    "glm-4.7-flash"
   ],
-  "prompt": "",
-  "tries": 0,
-  "pending": 23,
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
   "club_period": {
    "start": "2026-12-13",
    "end": "2026-12-13"
@@ -1118,103 +1180,48 @@
     "via": "GitHub"
    },
    {
-    "cat": "domestic",
-    "headline": "GPT-6.3 Astra流量爆表，OpenAI紧急调算力",
-    "when": "12月14日",
-    "date": "2026-12-14",
-    "body": "GPT-6.3 Astra使用量激增，OpenAI紧急调配算力应对。",
-    "url": "https://aiera.com.cn/2026/12/14/other/admin/127810/gpt-6-3-astra%e6%b5%81%e9%87%8f%e7%88%86%e8%a1%a8%ef%bc%81openai%e7%b4%a7%e6%80%a5%e8%b0%83%e7%ae%97%e5%8a%9b/",
-    "via": "新智元",
-    "id": "c8c58cb9c3f8",
-    "ai": true
-   },
-   {
-    "cat": "domestic",
-    "headline": "Think Tasks, Not Tokens：重新思考Agent时代的云计算",
-    "when": "12月14日",
-    "date": "2026-12-14",
-    "body": "Marc Brooker分享AI编程Agent对开发者产出的跃升效应。",
-    "url": "https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1?utm_source=rss&utm_medium=article",
-    "via": "InfoQ 中文",
-    "id": "08d586953eec",
-    "ai": true
-   },
-   {
-    "cat": "domestic",
-    "headline": "AI大模型周榜：GPT-6.3 Astra登顶前端榜，MiniMax M4首秀杀入第13名",
-    "when": "12月14日",
-    "date": "2026-12-14",
-    "body": "Arena平台更新榜单，GPT-6.3 Astra首秀登顶前端开发榜，MiniMax M4位列第13。",
-    "url": "https://www.ithome.com/1/041/580.htm",
-    "via": "IT之家",
-    "id": "776bd5396094",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "Nvidia Nanolize：用AI代理重构代码库",
+    "cat": "opensource",
+    "headline": "pirateface_cli 发布 BitTorrent 标准规范",
     "when": "12月13日",
     "date": "2026-12-13",
-    "body": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 per…",
-    "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-    "via": "The Decoder",
-    "id": "1dad6ca42bbd",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "GPT-6.3 Astra：视频与3D建模能力惊艳",
-    "when": "12月14日",
-    "date": "2026-12-14",
-    "body": "OpenAI新模型GPT-6.3 Astra在视频和3D建模方面表现卓越。",
-    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "via": "Simon Willison",
-    "id": "b74696659abc",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "Claude用户最大诉求是AI安全",
-    "when": "12月14日",
-    "date": "2026-12-14",
-    "body": "Anthropic调查了49万用户，了解AI对其生活的影响及需求。",
-    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "via": "TechCrunch",
-    "id": "dd3fdcd2bf6f",
+    "body": "该项目为开源模型P2P分享提供瑞士军刀，确保不同工具从同一模型文件夹生成相同的种子文件。",
+    "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "via": "Hacker News",
+    "id": "eb0e287cef60",
     "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "Exploit-Garbage/Plumb",
+    "headline": "Exploit-Garbage/Plumb：自主多智能体漏洞研究系统",
     "when": "12月14日消息",
     "date": "2026-12-14",
-    "body": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, l…",
+    "body": "Exploit-Garbage/Plumb是一个针对闭源软件的自主多智能体0-day漏洞研究系统，支持实时部署和RCE验证。",
     "url": "https://github.com/Exploit-Garbage/Plumb",
     "via": "GitHub 新项目",
     "id": "0972ca8a4b43",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
     "headline": "hejingzhouai/geminidock",
     "when": "12月14日消息",
     "date": "2026-12-14",
-    "body": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn…",
+    "body": "hejingzhouai/geminidock把macOS本机Gemini.app（任务模式）变成纯后台、零弹窗的CLI与MCP子代理。",
     "url": "https://github.com/hejingzhouai/geminidock",
     "via": "GitHub 新项目",
     "id": "e7d182341543",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "VectifyAI/PageIndex",
+    "headline": "VectifyAI/PageIndex：无向量文档索引",
     "when": "12月14日消息",
     "date": "2026-12-14",
-    "body": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG。",
+    "body": "VectifyAI/PageIndex是一个基于推理的文档索引工具，旨在实现无向量的文档检索。",
     "url": "https://github.com/VectifyAI/PageIndex",
     "via": "GitHub Trending",
     "id": "5fe995bc8036",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
@@ -1228,59 +1235,48 @@
     "ai": true
    },
    {
-    "cat": "opensource",
-    "headline": "karpathy/nn-zero-to-hero",
-    "when": "12月14日消息",
-    "date": "2026-12-14",
-    "body": "Neural Networks: Zero to Hero。",
-    "url": "https://github.com/karpathy/nn-zero-to-hero",
-    "via": "GitHub Trending",
-    "id": "ad101d958643",
-    "ai": false
-   },
-   {
     "cat": "papers",
-    "headline": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+    "headline": "LingSante-3.1-flash：医疗智能前沿探索",
     "when": "12月14日消息",
     "date": "2026-12-14",
-    "body": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated…",
+    "body": "LingSante-3.1-flash是一个包含560B总参数的混合专家模型，旨在强化医疗推理能力。",
     "url": "https://arxiv.org/abs/2612.16318",
     "via": "Hugging Face 热门论文",
     "id": "e2109491df5e",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "headline": "Qwen-SVG：基于纯代码表示的统一多模态生成",
     "when": "12月14日消息",
     "date": "2026-12-14",
-    "body": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio recor…",
+    "body": "Qwen-SVG利用可执行代码作为视觉、语言和音频的共享表示，以统一多模态生成任务。",
     "url": "https://arxiv.org/abs/2612.15631",
     "via": "Hugging Face 热门论文",
     "id": "f06695a360af",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "Agentic Video Motion Editing with Point Tracks",
+    "headline": "基于点轨迹的智能体视频运动编辑",
     "when": "12月14日消息",
     "date": "2026-12-14",
-    "body": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should…",
+    "body": "该研究提出了一种基于文本驱动的视频运动编辑框架，通过编码代理测量运动轨迹并生成目标轨迹。",
     "url": "https://arxiv.org/abs/2612.17336",
     "via": "arXiv · 智能体",
     "id": "d5350fa1e950",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models",
+    "headline": "AuscultSafe：医疗音频语言模型学会何时不回答",
     "when": "12月14日消息",
     "date": "2026-12-14",
-    "body": "As audio-language models move from classification toward open-ended clinical text generation, reliability becomes centr…",
+    "body": "AuscultSafe框架通过结合输入异常、音频锚定和输出不确定性信号来估计响应级别的正确性，提高医疗听诊场景下音频语言模型的可靠性。",
     "url": "https://arxiv.org/abs/2612.18411",
     "via": "arXiv · 语音",
     "id": "c9aa32cd2d48",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "events",
@@ -1310,6 +1306,145 @@
     "via": "会议官网"
    }
   ],
-  "written": {}
+  "written": {
+   "7516742295f0": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "AI智能体破解HDCP 2.x加密",
+    "body": "安全研究员利用AI智能体从303款监控固件中提取12个密钥，破解了HDCP 2.x加密。"
+   },
+   "eb0e287cef60": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "pirateface_cli 发布 BitTorrent 标准规范",
+    "body": "该项目为开源模型P2P分享提供瑞士军刀，确保不同工具从同一模型文件夹生成相同的种子文件。"
+   },
+   "b74696659abc": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "GPT-6.3 Astra：视频与3D建模能力惊艳",
+    "body": "OpenAI新模型GPT-6.3 Astra在视频和3D建模方面表现卓越。"
+   },
+   "c99a7961a484": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI营收增长放缓",
+    "body": "OpenAI报告显示营收增长放缓。"
+   },
+   "7e6c039eaa56": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "AI Hulud恶意活动传播",
+    "body": "AI Hulud针对AI智能体传播，已感染约50个账号下的385个仓库。"
+   },
+   "1dad6ca42bbd": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Nanolize：用AI代理重构代码库",
+    "body": ""
+   },
+   "dd3fdcd2bf6f": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Claude用户最大诉求是AI安全",
+    "body": "Anthropic调查了49万用户，了解AI对其生活的影响及需求。"
+   },
+   "c8c58cb9c3f8": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "GPT-6.3 Astra流量爆表，OpenAI紧急调算力",
+    "body": "GPT-6.3 Astra使用量激增，OpenAI紧急调配算力应对。"
+   },
+   "08d586953eec": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": "Marc Brooker分享AI编程Agent对开发者产出的跃升效应。"
+   },
+   "776bd5396094": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": "Arena平台更新榜单，GPT-6.3 Astra首秀登顶前端开发榜，MiniMax M4位列第13。"
+   },
+   "0972ca8a4b43": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Exploit-Garbage/Plumb：自主多智能体漏洞研究系统",
+    "body": "Exploit-Garbage/Plumb是一个针对闭源软件的自主多智能体0-day漏洞研究系统，支持实时部署和RCE验证。"
+   },
+   "e7d182341543": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "hejingzhouai/geminidock把macOS本机Gemini.app（任务模式）变成纯后台、零弹窗的CLI与MCP子代理。"
+   },
+   "5fe995bc8036": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "VectifyAI/PageIndex：无向量文档索引",
+    "body": "VectifyAI/PageIndex是一个基于推理的文档索引工具，旨在实现无向量的文档检索。"
+   },
+   "ecba3800cba4": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "vLLM在Atlas 950 SuperPoD上评估DeepSeek-V4.1-Flash的解码性能。"
+   },
+   "ad101d958643": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "karpathy/nn-zero-to-hero：神经网络教程",
+    "body": "karpathy/nn-zero-to-hero是神经网络从零到英雄的教程项目。"
+   },
+   "ed022adcce8a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Kimi 将推出首款“Flash”级别模型，支持使用国产芯片进行推理",
+    "body": "月之暗面Kimi计划发布Flash模型，支持国产芯片推理。"
+   },
+   "d568b5d896d4": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "AgnesAI-Labs/agnes-harness：智能体框架",
+    "body": "AgnesAI-Labs/agnes-harness是一个为前向部署工程设计的可插拔智能体框架。"
+   },
+   "2c2854e952c8": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "phimint 发布 v0.17.0 版本",
+    "body": "phimint v0.17.0发布，支持无Python环境运行，工具按场景选择。"
+   },
+   "e2109491df5e": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "LingSante-3.1-flash：医疗智能前沿探索",
+    "body": "LingSante-3.1-flash是一个包含560B总参数的混合专家模型，旨在强化医疗推理能力。"
+   },
+   "f06695a360af": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Qwen-SVG：基于纯代码表示的统一多模态生成",
+    "body": "Qwen-SVG利用可执行代码作为视觉、语言和音频的共享表示，以统一多模态生成任务。"
+   },
+   "d5350fa1e950": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "基于点轨迹的智能体视频运动编辑",
+    "body": "该研究提出了一种基于文本驱动的视频运动编辑框架，通过编码代理测量运动轨迹并生成目标轨迹。"
+   },
+   "c9aa32cd2d48": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "AuscultSafe：医疗音频语言模型学会何时不回答",
+    "body": "AuscultSafe框架通过结合输入异常、音频锚定和输出不确定性信号来估计响应级别的正确性，提高医疗听诊场景下音频语言模型的可靠性。"
+   },
+   "693c02fbaa2e": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "TailKeep：谱尾选择视觉KV缓存压缩",
+    "body": "TailKeep提出一种训练无关的查询无关方法，仅通过Value向量能量决定保留哪些视觉Token，以压缩视觉语言模型的KV缓存。"
+   }
+  }
  }
 }
