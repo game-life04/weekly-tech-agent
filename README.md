@@ -12,53 +12,63 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.14（周一）
+## 每日快讯 · 12.15（周二）
 
-> 今日 AI 与开源要闻 **12** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-14-kuaixun.md) · [公众号排版版](daily/2026/2026-12-14-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-14.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **17** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-15-kuaixun.md) · [公众号排版版](daily/2026/2026-12-15-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-15.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月14日 周一
-今日 AI 与开源要闻 12 条，3 分钟速读
+【每日科技快讯】12月15日 周二
+今日 AI 与开源要闻 17 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 5 个 PR、提交 8 次
-2. pwn.hust.college 合并 3 个 PR
-3. dsh-plugin-pwnhustcollege 合并 1 个 PR
+1. 开放原子开源俱乐部合并 27 个 PR、提交 42 次
+2. Open-Source-Dashboard 合并 10 个 PR
+3. OpenAtomClub 合并 7 个 PR
+
+【海外动态】
+4. Meet Skydive
+→ Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it w…
+5. OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
+→ Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, o…
+6. Small model edits can remove AI refusal behavior, but a training-based defense…
+→ The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers fo…
+7. Perplexity raises at $35 billion valuation with participation from Nvidia
+→ Perplexity's pivot to enterprise AI is working.
+8. OpenAI’s Skydive offers high-speed voice-controlled computer use
+→ Skydive allows you to control your computer by speaking to OpenAI's models directly.
 
 【开源项目】
-4. pirateface_cli 发布 BitTorrent 标准规范
-→ 该项目为开源模型P2P分享提供瑞士军刀，确保不同工具从同一模型文件夹生成相同的种子文件。
-5. Exploit-Garbage/Plumb：自主多智能体漏洞研究系统
-→ Exploit-Garbage/Plumb是一个针对闭源软件的自主多智能体0-day漏洞研究系统，支持实时部署和RCE验证。
-6. hejingzhouai/geminidock
-→ hejingzhouai/geminidock把macOS本机Gemini.app（任务模式）变成纯后台、零弹窗的CLI与MCP子代理。
-7. VectifyAI/PageIndex：无向量文档索引
-→ VectifyAI/PageIndex是一个基于推理的文档索引工具，旨在实现无向量的文档检索。
-8. Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend
-→ vLLM在Atlas 950 SuperPoD上评估DeepSeek-V4.1-Flash的解码性能。
+9. QwenLM/qwen-code v0.30.0
+→ 次版本更新。
+10. earthtojake/text-to-cad
+→ Design physical products with AI。
+11. cayden970207/nb3-pixel-character-craft
+→ Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-B…
+12. Polly is generally available everywhere you work in LangSmith
+→ Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments…
+13. Nanbeige/Nanbeige4.3-3B
+→ 文本生成模型，许可证 apache-2.0。
 
 【学术前沿】
-9. LingSante-3.1-flash：医疗智能前沿探索
-→ LingSante-3.1-flash是一个包含560B总参数的混合专家模型，旨在强化医疗推理能力。
-10. Qwen-SVG：基于纯代码表示的统一多模态生成
-→ Qwen-SVG利用可执行代码作为视觉、语言和音频的共享表示，以统一多模态生成任务。
-11. 基于点轨迹的智能体视频运动编辑
-→ 该研究提出了一种基于文本驱动的视频运动编辑框架，通过编码代理测量运动轨迹并生成目标轨迹。
-12. AuscultSafe：医疗音频语言模型学会何时不回答
-→ AuscultSafe框架通过结合输入异常、音频锚定和输出不确定性信号来估计响应级别的正确性，提高医疗听诊场景下音频语言模型的可靠性。
+14. DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of M…
+→ The massive parameter count of Mixture-of-Experts (MoE) models makes compression essential, yet existing methods either…
+15. Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipe…
+→ Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are…
+16. HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV
+→ Speculative decoding drafters have moved to sliding-window attention to bound their KV memory and drafting time at long…
+17. AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference
+→ Long-context large language models (LLMs) are increasingly used to interact with large document collections, including…
 
 【活动预告】
 · 12月15日 ICAPS 2027 论文截稿
 · 12月24日 COLING 2027 论文截稿
 · 12月24日 NAACL 2027 论文截稿
 
-上周快讯（12.07–12.13）已出：https://github.com/game-life04/weekly-tech-agent/blob/main/weekly/2026-W50.md
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-14-kuaixun.md
-标题和要点由 AI 整理，可能有误，请以原文为准。
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-15-kuaixun.md
 ```
 
 </details>
@@ -67,33 +77,45 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 5 个 PR、提交 8 次**<br>12月13日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 5 个有人参与开发，共新增 PR 2 个、合并 5 个，提交 8 次，新增代码 12 行、删除 2 行，3 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 27 个 PR、提交 42 次**<br>12月14日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 9 个有人参与开发，共新增 PR 22 个、合并 27 个，提交 42 次，新增代码 1885 行、删除 1177 行，13 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**pwn.hust.college 合并 3 个 PR**<br>12月13日，pwn.hust.college SIG的 pwn.hust.college 仓库合并 3 个、提交 6 次、新增代码 12 行，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/pwn.hust.college)）</sub>
+**Open-Source-Dashboard 合并 10 个 PR**<br>12月14日，HUST OS Infra SIG的 Open-Source-Dashboard 仓库新增 PR 14 个、合并 10 个、提交 18 次、新增代码 529 行，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/Open-Source-Dashboard)）</sub>
 
-**dsh-plugin-pwnhustcollege 合并 1 个 PR**<br>12月13日，Agent SIG的 dsh-plugin-pwnhustcollege 仓库合并 1 个、提交 1 次，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/dsh-plugin-pwnhustcollege)）</sub>
+**OpenAtomClub 合并 7 个 PR**<br>12月14日，HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 6 个、合并 7 个、提交 14 次、新增代码 882 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
+
+#### 海外动态
+
+**Meet Skydive**<br>12月15日，Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it w…<br><sub>（来源：[OpenAI](https://openai.com/index/meet-skydive)）</sub>
+
+**OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”**<br>12月15日，Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, o…<br><sub>（来源：[OpenAI](https://openai.com/index/norad-tracks-santa-2026)）</sub>
+
+**Small model edits can remove AI refusal behavior, but a training-based defense…**<br>12月15日，The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers fo…<br><sub>（来源：[Microsoft Research](https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/)）</sub>
+
+**Perplexity raises at <span>$</span>35 billion valuation with participation from Nvidia**<br>12月15日，Perplexity's pivot to enterprise AI is working.<br><sub>（来源：[TechCrunch](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)）</sub>
+
+**OpenAI’s Skydive offers high-speed voice-controlled computer use**<br>12月15日，Skydive allows you to control your computer by speaking to OpenAI's models directly.<br><sub>（来源：[TechCrunch](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)）</sub>
 
 #### 开源项目
 
-**pirateface\_cli 发布 BitTorrent 标准规范**<br>12月13日，该项目为开源模型P2P分享提供瑞士军刀，确保不同工具从同一模型文件夹生成相同的种子文件。<br><sub>（来源：[Hacker News](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)）</sub>
+**QwenLM/qwen-code v0.30.0**<br>12月14日，次版本更新。<br><sub>（来源：[GitHub 版本发布](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0)）</sub>
 
-**Exploit-Garbage/Plumb：自主多智能体漏洞研究系统**<br>12月14日消息，Exploit-Garbage/Plumb是一个针对闭源软件的自主多智能体0-day漏洞研究系统，支持实时部署和RCE验证。<br><sub>（来源：[GitHub 新项目](https://github.com/Exploit-Garbage/Plumb)）</sub>
+**earthtojake/text-to-cad**<br>12月15日消息，Design physical products with AI。<br><sub>（来源：[GitHub Trending](https://github.com/earthtojake/text-to-cad)）</sub>
 
-**hejingzhouai/geminidock**<br>12月14日消息，hejingzhouai/geminidock把macOS本机Gemini.app（任务模式）变成纯后台、零弹窗的CLI与MCP子代理。<br><sub>（来源：[GitHub 新项目](https://github.com/hejingzhouai/geminidock)）</sub>
+**cayden970207/nb3-pixel-character-craft**<br>12月15日消息，Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-B…<br><sub>（来源：[GitHub 新项目](https://github.com/cayden970207/nb3-pixel-character-craft)）</sub>
 
-**VectifyAI/PageIndex：无向量文档索引**<br>12月14日消息，VectifyAI/PageIndex是一个基于推理的文档索引工具，旨在实现无向量的文档检索。<br><sub>（来源：[GitHub Trending](https://github.com/VectifyAI/PageIndex)）</sub>
+**Polly is generally available everywhere you work in LangSmith**<br>12月15日，Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments…<br><sub>（来源：[LangChain 博客](https://www.langchain.com/blog/polly-langsmith-ga)）</sub>
 
-**Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend**<br>12月14日，vLLM在Atlas 950 SuperPoD上评估DeepSeek-V4.1-Flash的解码性能。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash)）</sub>
+**Nanbeige/Nanbeige4.3-3B**<br>12月15日消息，文本生成模型，许可证 apache-2.0。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/Nanbeige/Nanbeige4.3-3B)）</sub>
 
 #### 学术前沿
 
-**LingSante-3.1-flash：医疗智能前沿探索**<br>12月14日消息，LingSante-3.1-flash是一个包含560B总参数的混合专家模型，旨在强化医疗推理能力。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.16318)）</sub>
+**DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of M…**<br>12月15日消息，The massive parameter count of Mixture-of-Experts (MoE) models makes compression essential, yet existing methods either…<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.18252)）</sub>
 
-**Qwen-SVG：基于纯代码表示的统一多模态生成**<br>12月14日消息，Qwen-SVG利用可执行代码作为视觉、语言和音频的共享表示，以统一多模态生成任务。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.15631)）</sub>
+**Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipe…**<br>12月15日消息，Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are…<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.12957)）</sub>
 
-**基于点轨迹的智能体视频运动编辑**<br>12月14日消息，该研究提出了一种基于文本驱动的视频运动编辑框架，通过编码代理测量运动轨迹并生成目标轨迹。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.17336)）</sub>
+**HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV**<br>12月15日消息，Speculative decoding drafters have moved to sliding-window attention to bound their KV memory and drafting time at long…<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.14420)）</sub>
 
-**AuscultSafe：医疗音频语言模型学会何时不回答**<br>12月14日消息，AuscultSafe框架通过结合输入异常、音频锚定和输出不确定性信号来估计响应级别的正确性，提高医疗听诊场景下音频语言模型的可靠性。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.18411)）</sub>
+**AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference**<br>12月15日消息，Long-context large language models (LLMs) are increasingly used to interact with large document collections, including…<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.14279)）</sub>
 
 ### 活动预告
 
@@ -103,7 +125,7 @@
 
 **NAACL 2027 论文截稿**<br>12月24日，The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。<br><sub>（来源：[会议官网](https://2027.naacl.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月13日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-14 17:45（北京时间）自动生成。</sub>
+<sub>俱乐部动态的统计日期为12月14日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-15 06:41（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 9 期 · 12.07–12.13
 

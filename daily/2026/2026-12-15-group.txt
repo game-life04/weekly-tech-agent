@@ -1,0 +1,48 @@
+【每日科技快讯】12月15日 周二
+今日 AI 与开源要闻 17 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 27 个 PR、提交 42 次
+2. Open-Source-Dashboard 合并 10 个 PR
+3. OpenAtomClub 合并 7 个 PR
+
+【海外动态】
+4. Meet Skydive
+→ Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it w…
+5. OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
+→ Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, o…
+6. Small model edits can remove AI refusal behavior, but a training-based defense…
+→ The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers fo…
+7. Perplexity raises at $35 billion valuation with participation from Nvidia
+→ Perplexity's pivot to enterprise AI is working.
+8. OpenAI’s Skydive offers high-speed voice-controlled computer use
+→ Skydive allows you to control your computer by speaking to OpenAI's models directly.
+
+【开源项目】
+9. QwenLM/qwen-code v0.30.0
+→ 次版本更新。
+10. earthtojake/text-to-cad
+→ Design physical products with AI。
+11. cayden970207/nb3-pixel-character-craft
+→ Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-B…
+12. Polly is generally available everywhere you work in LangSmith
+→ Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments…
+13. Nanbeige/Nanbeige4.3-3B
+→ 文本生成模型，许可证 apache-2.0。
+
+【学术前沿】
+14. DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of M…
+→ The massive parameter count of Mixture-of-Experts (MoE) models makes compression essential, yet existing methods either…
+15. Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipe…
+→ Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are…
+16. HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV
+→ Speculative decoding drafters have moved to sliding-window attention to bound their KV memory and drafting time at long…
+17. AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference
+→ Long-context large language models (LLMs) are increasingly used to interact with large document collections, including…
+
+【活动预告】
+· 12月15日 ICAPS 2027 论文截稿
+· 12月24日 COLING 2027 论文截稿
+· 12月24日 NAACL 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-15-kuaixun.md
