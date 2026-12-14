@@ -1,0 +1,54 @@
+【每日科技快讯】12月14日 周一
+今日 AI 与开源要闻 18 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 5 个 PR、提交 8 次
+2. pwn.hust.college 合并 3 个 PR
+3. dsh-plugin-pwnhustcollege 合并 1 个 PR
+
+【国内动态】
+4. GPT-6.3 Astra流量爆表，OpenAI紧急调算力
+→ GPT-6.3 Astra使用量激增，OpenAI紧急调配算力应对。
+5. Think Tasks, Not Tokens：重新思考Agent时代的云计算
+→ Marc Brooker分享AI编程Agent对开发者产出的跃升效应。
+6. AI大模型周榜：GPT-6.3 Astra登顶前端榜，MiniMax M4首秀杀入第13名
+→ Arena平台更新榜单，GPT-6.3 Astra首秀登顶前端开发榜，MiniMax M4位列第13。
+
+【海外动态】
+7. Nvidia Nanolize：用AI代理重构代码库
+→ Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 per…
+8. GPT-6.3 Astra：视频与3D建模能力惊艳
+→ OpenAI新模型GPT-6.3 Astra在视频和3D建模方面表现卓越。
+9. Claude用户最大诉求是AI安全
+→ Anthropic调查了49万用户，了解AI对其生活的影响及需求。
+
+【开源项目】
+10. Exploit-Garbage/Plumb
+→ Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, l…
+11. hejingzhouai/geminidock
+→ GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn…
+12. VectifyAI/PageIndex
+→ 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG。
+13. Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend
+→ vLLM在Atlas 950 SuperPoD上评估DeepSeek-V4.1-Flash的解码性能。
+14. karpathy/nn-zero-to-hero
+→ Neural Networks: Zero to Hero。
+
+【学术前沿】
+15. LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence
+→ We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated…
+16. Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation
+→ Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio recor…
+17. Agentic Video Motion Editing with Point Tracks
+→ Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should…
+18. AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models
+→ As audio-language models move from classification toward open-ended clinical text generation, reliability becomes centr…
+
+【活动预告】
+· 12月15日 ICAPS 2027 论文截稿
+· 12月24日 COLING 2027 论文截稿
+· 12月24日 NAACL 2027 论文截稿
+
+上周快讯（12.07–12.13）已出：https://github.com/game-life04/weekly-tech-agent/blob/main/weekly/2026-W50.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-14-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。

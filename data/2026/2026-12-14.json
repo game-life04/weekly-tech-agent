@@ -1,0 +1,1315 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T08:35:36Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 417,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 47,
+   "error": "",
+   "seconds": 0.8
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.0
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 2.4
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 16.6
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.8
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 6.4
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.9
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 3.0
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.8
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.9
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 48,
+   "error": "",
+   "seconds": 9.8
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 326,
+   "error": "",
+   "seconds": 24.1
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 18.9
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 31,
+   "error": "",
+   "seconds": 22.9
+  }
+ ],
+ "items": [
+  {
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-12T21:18:38Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 576.0,
+    "comments": 180.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50869724",
+    "excerpt_tried": true,
+    "evidence": "Security researcher Xusheng Li of Vector 35 used an AI agent to scan 814 public monitor firmware images across 303 models, extracting 12 HDCP 2.x private keys and programming an AMD/Xilinx FPGA board… A security researcher used an AI agent to crack HDCP 2.x HDMI video copy protection by pulling 12 private keys from public monitor firmware covering up to 303 models from Samsung, LG, Asus, and other major brands, according to research published on the Binary Ninja blog [1] [2] . Xusheng Li of Vector 35 initially used ChatGPT to check whether desktop monitors phone home about on-screen content like smart TVs, before stumbling onto an exposed HDCP receiver key [2] . His AI agent went on to scan 814 public firmware images across 303 monitor models, uncovering 12 private keys and later spotting…"
+   },
+   "id": "7516742295f0",
+   "score": 8.0,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-13T14:26:20Z",
+   "summary": "",
+   "heat": 0.914,
+   "weight": 0.6,
+   "metrics": {
+    "points": 292.0,
+    "comments": 42.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50876782",
+    "excerpt_tried": true,
+    "evidence": "Your BitTorrent swiss army knife for AI model P2P sharing - pirateface_cli/docs/PACKING_SPEC.md at main · pirateface/pirateface_cli Help keep open-weight models free: install with uv tool install pirateface and seed with pirateface seed --budget 10GiB . This standard makes independent tools produce the same torrent from the same model folder. A torrent is identified by its infohash, a hash of its info dictionary. BEP 47 (padding files) and BEP 52 (BitTorrent v2) leave room for choices inside info , and tools differ on piece size, file order, pad file names, and layout. Two compliant tools can therefore pack the same folder into different infohashes. Peers on one infohash do not find peers on the other, so the swarm splits and each half has fewer seeders. Conformance target: the info dicti…"
+   },
+   "id": "eb0e287cef60",
+   "score": 7.91,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "source": "rss",
+   "section": "news",
+   "via": "Simon Willison",
+   "published": "2026-12-13T22:16:51Z",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT i…",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "b74696659abc",
+   "score": 7.73,
+   "title_zh": "GPT-6.3 Astra：视频与3D建模能力惊艳",
+   "summary_zh": "OpenAI新模型GPT-6.3 Astra在视频和3D建模方面表现卓越。",
+   "tags": [
+    "模型发布",
+    "视频生成",
+    "3D建模"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-12T21:00:02Z",
+   "summary": "",
+   "heat": 0.861,
+   "weight": 0.6,
+   "metrics": {
+    "points": 210.0,
+    "comments": 172.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50869544",
+    "excerpt_tried": true
+   },
+   "id": "c99a7961a484",
+   "score": 7.3,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-13T18:47:49Z",
+   "summary": "",
+   "heat": 0.739,
+   "weight": 0.6,
+   "metrics": {
+    "points": 98.0,
+    "comments": 62.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50879674",
+    "excerpt_tried": true,
+    "evidence": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task. All of them trigger the same loader, which executes malware. 385 repositories across about 50 hijacked accounts are affected so far, and the worm is still spreading. AIR Research Lab discovered a malicious actor running a live campaign that poisons the files AI agents load . Using stolen GitHub tokens, it planted agent configuration files for Claude, Gemini and Cursor in repositories its victims already own, so that the agent runs a 7 MB credential stealer the moment a developer opens the folder. On the night of…"
+   },
+   "id": "7e6c039eaa56",
+   "score": 7.13,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+   "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+   "source": "rss",
+   "section": "news",
+   "via": "The Decoder",
+   "published": "2026-12-13T15:08:42Z",
+   "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch appeared first on The Decoder .",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "1dad6ca42bbd",
+   "score": 7.02,
+   "title_zh": "Nvidia Nanolize：用AI代理重构代码库",
+   "summary_zh": "",
+   "tags": [
+    "工具发布",
+    "代码重构",
+    "AI代理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Claude users’ biggest request is AI safety",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "source": "rss",
+   "section": "news",
+   "via": "TechCrunch",
+   "published": "2026-12-13T19:33:17Z",
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "dd3fdcd2bf6f",
+   "score": 6.9,
+   "title_zh": "Claude用户最大诉求是AI安全",
+   "summary_zh": "Anthropic调查了49万用户，了解AI对其生活的影响及需求。",
+   "tags": [
+    "行业动态",
+    "用户调研",
+    "AI安全"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "GPT-6.3 Astra流量爆表！OpenAI紧急调算力",
+   "url": "https://aiera.com.cn/2026/12/14/other/admin/127810/gpt-6-3-astra%e6%b5%81%e9%87%8f%e7%88%86%e8%a1%a8%ef%bc%81openai%e7%b4%a7%e6%80%a5%e8%b0%83%e7%ae%97%e5%8a%9b/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-14T00:28:29Z",
+   "summary": "GPT-6.3 Astra用量爆表，连快速档都慢了，OpenAI紧急调配算力应对。 今日（北京时间12月13日）凌晨，OpenAI Codex负责人Tibo忍不住发文感叹：",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "c8c58cb9c3f8",
+   "score": 6.67,
+   "title_zh": "GPT-6.3 Astra流量爆表，OpenAI紧急调算力",
+   "summary_zh": "GPT-6.3 Astra使用量激增，OpenAI紧急调配算力应对。",
+   "tags": [
+    "模型发布",
+    "算力调度",
+    "流量激增"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Think Tasks, Not Tokens：重新思考 Agent 时代的云计算",
+   "url": "https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1?utm_source=rss&utm_medium=article",
+   "source": "rss",
+   "section": "news",
+   "via": "InfoQ 中文",
+   "published": "2026-12-14T07:58:21Z",
+   "summary": "",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "评价 Agent 的价值，不能只看它生成了多少 Token，还要看它是否完成了任务，以及完成得怎么样、花了多少时间和成本。 Marc Brooker 以二十年个人实践揭示AI编程Agent对开发者产出量的跃升效应：从年均3k行到30万行，但交付效率提升远低于代码量增幅。 NBER实证显示，AI驱动下代码提交增240%、项目数增80%，而真实发布仅增30%，印证“代码≠交付”。 AI编程正从补全迈向模块级自主开发与闭环测试，开发者角色转向任务定义与结果校验。 亚马逊云科技副总裁兼杰出工程师 Marc Brooker 在 re:Invent 2026 的 Developer Keynote 上，分享了一组跨越 20 年的个人数据： 2006-2008 年读博期间，他三年写了约 1.1 万行代码，平均一年写 3000 多行代码； 2016 年，他带领团队打造 Amazon Lambda，每天都在编写 Lambda 的核心代码，那是他职业生涯中产出颇丰的一年，一共手工写了约 7.7 万行代码； 2026 年，这个数字超过了 30 万——借助 Kiro 等 AI 编程 Agent，他参与开发了 Strands Box、Dogwood 和 Strands Decider 等多个项目。 几年前，他还在使用 IDE 里的 AI 代码补全。后来，他开始把整个类、模块交给 Agent，再让 Agent 自己运行测试，根据结果修改代码。如今，他每天会同时运行两到三个这样的任务循环。 真正的问题是：如果研发团队里的每个人都这么干，软件交付的速度能提高多少？大量的细节其实不在代码之内。 美国国家经济研究局（NBER）今年发布的一项工作论文，给出了一组颇有意思的数据。研究人员分析了超过 50 万名 GitHub 开发者的数据，发现自主编程 Agent 带来的代码提交活动累计增加了 240%，项目数量…",
+    "llm_done": true
+   },
+   "id": "08d586953eec",
+   "score": 6.59,
+   "title_zh": "Think Tasks, Not Tokens：重新思考Agent时代的云计算",
+   "summary_zh": "Marc Brooker分享AI编程Agent对开发者产出的跃升效应。",
+   "tags": [
+    "行业动态",
+    "云计算",
+    "AI编程"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "AI 大模型周榜：GPT-6.3 Astra 前端榜登顶，MiniMax M4 首秀杀入第 13 名",
+   "url": "https://www.ithome.com/1/041/580.htm",
+   "source": "rss",
+   "section": "news",
+   "via": "IT之家",
+   "published": "2026-12-14T08:03:55Z",
+   "summary": "IT之家 12 月 14 日消息，Arena（ arena.ai ）平台第 50 周（2026 年 12 月 7 日 ~12 月 13 日）大模型榜单已更新。 本周最大看点集中在前端开发与智能体两个高权重维度：OpenAI 最新旗舰 GPT-6.3 Astra (Max) 于 12 月 13 日发布，首秀即以 1951 分空降前端开发榜榜首，同时以 1385.0 的成绩位列智能体榜第 2 名；国产阵营中，MiniMax 12 月 4 日发布的 MiniMax M4 前端开发榜首秀 1733 分、直接杀入第 13 名，成为本期国产模型中最亮眼的新面孔。 IT之家注 ：本榜单基于 Arena（ arena.ai ）平台匿名盲测投票，通过 ELO（智能体榜为百分比信号）计算排名，反映用户主观偏好而非绝对能力测试；不同分榜相互独立，不宜跨榜比较，分差在误差范围内均视为并列，新模型也需积累一定投票量后才会正式入榜。 综合榜 综合榜（Text）本周呈现罕见的“零波动”状态：前 30 名模型的排名与 ELO 分数与上周完全一致。谷歌 Gemini 4 Carbon (High) 以 1527 分蝉…",
+   "heat": 0.4,
+   "weight": 0.4,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "776bd5396094",
+   "score": 6.27,
+   "title_zh": "AI大模型周榜：GPT-6.3 Astra登顶前端榜，MiniMax M4首秀杀入第13名",
+   "summary_zh": "Arena平台更新榜单，GPT-6.3 Astra首秀登顶前端开发榜，MiniMax M4位列第13。",
+   "tags": [
+    "模型评测",
+    "榜单更新",
+    "前端开发"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Exploit-Garbage/Plumb",
+   "url": "https://github.com/Exploit-Garbage/Plumb",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+   "heat": 0.852,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 506.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 1,
+    "llm_score": 8.0
+   },
+   "id": "0972ca8a4b43",
+   "score": 7.5,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "hejingzhouai/geminidock",
+   "url": "https://github.com/hejingzhouai/geminidock",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+   "heat": 0.807,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 731.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 2,
+    "llm_score": 8.0
+   },
+   "id": "e7d182341543",
+   "score": 7.41,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "VectifyAI/PageIndex",
+   "url": "https://github.com/VectifyAI/PageIndex",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+   "heat": 0.688,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 245.0,
+    "stars": 41255.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 8.0
+   },
+   "id": "5fe995bc8036",
+   "score": 7.3,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend",
+   "url": "https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash",
+   "source": "rss",
+   "section": "opensource",
+   "via": "vLLM 博客",
+   "published": "2026-12-14T00:00:00Z",
+   "summary": "We evaluated DeepSeek-V4.1-Flash decode with vLLM Ascend on a 64-NPU Atlas 950 SuperPoD configuration. The 128K/1K benchmark covers six batch sizes.",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "ecba3800cba4",
+   "score": 7.15,
+   "title_zh": "",
+   "summary_zh": "vLLM在Atlas 950 SuperPoD上评估DeepSeek-V4.1-Flash的解码性能。",
+   "tags": [
+    "开源工具",
+    "推理加速",
+    "性能评测"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "karpathy/nn-zero-to-hero",
+   "url": "https://github.com/karpathy/nn-zero-to-hero",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Neural Networks: Zero to Hero",
+   "heat": 0.555,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 84.0,
+    "stars": 26475.0
+   },
+   "extra": {
+    "language": "Jupyter Notebook",
+    "llm_score": 8.0
+   },
+   "id": "ad101d958643",
+   "score": 7.03,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Kimi 将推出首款“Flash”级别模型，支持使用国产芯片进行推理",
+   "url": "https://www.oschina.net/news/504285",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-14T06:37:58Z",
+   "summary": "月之暗面 Kimi 最近要发布一款 Flash 模型，已有体验版。多个独立信源的说法是：这款模型能用国产芯片推理。 这条消息的分量，得放在 Kimi 一贯的路数里看。去年底，创始人杨植麟在内部信里说，公司要更激进地扩充显卡规模，加快研发 K3，追求智能上限，目前不追求绝对用户量。K3 发布时是全球参数最多的开源模型，接近同...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "ed022adcce8a",
+   "score": 7.02,
+   "title_zh": "",
+   "summary_zh": "月之暗面Kimi计划发布Flash模型，支持国产芯片推理。",
+   "tags": [
+    "模型发布",
+    "国产芯片",
+    "推理加速"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "AgnesAI-Labs/agnes-harness",
+   "url": "https://github.com/AgnesAI-Labs/agnes-harness",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
+   "heat": 0.626,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 149.0,
+    "stars": 4387.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 7.0
+   },
+   "id": "d568b5d896d4",
+   "score": 6.57,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "phimint：Rust 写的终端 AI 编程 agent — v0.17.0 发布：没装 Python 也能跑代码、工具面按场景选、上下文轮转自动化",
+   "url": "https://www.oschina.net/news/504286",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-14T06:47:08Z",
+   "summary": "phimint v0.17.0 已发布（2026-12-13）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版把「装好就能用」这件事往前推了一步——机器上没有 Python 3，代码照样能跑；工具菜单按你要干的活来选；上下文轮转交给 handoff 接管。 没装 Python 3，c...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "2c2854e952c8",
+   "score": 6.42,
+   "title_zh": "",
+   "summary_zh": "phimint v0.17.0发布，支持无Python环境运行，工具按场景选择。",
+   "tags": [
+    "开源工具",
+    "AI编程",
+    "终端工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+   "url": "https://arxiv.org/abs/2612.16318",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-10T00:00:00Z",
+   "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from specialized reinforcement learning into a single model using multi-teacher on-policy distillation (MOPD), addressing both imbalances across tasks and conflicts in teacher supervision, and introduce exploratory MOPD (E-MOPD) to preserve valid student solutions that differ from teacher-preferred formulations. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reas…",
+   "heat": 0.778,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 84.0
+   },
+   "extra": {
+    "llm_score": 9.0
+   },
+   "id": "e2109491df5e",
+   "score": 7.85,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+   "url": "https://arxiv.org/abs/2612.15631",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-09T00:00:00Z",
+   "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
+   "heat": 0.752,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 72.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/QwenLM/Qwen-SVG"
+     ]
+    ],
+    "llm_score": 7.0
+   },
+   "id": "f06695a360af",
+   "score": 6.55,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Agentic Video Motion Editing with Point Tracks",
+   "url": "https://arxiv.org/abs/2612.17336",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-10T18:59:33Z",
+   "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent reviews the result and, if the user approves, revises the tracks. Experiments on edits to actions, interactions, and physical events show that our method improves edit accuracy and preservation compared with open video editors and commercial video generation models. Project page: https://agentic-video-motion-editing.github.io/",
+   "heat": 0.577,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 26.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/cdfan0627/Agentic-Video-Motion-Editing"
+     ]
+    ],
+    "llm_score": 6.0
+   },
+   "id": "d5350fa1e950",
+   "score": 5.95,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models",
+   "url": "https://arxiv.org/abs/2612.18411",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-11T12:13:55Z",
+   "summary": "As audio-language models move from classification toward open-ended clinical text generation, reliability becomes central: a system must not only produce an answer, but also judge whether that answer can be trusted. We study this in medical auscultation, where the question is not if the output is uncertain but where reliability breaks down. A fluent response may fail because the recording is unusable, because the model ignores the audio, or because the generation is genuinely uncertain. These three failure modes have distinct origins, they are not interchangeable, and, crucially, they are not equally visible to output confidence. We introduce AuscultSafe, a selective-prediction framework that estimates response-level correctness by combining input-anomaly, audio-grounding, and output-uncertainty signals through task-specific calibration, together with AuscultSafe-Bench, a reliability-focused protocol spanning coverage--accuracy trade-offs, calibration, error detection, task-wise reliability, and robustness to corrupted or out-of-distribution audio. AuscultSafe raises accepted-case accuracy from $39.56\\%$ to $53.44\\%$ as coverage decreases and yields better-calibrated, more discriminative reliability estimates than output-only baselines, with consistent gains across medical and general-purpose models. Crucially, input-level failures prove nearly invisible to output-side uncertainty. Reliability in medical audio-language generation is therefore better modeled as a multi-level…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {},
+   "id": "c9aa32cd2d48",
+   "score": 4.65,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection",
+   "url": "https://arxiv.org/abs/2612.18394",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-11T11:58:12Z",
+   "summary": "Vision-language models encode a document page into thousands of visual tokens, whose keys and values are stored in the KV cache and attended to at every generation step. When several questions are asked about the same page, this cache has to be compressed once, before any question is known. We present TailKeep, a training-free, query-agnostic method that decides which visual tokens to keep from the cached Value vectors alone. TailKeep weights each token by its Value energy across layers and heads, and then greedily keeps the tokens whose last-layer Value descriptors add new directions, through a ridge-regularized log-determinant diversity objective. This objective is a concave function of the spectral energies of the selected descriptors, so it rewards energy added along weakly covered directions, without computing a decomposition. A block-wise Metal kernel performs the selection in 41 to 125 ms per page. On a held-out set of 100 DocVQA pages and 583 questions with Qwen2.5-VL-7B, evaluated under an analysis plan fixed in advance, TailKeep improves exact match over end-of-image attention by 8.75 and 12.35 percentage points at 75\\% and 85\\% visual-token eviction, that is, keeping 25\\% and 15\\% of the visual tokens, while the difference at 50\\% is not significant. It also outperforms an energy baseline and an image-only SnapKV-style adaptation at all three budgets. Development experiments associate these gains with retaining more of the Value spectrum. Code is available at http…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {},
+   "id": "693c02fbaa2e",
+   "score": 4.64,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-14",
+  "start": "2026-12-14",
+  "end": "2026-12-14",
+  "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+  "generated_at": "2026-12-14T08:35:36Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "",
+  "tries": 0,
+  "pending": 23,
+  "club_period": {
+   "start": "2026-12-13",
+   "end": "2026-12-13"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 5 个 PR、提交 8 次",
+    "when": "12月13日",
+    "date": "2026-12-13",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 5 个有人参与开发，共新增 PR 2 个、合并 5 个，提交 8 次，新增代码 12 行、删除 2 行，3 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "pwn.hust.college 合并 3 个 PR",
+    "when": "12月13日",
+    "date": "2026-12-13",
+    "body": "pwn.hust.college SIG的 pwn.hust.college 仓库合并 3 个、提交 6 次、新增代码 12 行，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/pwn.hust.college",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "dsh-plugin-pwnhustcollege 合并 1 个 PR",
+    "when": "12月13日",
+    "date": "2026-12-13",
+    "body": "Agent SIG的 dsh-plugin-pwnhustcollege 仓库合并 1 个、提交 1 次，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/dsh-plugin-pwnhustcollege",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "GPT-6.3 Astra流量爆表，OpenAI紧急调算力",
+    "when": "12月14日",
+    "date": "2026-12-14",
+    "body": "GPT-6.3 Astra使用量激增，OpenAI紧急调配算力应对。",
+    "url": "https://aiera.com.cn/2026/12/14/other/admin/127810/gpt-6-3-astra%e6%b5%81%e9%87%8f%e7%88%86%e8%a1%a8%ef%bc%81openai%e7%b4%a7%e6%80%a5%e8%b0%83%e7%ae%97%e5%8a%9b/",
+    "via": "新智元",
+    "id": "c8c58cb9c3f8",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "Think Tasks, Not Tokens：重新思考Agent时代的云计算",
+    "when": "12月14日",
+    "date": "2026-12-14",
+    "body": "Marc Brooker分享AI编程Agent对开发者产出的跃升效应。",
+    "url": "https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1?utm_source=rss&utm_medium=article",
+    "via": "InfoQ 中文",
+    "id": "08d586953eec",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "AI大模型周榜：GPT-6.3 Astra登顶前端榜，MiniMax M4首秀杀入第13名",
+    "when": "12月14日",
+    "date": "2026-12-14",
+    "body": "Arena平台更新榜单，GPT-6.3 Astra首秀登顶前端开发榜，MiniMax M4位列第13。",
+    "url": "https://www.ithome.com/1/041/580.htm",
+    "via": "IT之家",
+    "id": "776bd5396094",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Nvidia Nanolize：用AI代理重构代码库",
+    "when": "12月13日",
+    "date": "2026-12-13",
+    "body": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 per…",
+    "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+    "via": "The Decoder",
+    "id": "1dad6ca42bbd",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "GPT-6.3 Astra：视频与3D建模能力惊艳",
+    "when": "12月14日",
+    "date": "2026-12-14",
+    "body": "OpenAI新模型GPT-6.3 Astra在视频和3D建模方面表现卓越。",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "via": "Simon Willison",
+    "id": "b74696659abc",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Claude用户最大诉求是AI安全",
+    "when": "12月14日",
+    "date": "2026-12-14",
+    "body": "Anthropic调查了49万用户，了解AI对其生活的影响及需求。",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "via": "TechCrunch",
+    "id": "dd3fdcd2bf6f",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "Exploit-Garbage/Plumb",
+    "when": "12月14日消息",
+    "date": "2026-12-14",
+    "body": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, l…",
+    "url": "https://github.com/Exploit-Garbage/Plumb",
+    "via": "GitHub 新项目",
+    "id": "0972ca8a4b43",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "hejingzhouai/geminidock",
+    "when": "12月14日消息",
+    "date": "2026-12-14",
+    "body": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn…",
+    "url": "https://github.com/hejingzhouai/geminidock",
+    "via": "GitHub 新项目",
+    "id": "e7d182341543",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "VectifyAI/PageIndex",
+    "when": "12月14日消息",
+    "date": "2026-12-14",
+    "body": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG。",
+    "url": "https://github.com/VectifyAI/PageIndex",
+    "via": "GitHub Trending",
+    "id": "5fe995bc8036",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend",
+    "when": "12月14日",
+    "date": "2026-12-14",
+    "body": "vLLM在Atlas 950 SuperPoD上评估DeepSeek-V4.1-Flash的解码性能。",
+    "url": "https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash",
+    "via": "vLLM 博客",
+    "id": "ecba3800cba4",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "karpathy/nn-zero-to-hero",
+    "when": "12月14日消息",
+    "date": "2026-12-14",
+    "body": "Neural Networks: Zero to Hero。",
+    "url": "https://github.com/karpathy/nn-zero-to-hero",
+    "via": "GitHub Trending",
+    "id": "ad101d958643",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+    "when": "12月14日消息",
+    "date": "2026-12-14",
+    "body": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated…",
+    "url": "https://arxiv.org/abs/2612.16318",
+    "via": "Hugging Face 热门论文",
+    "id": "e2109491df5e",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "when": "12月14日消息",
+    "date": "2026-12-14",
+    "body": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio recor…",
+    "url": "https://arxiv.org/abs/2612.15631",
+    "via": "Hugging Face 热门论文",
+    "id": "f06695a360af",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "Agentic Video Motion Editing with Point Tracks",
+    "when": "12月14日消息",
+    "date": "2026-12-14",
+    "body": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should…",
+    "url": "https://arxiv.org/abs/2612.17336",
+    "via": "arXiv · 智能体",
+    "id": "d5350fa1e950",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models",
+    "when": "12月14日消息",
+    "date": "2026-12-14",
+    "body": "As audio-language models move from classification toward open-ended clinical text generation, reliability becomes centr…",
+    "url": "https://arxiv.org/abs/2612.18411",
+    "via": "arXiv · 语音",
+    "id": "c9aa32cd2d48",
+    "ai": false
+   },
+   {
+    "cat": "events",
+    "headline": "ICAPS 2027 论文截稿",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。",
+    "url": "https://icaps27.icaps-conference.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "COLING 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "International Conference on Computational Linguistics（COLING 2027，CCF-B 类，人工智能）Commitment deadline for long research p…的论文提交截止时间为北京时间12月24日 19:59。会议将于 May 9-14 (in-person) and 6-7 (virtual),… 在 Macau SAR, China / Online 举行。",
+    "url": "https://2027.coling-iccl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "NAACL 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。",
+    "url": "https://2027.naacl.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {}
+ }
+}
