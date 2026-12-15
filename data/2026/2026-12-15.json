@@ -1,7 +1,10 @@
 {
  "date": "2026-12-15",
  "generated_at": "2026-12-14T22:41:11Z",
- "llm": null,
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
  "candidates": 416,
  "sources": [
   {
@@ -453,13 +456,17 @@
     "comments": 747.0
    },
    "extra": {
-    "discussion": "https://news.ycombinator.com/item?id=50895017"
+    "discussion": "https://news.ycombinator.com/item?id=50895017",
+    "llm_done": true
    },
    "id": "65e7b41be407",
    "score": 9.57,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "Skydive 允许 ChatGPT 实时查看并操作 Mac，用户可通过语音或打字指令引导其工作。",
+   "tags": [
+    "模型发布",
+    "智能体"
+   ],
    "also_in": [
     "Hacker News"
    ],
@@ -476,12 +483,16 @@
    "heat": 0.9,
    "weight": 0.9,
    "metrics": {},
-   "extra": {},
+   "extra": {
+    "llm_done": true
+   },
    "id": "245768652409",
    "score": 9.12,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "OpenAI 与 NORAD 为“追踪圣诞老人”增添节日乐趣",
+   "summary_zh": "OpenAI 与 NORAD 在假日工坊推出了三个节日活动，包括装扮精灵、设计玩具和改写经典故事。",
+   "tags": [
+    "行业动态"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -500,13 +511,16 @@
     "comments": 607.0
    },
    "extra": {
-    "discussion": "https://news.ycombinator.com/item?id=50890747"
+    "discussion": "https://news.ycombinator.com/item?id=50890747",
+    "llm_done": true
    },
    "id": "9038985ec299",
    "score": 8.55,
-   "title_zh": "",
+   "title_zh": "如何应对 AI 焦虑？",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "讨论"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -527,13 +541,17 @@
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=50889013",
     "excerpt_tried": true,
-    "evidence": "时间: 2026-12-14 DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。 相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升： 说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；OSWorld V2.1 中标*的分数在官方无网子集（82 题）上评测得到，以防止模型联网检索答案；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。 在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。 DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。新模型的 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，并适配 DSH CUA、Trycua、Codex CUA 等 Computer Use 后端组合。配置方法见 自动电脑操作 。 以较少的提示和素材参考从零构建完整项目的能力持续提升，包括 3D 建模与视频动态场景重建；模型自我训练所需的算子编写、基础设施与框架设计等能力也得到增强。 在 DeepSeek App（含网页端）的对话服务中，联网搜索、文件输入、阅读链接、语音交互及安全等能力与模型…"
+    "evidence": "时间: 2026-12-14 DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。 相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升： 说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；OSWorld V2.1 中标*的分数在官方无网子集（82 题）上评测得到，以防止模型联网检索答案；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。 在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。 DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。新模型的 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，并适配 DSH CUA、Trycua、Codex CUA 等 Computer Use 后端组合。配置方法见 自动电脑操作 。 以较少的提示和素材参考从零构建完整项目的能力持续提升，包括 3D 建模与视频动态场景重建；模型自我训练所需的算子编写、基础设施与框架设计等能力也得到增强。 在 DeepSeek App（含网页端）的对话服务中，联网搜索、文件输入、阅读链接、语音交互及安全等能力与模型…",
+    "llm_done": true
    },
    "id": "da92d44b0bdb",
    "score": 8.53,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "DeepSeek-V4.1-Flash-1214 模型通过工具调用显著减少等待时间，强化了自主执行长程复杂任务的能力。",
+   "tags": [
+    "模型发布",
+    "智能体"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -554,13 +572,17 @@
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=50892409",
     "excerpt_tried": true,
-    "evidence": "The TRACE Act would make people hand over personal details before downloading certain open AI models. Ask your representative to oppose it as written. Fact On December 9, 2026, Reps. Josh Gottheimer and John Moolenaar introduced H.R. 11301, the TRACE Act. Sites that host covered AI models would have to collect a name, country, affiliation, and verified email and phone number before a download. Individuals who upload a covered model would have to give a government ID. The bill covers models from a \"foreign entity of concern\" and anything derived from them. It is in the House Energy and Commerce Committee and is not law. Argument The bill reaches models built from a covered one by fine-tuning, merging or quantizing, whoever did the work, so an American developer's own version could be cover…"
+    "evidence": "The TRACE Act would make people hand over personal details before downloading certain open AI models. Ask your representative to oppose it as written. Fact On December 9, 2026, Reps. Josh Gottheimer and John Moolenaar introduced H.R. 11301, the TRACE Act. Sites that host covered AI models would have to collect a name, country, affiliation, and verified email and phone number before a download. Individuals who upload a covered model would have to give a government ID. The bill covers models from a \"foreign entity of concern\" and anything derived from them. It is in the House Energy and Commerce Committee and is not law. Argument The bill reaches models built from a covered one by fine-tuning, merging or quantizing, whoever did the work, so an American developer's own version could be cover…",
+    "llm_done": true
    },
    "id": "fa6ab7218d18",
    "score": 8.36,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "致国会：开源模型不应进行身份检查",
+   "summary_zh": "TRACE Act 要求下载开源 AI 模型前收集个人详细信息，呼吁代表反对该法案。",
+   "tags": [
+    "行业动态",
+    "政策"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -581,13 +603,17 @@
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=50893169",
     "excerpt_tried": true,
-    "evidence": "Meet the new Gemini agent: personal, proactive, and powerful. Get morning briefs, delegate tasks, and stay ahead effortlessly. Personal, proactive, and powerful. Now in one continuous conversation. Talk things through, show what you see with your camera or screen, and hand off tasks in the background—then hang up while Gemini finishes the job. Free on mobile in 70+ languages. You decide the what while Gemini takes care of the how. Go off on a tangent or two and get more than a few things going, all in one conversation. Quick questions, ongoing plans, and background tasks now live together in one continuous chat. Ask what you need while Gemini keeps working behind the scenes. Start your day with a tailored morning brief pulling together your schedule and key updates from Gmail and Calendar…"
+    "evidence": "Meet the new Gemini agent: personal, proactive, and powerful. Get morning briefs, delegate tasks, and stay ahead effortlessly. Personal, proactive, and powerful. Now in one continuous conversation. Talk things through, show what you see with your camera or screen, and hand off tasks in the background—then hang up while Gemini finishes the job. Free on mobile in 70+ languages. You decide the what while Gemini takes care of the how. Go off on a tangent or two and get more than a few things going, all in one conversation. Quick questions, ongoing plans, and background tasks now live together in one continuous chat. Ask what you need while Gemini keeps working behind the scenes. Start your day with a tailored morning brief pulling together your schedule and key updates from Gmail and Calendar…",
+    "llm_done": true
    },
    "id": "2949f964c2d0",
    "score": 8.32,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "Gemini Agent 提供个人化、主动且强大的助手功能，支持多语言并在移动端免费使用。",
+   "tags": [
+    "产品发布",
+    "智能体"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -602,12 +628,18 @@
    "heat": 0.7,
    "weight": 0.7,
    "metrics": {},
-   "extra": {},
+   "extra": {
+    "llm_done": true
+   },
    "id": "416c496a0eaa",
    "score": 7.44,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "小模型编辑可移除 AI 拒答行为，但基于训练的防御依然有效",
+   "summary_zh": "微软研究发现，Fool’s Gold 防御技术能有效抵御 Sparbliterate 新技术，表明 AI 安全措施具有韧性。",
+   "tags": [
+    "论文",
+    "安全",
+    "防御"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -624,13 +656,18 @@
    "metrics": {},
    "extra": {
     "excerpt_tried": true,
-    "evidence": "A Blog post by IBM Research on Hugging Face Granite technology demonstration · IBM Research A language model can get the substance of a request right and still miss a checkable requirement. For example, a sentence may exceed a word limit, items may appear in the wrong order, or a total may not match the values in a table. Detecting and correcting these mistakes falls to the application or agent harness, which must check the returned answer and decide how to retry or revise it. At IBM Research, we built Programmatic Inference ( ProgInf ) to address this (Figure 1). It has two parts: a Program Generator that writes a request-specific Python program, and an Executor that answers the program’s model calls. We demonstrate this approach with Granite 4.1 : the generator is trained using a lightw…"
+    "evidence": "A Blog post by IBM Research on Hugging Face Granite technology demonstration · IBM Research A language model can get the substance of a request right and still miss a checkable requirement. For example, a sentence may exceed a word limit, items may appear in the wrong order, or a total may not match the values in a table. Detecting and correcting these mistakes falls to the application or agent harness, which must check the returned answer and decide how to retry or revise it. At IBM Research, we built Programmatic Inference ( ProgInf ) to address this (Figure 1). It has two parts: a Program Generator that writes a request-specific Python program, and an Executor that answers the program’s model calls. We demonstrate this approach with Granite 4.1 : the generator is trained using a lightw…",
+    "llm_done": true
    },
    "id": "07e79fe8159a",
    "score": 7.18,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "程序化推理：将请求编译为自验证程序",
+   "summary_zh": "IBM 研究的 Programmatic Inference 能检测并纠正语言模型在字数、顺序或数值上的错误。",
+   "tags": [
+    "论文",
+    "工具",
+    "推理"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -648,13 +685,17 @@
    "extra": {
     "llm_score": 8.0,
     "excerpt_tried": true,
-    "evidence": "Perplexity's pivot to enterprise AI is working. In a LinkedIn post Monday morning , Perplexity CEO Aravind Srinivas shared a range of year-end company tidbits, including some unexpected fundraising news. According to Srinivas, Perplexity recently closed a funding round at a $35 billion valuation, with “substantial backing from Nvidia.” Notably, he left out the size of the round. It’s still big news for Perplexity, which previously raised $200 million at a $20 billion valuation in September 2025. The news also comes with a number of impressive statistics, as part of Perplexity’s broader shift towards FDE-driven Enterprise work. “Enterprise is 48% of revenue, including 52 of F100,” Srinivas wrote in the post. “We’ve processed 1+ quadrillion tokens [year-to-date], 74% are agent tasks in Comp…"
+    "evidence": "Perplexity's pivot to enterprise AI is working. In a LinkedIn post Monday morning , Perplexity CEO Aravind Srinivas shared a range of year-end company tidbits, including some unexpected fundraising news. According to Srinivas, Perplexity recently closed a funding round at a $35 billion valuation, with “substantial backing from Nvidia.” Notably, he left out the size of the round. It’s still big news for Perplexity, which previously raised $200 million at a $20 billion valuation in September 2025. The news also comes with a number of impressive statistics, as part of Perplexity’s broader shift towards FDE-driven Enterprise work. “Enterprise is 48% of revenue, including 52 of F100,” Srinivas wrote in the post. “We’ve processed 1+ quadrillion tokens [year-to-date], 74% are agent tasks in Comp…",
+    "llm_done": true
    },
    "id": "1d86712e6434",
    "score": 7.02,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "Perplexity 融资估值达 350 亿美元，Nvidia 参与投资",
+   "summary_zh": "Perplexity 在转向企业 AI 后成功完成新一轮融资，估值达 350 亿美元，获得 Nvidia 大额支持。",
+   "tags": [
+    "行业动态",
+    "融资"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -670,13 +711,18 @@
    "weight": 0.45,
    "metrics": {},
    "extra": {
-    "llm_score": 8.0
+    "llm_score": 8.0,
+    "llm_done": true
    },
    "id": "6f56b4eda0e3",
    "score": 7.01,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "OpenAI 的 Skydive 提供高速语音控制电脑使用",
+   "summary_zh": "Skydive 允许用户直接通过语音与 OpenAI 模型交互来控制电脑。",
+   "tags": [
+    "模型发布",
+    "语音",
+    "智能体"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -696,7 +742,8 @@
    },
    "extra": {
     "language": "Python",
-    "llm_score": 8.0
+    "llm_score": 8.0,
+    "llm_done": true
    },
    "id": "7513864d4c75",
    "score": 7.04,
@@ -721,13 +768,17 @@
    },
    "extra": {
     "language": "Python",
-    "age_days": 1
+    "age_days": 1,
+    "llm_done": true
    },
    "id": "8cf10046f9ee",
    "score": 6.89,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "开源 Nano Banana 3 Agent Skill，包含 12 种工作室风格起始图和 2-Bone IK 动画。",
+   "tags": [
+    "开源工具",
+    "游戏开发"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -742,12 +793,17 @@
    "heat": 0.6,
    "weight": 0.6,
    "metrics": {},
-   "extra": {},
+   "extra": {
+    "llm_done": true
+   },
    "id": "b38753629610",
    "score": 6.8,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "Polly LangSmith 集成现已全面上线，支持调试复杂智能体追踪、编写评估器等。",
+   "tags": [
+    "开源工具",
+    "智能体"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -764,13 +820,17 @@
    "metrics": {},
    "extra": {
     "evidence": "## Highlights - Web Shell sidebar rename adds an on-demand AI title generation button that fills the draft for review without overwriting existing titles. ([#19845](https://github.com/QwenLM/qwen-code/pull/19845)) - Hooks gain persistent per-hook disabling, session-scoped circuit breaking with recovery, and read-only health diagnosis via status surfaces. ([#19955](https://github.com/QwenLM/qwen-code/pull/19955)) - qwen serve shards active sessions across multiple ACP child processes, defaulting to 8 sessions per child, configurable via --max-sessions-per-child. ([#19983](https://github.com/QwenLM/qwen-code/pull/19983)) - Web Shell cross-session search runs as one streaming daemon request with progress, supports up to 256 workspaces, and fails closed on stale runtimes. ([#19905](https://github.com/QwenLM/qwen-code/pull/19905)) - Local sub-sessions can use isolation: \"worktree\" to edit a separate Git checkout based on the parent's committed HEAD, with cleanup on failed launches. ([#20130](https://github.com/QwenLM/qwen-code/pull/20130)) - The daemon's default concurrent live session cap per workspace rises from 32 to 128; explicit flags and settings still override it. ([#20100](https://github.com/QwenLM/qwen-code/pull/20100)) ## Breaking Changes No known breaking changes. ## Complete Change List ### Features - Web Shell sidebar rename now offers an on-demand AI title generation button that fills the rename draft for review without overwriting existing titles. ([#19845](https:/…",
-    "level": "minor"
+    "level": "minor",
+    "llm_done": true
    },
    "id": "e7765a8ea296",
    "score": 6.69,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "Qwen Code v0.30.0 更新了 Web Shell 侧边栏、Hooks 持久化禁用等功能。",
+   "tags": [
+    "开源工具",
+    "代码"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -794,7 +854,8 @@
       "国内镜像",
       "https://hf-mirror.com/Nanbeige/Nanbeige4.3-3B"
      ]
-    ]
+    ],
+    "llm_done": true
    },
    "id": "98268c4cf03e",
    "score": 6.49,
@@ -821,13 +882,17 @@
     "stars": 7788.0
    },
    "extra": {
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "llm_done": true
    },
    "id": "ea474a256f6f",
    "score": 6.4,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "提供 94 个 Blender 技能，支持 Cursor、Claude Code 等框架，构建从建模到导出的生产管线。",
+   "tags": [
+    "开源工具",
+    "3D"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -846,13 +911,17 @@
     "stars": 10472.0
    },
    "extra": {
-    "language": "Python"
+    "language": "Python",
+    "llm_done": true
    },
    "id": "440e58603849",
    "score": 6.39,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "PraisonAI 是一个完全离线运行的 Python 智能体框架，支持私有部署。",
+   "tags": [
+    "开源工具",
+    "智能体"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -871,7 +940,8 @@
    },
    "extra": {
     "language": "JavaScript",
-    "age_days": 10
+    "age_days": 10,
+    "llm_done": true
    },
    "id": "21a3a6bfef59",
    "score": 6.39,
@@ -895,13 +965,18 @@
     "upvotes": 0.0
    },
    "extra": {
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "1a9a9a4160df",
    "score": 6.0,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "DartMoQP：混合精度量化与剪枝统一框架",
+   "summary_zh": "针对混合专家模型参数量大的问题，DartMoQP提出了一种微专家粒度的统一混合精度量化和结构化剪枝框架。该方法将0比特视为与量化同等成本，通过动态规划分配比特预算。在5个模型上，DartMoQP在1 bpw下实现了最先进的性能。",
+   "tags": [
+    "高效推理",
+    "模型压缩",
+    "量化"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -919,13 +994,18 @@
     "upvotes": 5.0
    },
    "extra": {
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "db0a3b8d73f7",
    "score": 5.87,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "量化科学家：LLM服务优化量化方案的智能体驱动发现",
+   "summary_zh": "为解决量化方法部署依赖性强的问题，QScientist提出首个全自动智能体框架，用于发现针对特定部署的量化方案并协同设计GPU内核。该框架无需人工干预，在多个GPU-模型对上发现了优于现有方法的量化策略。",
+   "tags": [
+    "智能体",
+    "量化",
+    "LLM服务"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -943,13 +1023,18 @@
     "upvotes": 0.0
    },
    "extra": {
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "8783e61cc100",
    "score": 5.87,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "HiDraft：层级起草KV的长上下文推测解码",
+   "summary_zh": "针对滑动窗口起草器无法读取远距离上下文的问题，HiDraft提出一种无训练的损失无损方法。该方法通过层级起草KV缓存，在验证过程中动态选择并加载远距离上下文页面。实验显示HiDraft在长上下文下解码速度提升显著。",
+   "tags": [
+    "长上下文",
+    "推理加速",
+    "推测解码"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -967,13 +1052,18 @@
     "upvotes": 0.0
    },
    "extra": {
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "25c1185a0d99",
    "score": 5.87,
-   "title_zh": "",
+   "title_zh": "AtFree：长上下文LLM推理前的证据选择",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "长上下文",
+    "推理加速",
+    "LLM"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -997,13 +1087,18 @@
       "https://github.com/HengtaoWu/xlive"
      ]
     ],
-    "llm_score": 6.0
+    "llm_score": 6.0,
+    "llm_done": true
    },
    "id": "7dc8052ad05b",
    "score": 5.31,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "X-Live：实时语音代理中的并发说话与执行",
+   "summary_zh": "针对实时语音代理在执行后台任务时对话中断的问题，X-Live提出一种全双工系统。其前端模型X-Live Dual使用动作门控双分支架构，在两个并行分支中并发生成自然对话和工具控制。实验证明该方法在异步多任务控制上表现优异。",
+   "tags": [
+    "语音",
+    "智能体",
+    "实时交互"
+   ],
    "also_in": [],
    "merged_ids": []
   }
@@ -1013,14 +1108,14 @@
   "day": "2026-12-15",
   "start": "2026-12-15",
   "end": "2026-12-15",
-  "title": "Meet Skydive",
-  "generated_at": "2026-12-14T22:41:11Z",
+  "title": "DeepSeek发布V4.1-Flash-1214模型",
+  "generated_at": "2026-12-15T14:41:23Z",
   "models": [
    "glm-4.7-flash"
   ],
-  "prompt": "",
-  "tries": 0,
-  "pending": 23,
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
   "club_period": {
    "start": "2026-12-14",
    "end": "2026-12-14"
@@ -1051,7 +1146,7 @@
     "headline": "开放原子开源俱乐部合并 27 个 PR、提交 42 次",
     "when": "12月14日",
     "date": "2026-12-14",
-    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 9 个有人参与开发，共新增 PR 22 个、合并 27 个，提交 42 次，新增代码 1885 行、删除 1177 行，13 位贡献者参与。",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 10 个有人参与开发，共新增 PR 24 个、合并 27 个，提交 42 次，新增代码 1885 行、删除 1177 行，14 位贡献者参与。",
     "url": "https://osd.openatom.club/",
     "via": "俱乐部开源仪表盘"
    },
@@ -1074,167 +1169,125 @@
     "via": "GitHub"
    },
    {
-    "cat": "overseas",
-    "headline": "Meet Skydive",
-    "when": "12月15日",
-    "date": "2026-12-15",
-    "body": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it w…",
-    "url": "https://openai.com/index/meet-skydive",
-    "via": "OpenAI",
-    "id": "65e7b41be407",
-    "ai": false
-   },
-   {
-    "cat": "overseas",
-    "headline": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "when": "12月15日",
-    "date": "2026-12-15",
-    "body": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, o…",
-    "url": "https://openai.com/index/norad-tracks-santa-2026",
-    "via": "OpenAI",
-    "id": "245768652409",
-    "ai": false
-   },
-   {
-    "cat": "overseas",
-    "headline": "Small model edits can remove AI refusal behavior, but a training-based defense…",
-    "when": "12月15日",
-    "date": "2026-12-15",
-    "body": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers fo…",
-    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
-    "via": "Microsoft Research",
-    "id": "416c496a0eaa",
-    "ai": false
-   },
-   {
-    "cat": "overseas",
-    "headline": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-    "when": "12月15日",
-    "date": "2026-12-15",
-    "body": "Perplexity's pivot to enterprise AI is working.",
-    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    "via": "TechCrunch",
-    "id": "1d86712e6434",
-    "ai": false
-   },
-   {
-    "cat": "overseas",
-    "headline": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-    "when": "12月15日",
-    "date": "2026-12-15",
-    "body": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-    "via": "TechCrunch",
-    "id": "6f56b4eda0e3",
-    "ai": false
+    "cat": "domestic",
+    "headline": "DeepSeek发布V4.1-Flash-1214模型",
+    "when": "12月14日",
+    "date": "2026-12-14",
+    "body": "DeepSeek-V4.1-Flash-1214通过工具调用显著减少等待时间，强化了自主执行长程复杂任务的能力。",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "via": "Hacker News",
+    "id": "da92d44b0bdb",
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "QwenLM/qwen-code v0.30.0",
+    "headline": "Qwen Code 发布 v0.30.0 版本",
     "when": "12月14日",
     "date": "2026-12-14",
-    "body": "次版本更新。",
+    "body": "Qwen Code v0.30.0 更新了 Web Shell 侧边栏、Hooks 持久化禁用等功能。",
     "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
     "via": "GitHub 版本发布",
     "id": "e7765a8ea296",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "earthtojake/text-to-cad",
+    "headline": "text-to-cad：用AI设计物理产品",
     "when": "12月15日消息",
     "date": "2026-12-15",
-    "body": "Design physical products with AI。",
+    "body": "earthtojake/text-to-cad项目允许用户通过AI设计物理产品。",
     "url": "https://github.com/earthtojake/text-to-cad",
     "via": "GitHub Trending",
     "id": "7513864d4c75",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "cayden970207/nb3-pixel-character-craft",
+    "headline": "nb3-pixel-character-craft：像素角色动画工具",
     "when": "12月15日消息",
     "date": "2026-12-15",
-    "body": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-B…",
+    "body": "cayden970207/nb3-pixel-character-craft开源了Nano Banana 3 Agent Skill，包含多种工作室风格起始图和2-Bone IK动画。",
     "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
     "via": "GitHub 新项目",
     "id": "8cf10046f9ee",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "Polly is generally available everywhere you work in LangSmith",
+    "headline": "Polly LangSmith 集成上线",
     "when": "12月15日",
     "date": "2026-12-15",
-    "body": "Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments…",
+    "body": "Polly LangSmith 集成现已全面上线，支持调试复杂智能体追踪、编写评估器等。",
     "url": "https://www.langchain.com/blog/polly-langsmith-ga",
     "via": "LangChain 博客",
     "id": "b38753629610",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "Nanbeige/Nanbeige4.3-3B",
+    "headline": "Nanbeige4.3-3B：文本生成模型",
     "when": "12月15日消息",
     "date": "2026-12-15",
-    "body": "文本生成模型，许可证 apache-2.0。",
+    "body": "Nanbeige/Nanbeige4.3-3B是文本生成模型，许可证为apache-2.0。",
     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
     "via": "Hugging Face 热门模型",
     "id": "98268c4cf03e",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of M…",
+    "headline": "IBM 推出 Programmatic Inference 技术",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "IBM 研究的 Programmatic Inference 能检测并纠正语言模型在字数、顺序或数值上的错误。",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "via": "Hugging Face 博客",
+    "id": "07e79fe8159a",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "DartMoQP：混合精度量化与剪枝统一框架",
     "when": "12月15日消息",
     "date": "2026-12-15",
-    "body": "The massive parameter count of Mixture-of-Experts (MoE) models makes compression essential, yet existing methods either…",
+    "body": "DartMoQP针对混合专家模型提出微专家粒度的统一混合精度量化和结构化剪枝框架。",
     "url": "https://arxiv.org/abs/2612.18252",
     "via": "arXiv · 高效推理",
     "id": "1a9a9a4160df",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipe…",
+    "headline": "量化科学家：LLM服务优化量化方案",
     "when": "12月15日消息",
     "date": "2026-12-15",
-    "body": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are…",
+    "body": "量化科学家是首个全自动智能体框架，用于发现针对特定部署的量化方案并协同设计GPU内核。",
     "url": "https://arxiv.org/abs/2612.12957",
     "via": "arXiv · 高效推理",
     "id": "db0a3b8d73f7",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV",
+    "headline": "HiDraft：层级起草KV的长上下文推测解码",
     "when": "12月15日消息",
     "date": "2026-12-15",
-    "body": "Speculative decoding drafters have moved to sliding-window attention to bound their KV memory and drafting time at long…",
+    "body": "HiDraft提出一种无训练的损失无损方法，通过层级起草KV缓存解决滑动窗口起草器无法读取远距离上下文的问题，显著提升长上下文下的解码速度。",
     "url": "https://arxiv.org/abs/2612.14420",
     "via": "arXiv · 长上下文与检索",
     "id": "8783e61cc100",
-    "ai": false
+    "ai": true
    },
    {
-    "cat": "papers",
-    "headline": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference",
-    "when": "12月15日消息",
-    "date": "2026-12-15",
-    "body": "Long-context large language models (LLMs) are increasingly used to interact with large document collections, including…",
-    "url": "https://arxiv.org/abs/2612.14279",
-    "via": "arXiv · 长上下文与检索",
-    "id": "25c1185a0d99",
-    "ai": false
-   },
-   {
-    "cat": "events",
-    "headline": "ICAPS 2027 论文截稿",
+    "cat": "industry",
+    "headline": "Perplexity 获 Nvidia 投资估值 350 亿美元",
     "when": "12月15日",
     "date": "2026-12-15",
-    "body": "International Conference on Automated Planning and Scheduling（ICAPS 2027，CCF-B 类，人工智能）论文提交截止时间为北京时间12月15日 19:59，摘要截止时间为12月8日 19:59。会议将于 June 30 - July 2, 2027 在 Columbia, SC, USA 举行。",
-    "url": "https://icaps27.icaps-conference.org/",
-    "via": "会议官网"
+    "body": "Perplexity 转型企业 AI 后完成新一轮融资，估值达 350 亿美元，获得 Nvidia 大额支持。",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "via": "TechCrunch",
+    "id": "1d86712e6434",
+    "ai": true
    },
    {
     "cat": "events",
@@ -1255,6 +1308,145 @@
     "via": "会议官网"
    }
   ],
-  "written": {}
+  "written": {
+   "65e7b41be407": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "245768652409": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "9038985ec299": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "da92d44b0bdb": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "DeepSeek发布V4.1-Flash-1214模型",
+    "body": "DeepSeek-V4.1-Flash-1214通过工具调用显著减少等待时间，强化了自主执行长程复杂任务的能力。"
+   },
+   "fa6ab7218d18": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "2949f964c2d0": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "416c496a0eaa": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "07e79fe8159a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "IBM 推出 Programmatic Inference 技术",
+    "body": "IBM 研究的 Programmatic Inference 能检测并纠正语言模型在字数、顺序或数值上的错误。"
+   },
+   "1d86712e6434": {
+    "v": "4f7b2f10",
+    "cat": "industry",
+    "headline": "Perplexity 获 Nvidia 投资估值 350 亿美元",
+    "body": "Perplexity 转型企业 AI 后完成新一轮融资，估值达 350 亿美元，获得 Nvidia 大额支持。"
+   },
+   "6f56b4eda0e3": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI Skydive 提供语音控制电脑",
+    "body": "Skydive 允许用户通过语音与 OpenAI 模型交互来控制电脑。"
+   },
+   "7513864d4c75": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "text-to-cad：用AI设计物理产品",
+    "body": "earthtojake/text-to-cad项目允许用户通过AI设计物理产品。"
+   },
+   "8cf10046f9ee": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "nb3-pixel-character-craft：像素角色动画工具",
+    "body": "cayden970207/nb3-pixel-character-craft开源了Nano Banana 3 Agent Skill，包含多种工作室风格起始图和2-Bone IK动画。"
+   },
+   "b38753629610": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Polly LangSmith 集成上线",
+    "body": "Polly LangSmith 集成现已全面上线，支持调试复杂智能体追踪、编写评估器等。"
+   },
+   "e7765a8ea296": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Qwen Code 发布 v0.30.0 版本",
+    "body": "Qwen Code v0.30.0 更新了 Web Shell 侧边栏、Hooks 持久化禁用等功能。"
+   },
+   "98268c4cf03e": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Nanbeige4.3-3B：文本生成模型",
+    "body": "Nanbeige/Nanbeige4.3-3B是文本生成模型，许可证为apache-2.0。"
+   },
+   "ea474a256f6f": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "blender-skills：94个Blender技能",
+    "body": "blender-skills提供94个Blender技能，支持Cursor、Claude Code等框架，构建从建模到导出的生产管线。"
+   },
+   "440e58603849": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "PraisonAI：离线运行的Python智能体框架",
+    "body": "PraisonAI是离线运行的Python智能体框架，支持私有部署。"
+   },
+   "21a3a6bfef59": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "pixelcore：像素艺术游戏和动画Agent技能",
+    "body": "pixelcore是用于制作像素艺术游戏和动画的Agent技能。"
+   },
+   "1a9a9a4160df": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "DartMoQP：混合精度量化与剪枝统一框架",
+    "body": "DartMoQP针对混合专家模型提出微专家粒度的统一混合精度量化和结构化剪枝框架。"
+   },
+   "db0a3b8d73f7": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "量化科学家：LLM服务优化量化方案",
+    "body": "量化科学家是首个全自动智能体框架，用于发现针对特定部署的量化方案并协同设计GPU内核。"
+   },
+   "8783e61cc100": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "HiDraft：层级起草KV的长上下文推测解码",
+    "body": "HiDraft提出一种无训练的损失无损方法，通过层级起草KV缓存解决滑动窗口起草器无法读取远距离上下文的问题，显著提升长上下文下的解码速度。"
+   },
+   "25c1185a0d99": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "AtFree：长上下文LLM推理前的证据选择",
+    "body": "AtFree在LLM推理前的预填充阶段进行证据选择，解决长上下文输入处理缓慢和成本高的问题，优化了稀疏且分散的证据选择过程。"
+   },
+   "7dc8052ad05b": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "X-Live：实时语音代理中的并发说话与执行",
+    "body": "X-Live提出一种全双工系统，使用动作门控双分支架构让前端模型并发生成自然对话和工具控制，有效解决实时语音代理在执行后台任务时对话中断的问题。"
+   }
+  }
  }
 }
