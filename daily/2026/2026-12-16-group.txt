@@ -1,0 +1,44 @@
+【每日科技快讯】12月16日 周三
+今日 AI 与开源要闻 14 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 4 个 PR、提交 8 次
+2. pwn.hust.college 合并 4 个 PR
+3. AtomGit-Mobile4Android 新增 1 个 PR
+
+【国内动态】
+4. DeepSeek-v4.1-Flash-1214 权重发布
+→ DeepSeek-v4.1-Flash-1214 是一个 763B 参数的图像-文本到文本模型，性能与更大规模的开源模型相当。
+
+【海外动态】
+5. Google DeepMind 推出 Lyria 4 音乐模型
+→ Google DeepMind 发布 Lyria 4，提供人声分离编辑和工作室级音频，支持与音乐人协作。
+
+【开源项目】
+6. OpenAI 推出 Skydive 语音操控功能
+→ OpenAI 为 Mac 版 ChatGPT 推出 Skydive，用户可通过语音指令实时操控电脑，反应速度快 17 倍。
+7. walidboulanouar/freefall
+→ freefall 是 macOS 上可与任意模型配合使用的语音+屏幕智能体，是 OpenAI Skydive 的开源替代方案。
+8. ideogram-ai/Ideogram-4.6-dev-Comfy
+→ 图像编辑模型，许可证 other。
+9. unsloth/Qwen4-35B-A3B-GGUF
+→ 图文理解模型。
+10. openai/codex
+→ Coding agent that runs in your terminal。
+
+【学术前沿】
+11. OpenPhysics-Bench：测量物理前沿的自主AI研究
+→ 本文提出OpenPhysics-Bench基准，包含50个物理研究任务和41个开放问题，通过程序验证器评估AI代理的进展。实验显示AI代理在30个开放问题上取得突破，并产生35个新科学结果。
+12. 基于Fisher-Hessian的混合格式量化
+→ 针对大语言模型参数规模大难以部署的问题，提出FH-MFQ框架，在通道级自适应选择量化格式。实验表明该方法在LLaMA-2和LLaMA-3上优于单一格式量化，WikiText2困惑度提升1.19。
+13. Orpheus-3B在塔吉克语语音合成中的微调
+→ 通过微调Orpheus-3B模型实现塔吉克语语音合成，在5.79小时朗读语音上训练。在训练句子上达到15.91%词错误率，在FLEURS测试集上达到62.53%词错误率。
+14. Irodori-TTS v5技术报告
+→ Irodori-TTS v5是开放日语语音合成模型，支持零样本语音克隆和风格控制。在Joyo Kanji Yomi基准上达到95.1%阅读准确率，并发布MeanFlow蒸馏模型。
+
+【活动预告】
+· 12月24日 COLING 2027 论文截稿
+· 12月24日 NAACL 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-16-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。

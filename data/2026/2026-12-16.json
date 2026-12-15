@@ -1,0 +1,1382 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-15T20:18:44Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 415,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 64,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.8
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.4
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 4.8
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.1
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.geekpark.net/rss",
+   "seconds": 0.9
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 2.0
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.1
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 37,
+   "error": "",
+   "seconds": 9.9
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 314,
+   "error": "",
+   "seconds": 25.0
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 19.8
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "seconds": 22.7
+  }
+ ],
+ "items": [
+  {
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-15T18:00:00Z",
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {},
+   "extra": {
+    "llm_done": true
+   },
+   "id": "45b73411fa91",
+   "score": 9.13,
+   "title_zh": "为何听取建议仍需人类判断",
+   "summary_zh": "探讨即使拥有超级人工智能，听取建议的成本仍需人类判断。",
+   "tags": [
+    "论文",
+    "推理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-15T18:00:00Z",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {},
+   "extra": {
+    "llm_done": true
+   },
+   "id": "ec7a01c578a5",
+   "score": 9.13,
+   "title_zh": "动态怪异机器编程",
+   "summary_zh": "OpenAI 使用 GPT-6 Cyber 和动态怪异机器编程评估 NGINX HTTP/2 漏洞。",
+   "tags": [
+    "安全",
+    "漏洞评估"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google DeepMind",
+   "published": "2026-12-15T18:01:30Z",
+   "summary": "",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "excerpt_tried": true,
+    "evidence": "Google introduces Lyria 4, a new music AI model offering stem editing and studio-grade audio for co-production. See what's new. Deep musical understanding, exceptional editing, and studio-grade sound — built to collaborate with musicians from first spark to finished track. We're introducing Lyria 4, our newest music model designed to work like a collaborator in the studio. You can build songs around your own audio recordings, rewrite specific sections, and swap instrument stems without starting from scratch. Try Lyria 4 today in Google Flow Music, Google AI Studio, the Gemini API, and the Gemini app. Today, we're introducing Lyria 4, our newest music model, built to work like a collaborator in the studio. A song rarely arrives in one take. It takes shape through a back-and-forth creative…",
+    "llm_done": true
+   },
+   "id": "f4be694d489a",
+   "score": 8.74,
+   "title_zh": "Lyria 4：音乐生成向协作制作演进",
+   "summary_zh": "Google 推出 Lyria 4，提供人声分离编辑和工作室级音频，支持与音乐人协作。",
+   "tags": [
+    "音乐生成",
+    "协作"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google DeepMind",
+   "published": "2026-12-15T17:53:30Z",
+   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "llm_done": true
+   },
+   "id": "0c86d7f693a0",
+   "score": 8.73,
+   "title_zh": "Gemini 4 如何帮助科学家加速研究",
+   "summary_zh": "Gemini 4 和 Google Antigravity 加速量子物理、蛋白质生物学和科学模拟的发现。",
+   "tags": [
+    "科研加速",
+    "科学模拟"
+   ],
+   "also_in": [
+    "Google AI"
+   ],
+   "merged_ids": [
+    "d2f1bcf3c7a3"
+   ]
+  },
+  {
+   "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "source": "rss",
+   "section": "news",
+   "via": "Anthropic",
+   "published": "2026-12-15T00:00:00Z",
+   "summary": "",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {
+    "points": 26.0,
+    "comments": 3.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50907830",
+    "excerpt_tried": true,
+    "evidence": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded. In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as early as possible . The report below focuses on how Claude was used in the operation, and includes a section contributed by Meta…",
+    "llm_done": true
+   },
+   "id": "9f87cdbb6118",
+   "score": 8.69,
+   "title_zh": "Anthropic 报告：Claude 被用于欺骗招募",
+   "summary_zh": "Anthropic 报告称 Claude 被用于欺骗招募外国公民支持俄罗斯对乌克兰的战争。",
+   "tags": [
+    "安全",
+    "伦理"
+   ],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic Economic Index report: Undercurrents",
+   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "source": "rss",
+   "section": "news",
+   "via": "Anthropic 研究",
+   "published": "2026-12-15T00:00:00Z",
+   "summary": "",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "excerpt_tried": true,
+    "evidence": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing. Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory In this report, we take stock of key indicators of the economic impacts of AI. We find the following: The economic effects of AI are already being felt: people and firms are reporting substantial changes in the nature of work. Yet, for now, these effects remain largely beneath the surface—other than in investment and, likely, productivity. With more intelligent models on the horizon and products continuing to evolve rapidly, the coming year will test how far these technology-driven shift…",
+    "llm_done": true
+   },
+   "id": "55ee60b033c2",
+   "score": 8.29,
+   "title_zh": "Anthropic 经济指数报告：暗流",
+   "summary_zh": "报告显示 AI 已对工作性质产生实质性变化，但影响目前仍处于表面之下。",
+   "tags": [
+    "经济影响",
+    "就业"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic Economic Index data release: December 2026",
+   "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+   "source": "rss",
+   "section": "news",
+   "via": "Anthropic 研究",
+   "published": "2026-12-15T00:00:00Z",
+   "summary": "",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "excerpt_tried": true,
+    "evidence": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026. We launched the Anthropic Economic Index in February 2025 to help us understand how AI is changing the economy. The Index tracks how people and businesses use Claude across occupations, industries, and geographies. We publish the underlying data so researchers and policymakers can build on our findings. Starting with this release, we’ll publish Anthropic Economic Index data monthly. Improvements to the systems behind the Index now let us track usage changes in near-real time, so we can share fresher data more often. We’ll continue to publish full Anthropic Economic Index reports periodically. This re…",
+    "llm_done": true
+   },
+   "id": "66ab5d6ddd49",
+   "score": 8.29,
+   "title_zh": "Anthropic 经济指数数据发布：2026 年 12 月",
+   "summary_zh": "Anthropic 开始每月发布经济指数数据，以追踪 AI 使用随时间的变化。",
+   "tags": [
+    "数据发布",
+    "经济指数"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google AI",
+   "published": "2026-12-15T18:00:00Z",
+   "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+   "heat": 0.75,
+   "weight": 0.75,
+   "metrics": {},
+   "extra": {
+    "llm_done": true
+   },
+   "id": "ea001097a718",
+   "score": 7.93,
+   "title_zh": "Google Flow 中更强大的创意代理",
+   "summary_zh": "Google Flow 代理进入 AI Ultra 实验预览，帮助将简报转化为多镜头视频。",
+   "tags": [
+    "视频生成",
+    "创意代理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-14T12:06:02Z",
+   "summary": "图文理解模型，许可证 mit",
+   "heat": 0.973,
+   "weight": 0.6,
+   "metrics": {
+    "points": 79.0,
+    "comments": 18.0,
+    "likes": 2761.0,
+    "downloads": 22018.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50888693",
+    "links": [
+     [
+      "国内镜像",
+      "https://hf-mirror.com/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+     ]
+    ],
+    "excerpt_tried": true,
+    "evidence": "Image-Text-to-Text model with 763B parameters. Download, explore files and run it on Hugging Face. DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017 , systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models. Coding-agent benchmarks for DeepSeek-V4.1-Flash-1214 are evaluated using the Claude Code harness. On OSWorld V2.1, scores marked with * are evaluated on the official offline subset (82 tasks without internet access) to prevent models from retrieving answers online; unmarked scores are cited from their respective official reports. THU-Resea…",
+    "llm_done": true
+   },
+   "id": "9d341224c843",
+   "score": 7.92,
+   "title_zh": "DeepSeek-v4.1-Flash-1214 权重发布",
+   "summary_zh": "DeepSeek-v4.1-Flash-1214 是一个 763B 参数的图像-文本到文本模型，性能与更大规模的开源模型相当。",
+   "tags": [
+    "模型发布",
+    "开源"
+   ],
+   "also_in": [
+    "Hugging Face 热门模型",
+    "魔搭 ModelScope 热门模型"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Young viewers are losing interest in AI-made content",
+   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-14T01:37:28Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 581.0,
+    "comments": 814.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50883914",
+    "excerpt_tried": true,
+    "llm_done": true
+   },
+   "id": "f312a35f1ccb",
+   "score": 7.88,
+   "title_zh": "年轻观众对 AI 生成内容失去兴趣",
+   "summary_zh": "",
+   "tags": [
+    "行业动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "OpenAI 推出 Skydive：用语音实时操控电脑、反应速度比之前快 17 倍",
+   "url": "https://www.oschina.net/news/504313/openai-skydive",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-15T09:44:20Z",
+   "summary": "OpenAI 宣布推出名为 Skydive 的全新 AI 交互助手，用户只需通过语音发出指令，就能让 ChatGPT 代替自己实时操作电脑。 先简单介绍一下 Skydive，它是 OpenAI 为 Mac 版 ChatGPT 桌面应用新增的功能，不是独立软件。你对着它说话或者打字，它就去操作你的电脑——移动鼠标、点按钮、敲键盘、在应用之间来回切换。整个过程...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "e80cf83ca20a",
+   "score": 7.53,
+   "title_zh": "",
+   "summary_zh": "Skydive 是 Mac 版 ChatGPT 的新功能，语音指令可实时操作电脑，反应速度快 17 倍。",
+   "tags": [
+    "开源工具",
+    "语音交互"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "walidboulanouar/freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "heat": 1.0,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 5380.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 1,
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "fabc7d36dd96",
+   "score": 7.2,
+   "title_zh": "",
+   "summary_zh": "freefall 是 macOS 上可与任意模型配合使用的语音+屏幕智能体，是 OpenAI Skydive 的开源替代方案。",
+   "tags": [
+    "开源工具",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM",
+   "url": "https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce",
+   "source": "rss",
+   "section": "opensource",
+   "via": "vLLM 博客",
+   "published": "2026-12-15T00:00:00Z",
+   "summary": "A trace blamed all-reduce in tensor-parallel vLLM. A transfer bound showed that the bytes could not explain the delay. The real causes were graph capture and the MoE GEMM.",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_done": true
+   },
+   "id": "7a8de0ac4081",
+   "score": 7.09,
+   "title_zh": "",
+   "summary_zh": "vLLM 性能分析显示，延迟并非由 All-Reduce 引起，而是由图捕获和 MoE GEMM 导致。",
+   "tags": [
+    "推理加速",
+    "性能分析"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "langchain-ai/langchain langchain==1.7.0",
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-15T00:01:25Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "Changes since langchain==1.6.0 release(langchain): 1.7.0 (#42480) perf(langchain): skip scrubbing omitted middleware inputs (#42462) feat(langchain): deprecate the agent's v3 event streaming hooks (#42405) fix(langchain): redact `PIIMiddleware` output before it streams or persists (#41580)",
+    "level": "minor",
+    "llm_done": true
+   },
+   "id": "0bbb038c2b99",
+   "score": 6.84,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "Hugging Face 热门模型",
+   "published": "",
+   "summary": "图像编辑模型，许可证 other",
+   "heat": 0.791,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 1003.0,
+    "downloads": 384341.0
+   },
+   "extra": {
+    "links": [
+     [
+      "国内镜像",
+      "https://hf-mirror.com/ideogram-ai/Ideogram-4.6-dev-Comfy"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "6745ebec11aa",
+   "score": 6.78,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [
+    "模型发布",
+    "开源"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://www.modelscope.cn/models/unsloth/Qwen4-35B-A3B-GGUF",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "魔搭 ModelScope 热门模型",
+   "published": "",
+   "summary": "图文理解模型",
+   "heat": 0.774,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 359.0,
+    "downloads": 3296740.0
+   },
+   "extra": {
+    "llm_score": 7.0
+   },
+   "id": "78d3cc3fb77b",
+   "score": 6.75,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "openai/codex",
+   "url": "https://github.com/openai/codex",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Coding agent that runs in your terminal",
+   "heat": 0.658,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 193.0,
+    "stars": 138650.0
+   },
+   "extra": {
+    "language": "Rust",
+    "llm_score": 7.0
+   },
+   "id": "9b297b2e85b5",
+   "score": 6.64,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "O2eg/prompt-and-agent-engineering",
+   "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+   "heat": 0.718,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 761.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 4,
+    "llm_score": 7.0
+   },
+   "id": "6b87ecb58703",
+   "score": 6.64,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+   "url": "https://arxiv.org/abs/2612.18501",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-11T00:00:00Z",
+   "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. Using OpenPhysics-Bench, we evaluate 20 model-harness configurations across 1,200 autonomous research runs, with a six-hour budget per task. AI agents advance beyond established research references on 30 of the 41 open problems. Agents are more successful at advancing existing results through rigorous proofs and certified computations than through new constructions or optimization. Beyond benchmark performance, these experiments yield 35 new scientific results identified through independent verification and literature comparison. Among them, agents establish optimal distances for seven quantum error-correcting code-table entries, rigorously prove the existence of periodic three-body orbits, and construct a configuration of five equal positive charges with more equilibrium points than conjectured by Maxwell.",
+   "heat": 0.794,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 92.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/OpenRSI-Foundation/openphysics-bench"
+     ]
+    ],
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "ff4f743aab54",
+   "score": 7.26,
+   "title_zh": "OpenPhysics-Bench：测量物理前沿的自主AI研究",
+   "summary_zh": "本文提出OpenPhysics-Bench基准，包含50个物理研究任务和41个开放问题，通过程序验证器评估AI代理的进展。实验显示AI代理在30个开放问题上取得突破，并产生35个新科学结果。",
+   "tags": [
+    "智能体",
+    "评测",
+    "物理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Fisher-Hessian Based Mixed-Format Quantization",
+   "url": "https://arxiv.org/abs/2612.20546",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-13T08:46:07Z",
+   "summary": "Large Language Models (LLMs) achieve remarkable performance but remain challenging to deploy due to their massive parameter scale. While 4-bit quantization offers a promising solution, existing methods typically adopt a single-format (e.g., INT4) paradigm, which is suboptimal under heterogeneous weight distributions. In this work, we identify that uniform INT4 format and non-uniform FP4 exhibit complementary representational properties, and that enforcing a single format leads to a representation mismatch that is not effectively addressed by existing techniques.To address this issue, we propose Fisher-Hessian Based Mixed-Format Quantization (FH-MFQ), a framework that adaptively selects quantization formats at the channel level. Our method is based on a novel Fisher-weighted Hessian formulation that captures both parameter importance and inter-parameter dependencies, providing a principled criterion for format selection. Notably, FH-MFQ can be seamlessly integrated into existing quantization pipelines as a plug-and-play module, further enhancing their performance.Experiments on LLaMA-2 and LLaMA-3 demonstrate that FH-MFQ consistently outperforms INT4, FP4, and recent mixed-format methods across perplexity and zero-shot tasks, achieving up to 1.19 perplexity improvement on WikiText2. Our code will be available upon acceptance.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "fc52e946f9c2",
+   "score": 6.1,
+   "title_zh": "基于Fisher-Hessian的混合格式量化",
+   "summary_zh": "针对大语言模型参数规模大难以部署的问题，提出FH-MFQ框架，在通道级自适应选择量化格式。实验表明该方法在LLaMA-2和LLaMA-3上优于单一格式量化，WikiText2困惑度提升1.19。",
+   "tags": [
+    "高效推理",
+    "量化",
+    "大模型"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Fine-Tuning Orpheus-3B for Tajik Speech Synthesis",
+   "url": "https://arxiv.org/abs/2612.20173",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-12T18:32:10Z",
+   "summary": "We present Orpheus-Tajik-TTS, a Tajik text-to-speech model obtained by fully fine-tuning Orpheus-3B, an open speech model that combines a Llama-3 language model with the SNAC audio codec. The model is trained on 5.79 hours of read speech from one Tajik narrator, following the new-language recipe of the Orpheus authors. We describe a sweep of 28 training runs covering repeated single-epoch continuation, a second voice, and joint training on several voices. Intelligibility is measured by synthesising text and transcribing it with a Tajik Whisper model. On training sentences of the narrator, the released checkpoint reaches 15.91% word error rate (WER) and 6.99% character error rate; on held-out sentences of the FLEURS Tajik test set it reaches 62.53% WER, against 11.10% for the real recordings. In a small test of joint training on several voices, starting from the single-voice model gave a lower error rate in the first run than starting from the base model, and a check of the training data found clips whose speaking rate indicates that the transcript does not match the audio. The model is released under the Apache-2.0 licence with gated access.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "6b3ae57bd719",
+   "score": 6.04,
+   "title_zh": "Orpheus-3B在塔吉克语语音合成中的微调",
+   "summary_zh": "通过微调Orpheus-3B模型实现塔吉克语语音合成，在5.79小时朗读语音上训练。在训练句子上达到15.91%词错误率，在FLEURS测试集上达到62.53%词错误率。",
+   "tags": [
+    "语音",
+    "微调",
+    "塔吉克语"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Irodori-TTS v5 Technical Report",
+   "url": "https://arxiv.org/abs/2612.20156",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-12T18:00:27Z",
+   "summary": "We present Irodori-TTS v5, an open Japanese text-to-speech model. It is a diffusion transformer trained with flow matching that generates the continuous latents of an audio variational autoencoder (VAE). A single model supports zero-shot voice cloning from up to 120 seconds of reference audio, voice design from a free-form description of the speaker, style control from a description of the delivery, local control through tags written inside the text, and continuation of an existing recording. It is trained on about 123,000 hours of speech whose captions and tags were written by a fine-tuned audio language model. On the Joyo Kanji Yomi Benchmark: Parakeet Edition, Irodori-TTS v5 reaches a reading accuracy of 95.1% without reference audio, the highest among the open models we compare with. We also release a MeanFlow-distilled model that generates in four steps without classifier-free guidance and stays close to the 40-step model in reading accuracy and speaker similarity. Code and weights are available at https://github.com/Aratako/Irodori-TTS and https://huggingface.co/Aratako/Irodori-TTS-v5-Small.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 4.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/Aratako/Irodori-TTS"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "e9def60a688e",
+   "score": 6.03,
+   "title_zh": "Irodori-TTS v5技术报告",
+   "summary_zh": "Irodori-TTS v5是开放日语语音合成模型，支持零样本语音克隆和风格控制。在Joyo Kanji Yomi基准上达到95.1%阅读准确率，并发布MeanFlow蒸馏模型。",
+   "tags": [
+    "语音",
+    "扩散模型",
+    "零样本"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "ScaleShift: Shifting Block Scales to Accelerate Decode Attention on NVFP4 KV Caches",
+   "url": "https://arxiv.org/abs/2612.20134",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-12T17:23:43Z",
+   "summary": "Attention during large language model (LLM) decoding reads the entire KV cache at every step, limiting long-context serving performance. On datacenter Blackwell GPUs, serving engines now use 4-bit NVFP4 KV caches to reduce HBM footprint and traffic. Yet we find that decode attention with these caches is no longer memory-bound and fails to fully utilize the available bandwidth. Our analysis of the trtllm-gen decode attention kernel used by serving engines reveals that faster KV cache reads expose two bottlenecks on the streaming multiprocessors: dequantization and softmax. Dequantization requires every key and value to pass through registers before reaching the Tensor Cores. Softmax maintains a running maximum, requiring cross-warp reductions and repeated rescaling of the intermediate output and running sum. We present ScaleShift, which restructures attention computation to address both bottlenecks. To eliminate this register-mediated dequantization path, ScaleShift feeds raw FP4 keys and values directly into mixed-precision MMAs and applies block scales to per-block partial results and attention probabilities rather than individual key and value elements. To eliminate running-maximum updates, it uses a fixed maximum and prevents exponential overflow with a power-of-two scale that adjusts the representable range. On B200, ScaleShift accelerates decode attention by up to 1.50x over trtllm-gen using the same NVFP4 format, achieving up to 93% of peak memory bandwidth. We integra…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "9c5afe58b014",
+   "score": 6.03,
+   "title_zh": "ScaleShift：加速NVFP4 KV缓存解码注意力",
+   "summary_zh": "针对LLM解码注意力瓶颈，提出ScaleShift方法重构计算流程，消除量化路径和运行最大值更新。在B200上加速解码注意力1.50倍，达到峰值内存带宽的93%。",
+   "tags": [
+    "高效推理",
+    "注意力机制",
+    "加速"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-16",
+  "start": "2026-12-16",
+  "end": "2026-12-16",
+  "title": "Google DeepMind 推出 Lyria 4 音乐模型",
+  "generated_at": "2026-12-15T20:18:44Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 12,
+  "club_period": {
+   "start": "2026-12-15",
+   "end": "2026-12-15"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 4 个 PR、提交 8 次",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 3 个有人参与开发，共新增 PR 6 个、合并 4 个，提交 8 次，新增代码 465 行、删除 47 行，3 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "pwn.hust.college 合并 4 个 PR",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 4 个、合并 4 个、提交 8 次、新增代码 465 行，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/pwn.hust.college",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "AtomGit-Mobile4Android 新增 1 个 PR",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "Agent SIG的 AtomGit-Mobile4Android 仓库新增 PR 1 个，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/AtomGit-Mobile4Android",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "DeepSeek-v4.1-Flash-1214 权重发布",
+    "when": "12月14日",
+    "date": "2026-12-14",
+    "body": "DeepSeek-v4.1-Flash-1214 是一个 763B 参数的图像-文本到文本模型，性能与更大规模的开源模型相当。",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "via": "Hacker News",
+    "id": "9d341224c843",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Google DeepMind 推出 Lyria 4 音乐模型",
+    "when": "12月16日",
+    "date": "2026-12-16",
+    "body": "Google DeepMind 发布 Lyria 4，提供人声分离编辑和工作室级音频，支持与音乐人协作。",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "via": "Google DeepMind",
+    "id": "f4be694d489a",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "OpenAI 推出 Skydive 语音操控功能",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "OpenAI 为 Mac 版 ChatGPT 推出 Skydive，用户可通过语音指令实时操控电脑，反应速度快 17 倍。",
+    "url": "https://www.oschina.net/news/504313/openai-skydive",
+    "via": "开源中国",
+    "id": "e80cf83ca20a",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "walidboulanouar/freefall",
+    "when": "12月16日消息",
+    "date": "2026-12-16",
+    "body": "freefall 是 macOS 上可与任意模型配合使用的语音+屏幕智能体，是 OpenAI Skydive 的开源替代方案。",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "via": "GitHub 新项目",
+    "id": "fabc7d36dd96",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "when": "12月16日消息",
+    "date": "2026-12-16",
+    "body": "图像编辑模型，许可证 other。",
+    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "via": "Hugging Face 热门模型",
+    "id": "6745ebec11aa",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "unsloth/Qwen4-35B-A3B-GGUF",
+    "when": "12月16日消息",
+    "date": "2026-12-16",
+    "body": "图文理解模型。",
+    "url": "https://www.modelscope.cn/models/unsloth/Qwen4-35B-A3B-GGUF",
+    "via": "魔搭 ModelScope 热门模型",
+    "id": "78d3cc3fb77b",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "openai/codex",
+    "when": "12月16日消息",
+    "date": "2026-12-16",
+    "body": "Coding agent that runs in your terminal。",
+    "url": "https://github.com/openai/codex",
+    "via": "GitHub Trending",
+    "id": "9b297b2e85b5",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "OpenPhysics-Bench：测量物理前沿的自主AI研究",
+    "when": "12月16日消息",
+    "date": "2026-12-16",
+    "body": "本文提出OpenPhysics-Bench基准，包含50个物理研究任务和41个开放问题，通过程序验证器评估AI代理的进展。实验显示AI代理在30个开放问题上取得突破，并产生35个新科学结果。",
+    "url": "https://arxiv.org/abs/2612.18501",
+    "via": "Hugging Face 热门论文",
+    "id": "ff4f743aab54",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "基于Fisher-Hessian的混合格式量化",
+    "when": "12月16日消息",
+    "date": "2026-12-16",
+    "body": "针对大语言模型参数规模大难以部署的问题，提出FH-MFQ框架，在通道级自适应选择量化格式。实验表明该方法在LLaMA-2和LLaMA-3上优于单一格式量化，WikiText2困惑度提升1.19。",
+    "url": "https://arxiv.org/abs/2612.20546",
+    "via": "arXiv · 高效推理",
+    "id": "fc52e946f9c2",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Orpheus-3B在塔吉克语语音合成中的微调",
+    "when": "12月16日消息",
+    "date": "2026-12-16",
+    "body": "通过微调Orpheus-3B模型实现塔吉克语语音合成，在5.79小时朗读语音上训练。在训练句子上达到15.91%词错误率，在FLEURS测试集上达到62.53%词错误率。",
+    "url": "https://arxiv.org/abs/2612.20173",
+    "via": "arXiv · 语音",
+    "id": "6b3ae57bd719",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Irodori-TTS v5技术报告",
+    "when": "12月16日消息",
+    "date": "2026-12-16",
+    "body": "Irodori-TTS v5是开放日语语音合成模型，支持零样本语音克隆和风格控制。在Joyo Kanji Yomi基准上达到95.1%阅读准确率，并发布MeanFlow蒸馏模型。",
+    "url": "https://arxiv.org/abs/2612.20156",
+    "via": "arXiv · 语音",
+    "id": "e9def60a688e",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "COLING 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "International Conference on Computational Linguistics（COLING 2027，CCF-B 类，人工智能）Commitment deadline for long research p…的论文提交截止时间为北京时间12月24日 19:59。会议将于 May 9-14 (in-person) and 6-7 (virtual),… 在 Macau SAR, China / Online 举行。",
+    "url": "https://2027.coling-iccl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "NAACL 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。",
+    "url": "https://2027.naacl.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "45b73411fa91": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "ec7a01c578a5": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "f4be694d489a": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "Google DeepMind 推出 Lyria 4 音乐模型",
+    "body": "Google DeepMind 发布 Lyria 4，提供人声分离编辑和工作室级音频，支持与音乐人协作。"
+   },
+   "0c86d7f693a0": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "9f87cdbb6118": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "55ee60b033c2": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "66ab5d6ddd49": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "ea001097a718": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "e80cf83ca20a": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "OpenAI 推出 Skydive 语音操控功能",
+    "body": "OpenAI 为 Mac 版 ChatGPT 推出 Skydive，用户可通过语音指令实时操控电脑，反应速度快 17 倍。"
+   },
+   "7a8de0ac4081": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "0bbb038c2b99": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   }
+  }
+ }
+}

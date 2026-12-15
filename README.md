@@ -12,58 +12,58 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.15（周二）
+## 每日快讯 · 12.16（周三）
 
 > 今日 AI 与开源要闻 **14** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-15-kuaixun.md) · [公众号排版版](daily/2026/2026-12-15-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-15.md) · [往期日报](daily/README.md)
+> [单独打开](daily/2026/2026-12-16-kuaixun.md) · [公众号排版版](daily/2026/2026-12-16-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-16.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月15日 周二
+【每日科技快讯】12月16日 周三
 今日 AI 与开源要闻 14 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 27 个 PR、提交 42 次
-2. Open-Source-Dashboard 合并 10 个 PR
-3. OpenAtomClub 合并 7 个 PR
+1. 开放原子开源俱乐部合并 4 个 PR、提交 8 次
+2. pwn.hust.college 合并 4 个 PR
+3. AtomGit-Mobile4Android 新增 1 个 PR
 
 【国内动态】
-4. DeepSeek发布V4.1-Flash-1214模型
-→ DeepSeek-V4.1-Flash-1214通过工具调用显著减少等待时间，强化了自主执行长程复杂任务的能力。
+4. DeepSeek-v4.1-Flash-1214 权重发布
+→ DeepSeek-v4.1-Flash-1214 是一个 763B 参数的图像-文本到文本模型，性能与更大规模的开源模型相当。
+
+【海外动态】
+5. Google DeepMind 推出 Lyria 4 音乐模型
+→ Google DeepMind 发布 Lyria 4，提供人声分离编辑和工作室级音频，支持与音乐人协作。
 
 【开源项目】
-5. Qwen Code 发布 v0.30.0 版本
-→ Qwen Code v0.30.0 更新了 Web Shell 侧边栏、Hooks 持久化禁用等功能。
-6. text-to-cad：用AI设计物理产品
-→ earthtojake/text-to-cad项目允许用户通过AI设计物理产品。
-7. nb3-pixel-character-craft：像素角色动画工具
-→ cayden970207/nb3-pixel-character-craft开源了Nano Banana 3 Agent Skill，包含多种工作室风格起始图和2-Bone IK动画。
-8. Polly LangSmith 集成上线
-→ Polly LangSmith 集成现已全面上线，支持调试复杂智能体追踪、编写评估器等。
-9. Nanbeige4.3-3B：文本生成模型
-→ Nanbeige/Nanbeige4.3-3B是文本生成模型，许可证为apache-2.0。
+6. OpenAI 推出 Skydive 语音操控功能
+→ OpenAI 为 Mac 版 ChatGPT 推出 Skydive，用户可通过语音指令实时操控电脑，反应速度快 17 倍。
+7. walidboulanouar/freefall
+→ freefall 是 macOS 上可与任意模型配合使用的语音+屏幕智能体，是 OpenAI Skydive 的开源替代方案。
+8. ideogram-ai/Ideogram-4.6-dev-Comfy
+→ 图像编辑模型，许可证 other。
+9. unsloth/Qwen4-35B-A3B-GGUF
+→ 图文理解模型。
+10. openai/codex
+→ Coding agent that runs in your terminal。
 
 【学术前沿】
-10. IBM 推出 Programmatic Inference 技术
-→ IBM 研究的 Programmatic Inference 能检测并纠正语言模型在字数、顺序或数值上的错误。
-11. DartMoQP：混合精度量化与剪枝统一框架
-→ DartMoQP针对混合专家模型提出微专家粒度的统一混合精度量化和结构化剪枝框架。
-12. 量化科学家：LLM服务优化量化方案
-→ 量化科学家是首个全自动智能体框架，用于发现针对特定部署的量化方案并协同设计GPU内核。
-13. HiDraft：层级起草KV的长上下文推测解码
-→ HiDraft提出一种无训练的损失无损方法，通过层级起草KV缓存解决滑动窗口起草器无法读取远距离上下文的问题，显著提升长上下文下的解码速度。
-
-【产业纵横】
-14. Perplexity 获 Nvidia 投资估值 350 亿美元
-→ Perplexity 转型企业 AI 后完成新一轮融资，估值达 350 亿美元，获得 Nvidia 大额支持。
+11. OpenPhysics-Bench：测量物理前沿的自主AI研究
+→ 本文提出OpenPhysics-Bench基准，包含50个物理研究任务和41个开放问题，通过程序验证器评估AI代理的进展。实验显示AI代理在30个开放问题上取得突破，并产生35个新科学结果。
+12. 基于Fisher-Hessian的混合格式量化
+→ 针对大语言模型参数规模大难以部署的问题，提出FH-MFQ框架，在通道级自适应选择量化格式。实验表明该方法在LLaMA-2和LLaMA-3上优于单一格式量化，WikiText2困惑度提升1.19。
+13. Orpheus-3B在塔吉克语语音合成中的微调
+→ 通过微调Orpheus-3B模型实现塔吉克语语音合成，在5.79小时朗读语音上训练。在训练句子上达到15.91%词错误率，在FLEURS测试集上达到62.53%词错误率。
+14. Irodori-TTS v5技术报告
+→ Irodori-TTS v5是开放日语语音合成模型，支持零样本语音克隆和风格控制。在Joyo Kanji Yomi基准上达到95.1%阅读准确率，并发布MeanFlow蒸馏模型。
 
 【活动预告】
 · 12月24日 COLING 2027 论文截稿
 · 12月24日 NAACL 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-15-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-16-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -73,41 +73,41 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 27 个 PR、提交 42 次**<br>12月14日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 10 个有人参与开发，共新增 PR 24 个、合并 27 个，提交 42 次，新增代码 1885 行、删除 1177 行，14 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 4 个 PR、提交 8 次**<br>12月15日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 3 个有人参与开发，共新增 PR 6 个、合并 4 个，提交 8 次，新增代码 465 行、删除 47 行，3 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**Open-Source-Dashboard 合并 10 个 PR**<br>12月14日，HUST OS Infra SIG的 Open-Source-Dashboard 仓库新增 PR 14 个、合并 10 个、提交 18 次、新增代码 529 行，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/Open-Source-Dashboard)）</sub>
+**pwn.hust.college 合并 4 个 PR**<br>12月15日，pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 4 个、合并 4 个、提交 8 次、新增代码 465 行，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/pwn.hust.college)）</sub>
 
-**OpenAtomClub 合并 7 个 PR**<br>12月14日，HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 6 个、合并 7 个、提交 14 次、新增代码 882 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
+**AtomGit-Mobile4Android 新增 1 个 PR**<br>12月15日，Agent SIG的 AtomGit-Mobile4Android 仓库新增 PR 1 个，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/AtomGit-Mobile4Android)）</sub>
 
 #### 国内动态
 
-**DeepSeek发布V4.1-Flash-1214模型**<br>12月14日，DeepSeek-V4.1-Flash-1214通过工具调用显著减少等待时间，强化了自主执行长程复杂任务的能力。<br><sub>（来源：[Hacker News](https://api-docs.deepseek.com/zh-cn/updates/)）</sub>
+**DeepSeek-v4.1-Flash-1214 权重发布**<br>12月14日，DeepSeek-v4.1-Flash-1214 是一个 763B 参数的图像-文本到文本模型，性能与更大规模的开源模型相当。<br><sub>（来源：[Hacker News](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)）</sub>
+
+#### 海外动态
+
+**Google DeepMind 推出 Lyria 4 音乐模型**<br>12月16日，Google DeepMind 发布 Lyria 4，提供人声分离编辑和工作室级音频，支持与音乐人协作。<br><sub>（来源：[Google DeepMind](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)）</sub>
 
 #### 开源项目
 
-**Qwen Code 发布 v0.30.0 版本**<br>12月14日，Qwen Code v0.30.0 更新了 Web Shell 侧边栏、Hooks 持久化禁用等功能。<br><sub>（来源：[GitHub 版本发布](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0)）</sub>
+**OpenAI 推出 Skydive 语音操控功能**<br>12月15日，OpenAI 为 Mac 版 ChatGPT 推出 Skydive，用户可通过语音指令实时操控电脑，反应速度快 17 倍。<br><sub>（来源：[开源中国](https://www.oschina.net/news/504313/openai-skydive)）</sub>
 
-**text-to-cad：用AI设计物理产品**<br>12月15日消息，earthtojake/text-to-cad项目允许用户通过AI设计物理产品。<br><sub>（来源：[GitHub Trending](https://github.com/earthtojake/text-to-cad)）</sub>
+**walidboulanouar/freefall**<br>12月16日消息，freefall 是 macOS 上可与任意模型配合使用的语音+屏幕智能体，是 OpenAI Skydive 的开源替代方案。<br><sub>（来源：[GitHub 新项目](https://github.com/walidboulanouar/freefall)）</sub>
 
-**nb3-pixel-character-craft：像素角色动画工具**<br>12月15日消息，cayden970207/nb3-pixel-character-craft开源了Nano Banana 3 Agent Skill，包含多种工作室风格起始图和2-Bone IK动画。<br><sub>（来源：[GitHub 新项目](https://github.com/cayden970207/nb3-pixel-character-craft)）</sub>
+**ideogram-ai/Ideogram-4.6-dev-Comfy**<br>12月16日消息，图像编辑模型，许可证 other。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy)）</sub>
 
-**Polly LangSmith 集成上线**<br>12月15日，Polly LangSmith 集成现已全面上线，支持调试复杂智能体追踪、编写评估器等。<br><sub>（来源：[LangChain 博客](https://www.langchain.com/blog/polly-langsmith-ga)）</sub>
+**unsloth/Qwen4-35B-A3B-GGUF**<br>12月16日消息，图文理解模型。<br><sub>（来源：[魔搭 ModelScope 热门模型](https://www.modelscope.cn/models/unsloth/Qwen4-35B-A3B-GGUF)）</sub>
 
-**Nanbeige4.3-3B：文本生成模型**<br>12月15日消息，Nanbeige/Nanbeige4.3-3B是文本生成模型，许可证为apache-2.0。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/Nanbeige/Nanbeige4.3-3B)）</sub>
+**openai/codex**<br>12月16日消息，Coding agent that runs in your terminal。<br><sub>（来源：[GitHub Trending](https://github.com/openai/codex)）</sub>
 
 #### 学术前沿
 
-**IBM 推出 Programmatic Inference 技术**<br>12月15日，IBM 研究的 Programmatic Inference 能检测并纠正语言模型在字数、顺序或数值上的错误。<br><sub>（来源：[Hugging Face 博客](https://huggingface.co/blog/ibm-research/programmatic-inference)）</sub>
+**OpenPhysics-Bench：测量物理前沿的自主AI研究**<br>12月16日消息，本文提出OpenPhysics-Bench基准，包含50个物理研究任务和41个开放问题，通过程序验证器评估AI代理的进展。实验显示AI代理在30个开放问题上取得突破，并产生35个新科学结果。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.18501)）</sub>
 
-**DartMoQP：混合精度量化与剪枝统一框架**<br>12月15日消息，DartMoQP针对混合专家模型提出微专家粒度的统一混合精度量化和结构化剪枝框架。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.18252)）</sub>
+**基于Fisher-Hessian的混合格式量化**<br>12月16日消息，针对大语言模型参数规模大难以部署的问题，提出FH-MFQ框架，在通道级自适应选择量化格式。实验表明该方法在LLaMA-2和LLaMA-3上优于单一格式量化，WikiText2困惑度提升1.19。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.20546)）</sub>
 
-**量化科学家：LLM服务优化量化方案**<br>12月15日消息，量化科学家是首个全自动智能体框架，用于发现针对特定部署的量化方案并协同设计GPU内核。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.12957)）</sub>
+**Orpheus-3B在塔吉克语语音合成中的微调**<br>12月16日消息，通过微调Orpheus-3B模型实现塔吉克语语音合成，在5.79小时朗读语音上训练。在训练句子上达到15.91%词错误率，在FLEURS测试集上达到62.53%词错误率。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.20173)）</sub>
 
-**HiDraft：层级起草KV的长上下文推测解码**<br>12月15日消息，HiDraft提出一种无训练的损失无损方法，通过层级起草KV缓存解决滑动窗口起草器无法读取远距离上下文的问题，显著提升长上下文下的解码速度。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.14420)）</sub>
-
-#### 产业纵横
-
-**Perplexity 获 Nvidia 投资估值 350 亿美元**<br>12月15日，Perplexity 转型企业 AI 后完成新一轮融资，估值达 350 亿美元，获得 Nvidia 大额支持。<br><sub>（来源：[TechCrunch](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)）</sub>
+**Irodori-TTS v5技术报告**<br>12月16日消息，Irodori-TTS v5是开放日语语音合成模型，支持零样本语音克隆和风格控制。在Joyo Kanji Yomi基准上达到95.1%阅读准确率，并发布MeanFlow蒸馏模型。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.20156)）</sub>
 
 ### 活动预告
 
@@ -115,7 +115,7 @@
 
 **NAACL 2027 论文截稿**<br>12月24日，The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。<br><sub>（来源：[会议官网](https://2027.naacl.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月14日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-15 22:41（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月15日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-16 04:18（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 9 期 · 12.07–12.13
 
