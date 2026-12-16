@@ -25,9 +25,9 @@
 今日 AI 与开源要闻 14 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 4 个 PR、提交 8 次
+1. 开放原子开源俱乐部合并 6 个 PR、提交 11 次
 2. pwn.hust.college 合并 4 个 PR
-3. AtomGit-Mobile4Android 新增 1 个 PR
+3. AtomGit-mobile4Harmony 合并 1 个 PR
 
 【国内动态】
 4. DeepSeek-v4.1-Flash-1214 权重发布
@@ -73,11 +73,11 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 4 个 PR、提交 8 次**<br>12月15日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 3 个有人参与开发，共新增 PR 6 个、合并 4 个，提交 8 次，新增代码 465 行、删除 47 行，3 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 6 个 PR、提交 11 次**<br>12月15日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 4 个有人参与开发，共新增 PR 8 个、合并 6 个，提交 11 次，新增代码 695 行、删除 83 行，4 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**pwn.hust.college 合并 4 个 PR**<br>12月15日，pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 4 个、合并 4 个、提交 8 次、新增代码 465 行，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/pwn.hust.college)）</sub>
+**pwn.hust.college 合并 4 个 PR**<br>12月15日，pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 4 个、合并 4 个、提交 10 次、新增代码 518 行，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/pwn.hust.college)）</sub>
 
-**AtomGit-Mobile4Android 新增 1 个 PR**<br>12月15日，Agent SIG的 AtomGit-Mobile4Android 仓库新增 PR 1 个，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/AtomGit-Mobile4Android)）</sub>
+**AtomGit-mobile4Harmony 合并 1 个 PR**<br>12月15日，Agent SIG的 AtomGit-mobile4Harmony 仓库合并 1 个，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/AtomGit-mobile4Harmony)）</sub>
 
 #### 国内动态
 
@@ -115,7 +115,7 @@
 
 **NAACL 2027 论文截稿**<br>12月24日，The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。<br><sub>（来源：[会议官网](https://2027.naacl.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月15日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-16 04:18（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月15日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-16 16:56（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 9 期 · 12.07–12.13
 

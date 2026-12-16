@@ -1111,12 +1111,12 @@
   "start": "2026-12-16",
   "end": "2026-12-16",
   "title": "Google DeepMind 推出 Lyria 4 音乐模型",
-  "generated_at": "2026-12-15T20:18:44Z",
+  "generated_at": "2026-12-16T08:56:58Z",
   "models": [
    "glm-4.7-flash"
   ],
   "prompt": "4f7b2f10",
-  "tries": 1,
+  "tries": 2,
   "pending": 12,
   "club_period": {
    "start": "2026-12-15",
@@ -1145,10 +1145,10 @@
   "entries": [
    {
     "cat": "club",
-    "headline": "开放原子开源俱乐部合并 4 个 PR、提交 8 次",
+    "headline": "开放原子开源俱乐部合并 6 个 PR、提交 11 次",
     "when": "12月15日",
     "date": "2026-12-15",
-    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 3 个有人参与开发，共新增 PR 6 个、合并 4 个，提交 8 次，新增代码 465 行、删除 47 行，3 位贡献者参与。",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 4 个有人参与开发，共新增 PR 8 个、合并 6 个，提交 11 次，新增代码 695 行、删除 83 行，4 位贡献者参与。",
     "url": "https://osd.openatom.club/",
     "via": "俱乐部开源仪表盘"
    },
@@ -1157,17 +1157,17 @@
     "headline": "pwn.hust.college 合并 4 个 PR",
     "when": "12月15日",
     "date": "2026-12-15",
-    "body": "pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 4 个、合并 4 个、提交 8 次、新增代码 465 行，2 位贡献者参与。",
+    "body": "pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 4 个、合并 4 个、提交 10 次、新增代码 518 行，2 位贡献者参与。",
     "url": "https://github.com/hust-open-atom-club/pwn.hust.college",
     "via": "GitHub"
    },
    {
     "cat": "club",
-    "headline": "AtomGit-Mobile4Android 新增 1 个 PR",
+    "headline": "AtomGit-mobile4Harmony 合并 1 个 PR",
     "when": "12月15日",
     "date": "2026-12-15",
-    "body": "Agent SIG的 AtomGit-Mobile4Android 仓库新增 PR 1 个，1 位贡献者参与。",
-    "url": "https://github.com/hust-open-atom-club/AtomGit-Mobile4Android",
+    "body": "Agent SIG的 AtomGit-mobile4Harmony 仓库合并 1 个，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/AtomGit-mobile4Harmony",
     "via": "GitHub"
    },
    {

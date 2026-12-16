@@ -2,9 +2,9 @@
 今日 AI 与开源要闻 14 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 4 个 PR、提交 8 次
+1. 开放原子开源俱乐部合并 6 个 PR、提交 11 次
 2. pwn.hust.college 合并 4 个 PR
-3. AtomGit-Mobile4Android 新增 1 个 PR
+3. AtomGit-mobile4Harmony 合并 1 个 PR
 
 【国内动态】
 4. DeepSeek-v4.1-Flash-1214 权重发布
