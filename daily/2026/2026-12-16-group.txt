@@ -17,24 +17,24 @@
 【开源项目】
 6. OpenAI 推出 Skydive 语音操控功能
 → OpenAI 为 Mac 版 ChatGPT 推出 Skydive，用户可通过语音指令实时操控电脑，反应速度快 17 倍。
-7. walidboulanouar/freefall
+7. freefall 发布 macOS 语音+屏幕智能体
 → freefall 是 macOS 上可与任意模型配合使用的语音+屏幕智能体，是 OpenAI Skydive 的开源替代方案。
-8. ideogram-ai/Ideogram-4.6-dev-Comfy
-→ 图像编辑模型，许可证 other。
-9. unsloth/Qwen4-35B-A3B-GGUF
-→ 图文理解模型。
-10. openai/codex
-→ Coding agent that runs in your terminal。
+8. Ideogram-4.6-dev-Comfy 发布图像编辑模型
+→ ideogram-ai/Ideogram-4.6-dev-Comfy 是一个图像编辑模型。
+9. unsloth/Qwen4-35B-A3B-GGUF 发布图文理解模型
+→ unsloth/Qwen4-35B-A3B-GGUF 是一个图文理解模型。
+10. openai/codex 发布终端运行编码智能体
+→ openai/codex 是一个在终端运行的编码智能体。
 
 【学术前沿】
 11. OpenPhysics-Bench：测量物理前沿的自主AI研究
-→ 本文提出OpenPhysics-Bench基准，包含50个物理研究任务和41个开放问题，通过程序验证器评估AI代理的进展。实验显示AI代理在30个开放问题上取得突破，并产生35个新科学结果。
-12. 基于Fisher-Hessian的混合格式量化
-→ 针对大语言模型参数规模大难以部署的问题，提出FH-MFQ框架，在通道级自适应选择量化格式。实验表明该方法在LLaMA-2和LLaMA-3上优于单一格式量化，WikiText2困惑度提升1.19。
+→ 该基准包含50个物理研究任务和41个开放问题，通过程序验证器评估AI代理在物理领域的进展。
+12. FH-MFQ：基于Fisher-Hessian的混合格式量化
+→ 该方法在通道级自适应选择量化格式，在LLaMA-2和LLaMA-3上优于单一格式量化。
 13. Orpheus-3B在塔吉克语语音合成中的微调
-→ 通过微调Orpheus-3B模型实现塔吉克语语音合成，在5.79小时朗读语音上训练。在训练句子上达到15.91%词错误率，在FLEURS测试集上达到62.53%词错误率。
+→ 通过微调Orpheus-3B模型实现塔吉克语语音合成，在训练句子上达到15.91%词错误率。
 14. Irodori-TTS v5技术报告
-→ Irodori-TTS v5是开放日语语音合成模型，支持零样本语音克隆和风格控制。在Joyo Kanji Yomi基准上达到95.1%阅读准确率，并发布MeanFlow蒸馏模型。
+→ 该模型支持零样本语音克隆和风格控制，在Joyo Kanji Yomi基准上达到95.1%阅读准确率。
 
 【活动预告】
 · 12月24日 COLING 2027 论文截稿

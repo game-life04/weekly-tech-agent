@@ -40,24 +40,24 @@
 【开源项目】
 6. OpenAI 推出 Skydive 语音操控功能
 → OpenAI 为 Mac 版 ChatGPT 推出 Skydive，用户可通过语音指令实时操控电脑，反应速度快 17 倍。
-7. walidboulanouar/freefall
+7. freefall 发布 macOS 语音+屏幕智能体
 → freefall 是 macOS 上可与任意模型配合使用的语音+屏幕智能体，是 OpenAI Skydive 的开源替代方案。
-8. ideogram-ai/Ideogram-4.6-dev-Comfy
-→ 图像编辑模型，许可证 other。
-9. unsloth/Qwen4-35B-A3B-GGUF
-→ 图文理解模型。
-10. openai/codex
-→ Coding agent that runs in your terminal。
+8. Ideogram-4.6-dev-Comfy 发布图像编辑模型
+→ ideogram-ai/Ideogram-4.6-dev-Comfy 是一个图像编辑模型。
+9. unsloth/Qwen4-35B-A3B-GGUF 发布图文理解模型
+→ unsloth/Qwen4-35B-A3B-GGUF 是一个图文理解模型。
+10. openai/codex 发布终端运行编码智能体
+→ openai/codex 是一个在终端运行的编码智能体。
 
 【学术前沿】
 11. OpenPhysics-Bench：测量物理前沿的自主AI研究
-→ 本文提出OpenPhysics-Bench基准，包含50个物理研究任务和41个开放问题，通过程序验证器评估AI代理的进展。实验显示AI代理在30个开放问题上取得突破，并产生35个新科学结果。
-12. 基于Fisher-Hessian的混合格式量化
-→ 针对大语言模型参数规模大难以部署的问题，提出FH-MFQ框架，在通道级自适应选择量化格式。实验表明该方法在LLaMA-2和LLaMA-3上优于单一格式量化，WikiText2困惑度提升1.19。
+→ 该基准包含50个物理研究任务和41个开放问题，通过程序验证器评估AI代理在物理领域的进展。
+12. FH-MFQ：基于Fisher-Hessian的混合格式量化
+→ 该方法在通道级自适应选择量化格式，在LLaMA-2和LLaMA-3上优于单一格式量化。
 13. Orpheus-3B在塔吉克语语音合成中的微调
-→ 通过微调Orpheus-3B模型实现塔吉克语语音合成，在5.79小时朗读语音上训练。在训练句子上达到15.91%词错误率，在FLEURS测试集上达到62.53%词错误率。
+→ 通过微调Orpheus-3B模型实现塔吉克语语音合成，在训练句子上达到15.91%词错误率。
 14. Irodori-TTS v5技术报告
-→ Irodori-TTS v5是开放日语语音合成模型，支持零样本语音克隆和风格控制。在Joyo Kanji Yomi基准上达到95.1%阅读准确率，并发布MeanFlow蒸馏模型。
+→ 该模型支持零样本语音克隆和风格控制，在Joyo Kanji Yomi基准上达到95.1%阅读准确率。
 
 【活动预告】
 · 12月24日 COLING 2027 论文截稿
@@ -91,23 +91,23 @@
 
 **OpenAI 推出 Skydive 语音操控功能**<br>12月15日，OpenAI 为 Mac 版 ChatGPT 推出 Skydive，用户可通过语音指令实时操控电脑，反应速度快 17 倍。<br><sub>（来源：[开源中国](https://www.oschina.net/news/504313/openai-skydive)）</sub>
 
-**walidboulanouar/freefall**<br>12月16日消息，freefall 是 macOS 上可与任意模型配合使用的语音+屏幕智能体，是 OpenAI Skydive 的开源替代方案。<br><sub>（来源：[GitHub 新项目](https://github.com/walidboulanouar/freefall)）</sub>
+**freefall 发布 macOS 语音+屏幕智能体**<br>12月16日消息，freefall 是 macOS 上可与任意模型配合使用的语音+屏幕智能体，是 OpenAI Skydive 的开源替代方案。<br><sub>（来源：[GitHub 新项目](https://github.com/walidboulanouar/freefall)）</sub>
 
-**ideogram-ai/Ideogram-4.6-dev-Comfy**<br>12月16日消息，图像编辑模型，许可证 other。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy)）</sub>
+**Ideogram-4.6-dev-Comfy 发布图像编辑模型**<br>12月16日消息，ideogram-ai/Ideogram-4.6-dev-Comfy 是一个图像编辑模型。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy)）</sub>
 
-**unsloth/Qwen4-35B-A3B-GGUF**<br>12月16日消息，图文理解模型。<br><sub>（来源：[魔搭 ModelScope 热门模型](https://www.modelscope.cn/models/unsloth/Qwen4-35B-A3B-GGUF)）</sub>
+**unsloth/Qwen4-35B-A3B-GGUF 发布图文理解模型**<br>12月16日消息，unsloth/Qwen4-35B-A3B-GGUF 是一个图文理解模型。<br><sub>（来源：[魔搭 ModelScope 热门模型](https://www.modelscope.cn/models/unsloth/Qwen4-35B-A3B-GGUF)）</sub>
 
-**openai/codex**<br>12月16日消息，Coding agent that runs in your terminal。<br><sub>（来源：[GitHub Trending](https://github.com/openai/codex)）</sub>
+**openai/codex 发布终端运行编码智能体**<br>12月16日消息，openai/codex 是一个在终端运行的编码智能体。<br><sub>（来源：[GitHub Trending](https://github.com/openai/codex)）</sub>
 
 #### 学术前沿
 
-**OpenPhysics-Bench：测量物理前沿的自主AI研究**<br>12月16日消息，本文提出OpenPhysics-Bench基准，包含50个物理研究任务和41个开放问题，通过程序验证器评估AI代理的进展。实验显示AI代理在30个开放问题上取得突破，并产生35个新科学结果。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.18501)）</sub>
+**OpenPhysics-Bench：测量物理前沿的自主AI研究**<br>12月16日消息，该基准包含50个物理研究任务和41个开放问题，通过程序验证器评估AI代理在物理领域的进展。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.18501)）</sub>
 
-**基于Fisher-Hessian的混合格式量化**<br>12月16日消息，针对大语言模型参数规模大难以部署的问题，提出FH-MFQ框架，在通道级自适应选择量化格式。实验表明该方法在LLaMA-2和LLaMA-3上优于单一格式量化，WikiText2困惑度提升1.19。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.20546)）</sub>
+**FH-MFQ：基于Fisher-Hessian的混合格式量化**<br>12月16日消息，该方法在通道级自适应选择量化格式，在LLaMA-2和LLaMA-3上优于单一格式量化。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.20546)）</sub>
 
-**Orpheus-3B在塔吉克语语音合成中的微调**<br>12月16日消息，通过微调Orpheus-3B模型实现塔吉克语语音合成，在5.79小时朗读语音上训练。在训练句子上达到15.91%词错误率，在FLEURS测试集上达到62.53%词错误率。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.20173)）</sub>
+**Orpheus-3B在塔吉克语语音合成中的微调**<br>12月16日消息，通过微调Orpheus-3B模型实现塔吉克语语音合成，在训练句子上达到15.91%词错误率。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.20173)）</sub>
 
-**Irodori-TTS v5技术报告**<br>12月16日消息，Irodori-TTS v5是开放日语语音合成模型，支持零样本语音克隆和风格控制。在Joyo Kanji Yomi基准上达到95.1%阅读准确率，并发布MeanFlow蒸馏模型。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.20156)）</sub>
+**Irodori-TTS v5技术报告**<br>12月16日消息，该模型支持零样本语音克隆和风格控制，在Joyo Kanji Yomi基准上达到95.1%阅读准确率。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.20156)）</sub>
 
 ### 活动预告
 
@@ -115,7 +115,7 @@
 
 **NAACL 2027 论文截稿**<br>12月24日，The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。<br><sub>（来源：[会议官网](https://2027.naacl.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月15日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-16 16:56（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月15日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-16 17:39（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 9 期 · 12.07–12.13
 

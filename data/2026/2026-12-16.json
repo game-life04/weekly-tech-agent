@@ -885,7 +885,8 @@
     "downloads": 3296740.0
    },
    "extra": {
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "78d3cc3fb77b",
    "score": 6.75,
@@ -911,7 +912,8 @@
    },
    "extra": {
     "language": "Rust",
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "9b297b2e85b5",
    "score": 6.64,
@@ -1111,13 +1113,13 @@
   "start": "2026-12-16",
   "end": "2026-12-16",
   "title": "Google DeepMind 推出 Lyria 4 音乐模型",
-  "generated_at": "2026-12-16T08:56:58Z",
+  "generated_at": "2026-12-16T09:39:33Z",
   "models": [
    "glm-4.7-flash"
   ],
   "prompt": "4f7b2f10",
-  "tries": 2,
-  "pending": 12,
+  "tries": 3,
+  "pending": 0,
   "club_period": {
    "start": "2026-12-15",
    "end": "2026-12-15"
@@ -1205,7 +1207,7 @@
    },
    {
     "cat": "opensource",
-    "headline": "walidboulanouar/freefall",
+    "headline": "freefall 发布 macOS 语音+屏幕智能体",
     "when": "12月16日消息",
     "date": "2026-12-16",
     "body": "freefall 是 macOS 上可与任意模型配合使用的语音+屏幕智能体，是 OpenAI Skydive 的开源替代方案。",
@@ -1216,43 +1218,43 @@
    },
    {
     "cat": "opensource",
-    "headline": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "headline": "Ideogram-4.6-dev-Comfy 发布图像编辑模型",
     "when": "12月16日消息",
     "date": "2026-12-16",
-    "body": "图像编辑模型，许可证 other。",
+    "body": "ideogram-ai/Ideogram-4.6-dev-Comfy 是一个图像编辑模型。",
     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
     "via": "Hugging Face 热门模型",
     "id": "6745ebec11aa",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "unsloth/Qwen4-35B-A3B-GGUF",
+    "headline": "unsloth/Qwen4-35B-A3B-GGUF 发布图文理解模型",
     "when": "12月16日消息",
     "date": "2026-12-16",
-    "body": "图文理解模型。",
+    "body": "unsloth/Qwen4-35B-A3B-GGUF 是一个图文理解模型。",
     "url": "https://www.modelscope.cn/models/unsloth/Qwen4-35B-A3B-GGUF",
     "via": "魔搭 ModelScope 热门模型",
     "id": "78d3cc3fb77b",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "openai/codex",
+    "headline": "openai/codex 发布终端运行编码智能体",
     "when": "12月16日消息",
     "date": "2026-12-16",
-    "body": "Coding agent that runs in your terminal。",
+    "body": "openai/codex 是一个在终端运行的编码智能体。",
     "url": "https://github.com/openai/codex",
     "via": "GitHub Trending",
     "id": "9b297b2e85b5",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
     "headline": "OpenPhysics-Bench：测量物理前沿的自主AI研究",
     "when": "12月16日消息",
     "date": "2026-12-16",
-    "body": "本文提出OpenPhysics-Bench基准，包含50个物理研究任务和41个开放问题，通过程序验证器评估AI代理的进展。实验显示AI代理在30个开放问题上取得突破，并产生35个新科学结果。",
+    "body": "该基准包含50个物理研究任务和41个开放问题，通过程序验证器评估AI代理在物理领域的进展。",
     "url": "https://arxiv.org/abs/2612.18501",
     "via": "Hugging Face 热门论文",
     "id": "ff4f743aab54",
@@ -1260,10 +1262,10 @@
    },
    {
     "cat": "papers",
-    "headline": "基于Fisher-Hessian的混合格式量化",
+    "headline": "FH-MFQ：基于Fisher-Hessian的混合格式量化",
     "when": "12月16日消息",
     "date": "2026-12-16",
-    "body": "针对大语言模型参数规模大难以部署的问题，提出FH-MFQ框架，在通道级自适应选择量化格式。实验表明该方法在LLaMA-2和LLaMA-3上优于单一格式量化，WikiText2困惑度提升1.19。",
+    "body": "该方法在通道级自适应选择量化格式，在LLaMA-2和LLaMA-3上优于单一格式量化。",
     "url": "https://arxiv.org/abs/2612.20546",
     "via": "arXiv · 高效推理",
     "id": "fc52e946f9c2",
@@ -1274,7 +1276,7 @@
     "headline": "Orpheus-3B在塔吉克语语音合成中的微调",
     "when": "12月16日消息",
     "date": "2026-12-16",
-    "body": "通过微调Orpheus-3B模型实现塔吉克语语音合成，在5.79小时朗读语音上训练。在训练句子上达到15.91%词错误率，在FLEURS测试集上达到62.53%词错误率。",
+    "body": "通过微调Orpheus-3B模型实现塔吉克语语音合成，在训练句子上达到15.91%词错误率。",
     "url": "https://arxiv.org/abs/2612.20173",
     "via": "arXiv · 语音",
     "id": "6b3ae57bd719",
@@ -1285,7 +1287,7 @@
     "headline": "Irodori-TTS v5技术报告",
     "when": "12月16日消息",
     "date": "2026-12-16",
-    "body": "Irodori-TTS v5是开放日语语音合成模型，支持零样本语音克隆和风格控制。在Joyo Kanji Yomi基准上达到95.1%阅读准确率，并发布MeanFlow蒸馏模型。",
+    "body": "该模型支持零样本语音克隆和风格控制，在Joyo Kanji Yomi基准上达到95.1%阅读准确率。",
     "url": "https://arxiv.org/abs/2612.20156",
     "via": "arXiv · 语音",
     "id": "e9def60a688e",
@@ -1359,11 +1361,29 @@
     "headline": "",
     "body": ""
    },
+   "9d341224c843": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "DeepSeek-v4.1-Flash-1214 是一个 763B 参数的图像-文本到文本模型，性能与更大规模的开源模型相当。"
+   },
+   "f312a35f1ccb": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "年轻观众对 AI 生成内容失去兴趣",
+    "body": "资料未提及人工智能或开源相关内容。"
+   },
    "e80cf83ca20a": {
     "v": "4f7b2f10",
     "cat": "opensource",
     "headline": "OpenAI 推出 Skydive 语音操控功能",
     "body": "OpenAI 为 Mac 版 ChatGPT 推出 Skydive，用户可通过语音指令实时操控电脑，反应速度快 17 倍。"
+   },
+   "fabc7d36dd96": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "freefall 发布 macOS 语音+屏幕智能体",
+    "body": "freefall 是 macOS 上可与任意模型配合使用的语音+屏幕智能体，是 OpenAI Skydive 的开源替代方案。"
    },
    "7a8de0ac4081": {
     "v": "4f7b2f10",
@@ -1376,6 +1396,60 @@
     "cat": "skip",
     "headline": "",
     "body": ""
+   },
+   "6745ebec11aa": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Ideogram-4.6-dev-Comfy 发布图像编辑模型",
+    "body": "ideogram-ai/Ideogram-4.6-dev-Comfy 是一个图像编辑模型。"
+   },
+   "78d3cc3fb77b": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "unsloth/Qwen4-35B-A3B-GGUF 发布图文理解模型",
+    "body": "unsloth/Qwen4-35B-A3B-GGUF 是一个图文理解模型。"
+   },
+   "9b297b2e85b5": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "openai/codex 发布终端运行编码智能体",
+    "body": "openai/codex 是一个在终端运行的编码智能体。"
+   },
+   "6b87ecb58703": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "该项目提供从编写和评估提示到指导编码智能体的实用指南，包含规范、项目指令和代码审查功能。"
+   },
+   "ff4f743aab54": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OpenPhysics-Bench：测量物理前沿的自主AI研究",
+    "body": "该基准包含50个物理研究任务和41个开放问题，通过程序验证器评估AI代理在物理领域的进展。"
+   },
+   "fc52e946f9c2": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "FH-MFQ：基于Fisher-Hessian的混合格式量化",
+    "body": "该方法在通道级自适应选择量化格式，在LLaMA-2和LLaMA-3上优于单一格式量化。"
+   },
+   "6b3ae57bd719": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Orpheus-3B在塔吉克语语音合成中的微调",
+    "body": "通过微调Orpheus-3B模型实现塔吉克语语音合成，在训练句子上达到15.91%词错误率。"
+   },
+   "e9def60a688e": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Irodori-TTS v5技术报告",
+    "body": "该模型支持零样本语音克隆和风格控制，在Joyo Kanji Yomi基准上达到95.1%阅读准确率。"
+   },
+   "9c5afe58b014": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "ScaleShift：加速NVFP4 KV缓存解码注意力",
+    "body": "该方法重构计算流程以消除量化路径，在B200上加速解码注意力1.50倍。"
    }
   }
  }
