@@ -939,13 +939,18 @@
    "extra": {
     "language": "Python",
     "age_days": 4,
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "6b87ecb58703",
    "score": 6.64,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "提供从编写和评估提示词到指导编码智能体的实用指南。",
+   "tags": [
+    "开源工具",
+    "智能体",
+    "提示工程"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -1113,7 +1118,7 @@
   "start": "2026-12-16",
   "end": "2026-12-16",
   "title": "Google DeepMind 推出 Lyria 4 音乐模型",
-  "generated_at": "2026-12-16T09:39:33Z",
+  "generated_at": "2026-12-16T12:23:20Z",
   "models": [
    "glm-4.7-flash"
   ],
