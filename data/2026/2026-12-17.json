@@ -1133,13 +1133,13 @@
   "start": "2026-12-17",
   "end": "2026-12-17",
   "title": "AI在CT报告生成上表现不佳",
-  "generated_at": "2026-12-17T01:57:53Z",
+  "generated_at": "2026-12-17T07:17:03Z",
   "models": [
    "glm-4.7-flash"
   ],
   "prompt": "4f7b2f10",
-  "tries": 1,
-  "pending": 6,
+  "tries": 2,
+  "pending": 1,
   "club_period": {
    "start": "2026-12-16",
    "end": "2026-12-16"
@@ -1227,17 +1227,6 @@
    },
    {
     "cat": "overseas",
-    "headline": "GPT-6.3：重写论文并粉碎心智",
-    "when": "12月16日",
-    "date": "2026-12-16",
-    "body": "GPT-6.3 在 20 分钟内重写四份文档，若遗漏部分会发生什么？",
-    "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-    "via": "Latent Space",
-    "id": "d5f273581f93",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
     "headline": "OpenAI发布自研Jalapeño芯片",
     "when": "12月17日",
     "date": "2026-12-17",
@@ -1260,7 +1249,7 @@
    },
    {
     "cat": "opensource",
-    "headline": "Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Infe…",
+    "headline": "vLLM 多节点推理扩展 Kimi K3.1 Pro 性能",
     "when": "12月16日",
     "date": "2026-12-16",
     "body": "vLLM 多节点推理在 AMD Instinct MI355X 上将 Kimi K3.1 Pro 扩展至 63.1M tok/$ 和 335 tok/s/user。",
@@ -1271,7 +1260,7 @@
    },
    {
     "cat": "opensource",
-    "headline": "How we built raven-1 to evaluate million-token agent trajectories",
+    "headline": "raven-1：低成本评估百万token智能体轨迹",
     "when": "12月17日",
     "date": "2026-12-17",
     "body": "raven-1 将 70M 参数投影模型与剪枝混合专家决策模型配对，低成本评估长达 5M token 的智能体轨迹。",
@@ -1431,6 +1420,24 @@
     "headline": "国产开源2B模型集成全模态交互",
     "body": "国产开源2B模型将全模态交互能力集成到百元开发板上，突破实时智能的算力下限。"
    },
+   "d5f273581f93": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "b2c1babea039": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "raven-1：低成本评估百万token智能体轨迹",
+    "body": "raven-1 将 70M 参数投影模型与剪枝混合专家决策模型配对，低成本评估长达 5M token 的智能体轨迹。"
+   },
+   "9f7d7cce3d2a": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "vLLM 多节点推理扩展 Kimi K3.1 Pro 性能",
+    "body": "vLLM 多节点推理在 AMD Instinct MI355X 上将 Kimi K3.1 Pro 扩展至 63.1M tok/$ 和 335 tok/s/user。"
+   },
    "4c1291122f3d": {
     "v": "4f7b2f10",
     "cat": "opensource",
@@ -1449,11 +1456,23 @@
     "headline": "icodehq/icode-dive 发布",
     "body": "icode-dive是OpenAI Skydive的开源替代品，支持本地语音优先的计算机操作。"
    },
+   "9a749f03363c": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "英伟达开源表格语言预测模型 Kumo-Labs TLP",
+    "body": "Kumo-Labs TLP 能理解表外知识，帮助模型判断交易风险。"
+   },
    "d37dfdd34bc5": {
     "v": "4f7b2f10",
     "cat": "opensource",
     "headline": "EschatiaLabs/localdive 发布",
     "body": "localdive是OpenAI Skydive的本地开源替代品，支持Mac、Windows和Linux的音频计算机操作。"
+   },
+   "dce5204ddb81": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "google/adk-python 发布 2.17.0 版本",
+    "body": "google/adk-python v2.17.0 扩展分类器能力，支持多问题路由和 Vertex AI Decisions API。"
    },
    "81097b1bd533": {
     "v": "4f7b2f10",
