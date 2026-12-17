@@ -459,13 +459,18 @@
     "discussion": "https://news.ycombinator.com/item?id=50917761",
     "llm_score": 9.0,
     "excerpt_tried": true,
-    "evidence": "Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major clinical error. It’s been ten years since Geoffrey Hinton famously told the world we should stop training radiologists, and almost every week someone still messages me or asks in conversation whether AI is about to put us out of a job. With headlines constantly claiming AI now matches or beats doctors on medical scans, it’s easy to see why people assume autonomous reporting is just around the corner. Yet when you actually talk to working radiologists, the feel is that it’s still really off the mark. To be honest, I’m not anti-AI at all – in fact, I use it every day and spend a lot of my spare time building clinical tools. When I ask fron…"
+    "evidence": "Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major clinical error. It’s been ten years since Geoffrey Hinton famously told the world we should stop training radiologists, and almost every week someone still messages me or asks in conversation whether AI is about to put us out of a job. With headlines constantly claiming AI now matches or beats doctors on medical scans, it’s easy to see why people assume autonomous reporting is just around the corner. Yet when you actually talk to working radiologists, the feel is that it’s still really off the mark. To be honest, I’m not anti-AI at all – in fact, I use it every day and spend a lot of my spare time building clinical tools. When I ask fron…",
+    "llm_done": true
    },
    "id": "1e5d37b4eb06",
    "score": 8.77,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "AI在CT报告生成上表现不佳",
+   "summary_zh": "最强模型在70份胸部和腹部CT报告中仅生成13份无重大临床错误的报告，AI尚未能取代放射科医生。",
+   "tags": [
+    "医疗AI",
+    "评测",
+    "行业动态"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -486,13 +491,17 @@
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=50914441",
     "excerpt_tried": true,
-    "evidence": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons. The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX , an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusi…"
+    "evidence": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons. The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX , an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusi…",
+    "llm_done": true
    },
    "id": "4f2b7baaa49c",
    "score": 8.27,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "AI攻击工具加剧技术债务风险",
+   "summary_zh": "基于AI的攻击平台让网络犯罪分子能快速找到企业信息安全隐患，导致近期数据泄露和系统故障频发。",
+   "tags": [
+    "安全",
+    "行业动态"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -513,13 +522,17 @@
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=50913048",
     "excerpt_tried": true,
-    "evidence": "Knowledge is not contraband. Code is expression. The freedom to learn, create, and innovate is fundamental to a free society. We, the undersigned citizens, researchers, engineers, educators, entrepreneurs, students, and organizations, call upon Congress to protect open source and open-weight artificial intelligence, defend constitutional freedoms, and preserve America's competitive and innovative AI ecosystem. An accelerating wave of AI legislation threatens to reshape who can develop, access, and distribute artificial intelligence. The Ban Artificial Superintelligence Act, SAFE AI Act, MONITOR Act, RSI Safety Act, semiconductor export restrictions, Remote Access Security Act, and recent Department of Commerce regulations collectively raise serious concerns about scientific freedom, compe…"
+    "evidence": "Knowledge is not contraband. Code is expression. The freedom to learn, create, and innovate is fundamental to a free society. We, the undersigned citizens, researchers, engineers, educators, entrepreneurs, students, and organizations, call upon Congress to protect open source and open-weight artificial intelligence, defend constitutional freedoms, and preserve America's competitive and innovative AI ecosystem. An accelerating wave of AI legislation threatens to reshape who can develop, access, and distribute artificial intelligence. The Ban Artificial Superintelligence Act, SAFE AI Act, MONITOR Act, RSI Safety Act, semiconductor export restrictions, Remote Access Security Act, and recent Department of Commerce regulations collectively raise serious concerns about scientific freedom, compe…",
+    "llm_done": true
    },
    "id": "919eb5115e35",
    "score": 8.21,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "呼吁国会保护开源和开放权重AI",
+   "summary_zh": "签署者呼吁国会立法保护开源和开放权重AI，以维护美国AI生态系统的竞争力和创新自由。",
+   "tags": [
+    "政策",
+    "开源"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -540,13 +553,17 @@
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=50911482",
     "excerpt_tried": true,
-    "evidence": "Google releases Gemini Decision 2, delivering faster multimodal routing, lower latency, and 256K context support. See what's new. Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support. It’s faster than Gemini Decision 1, at the same $0.10 per 1M input tokens. Available now in Google AI Studio and Gemini for business. We're releasing Gemini Decision 2, our latest decision model that delivers faster speeds and higher accuracy across native multimodal and long-context tasks. It lets you score text, images, audio, and video in milliseconds to answer complex questions without output-token fees. You can try it today in Google AI Studio or in public preview with Gemini for business. Today, we're releasing Gem…"
+    "evidence": "Google releases Gemini Decision 2, delivering faster multimodal routing, lower latency, and 256K context support. See what's new. Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support. It’s faster than Gemini Decision 1, at the same $0.10 per 1M input tokens. Available now in Google AI Studio and Gemini for business. We're releasing Gemini Decision 2, our latest decision model that delivers faster speeds and higher accuracy across native multimodal and long-context tasks. It lets you score text, images, audio, and video in milliseconds to answer complex questions without output-token fees. You can try it today in Google AI Studio or in public preview with Gemini for business. Today, we're releasing Gem…",
+    "llm_done": true
    },
    "id": "660c2cc01ba3",
    "score": 8.16,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "Gemini Decision 2 发布",
+   "summary_zh": "Google发布Gemini Decision 2，提供更快的多模态路由、更低延迟和256K上下文支持，性能提升。",
+   "tags": [
+    "模型发布",
+    "多模态"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -789,7 +806,8 @@
    },
    "extra": {
     "language": "HTML",
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "4c1291122f3d",
    "score": 6.97,
@@ -815,13 +833,17 @@
    },
    "extra": {
     "language": "TypeScript",
-    "llm_score": 8.0
+    "llm_score": 8.0,
+    "llm_done": true
    },
    "id": "c201343870e4",
    "score": 6.91,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "开源工具promptfoo用于测试提示词、智能体和RAG，支持GPT、Claude、Gemini等模型对比。",
+   "tags": [
+    "开源工具",
+    "评测"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -841,13 +863,17 @@
    "extra": {
     "language": "Go",
     "age_days": 1,
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "bcd95336b82f",
    "score": 6.9,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "icode-dive是OpenAI Skydive的开源替代品，支持本地语音优先的计算机操作。",
+   "tags": [
+    "开源工具",
+    "语音"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -893,13 +919,17 @@
    "extra": {
     "language": "Python",
     "age_days": 1,
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "d37dfdd34bc5",
    "score": 6.77,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "localdive是OpenAI Skydive的本地开源替代品，支持Mac、Windows和Linux的音频计算机操作。",
+   "tags": [
+    "开源工具",
+    "语音"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -945,13 +975,18 @@
     "upvotes": 223.0
    },
    "extra": {
-    "llm_score": 8.0
+    "llm_score": 8.0,
+    "llm_done": true
    },
    "id": "81097b1bd533",
    "score": 7.7,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "360°-JEPA：仅靠潜在预测",
+   "summary_zh": "本文提出一种仅通过潜在预测来掌握360度全景几何的方法。该方法利用物理射线对应关系，通过预测动量教师表示来适应未标记全景图。实验显示，该方法在DINOv3-L上提升了深度准确率超过10点。",
+   "tags": [
+    "视觉",
+    "几何",
+    "预训练"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -975,13 +1010,18 @@
       "https://github.com/TencentARC/JiT-World"
      ]
     ],
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "9258a0a28583",
    "score": 6.99,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "本文提出一种随用户移动而生长的智能体世界模型JiT-World。该模型结合编码智能体和流式视频模型，通过2D框连接两者。智能体按需构建3D框和NPC程序，视频模型根据2D框和相机姿态生成视频片段。",
+   "tags": [
+    "智能体",
+    "世界模型",
+    "视频生成"
+   ],
    "also_in": [
     "Hugging Face 热门论文"
    ],
@@ -1001,13 +1041,18 @@
     "upvotes": 99.0
    },
    "extra": {
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "762ff652e1f1",
    "score": 6.67,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "NexTron：前沿模型新一代训练引擎",
+   "summary_zh": "本文介绍NexTron，一种基于RAM的GPU无关训练引擎。该引擎通过分离主机RAM和GPU HBM，实现更大批次和更长上下文。在14个模型上，NexTron实现了高达54.9%的模型FLOPs利用率，显著提升了训练吞吐量。",
+   "tags": [
+    "训练引擎",
+    "MoE",
+    "推理加速"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -1031,13 +1076,18 @@
       "https://github.com/PKU-VaLuE-Lab/CoGrow"
      ]
     ],
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "b6d2309735a7",
    "score": 6.46,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "CoGrow：掌握长任务的自进化智能体框架",
+   "summary_zh": "本文提出CoGrow框架，通过闭环任务执行协同进化规划器和控制器。该框架利用执行反馈识别瓶颈阶段，并通过针对性在线强化学习改进控制器。在Minecraft等环境中，CoGrow相比最强基线实现了显著性能提升。",
+   "tags": [
+    "智能体",
+    "强化学习",
+    "长任务"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -1061,13 +1111,18 @@
       "https://github.com/facebookresearch/flex"
      ]
     ],
-    "llm_score": 6.0
+    "llm_score": 6.0,
+    "llm_done": true
    },
    "id": "bcfd28fbf209",
    "score": 6.02,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "感谢失败：从错误尝试中改进测试时搜索",
+   "summary_zh": "本文提出Failure Logit Extrapolation (FLEx)方法，通过对比独立和顺序采样生成的token级对数几率差异来改进测试时搜索。在多个基准测试中，FLEx相比独立采样提升了3.3pp，相比顺序采样提升了11.5pp。",
+   "tags": [
+    "LLM",
+    "测试时搜索",
+    "强化学习"
+   ],
    "also_in": [],
    "merged_ids": []
   }
@@ -1077,14 +1132,14 @@
   "day": "2026-12-17",
   "start": "2026-12-17",
   "end": "2026-12-17",
-  "title": "OpenAI用自家AI造辣椒芯片，最高碾压英伟达17倍！",
-  "generated_at": "2026-12-17T00:56:19Z",
+  "title": "AI在CT报告生成上表现不佳",
+  "generated_at": "2026-12-17T01:57:53Z",
   "models": [
    "glm-4.7-flash"
   ],
-  "prompt": "",
-  "tries": 0,
-  "pending": 23,
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 6,
   "club_period": {
    "start": "2026-12-16",
    "end": "2026-12-16"
@@ -1139,18 +1194,7 @@
    },
    {
     "cat": "domestic",
-    "headline": "GPT-6.3 Astra 20分钟还原碎纸机碎片",
-    "when": "12月16日",
-    "date": "2026-12-16",
-    "body": "GPT-6.3 Astra能将P-4级碎纸机碎片在20分钟内完整复原，还原出姓名、证件号等隐私细节。",
-    "url": "https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html",
-    "via": "雷峰网",
-    "id": "5f22f3eb4795",
-    "ai": true
-   },
-   {
-    "cat": "domestic",
-    "headline": "国产开源2B模型将全模态交互塞进百元开发板",
+    "headline": "国产开源2B模型集成全模态交互",
     "when": "12月17日",
     "date": "2026-12-17",
     "body": "国产开源2B模型将全模态交互能力集成到百元开发板上，突破实时智能的算力下限。",
@@ -1161,7 +1205,18 @@
    },
    {
     "cat": "overseas",
-    "headline": "Deutsche Telekom利用OpenAI实现实时通话翻译",
+    "headline": "Google发布Gemini Decision 2模型",
+    "when": "12月16日",
+    "date": "2026-12-16",
+    "body": "Google发布Gemini Decision 2，提供更快的多模态路由、更低延迟和256K上下文支持，性能提升。",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "via": "Hacker News",
+    "id": "660c2cc01ba3",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Deutsche Telekom使用OpenAI翻译",
     "when": "12月16日",
     "date": "2026-12-16",
     "body": "Deutsche Telekom使用OpenAI模型和Codex构建实时AI通话翻译功能，打破语言障碍。",
@@ -1183,10 +1238,10 @@
    },
    {
     "cat": "overseas",
-    "headline": "OpenAI用自家AI造辣椒芯片，最高碾压英伟达17倍！",
+    "headline": "OpenAI发布自研Jalapeño芯片",
     "when": "12月17日",
     "date": "2026-12-17",
-    "body": "OpenAI首颗自研芯片Jalapeño每瓦性能最高达到英伟达旗舰Vera Rubin NVL72的17倍。",
+    "body": "OpenAI发布首颗自研芯片Jalapeño，每瓦性能最高达到英伟达旗舰Vera Rubin NVL72的17倍。",
     "url": "https://aiera.com.cn/2026/12/17/other/admin/128194/openai%e7%94%a8%e8%87%aa%e5%ae%b6ai%e9%80%a0%e8%be%a3%e6%a4%92%e8%8a%af%e7%89%87%ef%bc%8c%e6%9c%80%e9%ab%98%e7%a2%be%e5%8e%8b%e8%8b%b1%e4%bc%9f%e8%be%be17%e5%80%8d%ef%bc%81/",
     "via": "新智元",
     "id": "d02e5f4c38d8",
@@ -1194,10 +1249,10 @@
    },
    {
     "cat": "overseas",
-    "headline": "Gemini Titanium：前沿网络安全模型",
+    "headline": "Google DeepMind发布Gemini Titanium",
     "when": "12月17日",
     "date": "2026-12-17",
-    "body": "Gemini Titanium是Google DeepMind推出的前沿网络安全模型，具有最先进的网络防御性能。",
+    "body": "Google DeepMind推出前沿网络安全模型Gemini Titanium，具有最先进的网络防御性能。",
     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
     "via": "Google DeepMind",
     "id": "dfe2ff371af2",
@@ -1230,77 +1285,77 @@
     "headline": "shanraisshan/claude-code-best-practice",
     "when": "12月17日消息",
     "date": "2026-12-17",
-    "body": "from vibe coding to agentic engineering - practice makes claude perfect。",
+    "body": "从vibe coding到agentic engineering的实践指南，帮助用户优化Claude Code的使用体验。",
     "url": "https://github.com/shanraisshan/claude-code-best-practice",
     "via": "GitHub Trending",
     "id": "4c1291122f3d",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "promptfoo/promptfoo",
+    "headline": "promptfoo 发布",
     "when": "12月17日消息",
     "date": "2026-12-17",
-    "body": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT,…",
+    "body": "promptfoo开源工具用于测试提示词、智能体和RAG，支持GPT、Claude、Gemini等模型对比。",
     "url": "https://github.com/promptfoo/promptfoo",
     "via": "GitHub Trending",
     "id": "c201343870e4",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "icodehq/icode-dive",
+    "headline": "icodehq/icode-dive 发布",
     "when": "12月17日消息",
     "date": "2026-12-17",
-    "body": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Co…",
+    "body": "icode-dive是OpenAI Skydive的开源替代品，支持本地语音优先的计算机操作。",
     "url": "https://github.com/icodehq/icode-dive",
     "via": "GitHub 新项目",
     "id": "bcd95336b82f",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
     "headline": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
     "when": "12月15日",
     "date": "2026-12-15",
-    "body": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must cre…",
+    "body": "本文提出一种随用户移动而生长的智能体世界模型JiT-World。该模型结合编码智能体和流式视频模型，通过2D框连接两者。智能体按需构建3D框和NPC程序，视频模型根据2D框和相机姿态生成视频片段。",
     "url": "https://arxiv.org/abs/2612.22951",
     "via": "arXiv · 智能体",
     "id": "9258a0a28583",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "360°-JEPA: Latent Prediction Is All You Need",
+    "headline": "AI在CT报告生成上表现不佳",
+    "when": "12月16日",
+    "date": "2026-12-16",
+    "body": "最强模型在70份胸部和腹部CT报告中仅生成13份无重大临床错误的报告，AI尚未能取代放射科医生。",
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+    "via": "Hacker News",
+    "id": "1e5d37b4eb06",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "360°-JEPA：仅靠潜在预测",
     "when": "12月17日消息",
     "date": "2026-12-17",
-    "body": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3…",
+    "body": "本文提出一种仅通过潜在预测来掌握360度全景几何的方法。该方法利用物理射线对应关系，通过预测动量教师表示来适应未标记全景图。实验显示，该方法在DINOv3-L上提升了深度准确率超过10点。",
     "url": "https://arxiv.org/abs/2612.22573",
     "via": "Hugging Face 热门论文",
     "id": "81097b1bd533",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "NexTron: Next-Generation Training Engine for Frontier Models",
+    "headline": "CoGrow：掌握长任务的自进化智能体框架",
     "when": "12月17日消息",
     "date": "2026-12-17",
-    "body": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Lab…",
-    "url": "https://arxiv.org/abs/2612.20313",
-    "via": "Hugging Face 热门论文",
-    "id": "762ff652e1f1",
-    "ai": false
-   },
-   {
-    "cat": "papers",
-    "headline": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
-    "when": "12月17日消息",
-    "date": "2026-12-17",
-    "body": "To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model…",
+    "body": "本文提出CoGrow框架，通过闭环任务执行协同进化规划器和控制器。该框架利用执行反馈识别瓶颈阶段，并通过针对性在线强化学习改进控制器。在Minecraft等环境中，CoGrow相比最强基线实现了显著性能提升。",
     "url": "https://arxiv.org/abs/2612.18192",
     "via": "arXiv · 智能体",
     "id": "b6d2309735a7",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "events",
@@ -1321,6 +1376,109 @@
     "via": "会议官网"
    }
   ],
-  "written": {}
+  "written": {
+   "1e5d37b4eb06": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "4f2b7baaa49c": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "AI攻击工具加剧技术债务风险",
+    "body": "基于AI的攻击平台让网络犯罪分子能快速找到企业信息安全隐患，导致近期数据泄露和系统故障频发。"
+   },
+   "919eb5115e35": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "呼吁国会保护开源和开放权重AI",
+    "body": "签署者呼吁国会立法保护开源和开放权重AI，以维护美国AI生态系统的竞争力和创新自由。"
+   },
+   "660c2cc01ba3": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "Google发布Gemini Decision 2模型",
+    "body": "Google发布Gemini Decision 2，提供更快的多模态路由、更低延迟和256K上下文支持，性能提升。"
+   },
+   "d02e5f4c38d8": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "OpenAI发布自研Jalapeño芯片",
+    "body": "OpenAI发布首颗自研芯片Jalapeño，每瓦性能最高达到英伟达旗舰Vera Rubin NVL72的17倍。"
+   },
+   "dfe2ff371af2": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "Google DeepMind发布Gemini Titanium",
+    "body": "Google DeepMind推出前沿网络安全模型Gemini Titanium，具有最先进的网络防御性能。"
+   },
+   "5f22f3eb4795": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "GPT-6.3 Astra还原碎纸机碎片",
+    "body": "GPT-6.3 Astra能将P-4级碎纸机碎片在20分钟内完整复原，还原出姓名、证件号等隐私细节。"
+   },
+   "5f7735c12dad": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "Deutsche Telekom使用OpenAI翻译",
+    "body": "Deutsche Telekom使用OpenAI模型和Codex构建实时AI通话翻译功能，打破语言障碍。"
+   },
+   "6084030fc161": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "国产开源2B模型集成全模态交互",
+    "body": "国产开源2B模型将全模态交互能力集成到百元开发板上，突破实时智能的算力下限。"
+   },
+   "4c1291122f3d": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "从vibe coding到agentic engineering的实践指南，帮助用户优化Claude Code的使用体验。"
+   },
+   "c201343870e4": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "promptfoo 发布",
+    "body": "promptfoo开源工具用于测试提示词、智能体和RAG，支持GPT、Claude、Gemini等模型对比。"
+   },
+   "bcd95336b82f": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "icodehq/icode-dive 发布",
+    "body": "icode-dive是OpenAI Skydive的开源替代品，支持本地语音优先的计算机操作。"
+   },
+   "d37dfdd34bc5": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "EschatiaLabs/localdive 发布",
+    "body": "localdive是OpenAI Skydive的本地开源替代品，支持Mac、Windows和Linux的音频计算机操作。"
+   },
+   "81097b1bd533": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "9258a0a28583": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "762ff652e1f1": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "bcfd28fbf209": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "FLEx改进测试时搜索方法",
+    "body": "FLEx方法通过对比独立和顺序采样生成的token级对数几率差异来改进测试时搜索，在多个基准测试中提升了3.3pp。"
+   }
+  }
  }
 }

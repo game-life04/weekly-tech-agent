@@ -30,20 +30,20 @@
 3. OpenAtomClub 合并 2 个 PR
 
 【国内动态】
-4. GPT-6.3 Astra 20分钟还原碎纸机碎片
-→ GPT-6.3 Astra能将P-4级碎纸机碎片在20分钟内完整复原，还原出姓名、证件号等隐私细节。
-5. 国产开源2B模型将全模态交互塞进百元开发板
+4. 国产开源2B模型集成全模态交互
 → 国产开源2B模型将全模态交互能力集成到百元开发板上，突破实时智能的算力下限。
 
 【海外动态】
-6. Deutsche Telekom利用OpenAI实现实时通话翻译
+5. Google发布Gemini Decision 2模型
+→ Google发布Gemini Decision 2，提供更快的多模态路由、更低延迟和256K上下文支持，性能提升。
+6. Deutsche Telekom使用OpenAI翻译
 → Deutsche Telekom使用OpenAI模型和Codex构建实时AI通话翻译功能，打破语言障碍。
 7. GPT-6.3：重写论文并粉碎心智
 → GPT-6.3 在 20 分钟内重写四份文档，若遗漏部分会发生什么？
-8. OpenAI用自家AI造辣椒芯片，最高碾压英伟达17倍！
-→ OpenAI首颗自研芯片Jalapeño每瓦性能最高达到英伟达旗舰Vera Rubin NVL72的17倍。
-9. Gemini Titanium：前沿网络安全模型
-→ Gemini Titanium是Google DeepMind推出的前沿网络安全模型，具有最先进的网络防御性能。
+8. OpenAI发布自研Jalapeño芯片
+→ OpenAI发布首颗自研芯片Jalapeño，每瓦性能最高达到英伟达旗舰Vera Rubin NVL72的17倍。
+9. Google DeepMind发布Gemini Titanium
+→ Google DeepMind推出前沿网络安全模型Gemini Titanium，具有最先进的网络防御性能。
 
 【开源项目】
 10. Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Infe…
@@ -51,21 +51,21 @@
 11. How we built raven-1 to evaluate million-token agent trajectories
 → raven-1 将 70M 参数投影模型与剪枝混合专家决策模型配对，低成本评估长达 5M token 的智能体轨迹。
 12. shanraisshan/claude-code-best-practice
-→ from vibe coding to agentic engineering - practice makes claude perfect。
-13. promptfoo/promptfoo
-→ Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT,…
-14. icodehq/icode-dive
-→ Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Co…
+→ 从vibe coding到agentic engineering的实践指南，帮助用户优化Claude Code的使用体验。
+13. promptfoo 发布
+→ promptfoo开源工具用于测试提示词、智能体和RAG，支持GPT、Claude、Gemini等模型对比。
+14. icodehq/icode-dive 发布
+→ icode-dive是OpenAI Skydive的开源替代品，支持本地语音优先的计算机操作。
 
 【学术前沿】
 15. Just-in-Time Worlds: An Agentic World Model That Grows Where You Go
-→ We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must cre…
-16. 360°-JEPA: Latent Prediction Is All You Need
-→ Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3…
-17. NexTron: Next-Generation Training Engine for Frontier Models
-→ The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Lab…
-18. CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks
-→ To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model…
+→ 本文提出一种随用户移动而生长的智能体世界模型JiT-World。该模型结合编码智能体和流式视频模型，通过2D框连接两者。智能体按需构建3D框和NPC程序，视频模型根据2D框和相机姿态生成视频片段。
+16. AI在CT报告生成上表现不佳
+→ 最强模型在70份胸部和腹部CT报告中仅生成13份无重大临床错误的报告，AI尚未能取代放射科医生。
+17. 360°-JEPA：仅靠潜在预测
+→ 本文提出一种仅通过潜在预测来掌握360度全景几何的方法。该方法利用物理射线对应关系，通过预测动量教师表示来适应未标记全景图。实验显示，该方法在DINOv3-L上提升了深度准确率超过10点。
+18. CoGrow：掌握长任务的自进化智能体框架
+→ 本文提出CoGrow框架，通过闭环任务执行协同进化规划器和控制器。该框架利用执行反馈识别瓶颈阶段，并通过针对性在线强化学习改进控制器。在Minecraft等环境中，CoGrow相比最强基线实现了显著性能提升。
 
 【活动预告】
 · 12月24日 COLING 2027 论文截稿
@@ -89,19 +89,19 @@
 
 #### 国内动态
 
-**GPT-6.3 Astra 20分钟还原碎纸机碎片**<br>12月16日，GPT-6.3 Astra能将P-4级碎纸机碎片在20分钟内完整复原，还原出姓名、证件号等隐私细节。<br><sub>（来源：[雷峰网](https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html)）</sub>
-
-**国产开源2B模型将全模态交互塞进百元开发板**<br>12月17日，国产开源2B模型将全模态交互能力集成到百元开发板上，突破实时智能的算力下限。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/12/17/other/admin/128166/chatgpt-skydive%e6%9c%88%e8%b4%b9500%e5%88%80%e5%8f%aa%e5%a4%9f%e7%94%a82-7%e5%b0%8f%e6%97%b6%ef%bc%9f%e5%9b%bd%e4%ba%a7%e5%bc%80%e6%ba%902b%e6%8a%8a%e5%85%a8%e6%a8%a1%e6%80%81%e4%ba%a4%e4%ba%92/)）</sub>
+**国产开源2B模型集成全模态交互**<br>12月17日，国产开源2B模型将全模态交互能力集成到百元开发板上，突破实时智能的算力下限。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/12/17/other/admin/128166/chatgpt-skydive%e6%9c%88%e8%b4%b9500%e5%88%80%e5%8f%aa%e5%a4%9f%e7%94%a82-7%e5%b0%8f%e6%97%b6%ef%bc%9f%e5%9b%bd%e4%ba%a7%e5%bc%80%e6%ba%902b%e6%8a%8a%e5%85%a8%e6%a8%a1%e6%80%81%e4%ba%a4%e4%ba%92/)）</sub>
 
 #### 海外动态
 
-**Deutsche Telekom利用OpenAI实现实时通话翻译**<br>12月16日，Deutsche Telekom使用OpenAI模型和Codex构建实时AI通话翻译功能，打破语言障碍。<br><sub>（来源：[OpenAI](https://openai.com/business/customer-stories/deutsche-telekom-iaw)）</sub>
+**Google发布Gemini Decision 2模型**<br>12月16日，Google发布Gemini Decision 2，提供更快的多模态路由、更低延迟和256K上下文支持，性能提升。<br><sub>（来源：[Hacker News](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)）</sub>
+
+**Deutsche Telekom使用OpenAI翻译**<br>12月16日，Deutsche Telekom使用OpenAI模型和Codex构建实时AI通话翻译功能，打破语言障碍。<br><sub>（来源：[OpenAI](https://openai.com/business/customer-stories/deutsche-telekom-iaw)）</sub>
 
 **GPT-6.3：重写论文并粉碎心智**<br>12月16日，GPT-6.3 在 20 分钟内重写四份文档，若遗漏部分会发生什么？<br><sub>（来源：[Latent Space](https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/)）</sub>
 
-**OpenAI用自家AI造辣椒芯片，最高碾压英伟达17倍！**<br>12月17日，OpenAI首颗自研芯片Jalapeño每瓦性能最高达到英伟达旗舰Vera Rubin NVL72的17倍。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/12/17/other/admin/128194/openai%e7%94%a8%e8%87%aa%e5%ae%b6ai%e9%80%a0%e8%be%a3%e6%a4%92%e8%8a%af%e7%89%87%ef%bc%8c%e6%9c%80%e9%ab%98%e7%a2%be%e5%8e%8b%e8%8b%b1%e4%bc%9f%e8%be%be17%e5%80%8d%ef%bc%81/)）</sub>
+**OpenAI发布自研Jalapeño芯片**<br>12月17日，OpenAI发布首颗自研芯片Jalapeño，每瓦性能最高达到英伟达旗舰Vera Rubin NVL72的17倍。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/12/17/other/admin/128194/openai%e7%94%a8%e8%87%aa%e5%ae%b6ai%e9%80%a0%e8%be%a3%e6%a4%92%e8%8a%af%e7%89%87%ef%bc%8c%e6%9c%80%e9%ab%98%e7%a2%be%e5%8e%8b%e8%8b%b1%e4%bc%9f%e8%be%be17%e5%80%8d%ef%bc%81/)）</sub>
 
-**Gemini Titanium：前沿网络安全模型**<br>12月17日，Gemini Titanium是Google DeepMind推出的前沿网络安全模型，具有最先进的网络防御性能。<br><sub>（来源：[Google DeepMind](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)）</sub>
+**Google DeepMind发布Gemini Titanium**<br>12月17日，Google DeepMind推出前沿网络安全模型Gemini Titanium，具有最先进的网络防御性能。<br><sub>（来源：[Google DeepMind](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)）</sub>
 
 #### 开源项目
 
@@ -109,21 +109,21 @@
 
 **How we built raven-1 to evaluate million-token agent trajectories**<br>12月17日，raven-1 将 70M 参数投影模型与剪枝混合专家决策模型配对，低成本评估长达 5M token 的智能体轨迹。<br><sub>（来源：[LangChain 博客](https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories)）</sub>
 
-**shanraisshan/claude-code-best-practice**<br>12月17日消息，from vibe coding to agentic engineering - practice makes claude perfect。<br><sub>（来源：[GitHub Trending](https://github.com/shanraisshan/claude-code-best-practice)）</sub>
+**shanraisshan/claude-code-best-practice**<br>12月17日消息，从vibe coding到agentic engineering的实践指南，帮助用户优化Claude Code的使用体验。<br><sub>（来源：[GitHub Trending](https://github.com/shanraisshan/claude-code-best-practice)）</sub>
 
-**promptfoo/promptfoo**<br>12月17日消息，Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT,…<br><sub>（来源：[GitHub Trending](https://github.com/promptfoo/promptfoo)）</sub>
+**promptfoo 发布**<br>12月17日消息，promptfoo开源工具用于测试提示词、智能体和RAG，支持GPT、Claude、Gemini等模型对比。<br><sub>（来源：[GitHub Trending](https://github.com/promptfoo/promptfoo)）</sub>
 
-**icodehq/icode-dive**<br>12月17日消息，Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Co…<br><sub>（来源：[GitHub 新项目](https://github.com/icodehq/icode-dive)）</sub>
+**icodehq/icode-dive 发布**<br>12月17日消息，icode-dive是OpenAI Skydive的开源替代品，支持本地语音优先的计算机操作。<br><sub>（来源：[GitHub 新项目](https://github.com/icodehq/icode-dive)）</sub>
 
 #### 学术前沿
 
-**Just-in-Time Worlds: An Agentic World Model That Grows Where You Go**<br>12月15日，We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must cre…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.22951)）</sub>
+**Just-in-Time Worlds: An Agentic World Model That Grows Where You Go**<br>12月15日，本文提出一种随用户移动而生长的智能体世界模型JiT-World。该模型结合编码智能体和流式视频模型，通过2D框连接两者。智能体按需构建3D框和NPC程序，视频模型根据2D框和相机姿态生成视频片段。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.22951)）</sub>
 
-**360°-JEPA: Latent Prediction Is All You Need**<br>12月17日消息，Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3…<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.22573)）</sub>
+**AI在CT报告生成上表现不佳**<br>12月16日，最强模型在70份胸部和腹部CT报告中仅生成13份无重大临床错误的报告，AI尚未能取代放射科医生。<br><sub>（来源：[Hacker News](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)）</sub>
 
-**NexTron: Next-Generation Training Engine for Frontier Models**<br>12月17日消息，The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Lab…<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.20313)）</sub>
+**360°-JEPA：仅靠潜在预测**<br>12月17日消息，本文提出一种仅通过潜在预测来掌握360度全景几何的方法。该方法利用物理射线对应关系，通过预测动量教师表示来适应未标记全景图。实验显示，该方法在DINOv3-L上提升了深度准确率超过10点。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.22573)）</sub>
 
-**CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks**<br>12月17日消息，To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.18192)）</sub>
+**CoGrow：掌握长任务的自进化智能体框架**<br>12月17日消息，本文提出CoGrow框架，通过闭环任务执行协同进化规划器和控制器。该框架利用执行反馈识别瓶颈阶段，并通过针对性在线强化学习改进控制器。在Minecraft等环境中，CoGrow相比最强基线实现了显著性能提升。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.18192)）</sub>
 
 ### 活动预告
 
@@ -131,7 +131,7 @@
 
 **NAACL 2027 论文截稿**<br>12月24日，The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。<br><sub>（来源：[会议官网](https://2027.naacl.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月16日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-17 08:56（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月16日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-17 09:57（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 9 期 · 12.07–12.13
 

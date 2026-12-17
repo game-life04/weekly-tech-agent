@@ -7,20 +7,20 @@
 3. OpenAtomClub 合并 2 个 PR
 
 【国内动态】
-4. GPT-6.3 Astra 20分钟还原碎纸机碎片
-→ GPT-6.3 Astra能将P-4级碎纸机碎片在20分钟内完整复原，还原出姓名、证件号等隐私细节。
-5. 国产开源2B模型将全模态交互塞进百元开发板
+4. 国产开源2B模型集成全模态交互
 → 国产开源2B模型将全模态交互能力集成到百元开发板上，突破实时智能的算力下限。
 
 【海外动态】
-6. Deutsche Telekom利用OpenAI实现实时通话翻译
+5. Google发布Gemini Decision 2模型
+→ Google发布Gemini Decision 2，提供更快的多模态路由、更低延迟和256K上下文支持，性能提升。
+6. Deutsche Telekom使用OpenAI翻译
 → Deutsche Telekom使用OpenAI模型和Codex构建实时AI通话翻译功能，打破语言障碍。
 7. GPT-6.3：重写论文并粉碎心智
 → GPT-6.3 在 20 分钟内重写四份文档，若遗漏部分会发生什么？
-8. OpenAI用自家AI造辣椒芯片，最高碾压英伟达17倍！
-→ OpenAI首颗自研芯片Jalapeño每瓦性能最高达到英伟达旗舰Vera Rubin NVL72的17倍。
-9. Gemini Titanium：前沿网络安全模型
-→ Gemini Titanium是Google DeepMind推出的前沿网络安全模型，具有最先进的网络防御性能。
+8. OpenAI发布自研Jalapeño芯片
+→ OpenAI发布首颗自研芯片Jalapeño，每瓦性能最高达到英伟达旗舰Vera Rubin NVL72的17倍。
+9. Google DeepMind发布Gemini Titanium
+→ Google DeepMind推出前沿网络安全模型Gemini Titanium，具有最先进的网络防御性能。
 
 【开源项目】
 10. Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Infe…
@@ -28,21 +28,21 @@
 11. How we built raven-1 to evaluate million-token agent trajectories
 → raven-1 将 70M 参数投影模型与剪枝混合专家决策模型配对，低成本评估长达 5M token 的智能体轨迹。
 12. shanraisshan/claude-code-best-practice
-→ from vibe coding to agentic engineering - practice makes claude perfect。
-13. promptfoo/promptfoo
-→ Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT,…
-14. icodehq/icode-dive
-→ Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Co…
+→ 从vibe coding到agentic engineering的实践指南，帮助用户优化Claude Code的使用体验。
+13. promptfoo 发布
+→ promptfoo开源工具用于测试提示词、智能体和RAG，支持GPT、Claude、Gemini等模型对比。
+14. icodehq/icode-dive 发布
+→ icode-dive是OpenAI Skydive的开源替代品，支持本地语音优先的计算机操作。
 
 【学术前沿】
 15. Just-in-Time Worlds: An Agentic World Model That Grows Where You Go
-→ We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must cre…
-16. 360°-JEPA: Latent Prediction Is All You Need
-→ Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3…
-17. NexTron: Next-Generation Training Engine for Frontier Models
-→ The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Lab…
-18. CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks
-→ To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model…
+→ 本文提出一种随用户移动而生长的智能体世界模型JiT-World。该模型结合编码智能体和流式视频模型，通过2D框连接两者。智能体按需构建3D框和NPC程序，视频模型根据2D框和相机姿态生成视频片段。
+16. AI在CT报告生成上表现不佳
+→ 最强模型在70份胸部和腹部CT报告中仅生成13份无重大临床错误的报告，AI尚未能取代放射科医生。
+17. 360°-JEPA：仅靠潜在预测
+→ 本文提出一种仅通过潜在预测来掌握360度全景几何的方法。该方法利用物理射线对应关系，通过预测动量教师表示来适应未标记全景图。实验显示，该方法在DINOv3-L上提升了深度准确率超过10点。
+18. CoGrow：掌握长任务的自进化智能体框架
+→ 本文提出CoGrow框架，通过闭环任务执行协同进化规划器和控制器。该框架利用执行反馈识别瓶颈阶段，并通过针对性在线强化学习改进控制器。在Minecraft等环境中，CoGrow相比最强基线实现了显著性能提升。
 
 【活动预告】
 · 12月24日 COLING 2027 论文截稿
