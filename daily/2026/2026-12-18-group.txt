@@ -1,0 +1,45 @@
+【每日科技快讯】12月18日 周五
+今日 AI 与开源要闻 14 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 3 个 PR、提交 7 次
+2. pwn.hust.college 合并 1 个 PR
+3. hustmirror-cli 合并 1 个 PR
+
+【国内动态】
+4. 擎羽科技发布 36B 具身模型 Fi-1
+→ 擎羽科技发布 36B 参数具身模型 Fi-1-Preview，支持跨本体零样本泛化。
+
+【海外动态】
+5. Mistral AI 发布 NemoChonks 模型
+→ Mistral AI 发布 NemoChonks，包含 Mistral 5 Nano 和 Flash 两款超高效开源模型。
+6. Google DeepMind 发布 Gemini Live 1
+→ Google DeepMind 发布 Gemini Live 1 和 Gemini Live Duplex 1，支持实时音频和视频对话。
+
+【开源项目】
+7. llama.cpp 发布 1.2.0 版本
+→ llama.cpp v1.2.0 添加 clef-2、Cohere Transcribe 2.0 等新功能。
+8. SirilLM/siri-llm
+→ SirilLM 项目允许用户将 Siri 的通用问答和画图功能替换为自定义的大模型。
+9. lymvista/DeskDive：开源 Rust 录屏工具
+→ DeskDive 是一个开源的 ~17 MB Rust 录屏替代品，支持 Linux、Windows 和 macOS，录制延迟低于 6 ms。
+10. truefoundry/trueforge：开源智能体运行时层
+→ trueforge 是一个开源智能体运行时层，将 LLM 转化为可工作的智能体。
+
+【学术前沿】
+11. AI 动摇了数十年的有效问题解决研究
+→ NeurIPS 2026 教育专题演讲指出，AI 的训练方式与生物学、艺术和工业设计中的问题解决研究相矛盾。
+12. 开源 AI 系统解决量子物理难题
+→ 开源 AI 系统在三个月内解决 2800 多个开放问题，包括量子纠缠和 Fredkin 门等猜想。
+13. 当前关注点何在？
+→ 研究构建了 40,375 轮真实基准，测试模型预测用户关注点的能力，发现当前模型表现不佳。
+14. CAMEL Framework：智能体系统与应用的扩展
+→ CAMEL 框架基于可演化性、可扩展性等原则构建，提供模块化组件，在 30 多个基准上验证了有效性。
+
+【活动预告】
+· 12月24日 COLING 2027 论文截稿
+· 12月24日 NAACL 2027 论文截稿
+· 12月31日 ICME 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-18-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。
