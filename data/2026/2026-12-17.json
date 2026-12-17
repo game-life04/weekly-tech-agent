@@ -1,0 +1,1326 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T00:56:19Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 410,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 66,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.8
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.3
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 2.9
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.3
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.geekpark.net/rss",
+   "seconds": 0.8
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 4.5
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 20.2
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 29,
+   "error": "",
+   "seconds": 9.3
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 291,
+   "error": "",
+   "seconds": 22.8
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 17.0
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 29,
+   "error": "",
+   "seconds": 20.9
+  }
+ ],
+ "items": [
+  {
+   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-16T11:02:32Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 559.0,
+    "comments": 336.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50917761",
+    "llm_score": 9.0,
+    "excerpt_tried": true,
+    "evidence": "Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major clinical error. It’s been ten years since Geoffrey Hinton famously told the world we should stop training radiologists, and almost every week someone still messages me or asks in conversation whether AI is about to put us out of a job. With headlines constantly claiming AI now matches or beats doctors on medical scans, it’s easy to see why people assume autonomous reporting is just around the corner. Yet when you actually talk to working radiologists, the feel is that it’s still really off the mark. To be honest, I’m not anti-AI at all – in fact, I use it every day and spend a lot of my spare time building clinical tools. When I ask fron…"
+   },
+   "id": "1e5d37b4eb06",
+   "score": 8.77,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "AI attack tools are making margin calls on tech debt",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-16T03:26:39Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 500.0,
+    "comments": 288.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50914441",
+    "excerpt_tried": true,
+    "evidence": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons. The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX , an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusi…"
+   },
+   "id": "4f2b7baaa49c",
+   "score": 8.27,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "We call upon Congress to protect open source and open-weight A.I.",
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-16T00:36:57Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 1166.0,
+    "comments": 393.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50913048",
+    "excerpt_tried": true,
+    "evidence": "Knowledge is not contraband. Code is expression. The freedom to learn, create, and innovate is fundamental to a free society. We, the undersigned citizens, researchers, engineers, educators, entrepreneurs, students, and organizations, call upon Congress to protect open source and open-weight artificial intelligence, defend constitutional freedoms, and preserve America's competitive and innovative AI ecosystem. An accelerating wave of AI legislation threatens to reshape who can develop, access, and distribute artificial intelligence. The Ban Artificial Superintelligence Act, SAFE AI Act, MONITOR Act, RSI Safety Act, semiconductor export restrictions, Remote Access Security Act, and recent Department of Commerce regulations collectively raise serious concerns about scientific freedom, compe…"
+   },
+   "id": "919eb5115e35",
+   "score": 8.21,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Gemini Decision 2",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-15T22:07:20Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 607.0,
+    "comments": 179.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50911482",
+    "excerpt_tried": true,
+    "evidence": "Google releases Gemini Decision 2, delivering faster multimodal routing, lower latency, and 256K context support. See what's new. Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support. It’s faster than Gemini Decision 1, at the same $0.10 per 1M input tokens. Available now in Google AI Studio and Gemini for business. We're releasing Gemini Decision 2, our latest decision model that delivers faster speeds and higher accuracy across native multimodal and long-context tasks. It lets you score text, images, audio, and video in milliseconds to answer complex questions without output-token fees. You can try it today in Google AI Studio or in public preview with Gemini for business. Today, we're releasing Gem…"
+   },
+   "id": "660c2cc01ba3",
+   "score": 8.16,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "OpenAI用自家AI造辣椒芯片，最高碾压英伟达17倍！",
+   "url": "https://aiera.com.cn/2026/12/17/other/admin/128194/openai%e7%94%a8%e8%87%aa%e5%ae%b6ai%e9%80%a0%e8%be%a3%e6%a4%92%e8%8a%af%e7%89%87%ef%bc%8c%e6%9c%80%e9%ab%98%e7%a2%be%e5%8e%8b%e8%8b%b1%e4%bc%9f%e8%be%be17%e5%80%8d%ef%bc%81/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-17T00:04:15Z",
+   "summary": "就在今天凌晨，OpenAI首颗自研芯片Jalapeño第一次上考场，每瓦性能最高冲到英伟达最新旗舰Vera Rubin NVL72的17倍。",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "d02e5f4c38d8",
+   "score": 7.95,
+   "title_zh": "",
+   "summary_zh": "OpenAI首颗自研芯片Jalapeño每瓦性能最高达到英伟达旗舰Vera Rubin NVL72的17倍。",
+   "tags": [
+    "模型发布",
+    "芯片",
+    "性能"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google DeepMind",
+   "published": "2026-12-16T16:00:35Z",
+   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "heat": 1.0,
+   "weight": 0.85,
+   "metrics": {
+    "points": 629.0,
+    "comments": 300.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50921547",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "dfe2ff371af2",
+   "score": 7.92,
+   "title_zh": "Gemini Titanium：前沿网络安全模型",
+   "summary_zh": "Gemini Titanium是Google DeepMind推出的前沿网络安全模型，具有最先进的网络防御性能。",
+   "tags": [
+    "模型发布",
+    "网络安全",
+    "Gemini"
+   ],
+   "also_in": [
+    "Google AI",
+    "Hacker News"
+   ],
+   "merged_ids": [
+    "a08770f47ef2"
+   ]
+  },
+  {
+   "title": "碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？",
+   "url": "https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html",
+   "source": "rss",
+   "section": "news",
+   "via": "雷峰网",
+   "published": "2026-12-16T11:39:00Z",
+   "summary": "原生多模态的强大，从 “看到什么”，进化到 “还原发生了什么”。 作者丨高允毅 编辑丨岑 峰 这两天，GPT-6.3 Astra 的各类实测在全网刷屏，其中流量最高的“ AI 还原碎纸机碎片”的实验，有 2420 万播放量。 做实验的博主叫 Thijs Simonian，斯坦福计算机系毕业，曾在 OpenAI 机器人部门任职，主导过不少出圈的 AI 物理交互实验，是一个技术流。 他准备了四份完全不同的文件，一张金毛犬照片、一张美国社会安全卡、一张 W-9 税务表格、一张商业发票，然后扔进了政企处理隐私文件最常用的 P-4 级碎纸机，把所有纸屑摊在玻璃台上拍了张俯拍照，没给任何提示，直接交给 GPT-6.3 Astra 还原。 20 分钟后，四份文件被完整复原，上面的姓名、证件号码、交易金额等隐私细节全部清晰可见。Simonian 还表示，如果扫描画质够高、给模型充足的运行时间，就算用切更碎的P-5级、P-6级碎纸机，理论上也能还原碎片。 有网友放出了这套提示词，想要尝试的可以自取。 放在十几年前，这几乎是不可想象的事 2011 年 10 月，美国国防部高级研究计划局（DARPA）曾办…",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "5f22f3eb4795",
+   "score": 7.66,
+   "title_zh": "GPT-6.3 Astra 20分钟还原碎纸机碎片",
+   "summary_zh": "GPT-6.3 Astra能将P-4级碎纸机碎片在20分钟内完整复原，还原出姓名、证件号等隐私细节。",
+   "tags": [
+    "模型发布",
+    "多模态",
+    "隐私安全"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "5f7735c12dad",
+   "score": 7.64,
+   "title_zh": "Deutsche Telekom利用OpenAI实现实时通话翻译",
+   "summary_zh": "Deutsche Telekom使用OpenAI模型和Codex构建实时AI通话翻译功能，打破语言障碍。",
+   "tags": [
+    "行业动态",
+    "实时翻译",
+    "OpenAI"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "ChatGPT Skydive月费500刀只够用2.7小时？国产开源2B把全模态交互塞进百元开发板",
+   "url": "https://aiera.com.cn/2026/12/17/other/admin/128166/chatgpt-skydive%e6%9c%88%e8%b4%b9500%e5%88%80%e5%8f%aa%e5%a4%9f%e7%94%a82-7%e5%b0%8f%e6%97%b6%ef%bc%9f%e5%9b%bd%e4%ba%a7%e5%bc%80%e6%ba%902b%e6%8a%8a%e5%85%a8%e6%a8%a1%e6%80%81%e4%ba%a4%e4%ba%92/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-17T00:03:27Z",
+   "summary": "当大模型行业不断探索智能的能力上限时，边缘瞬智试图突破实时智能的算力下限。 过去两年，主流模型的主战场始终围绕「上限」展开：参数规模向上堆叠、推理深度不断拉长、榜单分数持续刷新…",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "6084030fc161",
+   "score": 7.35,
+   "title_zh": "国产开源2B模型将全模态交互塞进百元开发板",
+   "summary_zh": "国产开源2B模型将全模态交互能力集成到百元开发板上，突破实时智能的算力下限。",
+   "tags": [
+    "模型发布",
+    "边缘计算",
+    "全模态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+   "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+   "source": "rss",
+   "section": "news",
+   "via": "Latent Space",
+   "published": "2026-12-16T05:10:37Z",
+   "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "d5f273581f93",
+   "score": 7.16,
+   "title_zh": "GPT-6.3：重写论文并粉碎心智",
+   "summary_zh": "GPT-6.3 在 20 分钟内重写四份文档，若遗漏部分会发生什么？",
+   "tags": [
+    "模型发布",
+    "AI新闻"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "How we built raven-1 to evaluate million-token agent trajectories",
+   "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+   "source": "rss",
+   "section": "opensource",
+   "via": "LangChain 博客",
+   "published": "2026-12-16T20:03:54Z",
+   "summary": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
+   "heat": 0.6,
+   "weight": 0.6,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "b2c1babea039",
+   "score": 7.47,
+   "title_zh": "",
+   "summary_zh": "raven-1 将 70M 参数投影模型与剪枝混合专家决策模型配对，低成本评估长达 5M token 的智能体轨迹。",
+   "tags": [
+    "开源工具",
+    "智能体",
+    "评测"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM",
+   "url": "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x",
+   "source": "rss",
+   "section": "opensource",
+   "via": "vLLM 博客",
+   "published": "2026-12-16T00:00:00Z",
+   "summary": "Multi-node vLLM Disaggregated Inference scales Kimi K3.1 Pro on AMD Instinct MI355X to 63.1M tok/$ (+21.9%–48.4% vs. Single-Node) and 335 tok/s/user.",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "9f7d7cce3d2a",
+   "score": 7.0,
+   "title_zh": "",
+   "summary_zh": "vLLM 多节点推理在 AMD Instinct MI355X 上将 Kimi K3.1 Pro 扩展至 63.1M tok/$ 和 335 tok/s/user。",
+   "tags": [
+    "推理加速",
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "heat": 0.827,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 753.0,
+    "stars": 71300.0
+   },
+   "extra": {
+    "language": "HTML",
+    "llm_score": 7.0
+   },
+   "id": "4c1291122f3d",
+   "score": 6.97,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "promptfoo/promptfoo",
+   "url": "https://github.com/promptfoo/promptfoo",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.",
+   "heat": 0.496,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 52.0,
+    "stars": 28519.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 8.0
+   },
+   "id": "c201343870e4",
+   "score": 6.91,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "icodehq/icode-dive",
+   "url": "https://github.com/icodehq/icode-dive",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
+   "heat": 0.852,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 507.0
+   },
+   "extra": {
+    "language": "Go",
+    "age_days": 1,
+    "llm_score": 7.0
+   },
+   "id": "bcd95336b82f",
+   "score": 6.9,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "英伟达开源表格语言预测模型 Kumo-Labs TLP",
+   "url": "https://www.oschina.net/news/504351/nvidia-kumo-labs-tabular-language-prediction-model",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-16T09:56:32Z",
+   "summary": "一张表格里能挖出的信息，往往不只在数字上。 同样是给一笔新交易判风险，表格里那几个字段本身说明不了太多。真正决定判断的是表外的知识：这一列记的是什么、什么样的情况意味着可疑、银行的规则上周改过哪一条。人做这种事的时候脑子里装着这些，模型却通常只能看见表。 NVIDIA 在 12 月 15 日发布了一个叫 Kumo-Lab...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "9a749f03363c",
+   "score": 6.88,
+   "title_zh": "",
+   "summary_zh": "Kumo-Labs TLP 能理解表外知识，帮助模型判断交易风险。",
+   "tags": [
+    "模型发布",
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "EschatiaLabs/localdive",
+   "url": "https://github.com/EschatiaLabs/localdive",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks, listens, VoxCPM or a local voice talks back and language model answers. Use all four parts or only the clicker.",
+   "heat": 0.787,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 316.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 1,
+    "llm_score": 7.0
+   },
+   "id": "d37dfdd34bc5",
+   "score": 6.77,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "google/adk-python v2.17.0",
+   "url": "https://github.com/google/adk-python/releases/tag/v2.17.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-17T00:11:34Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## [2.17.0](https://github.com/google/adk-python/compare/v2.16.1...v2.17.0) (2026-12-15) ### Highlights This release expands classifier capabilities with multi-question routing and Vertex AI Decisions API support, adds full `App` export to `to_mcp_server`, enables live session context updates without reconnecting, introduces `FsspecArtifactService` signed URLs and `BaseEnvironment.release()`, hardens A2A file URI handling and OAuth2 resume validation, and cuts multi-agent late-turn overhead. * **`ClassifierNode` and `GeminiDecisionsClassifier`**: Batch multiple classification questions (including dynamic questions and custom routing) into a single `ClassifierNode` call, authenticate `GeminiDecisionsClassifier` against the Vertex AI Decisions API with IAM/ADC (`vertexai=True`), and default both backends to `gemini-decision-2`. See the [ClassifierNode unit guide](https://github.com/google/adk-python/blob/main/docs/guides/labs/classifiers/classifier_node/index.md) and [GeminiDecisionsClassifier unit guide](https://github.com/google/adk-python/blob/main/docs/guides/labs/classifiers/gemini_decisions_classifier/index.md) for more details. ([2b46f66](https://github.com/google/adk-python/commit/2b46f6625aefdc51e57531f1770572ea1f8e9c5b), [72988bf](https://github.com/google/adk-python/commit/72988bf4bbe697fc39cc78874169ae08ce1385bc), [56beb33](https://github.com/google/adk-python/commit/56beb33bbe437059b599f09a643c4af4e08825c9)) * **`to_mcp_server` and `McpToolset`**: Export full ADK…",
+    "level": "minor",
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "dce5204ddb81",
+   "score": 6.53,
+   "title_zh": "",
+   "summary_zh": "google/adk-python v2.17.0 扩展分类器能力，支持多问题路由和 Vertex AI Decisions API。",
+   "tags": [
+    "工具更新",
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "360°-JEPA: Latent Prediction Is All You Need",
+   "url": "https://arxiv.org/abs/2612.22573",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-14T00:00:00Z",
+   "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, a…",
+   "heat": 0.948,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 223.0
+   },
+   "extra": {
+    "llm_score": 8.0
+   },
+   "id": "81097b1bd533",
+   "score": 7.7,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+   "url": "https://arxiv.org/abs/2612.22951",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-14T18:59:05Z",
+   "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction,…",
+   "heat": 0.731,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 64.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/TencentARC/JiT-World"
+     ]
+    ],
+    "llm_score": 7.0
+   },
+   "id": "9258a0a28583",
+   "score": 6.99,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [
+    "Hugging Face 热门论文"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+   "url": "https://arxiv.org/abs/2612.20313",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-12T00:00:00Z",
+   "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6times the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4times that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44times the throughput of ROCm + Megatron, and 1.22--1.67times its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3times the GRPO iteration thr…",
+   "heat": 0.807,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 99.0
+   },
+   "extra": {
+    "llm_score": 7.0
+   },
+   "id": "762ff652e1f1",
+   "score": 6.67,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+   "url": "https://arxiv.org/abs/2612.18192",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-11T09:10:49Z",
+   "summary": "To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model. The planner decomposes a task into skills and invokes low-level controllers to execute them. These controllers can be specialized deep models, code programs, or tools. However, the planner's skill decomposition may not match the capabilities of its controllers. Coarse skills can be difficult to learn, while overly fine skills increase planning difficulty. To this end, we introduce CoGrow, a self-evolving framework that collaboratively evolves the planner and controller through closed-loop task execution. Specifically, the planner is formulated as an executable harness that uses a large pretrained model to organize skills, while the controller is an action policy that follows skill instructions generated by the planner. CoGrow leverages execution feedback to identify bottleneck stages and improves the controllers through targeted online reinforcement learning. When local learning plateaus and failures persist, the planner's harness is refined, and the affected controllers learn the new skills. This process allows the planner and the controller to adapt to each other and collaboratively evolve. Across long-horizon tasks on a wide spectrum of environments including Minecraft, Craftax, and RoboCasa, CoGrow achieves relative gains of 9.3%, 76.9%, and 21.4%, respectively, against the strongest baselines. We hope that our work can provide a solid step towards age…",
+   "heat": 0.596,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 29.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/PKU-VaLuE-Lab/CoGrow"
+     ]
+    ],
+    "llm_score": 7.0
+   },
+   "id": "b6d2309735a7",
+   "score": 6.46,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+   "url": "https://arxiv.org/abs/2612.21487",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-14T00:00:00Z",
+   "summary": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we observe that these two primitives have competing strengths. Independent sampling explores more diverse solutions, but cannot leverage prior failures. Sequential revision depends on prior failures, but becomes less diverse and is often trapped by failed reasoning. We systematically study four methods to combine the predictions of independent and sequential sampling strategies. We propose Failure Logit Extrapolation (FLEx), a simple, training-free, contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially. Across six math, coding, and instruction-following benchmarks, and eight models ranging from 4B to 235B parameters, FLEx improves solve@8 over independent sampling by 3.3pp and 11.5pp over sequential sampling on average. On the four mathematics benchmarks, it also increases answer diversity, measured by the fraction of unique answers, by 5.9pp; on problems that all three methods fail to solve,…",
+   "heat": 0.708,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 56.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/facebookresearch/flex"
+     ]
+    ],
+    "llm_score": 6.0
+   },
+   "id": "bcfd28fbf209",
+   "score": 6.02,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-17",
+  "start": "2026-12-17",
+  "end": "2026-12-17",
+  "title": "OpenAI用自家AI造辣椒芯片，最高碾压英伟达17倍！",
+  "generated_at": "2026-12-17T00:56:19Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "",
+  "tries": 0,
+  "pending": 23,
+  "club_period": {
+   "start": "2026-12-16",
+   "end": "2026-12-16"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 10 个 PR、提交 18 次",
+    "when": "12月16日",
+    "date": "2026-12-16",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 8 个有人参与开发，共新增 PR 4 个、合并 10 个，提交 18 次，新增代码 1692 行、删除 315 行，6 位贡献者参与，其中 1 位是第一次贡献。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "pwn.hust.college 合并 3 个 PR",
+    "when": "12月16日",
+    "date": "2026-12-16",
+    "body": "pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 2 个、合并 3 个、提交 6 次、新增代码 338 行，3 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/pwn.hust.college",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 合并 2 个 PR",
+    "when": "12月16日",
+    "date": "2026-12-16",
+    "body": "HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 1 个、合并 2 个、提交 4 次、新增代码 9 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "GPT-6.3 Astra 20分钟还原碎纸机碎片",
+    "when": "12月16日",
+    "date": "2026-12-16",
+    "body": "GPT-6.3 Astra能将P-4级碎纸机碎片在20分钟内完整复原，还原出姓名、证件号等隐私细节。",
+    "url": "https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html",
+    "via": "雷峰网",
+    "id": "5f22f3eb4795",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "国产开源2B模型将全模态交互塞进百元开发板",
+    "when": "12月17日",
+    "date": "2026-12-17",
+    "body": "国产开源2B模型将全模态交互能力集成到百元开发板上，突破实时智能的算力下限。",
+    "url": "https://aiera.com.cn/2026/12/17/other/admin/128166/chatgpt-skydive%e6%9c%88%e8%b4%b9500%e5%88%80%e5%8f%aa%e5%a4%9f%e7%94%a82-7%e5%b0%8f%e6%97%b6%ef%bc%9f%e5%9b%bd%e4%ba%a7%e5%bc%80%e6%ba%902b%e6%8a%8a%e5%85%a8%e6%a8%a1%e6%80%81%e4%ba%a4%e4%ba%92/",
+    "via": "新智元",
+    "id": "6084030fc161",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Deutsche Telekom利用OpenAI实现实时通话翻译",
+    "when": "12月16日",
+    "date": "2026-12-16",
+    "body": "Deutsche Telekom使用OpenAI模型和Codex构建实时AI通话翻译功能，打破语言障碍。",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "via": "OpenAI",
+    "id": "5f7735c12dad",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "GPT-6.3：重写论文并粉碎心智",
+    "when": "12月16日",
+    "date": "2026-12-16",
+    "body": "GPT-6.3 在 20 分钟内重写四份文档，若遗漏部分会发生什么？",
+    "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+    "via": "Latent Space",
+    "id": "d5f273581f93",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "OpenAI用自家AI造辣椒芯片，最高碾压英伟达17倍！",
+    "when": "12月17日",
+    "date": "2026-12-17",
+    "body": "OpenAI首颗自研芯片Jalapeño每瓦性能最高达到英伟达旗舰Vera Rubin NVL72的17倍。",
+    "url": "https://aiera.com.cn/2026/12/17/other/admin/128194/openai%e7%94%a8%e8%87%aa%e5%ae%b6ai%e9%80%a0%e8%be%a3%e6%a4%92%e8%8a%af%e7%89%87%ef%bc%8c%e6%9c%80%e9%ab%98%e7%a2%be%e5%8e%8b%e8%8b%b1%e4%bc%9f%e8%be%be17%e5%80%8d%ef%bc%81/",
+    "via": "新智元",
+    "id": "d02e5f4c38d8",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Gemini Titanium：前沿网络安全模型",
+    "when": "12月17日",
+    "date": "2026-12-17",
+    "body": "Gemini Titanium是Google DeepMind推出的前沿网络安全模型，具有最先进的网络防御性能。",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "via": "Google DeepMind",
+    "id": "dfe2ff371af2",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Infe…",
+    "when": "12月16日",
+    "date": "2026-12-16",
+    "body": "vLLM 多节点推理在 AMD Instinct MI355X 上将 Kimi K3.1 Pro 扩展至 63.1M tok/$ 和 335 tok/s/user。",
+    "url": "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x",
+    "via": "vLLM 博客",
+    "id": "9f7d7cce3d2a",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "How we built raven-1 to evaluate million-token agent trajectories",
+    "when": "12月17日",
+    "date": "2026-12-17",
+    "body": "raven-1 将 70M 参数投影模型与剪枝混合专家决策模型配对，低成本评估长达 5M token 的智能体轨迹。",
+    "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+    "via": "LangChain 博客",
+    "id": "b2c1babea039",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "shanraisshan/claude-code-best-practice",
+    "when": "12月17日消息",
+    "date": "2026-12-17",
+    "body": "from vibe coding to agentic engineering - practice makes claude perfect。",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "via": "GitHub Trending",
+    "id": "4c1291122f3d",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "promptfoo/promptfoo",
+    "when": "12月17日消息",
+    "date": "2026-12-17",
+    "body": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT,…",
+    "url": "https://github.com/promptfoo/promptfoo",
+    "via": "GitHub Trending",
+    "id": "c201343870e4",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "icodehq/icode-dive",
+    "when": "12月17日消息",
+    "date": "2026-12-17",
+    "body": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Co…",
+    "url": "https://github.com/icodehq/icode-dive",
+    "via": "GitHub 新项目",
+    "id": "bcd95336b82f",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "when": "12月15日",
+    "date": "2026-12-15",
+    "body": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must cre…",
+    "url": "https://arxiv.org/abs/2612.22951",
+    "via": "arXiv · 智能体",
+    "id": "9258a0a28583",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "360°-JEPA: Latent Prediction Is All You Need",
+    "when": "12月17日消息",
+    "date": "2026-12-17",
+    "body": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3…",
+    "url": "https://arxiv.org/abs/2612.22573",
+    "via": "Hugging Face 热门论文",
+    "id": "81097b1bd533",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "NexTron: Next-Generation Training Engine for Frontier Models",
+    "when": "12月17日消息",
+    "date": "2026-12-17",
+    "body": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Lab…",
+    "url": "https://arxiv.org/abs/2612.20313",
+    "via": "Hugging Face 热门论文",
+    "id": "762ff652e1f1",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+    "when": "12月17日消息",
+    "date": "2026-12-17",
+    "body": "To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model…",
+    "url": "https://arxiv.org/abs/2612.18192",
+    "via": "arXiv · 智能体",
+    "id": "b6d2309735a7",
+    "ai": false
+   },
+   {
+    "cat": "events",
+    "headline": "COLING 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "International Conference on Computational Linguistics（COLING 2027，CCF-B 类，人工智能）Commitment deadline for long research p…的论文提交截止时间为北京时间12月24日 19:59。会议将于 May 9-14 (in-person) and 6-7 (virtual),… 在 Macau SAR, China / Online 举行。",
+    "url": "https://2027.coling-iccl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "NAACL 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。",
+    "url": "https://2027.naacl.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {}
+ }
+}
