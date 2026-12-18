@@ -1,0 +1,43 @@
+【每日科技快讯】12月19日 周六
+今日 AI 与开源要闻 14 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 6 个 PR、提交 8 次
+2. AtomGit-mobile4Harmony 合并 4 个 PR
+3. OpenAtomClub 合并 2 个 PR
+
+【海外动态】
+4. Anthropic 发布 FlashProve 研究原型
+→ Anthropic 发布了 FlashProve 开源研究原型，新增更快证明器、更长上下文和架构隐藏等功能。
+5. OpenAI 推出 GPT-Live-1.2 全双工视频功能
+→ OpenAI 为 ChatGPT 和 API 增加了全双工视频功能，可实时查看用户分享的内容。
+
+【开源项目】
+6. Go开源工具替代OpenAI Skydive
+→ 一款约30 MB的Go语言工具，支持实时语音和点击标注，兼容多种大模型。
+7. vLLM Ascend 优化 MoE 集群异步负载均衡
+→ vLLM Ascend 通过 STAIR 调度、HIXL 原生传输和 ACL 图融合等技术，解决 MoE 负载不均衡问题。
+8. Dify：协作工作区
+→ Dify是一个协作工作区，支持构建智能体工作流和RAG管道，支持多种模型。
+9. LangChain 发布 raven-1 评估模型
+→ LangChain 发布了 raven-1 模型，用于评估智能体轨迹，成本仅为 Opus 5.5 的 1/450。
+10. gemini-skills：Gemini技能
+→ gemini-skills为Gemini API、SDK和模型/代理交互提供技能支持。
+
+【学术前沿】
+11. ARC-AGI-3D：3D环境任务执行基准
+→ ARC-AGI-3D基准包含12个场景和48个任务，用于评估智能体在3D环境中执行抽象目标任务的能力。
+12. ESPA：万亿参数模型个人助手
+→ ESPA通过分块输入令牌和跨内存层级分布模型权重，实现了在消费级设备上高效运行大模型。
+13. DuplexKV：全双工语音模型KV缓存淘汰
+→ DuplexKV分析了全双工语音模型中KV缓存的内容和淘汰策略，以优化内存使用。
+14. Google Research 分享 Gemini 数学研究里程碑
+→ Google Research 分享了 Gemini 在数论、博弈论等多个数学领域的研究里程碑，助力解决开放性问题。
+
+【活动预告】
+· 12月24日 COLING 2027 论文截稿
+· 12月24日 NAACL 2027 论文截稿
+· 12月31日 ICME 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-19-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。

@@ -1,0 +1,1478 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-18T22:46:17Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 425,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 63,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.9
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 7.6
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.6
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.geekpark.net/rss",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 3.3
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.4
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 44,
+   "error": "",
+   "seconds": 10.0
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 301,
+   "error": "",
+   "seconds": 23.5
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 17.9
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.9
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 33,
+   "error": "",
+   "seconds": 21.7
+  }
+ ],
+ "items": [
+  {
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-18T08:00:00Z",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "heat": 0.947,
+   "weight": 0.9,
+   "metrics": {
+    "points": 360.0,
+    "comments": 162.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50953208",
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "31b0d23d9382",
+   "score": 9.02,
+   "title_zh": "GPT-Live-1.2：支持全双工视频",
+   "summary_zh": "GPT-Live-1.2 为 ChatGPT 和 OpenAI API 增加了全双工视频功能，可实时查看用户分享的内容。",
+   "tags": [
+    "模型发布",
+    "视频交互"
+   ],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-18T08:44:07Z",
+   "summary": "",
+   "heat": 0.981,
+   "weight": 0.6,
+   "metrics": {
+    "points": 445.0,
+    "comments": 168.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50948647",
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "Don’t use somebody else’s score to choose a model. Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is published: The above chart plots the Artificial Analysis Index, a conglomerate of 9 benchmarks with arbitrary weights. 1 We’ve seen endless takes on social media proclaiming one model as the industry “winner” based on this measure. Many engineers and executives we know chose models primarily based on these scores, akin to persuasive statistics . Yet researchers keep finding serious flaws in popular benchmarks: After doing a systematic study of popular benchmarks, Eugene Yan , MTS @…",
+    "llm_done": true
+   },
+   "id": "cdb4f5ec1888",
+   "score": 8.14,
+   "title_zh": "AI基准测试：谎言、该死的谎言与统计数据",
+   "summary_zh": "文章指出公开基准测试对AI支出和公众认知影响巨大，建议不要仅凭他人分数选择模型。",
+   "tags": [
+    "评测",
+    "行业动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-17T16:45:43Z",
+   "summary": "",
+   "heat": 0.984,
+   "weight": 0.6,
+   "metrics": {
+    "points": 452.0,
+    "comments": 198.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50938539",
+    "excerpt_tried": true,
+    "evidence": "Google suspended our whole GCP project on a suspected Gemini terms violation. Every API returned CONSUMER_SUSPENDED. What was inside, what was outside, and how the day went. Update, same evening. Senpai noticed me. Two hours after I posted this on Hacker News , a human from Google wrote to me, and the project is back. Thank you, Hacker News, everyone who read and commented. Still dont know what I did. This is mainly a way for Google to notice me and answer me. That email came on Monday, 14 December, at 1:57 at night (but I was sleeping). I saw it at 7:00 when I woke up. Subject started with \"Immediate Action required\", best way to open your eyes in the morning. No watching my phone while trying to wake up, that day. We recently detected that your Google Cloud project ... is using Gemini p…",
+    "llm_done": true
+   },
+   "id": "95fe6ff3de24",
+   "score": 8.02,
+   "title_zh": "Google因疑似违反Gemini条款暂停GCP项目",
+   "summary_zh": "",
+   "tags": [
+    "行业动态",
+    "Gemini"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Mathematical proof discovery with Gemini",
+   "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google Research",
+   "published": "2026-12-18T19:40:00Z",
+   "summary": "",
+   "heat": 0.75,
+   "weight": 0.75,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "Aranyak Mehta for the Cogentic Team, Google Research As AI plays a growing role in mathematical research—increasingly contributing to open problems across the field—we share several recent milestones across number theory, algorithmic economics, game theory, learning theory, combinatorics, and complexity. AI is playing a growing role in mathematical research, increasingly contributing to open research problems across the field. In this blog post, we share several recent research milestones from our team and internal and external domain experts using Gemini models, including Gemini 4 Argon, Gemini 4 Carbon, and Gemini 4 Neon. With Cogentic, our multi-agent system built with Gemini, we have made substantial progress on several problems across theoretical computer science and pure mathematics…",
+    "llm_done": true
+   },
+   "id": "0c520b9cf80d",
+   "score": 7.96,
+   "title_zh": "Gemini：数学证明发现",
+   "summary_zh": "Gemini 模型在数论、博弈论等多个数学领域取得研究里程碑，助力解决开放性问题。",
+   "tags": [
+    "论文",
+    "数学研究",
+    "Gemini"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-17T09:18:12Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 747.0,
+    "comments": 349.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50933107",
+    "llm_done": true
+   },
+   "id": "0c8b06869fcb",
+   "score": 7.96,
+   "title_zh": "Tell HN：询问华为GPU或本地模型时触发Opus5.5安全防护",
+   "summary_zh": "",
+   "tags": [
+    "安全防护",
+    "Opus5.5"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Progress on FlashProve: New features and improved efficiency",
+   "url": "https://www.anthropic.com/research/progress-on-flashprove",
+   "source": "rss",
+   "section": "news",
+   "via": "Anthropic 研究",
+   "published": "2026-12-17T00:00:00Z",
+   "summary": "",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs. Alex Allain (Anthropic), Alessandro Chiesa (EPFL, StarkWare), Miranda Christ (MIT, RESI), Rahul Dalal (Anthropic), Giacomo Fenzi (EPFL), Ben Mayer (Anthropic Fellows Program, MIT), Roy Rinberg (Anthropic), Guy Weissenberg (EPFL) Authors are listed in alphabetical order. When you get a response from an AI model, you want to be confident that it was generated by the model you were promised. FlashProve , the open-source research prototype we released in November, lets a provider attach a cryptographic proof that its replies are consistent with t…",
+    "llm_done": true
+   },
+   "id": "47376493472a",
+   "score": 7.93,
+   "title_zh": "FlashProve：新功能与效率提升",
+   "summary_zh": "FlashProve 开源研究原型新增更快证明器、更长上下文和架构隐藏等功能。",
+   "tags": [
+    "开源工具",
+    "AI一致性",
+    "FlashProve"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "url": "https://github.com/web-casa/divemakeup",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-18T05:30:04Z",
+   "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+   "heat": 0.903,
+   "weight": 0.6,
+   "metrics": {
+    "points": 268.0,
+    "comments": 115.0,
+    "stars": 740.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50947359",
+    "language": "Go",
+    "age_days": 1,
+    "llm_done": true
+   },
+   "id": "79f9b1fed2e0",
+   "score": 7.87,
+   "title_zh": "30 MB Go开源替代品：OpenAI Skydive",
+   "summary_zh": "一款约30 MB的Go语言开源工具，支持实时语音和点击标注，兼容多种大模型。",
+   "tags": [
+    "开源工具",
+    "语音交互"
+   ],
+   "also_in": [
+    "GitHub 新项目"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-18T11:30:00Z",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "ddaf58aca708",
+   "score": 7.76,
+   "title_zh": "追踪人类对代理式 AI 的监督",
+   "summary_zh": "OpenAI 测量人类在 AI 研究中的监督情况，追踪 Codex 在实验设计中的决策。",
+   "tags": [
+    "评测",
+    "AI研究",
+    "监督"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+   "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+   "source": "rss",
+   "section": "news",
+   "via": "The Decoder",
+   "published": "2026-12-18T18:34:29Z",
+   "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder .",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "ed9ac74bc41e",
+   "score": 7.75,
+   "title_zh": "Google 推出 Gemini Helium 模型",
+   "summary_zh": "Gemini Helium 是一款更快、更便宜的 AI 模型，用于编码、工作流和并行 AI 代理。",
+   "tags": [
+    "模型发布",
+    "Gemini",
+    "AI代理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "刚刚，GPT-6.3满分通关ARC-AGI-3！同日攻克丘成桐四极小球面猜想",
+   "url": "https://aiera.com.cn/2026/12/18/other/admin/128299/%e5%88%9a%e5%88%9a%ef%bc%8cgpt-6-3%e6%bb%a1%e5%88%86%e9%80%9a%e5%85%b3arc-agi-3%ef%bc%81%e5%90%8c%e6%97%a5%e6%94%bb%e5%85%8b%e4%b8%98%e6%88%90%e6%a1%90%e5%9b%9b%e6%9e%81%e5%b0%8f%e7%90%83%e9%9d%a2/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-18T00:03:26Z",
+   "summary": "12月17日凌晨，衡量通用人工智能核心推理能力的硬标尺ARC-AGI-3，交出了第一张满分考卷。",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "excerpt_tried": true
+   },
+   "id": "c5edac2e54b8",
+   "score": 7.74,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB",
+   "url": "https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb",
+   "source": "rss",
+   "section": "opensource",
+   "via": "vLLM 博客",
+   "published": "2026-12-18T00:00:00Z",
+   "summary": "How vLLM Ascend tackles MoE load imbalance with STAIR scheduling, HIXL native FRACTAL_NZ transfers, ACL Graph fusion, and Atlas A3 / 8× A5 benchmarks.",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0
+   },
+   "id": "a775be065629",
+   "score": 7.62,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "langgenius/dify",
+   "url": "https://github.com/langgenius/dify",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+   "heat": 0.515,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 61.0,
+    "stars": 163293.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "fd64bc35d321",
+   "score": 7.55,
+   "title_zh": "",
+   "summary_zh": "Dify是一个协作工作区，支持构建智能体工作流和RAG管道，支持多种模型。",
+   "tags": [
+    "开源工具",
+    "RAG",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "raven-1: a model for evaluating agent trajectories",
+   "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+   "source": "rss",
+   "section": "opensource",
+   "via": "LangChain 博客",
+   "published": "2026-12-18T22:06:59Z",
+   "summary": "raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer.",
+   "heat": 0.6,
+   "weight": 0.6,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0
+   },
+   "id": "e69ed7faed8b",
+   "score": 7.51,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "google-gemini/gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Skills for the Gemini API, SDK and model/agent interactions",
+   "heat": 0.82,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 711.0,
+    "stars": 6548.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "c1f15ca4634c",
+   "score": 6.96,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "0x4m4/hexstrike-ai",
+   "url": "https://github.com/0x4m4/hexstrike-ai",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+   "heat": 0.782,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 521.0,
+    "stars": 15289.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "f3560e1eeedb",
+   "score": 6.88,
+   "title_zh": "",
+   "summary_zh": "HexStrike AI MCP Agents是一个高级MCP服务器，让AI代理自动运行150+安全工具。",
+   "tags": [
+    "开源工具",
+    "网络安全",
+    "MCP"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "openai/openai-agents-python v0.28.0",
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-18T17:02:54Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## [0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18) ### Features * add an optional typed A2A client for Python agents ([#6725](https://github.com/openai/openai-agents-python/issues/6725)) ([80deee4](https://github.com/openai/openai-agents-python/commit/80deee41e4bd6c40b640707853f8197756b584bb)) * add optional speech synthesis limits to VoicePipeline ([#6730](https://github.com/openai/openai-agents-python/issues/6730)) ([68164e6](https://github.com/openai/openai-agents-python/commit/68164e6bad52285508164e369646f37484fdf9ec)) * identify model and guardrail failures in streamed runs ([#6727](https://github.com/openai/openai-agents-python/issues/6727)) ([28d9e74](https://github.com/openai/openai-agents-python/commit/28d9e749cb4e515aa566e3a273af2805318ab6e6)) * let integrations inspect and remove trace processors ([#6688](https://github.com/openai/openai-agents-python/issues/6688)) ([f997fdc](https://github.com/openai/openai-agents-python/commit/f997fdc44f9a99b6c41d5b75ea59620100144c58)) * **mcp:** add opt-in renewal for expired Streamable HTTP sessions ([#6658](https://github.com/openai/openai-agents-python/issues/6658)) ([ee04853](https://github.com/openai/openai-agents-python/commit/ee04853937bd969ad25e1139210708e16210287d)) * **mcp:** support per-agent approval for local MCP tool calls ([#6660](https://github.com/openai/openai-agents-python/issues/6660)) ([fdbea73](https://github.com/openai/openai-agents-python/commit/fdbea736417…",
+    "level": "minor",
+    "llm_score": 6.0
+   },
+   "id": "b33c11ea496a",
+   "score": 6.48,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "BerriAI/litellm",
+   "url": "https://github.com/BerriAI/litellm",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+   "heat": 0.558,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 86.0,
+    "stars": 65291.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "38e0a083cacb",
+   "score": 6.44,
+   "title_zh": "",
+   "summary_zh": "基于Rust核心的AI网关，支持调用100+ LLM API，具备成本追踪和负载均衡功能。",
+   "tags": [
+    "开源工具",
+    "推理加速",
+    "网关"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "Hugging Face 热门模型",
+   "published": "",
+   "summary": "图文理解模型，许可证 other",
+   "heat": 0.897,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 1432.0,
+    "downloads": 6081.0
+   },
+   "extra": {
+    "links": [
+     [
+      "国内镜像",
+      "https://hf-mirror.com/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+     ]
+    ],
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "ab04a0a6d61a",
+   "score": 6.39,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [
+    "魔搭 ModelScope 热门模型"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "url": "https://arxiv.org/abs/2612.29160",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-17T17:08:15Z",
+   "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory,…",
+   "heat": 0.723,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 61.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/DAGroup-PKU/ESPA"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "337d6ea0b1c5",
+   "score": 7.13,
+   "title_zh": "ESPA：基于万亿参数模型的个人助手",
+   "summary_zh": "针对在消费级设备上运行大模型推理的挑战，本文提出ESPA系统。通过分块输入令牌和跨内存层级分布模型权重，并优化计算与内存访问，实现了高效推理。实验表明，ESPA能在24GB GPU笔记本上运行1.6T参数模型，在12GB内存手机上运行748B参数模型。",
+   "tags": [
+    "高效推理",
+    "个人助手",
+    "大模型"
+   ],
+   "also_in": [
+    "Hugging Face 热门论文"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "url": "https://arxiv.org/abs/2612.28817",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-17T14:40:56Z",
+   "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.",
+   "heat": 0.744,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 69.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/Tulirous/ARC-AGI-3D"
+     ]
+    ],
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "1a3e9df6559a",
+   "score": 6.31,
+   "title_zh": "ARC-AGI-3D：3D环境中的任务执行基准",
+   "summary_zh": "本文提出ARC-AGI-3D基准，用于评估智能体在3D环境中通过视觉交互执行抽象目标任务的能力。该基准包含12个场景、5个领域和48个任务，涵盖不同指令抽象和机器人控制级别。评估显示，顶级智能体在独立变体上解决45.8%的任务，而人类解决88.1%。",
+   "tags": [
+    "智能体",
+    "评测",
+    "3D环境"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+   "url": "https://arxiv.org/abs/2612.29415",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-17T18:56:48Z",
+   "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn while the reply loses its content, a failure that the next-token loss tracks poorly because the loss scores a given reply token by token rather than the reply that the model generates under eviction. We propose DuplexKV, a lightweight $L_0$-Gate trained jointly with the backbone under a fixed cache budget with an $L_0$-regularized objective and combined with attention and recency at inference, together with Judged Eviction Tuning (JET), which tunes the gate on an LLM judge's verdicts about the replies the model generates. On the user interruption task of Full-Duplex-Bench, DuplexKV with JET attains the highest judge score among prior eviction policies on both backbones even at small budgets, responding to almost every interruption, and its advantage grows as conversations become longer.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "18f349c2dcdc",
+   "score": 6.3,
+   "title_zh": "DuplexKV：全双工语音模型的KV缓存淘汰",
+   "summary_zh": "",
+   "tags": [
+    "语音",
+    "KV缓存",
+    "全双工"
+   ],
+   "also_in": [
+    "arXiv · 高效推理"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "ReAdam: Reformulating Adam for Low-bit Quantization",
+   "url": "https://arxiv.org/abs/2612.29311",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-17T18:18:16Z",
+   "summary": "Adaptive optimizers like Adam are very effective for model training, adaptively adjusting the learning rate for each learnable parameter using first- and second-order gradient statistics. However, storing these moments substantially increases the memory footprint. Existing memory-efficient optimizers aim at preserving Adam's optimizer state representation and quantizing the first- and second-order moments independently. However, these raw moments are unbounded and prone to outliers, thus requiring more elaborate and memory-intensive quantization schemes. We pose a different question: instead of improving how Adam's existing optimizer state can be quantized, can the optimizer state itself be reparameterized to be more amenable to quantization? To this end, we derive a new scale-normalized reformulation of Adam in ReAdam by separating the optimizer state into (i) a gradient scale and (ii) a normalized quantity corresponding directly to Adam's effective update. We establish that the square root of the second moment is a particularly effective choice for the scale. ReAdam is an equivalent reformulation of Adam using these two new optimizer coordinates, that are much more compression-friendly compared to the raw moments of Adam. ReAdam performs on par with existing low-bit optimizers across multiple benchmarks and modalities (text, speech, and vision), while also reducing optimizer-state memory usage by 5.3% (relative). Code for ReAdam is available here: https://github.com/Darsha…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "675400a9fe87",
+   "score": 6.29,
+   "title_zh": "ReAdam：针对低比特量化的Adam优化器",
+   "summary_zh": "为解决Adam优化器状态占用内存大的问题，本文提出ReAdam，通过重新参数化将优化器状态分为梯度尺度和归一化量。实验表明，ReAdam在多种基准和模态上与现有低比特优化器性能相当，同时将优化器状态内存使用量减少5.3%。",
+   "tags": [
+    "优化器",
+    "低比特量化",
+    "模型训练"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+   "url": "https://arxiv.org/abs/2612.28911",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-12-17T15:24:26Z",
+   "summary": "Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates longer jobs to Claude Code or Codex over the Agent Client Protocol (ACP). On Full-Duplex-Bench (FDB v1-v3), ALICE-Live achieves the highest reported scores on interruption response (90.5%), disfluent tool pass@1 (72.0%), and live dialogue (4.212/5, official Gemini-2.5-Flash judge), with 0.589 s p50 first audio on answered turns. With thinking on, it scores 96.4% on Big-Bench Audio. Swapping in the DeepSeek API for one submitted trial averages 83.4% across domains on all 278 $τ$-Voice v1 tasks. Offline, adding a Qwen3-Omni-30B-A3B-Instruct branch (ALICE-Omni) averages 74.3% across MMAU, MMAR, and MMSU and reaches 52.2% on AudioMC. ALICE Memory Fast runs on CPU with zero online LLM calls (26.5 ms p50), reaching 77.08% on LoCoMo10 with GPT-4o-mini and 81.23% with GPT-4.1-mini. In live trials, ALICE passes all 40 proactive cases compared with 45.0% for a matched ablation. ALICE TTS raises trilingual emotion2vec+ accuracy from 5.0-17.9% to 68.1-82.1% and lifts Chinese and English CV3-Eval Omni emotion accuracy by 12.7 and 8.7 pp, keeping untagged cloning similarity within 0.005 of stock. The Apache-2.0 runtime is on GitHub (https://github.com/kkcc-1/Alicization) and non-commercial speech weights are on Hugging…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "1a8c659254ca",
+   "score": 6.27,
+   "title_zh": "Project Alicization：长记忆与表达性语音的AI伴侣",
+   "summary_zh": "",
+   "tags": [
+    "语音",
+    "长上下文",
+    "AI伴侣"
+   ],
+   "also_in": [
+    "arXiv · 语音"
+   ],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-19",
+  "start": "2026-12-19",
+  "end": "2026-12-19",
+  "title": "OpenAI 推出 GPT-Live-1.2 全双工视频功能",
+  "generated_at": "2026-12-18T22:46:17Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
+  "club_period": {
+   "start": "2026-12-18",
+   "end": "2026-12-18"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 6 个 PR、提交 8 次",
+    "when": "12月18日",
+    "date": "2026-12-18",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 3 个有人参与开发，共新增 PR 5 个、合并 6 个，提交 8 次，新增代码 2988 行、删除 291 行，3 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "AtomGit-mobile4Harmony 合并 4 个 PR",
+    "when": "12月18日",
+    "date": "2026-12-18",
+    "body": "Agent SIG的 AtomGit-mobile4Harmony 仓库新增 PR 2 个、合并 4 个、提交 3 次、新增代码 2511 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/AtomGit-mobile4Harmony",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 合并 2 个 PR",
+    "when": "12月18日",
+    "date": "2026-12-18",
+    "body": "HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 2 个、合并 2 个、提交 4 次、新增代码 58 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
+   },
+   {
+    "cat": "overseas",
+    "headline": "Anthropic 发布 FlashProve 研究原型",
+    "when": "12月17日",
+    "date": "2026-12-17",
+    "body": "Anthropic 发布了 FlashProve 开源研究原型，新增更快证明器、更长上下文和架构隐藏等功能。",
+    "url": "https://www.anthropic.com/research/progress-on-flashprove",
+    "via": "Anthropic 研究",
+    "id": "47376493472a",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "OpenAI 推出 GPT-Live-1.2 全双工视频功能",
+    "when": "12月18日",
+    "date": "2026-12-18",
+    "body": "OpenAI 为 ChatGPT 和 API 增加了全双工视频功能，可实时查看用户分享的内容。",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "via": "OpenAI",
+    "id": "31b0d23d9382",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "Go开源工具替代OpenAI Skydive",
+    "when": "12月18日",
+    "date": "2026-12-18",
+    "body": "一款约30 MB的Go语言工具，支持实时语音和点击标注，兼容多种大模型。",
+    "url": "https://github.com/web-casa/divemakeup",
+    "via": "Hacker News",
+    "id": "79f9b1fed2e0",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "vLLM Ascend 优化 MoE 集群异步负载均衡",
+    "when": "12月18日",
+    "date": "2026-12-18",
+    "body": "vLLM Ascend 通过 STAIR 调度、HIXL 原生传输和 ACL 图融合等技术，解决 MoE 负载不均衡问题。",
+    "url": "https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb",
+    "via": "vLLM 博客",
+    "id": "a775be065629",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "Dify：协作工作区",
+    "when": "12月19日消息",
+    "date": "2026-12-19",
+    "body": "Dify是一个协作工作区，支持构建智能体工作流和RAG管道，支持多种模型。",
+    "url": "https://github.com/langgenius/dify",
+    "via": "GitHub Trending",
+    "id": "fd64bc35d321",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "LangChain 发布 raven-1 评估模型",
+    "when": "12月19日",
+    "date": "2026-12-19",
+    "body": "LangChain 发布了 raven-1 模型，用于评估智能体轨迹，成本仅为 Opus 5.5 的 1/450。",
+    "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+    "via": "LangChain 博客",
+    "id": "e69ed7faed8b",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "gemini-skills：Gemini技能",
+    "when": "12月19日消息",
+    "date": "2026-12-19",
+    "body": "gemini-skills为Gemini API、SDK和模型/代理交互提供技能支持。",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "via": "GitHub Trending",
+    "id": "c1f15ca4634c",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "ARC-AGI-3D：3D环境任务执行基准",
+    "when": "12月17日",
+    "date": "2026-12-17",
+    "body": "ARC-AGI-3D基准包含12个场景和48个任务，用于评估智能体在3D环境中执行抽象目标任务的能力。",
+    "url": "https://arxiv.org/abs/2612.28817",
+    "via": "Hugging Face 热门论文",
+    "id": "1a3e9df6559a",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "ESPA：万亿参数模型个人助手",
+    "when": "12月18日",
+    "date": "2026-12-18",
+    "body": "ESPA通过分块输入令牌和跨内存层级分布模型权重，实现了在消费级设备上高效运行大模型。",
+    "url": "https://arxiv.org/abs/2612.29160",
+    "via": "arXiv · 高效推理",
+    "id": "337d6ea0b1c5",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "DuplexKV：全双工语音模型KV缓存淘汰",
+    "when": "12月18日",
+    "date": "2026-12-18",
+    "body": "DuplexKV分析了全双工语音模型中KV缓存的内容和淘汰策略，以优化内存使用。",
+    "url": "https://arxiv.org/abs/2612.29415",
+    "via": "arXiv · 语音",
+    "id": "18f349c2dcdc",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Google Research 分享 Gemini 数学研究里程碑",
+    "when": "12月19日",
+    "date": "2026-12-19",
+    "body": "Google Research 分享了 Gemini 在数论、博弈论等多个数学领域的研究里程碑，助力解决开放性问题。",
+    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+    "via": "Google Research",
+    "id": "0c520b9cf80d",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "COLING 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "International Conference on Computational Linguistics（COLING 2027，CCF-B 类，人工智能）Commitment deadline for long research p…的论文提交截止时间为北京时间12月24日 19:59。会议将于 May 9-14 (in-person) and 6-7 (virtual),… 在 Macau SAR, China / Online 举行。",
+    "url": "https://2027.coling-iccl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "NAACL 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。",
+    "url": "https://2027.naacl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICME 2027 论文截稿",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "The IEEE International Conference on Multimedia & Expo（ICME 2027，CCF-B 类，图形学与多媒体）论文提交截止时间为北京时间12月31日 19:59。会议将于 July 13-17, 2027 在 Xiamen, China 举行。",
+    "url": "https://2027.ieeeicme.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "31b0d23d9382": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "OpenAI 推出 GPT-Live-1.2 全双工视频功能",
+    "body": "OpenAI 为 ChatGPT 和 API 增加了全双工视频功能，可实时查看用户分享的内容。"
+   },
+   "cdb4f5ec1888": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "95fe6ff3de24": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "0c520b9cf80d": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Google Research 分享 Gemini 数学研究里程碑",
+    "body": "Google Research 分享了 Gemini 在数论、博弈论等多个数学领域的研究里程碑，助力解决开放性问题。"
+   },
+   "0c8b06869fcb": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "47376493472a": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Anthropic 发布 FlashProve 研究原型",
+    "body": "Anthropic 发布了 FlashProve 开源研究原型，新增更快证明器、更长上下文和架构隐藏等功能。"
+   },
+   "79f9b1fed2e0": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Go开源工具替代OpenAI Skydive",
+    "body": "一款约30 MB的Go语言工具，支持实时语音和点击标注，兼容多种大模型。"
+   },
+   "ddaf58aca708": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 测量 AI 研究中的人类监督",
+    "body": "OpenAI 测量了人类在 AI 研究中的监督情况，追踪 Codex 在实验设计中的决策。"
+   },
+   "ed9ac74bc41e": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Google 推出 Gemini Helium 模型",
+    "body": "Google 推出了 Gemini Helium 模型，用于编码、工作流和并行 AI 代理。"
+   },
+   "c5edac2e54b8": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "GPT-6.3 满分通关 ARC-AGI-3",
+    "body": "GPT-6.3 在 ARC-AGI-3 测试中取得满分，同日攻克丘成桐四极小球面猜想。"
+   },
+   "a775be065629": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "vLLM Ascend 优化 MoE 集群异步负载均衡",
+    "body": "vLLM Ascend 通过 STAIR 调度、HIXL 原生传输和 ACL 图融合等技术，解决 MoE 负载不均衡问题。"
+   },
+   "fd64bc35d321": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Dify：协作工作区",
+    "body": "Dify是一个协作工作区，支持构建智能体工作流和RAG管道，支持多种模型。"
+   },
+   "e69ed7faed8b": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "LangChain 发布 raven-1 评估模型",
+    "body": "LangChain 发布了 raven-1 模型，用于评估智能体轨迹，成本仅为 Opus 5.5 的 1/450。"
+   },
+   "c1f15ca4634c": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "gemini-skills：Gemini技能",
+    "body": "gemini-skills为Gemini API、SDK和模型/代理交互提供技能支持。"
+   },
+   "f3560e1eeedb": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "HexStrike AI MCP Agents是一个高级MCP服务器，让AI代理自动运行150+安全工具。"
+   },
+   "b33c11ea496a": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "openai-agents-python 发布 v0.28.0 版本",
+    "body": "openai-agents-python 发布了 v0.28.0 版本，增加了可选的 typed A2A 客户端和语音合成限制。"
+   },
+   "38e0a083cacb": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "litellm：AI网关",
+    "body": "基于Rust核心的AI网关，支持调用100+ LLM API，具备成本追踪和负载均衡功能。"
+   },
+   "ab04a0a6d61a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "337d6ea0b1c5": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "ESPA：万亿参数模型个人助手",
+    "body": "ESPA通过分块输入令牌和跨内存层级分布模型权重，实现了在消费级设备上高效运行大模型。"
+   },
+   "1a3e9df6559a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "ARC-AGI-3D：3D环境任务执行基准",
+    "body": "ARC-AGI-3D基准包含12个场景和48个任务，用于评估智能体在3D环境中执行抽象目标任务的能力。"
+   },
+   "18f349c2dcdc": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "DuplexKV：全双工语音模型KV缓存淘汰",
+    "body": "DuplexKV分析了全双工语音模型中KV缓存的内容和淘汰策略，以优化内存使用。"
+   },
+   "675400a9fe87": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "ReAdam：针对低比特量化的Adam优化器",
+    "body": "ReAdam通过重新参数化将优化器状态分为梯度尺度和归一化量，在多种基准上与现有低比特优化器性能相当，同时将内存使用量减少5.3%。"
+   },
+   "1a8c659254ca": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Project Alicization：长记忆与表达性语音的AI伴侣",
+    "body": "Project Alicization实现了ALICE模块化语音运行时，在Full-Duplex-Bench上实现了最高的中断响应和工具通过率，并支持长时记忆。"
+   }
+  }
+ }
+}
