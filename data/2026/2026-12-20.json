@@ -1,0 +1,1497 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-19T22:07:05Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 427,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 67,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.7
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 9.0
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.6
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.geekpark.net/rss",
+   "seconds": 7.6
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 2.5
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 1.9
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 44,
+   "error": "",
+   "seconds": 7.3
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 303,
+   "error": "",
+   "seconds": 21.9
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 17.8
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 32,
+   "error": "",
+   "seconds": 21.8
+  }
+ ],
+ "items": [
+  {
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-18T08:00:00Z",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {
+    "points": 21.0,
+    "comments": 1.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50954154",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "61fea0495474",
+   "score": 8.14,
+   "title_zh": "ChatGPT 智能界面的构建方法",
+   "summary_zh": "OpenAI 介绍了 ChatGPT 智能界面的构建技术，包括新的响应格式、服务器端编译器和客户端运行时。",
+   "tags": [
+    "技术分享",
+    "界面设计",
+    "OpenAI"
+   ],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Ask HN: How can one help improve open models?",
+   "url": "https://news.ycombinator.com/item?id=50960937",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-19T03:07:18Z",
+   "summary": "",
+   "heat": 0.962,
+   "weight": 0.6,
+   "metrics": {
+    "points": 394.0,
+    "comments": 151.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50960937",
+    "llm_done": true
+   },
+   "id": "7bf2ffc13fe8",
+   "score": 8.13,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-18T16:33:12Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 805.0,
+    "comments": 655.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50953587",
+    "excerpt_tried": true,
+    "evidence": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks. Bringing best-in-class intelligence with speed and efficiency for high volume workflows SVP, Google DeepMind and Chief AI Architect, Google We're introducing Gemini Helium, our newest model built for speed, efficiency, and high-volume tasks. It delivers stronger performance at lower latency and cost, helping you complete complex coding, multi-step workflows, and everyday to-dos much faster. You can start building with Helium today in the Gemini API and Google AI Studio, or try it directly in the Gemini app and Google Search. We're introducing Gemini Helium, our newest AI model built to handle complex, multi-step tasks faster and at lower cost. It can help…",
+    "llm_done": true
+   },
+   "id": "0c8ca3f8fed7",
+   "score": 8.11,
+   "title_zh": "Gemini Helium：专为速度和效率打造的新模型",
+   "summary_zh": "Gemini Helium 是 Google DeepMind 的新模型，在低延迟和低成本下提供更强的性能。",
+   "tags": [
+    "模型发布",
+    "Google",
+    "推理加速"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic's Rattle Language",
+   "url": "https://github.com/anthropics/rattle",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-18T16:15:01Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 791.0,
+    "comments": 436.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50953345",
+    "excerpt_tried": true,
+    "evidence": "Contribute to anthropics/rattle development by creating an account on GitHub. Research preview. Not maintained and not accepting contributions. Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code. Rattle is a Rust-like, dependently-typed language with the following goals: We built Rattle to enable the development of high-performance, general-purpose programs with strong correctness guarantees and a relatively small trusted codebase. Our design of Rattle is intended to scale to large codebases and with increasing model intelligence, where smarter models can assist with mechanizing the proofs for increasingly complex implementations. We believe formal verification of programs is a critical technology for enabling the correct…",
+    "llm_done": true
+   },
+   "id": "c521006bdae9",
+   "score": 8.1,
+   "title_zh": "Anthropic 的 Rattle 语言",
+   "summary_zh": "Rattle 是一种类 Rust 的依赖类型语言，旨在开发高性能且具有强正确性保证的程序。",
+   "tags": [
+    "开源工具",
+    "编程语言",
+    "安全审计"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-18T19:57:18Z",
+   "summary": "",
+   "heat": 0.967,
+   "weight": 0.6,
+   "metrics": {
+    "points": 408.0,
+    "comments": 116.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50956530",
+    "excerpt_tried": true,
+    "evidence": "CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference. - V3sr/chonk.cpp CUDA extensions for running sparse mixture-of-experts models with llama.cpp when the weights exceed GPU memory. On an RTX 3090 with 24 GB of VRAM, chonk.cpp decodes NemoChonk-Nano-95B-A7B ( 49.7 GiB on disk) at 108.2 tokens/s on diverse 4,096-token prose prompts and 119.3 tokens/s on warm short-code prompts. The runtime caches frequently used experts in VRAM, overlaps PCIe expert fills with computation, and uses speculative decoding ( MTP-2 ) with compact recurrent-state rollback. Installation | Hardware Requirements | Single-GPU Benchmarks | Controlled Speedups | Quality & Fidelity | Concurrent Serving | Linux Source Build Prebuilt CUDA 12.8 and Vulkan binaries with SH…",
+    "llm_done": true
+   },
+   "id": "b8e843efb5ec",
+   "score": 8.01,
+   "title_zh": "在 RTX 3090 上以 107.9 tok/s 运行 Mistral 5 Nano (95B)",
+   "summary_zh": "chonk.cpp 通过 CUDA 扩展优化了 MoE 模型推理，在 RTX 3090 上实现了高吞吐量。",
+   "tags": [
+    "开源工具",
+    "推理加速",
+    "MoE 模型"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "OpenAI最强模型，刚刚攻破加强版费马大定理",
+   "url": "https://aiera.com.cn/2026/12/19/other/admin/128436/openai%e6%9c%80%e5%bc%ba%e6%a8%a1%e5%9e%8b%ef%bc%8c%e5%88%9a%e5%88%9a%e6%94%bb%e7%a0%b4%e5%8a%a0%e5%bc%ba%e7%89%88%e8%b4%b9%e9%a9%ac%e5%a4%a7%e5%ae%9a%e7%90%86/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-19T00:27:05Z",
+   "summary": "OpenAI 尚未发布的前沿模型，给悬赏 100 万美元的「加强版费马大定理」写出了两份证明。",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "excerpt_tried": true,
+    "llm_done": true
+   },
+   "id": "0e6c45633cc2",
+   "score": 7.75,
+   "title_zh": "OpenAI最强模型，刚刚攻破加强版费马大定理",
+   "summary_zh": "",
+   "tags": [
+    "数学",
+    "大模型",
+    "OpenAI"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想",
+   "url": "https://www.solidot.org/story?sid=86206",
+   "source": "rss",
+   "section": "news",
+   "via": "Solidot",
+   "published": "2026-12-18T08:35:43Z",
+   "summary": "Anthropic 称其 Claude AI 智能体团队通过分析公开的基因组数据，仅用两个月时间就生成了数万个新生物学假说。Anthropic 将其中数百个假说汇成一份猜想集 Claude Conjectures，提供最高 1 亿美元的资金用于支持独立研究人员通过实验进行验证。每个获批项目将获得 12 万美元的初始资助资金，以及 10 万美元的 Claude 使用额度。研究人员如果能在六个月内公开分享其研究进展，有资格申请额外资金。相关猜想涵盖细菌、病毒、真菌、植物和动物等，部分猜想挑战了现有的生物学教科书。如 Claude 发现有证据显示部分生物体以五个或八个碱基为一组读取 DNA，而现有的理论认为 DNA 是以三个碱基一一组读取。",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "7d84f76ac94c",
+   "score": 7.31,
+   "title_zh": "Anthropic 提供最高 1 亿美元验证 AI 生成的生物学猜想",
+   "summary_zh": "Anthropic 的 Claude AI 智能体生成了数万个新生物学假说，并提供最高 1 亿美元资金支持独立研究人员验证。",
+   "tags": [
+    "生物学",
+    "AI 智能体",
+    "Anthropic"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Scaling Laws for Speech-Only Language Models",
+   "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+   "source": "rss",
+   "section": "news",
+   "via": "Apple 机器学习研究",
+   "published": "2026-12-18T00:00:00Z",
+   "summary": "Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only language models (spoken LMs) to model not only what is said but also how it is spoken, without text supervision. Yet when one next-token objective must jointly model multiple scales of abstraction, from local acoustics to global linguistic structure, it remains unclear how spoken LMs scale with compute or compare with text LMs. Following an IsoFLOP approac…",
+   "heat": 0.65,
+   "weight": 0.65,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "935a236c6c67",
+   "score": 7.29,
+   "title_zh": "纯语音语言模型的缩放定律",
+   "summary_zh": "研究纯语音语言模型的缩放规律，探索其在计算资源上的表现与文本语言模型的对比。",
+   "tags": [
+    "语音模型",
+    "缩放定律",
+    "论文"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+   "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+   "source": "rss",
+   "section": "news",
+   "via": "The Decoder",
+   "published": "2026-12-19T18:46:58Z",
+   "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important decisions correctly. The article OpenAI's AI agents took on more research decisions while humans lost track appeared first on The Decoder .",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "70de648c4590",
+   "score": 7.16,
+   "title_zh": "OpenAI 的 AI 智能体承担更多研究决策，人类失去追踪",
+   "summary_zh": "OpenAI 的 Codex 系统在 11 月做出的研究设计决策数量是 4 月的 16 倍，但仅披露了不到一半的重要决策。",
+   "tags": [
+    "AI 智能体",
+    "研究决策",
+    "OpenAI"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+   "source": "rss",
+   "section": "news",
+   "via": "Ahead of AI",
+   "published": "2026-12-19T12:51:30Z",
+   "summary": "December 2026 LLM Research Roundup",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "December 2026 LLM Research Roundup In between my longer Ahead of AI articles, I often post shorter write-ups on Substack Notes and other platforms discussing or sharing relatively timely LLM- and AI-related developments. I’ve collected a few of them here, including new open-weight LLM releases and some interesting developments on the proprietary LLM front. Last weekend, I joined a book club for a Q&A about Build a Reasoning Model (From Scratch) . When the discussion turned to recent developments in LLM research, quite a few of the figures I’d shared on Substack Notes and elsewhere came in handy when answering some of the attendees’ questions. So, it occurred to me that if you read my main, monthly Ahead of AI articles I sent via email, you may have missed most of these smaller yet (hopefu…",
+    "llm_done": true
+   },
+   "id": "64141e8cecdc",
+   "score": 7.14,
+   "title_zh": "Looped Transformers、Qwen4 和开源权重差距",
+   "summary_zh": "讨论了 Looped Transformers、Qwen4 在 DGX Spark 上的情况以及开源大模型与闭源大模型之间的差距。",
+   "tags": [
+    "大模型",
+    "开源",
+    "技术动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "heat": 0.897,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 1319.0,
+    "stars": 5191.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "ac4f503169e5",
+   "score": 7.71,
+   "title_zh": "",
+   "summary_zh": "cinetic 是一个通过代码生成电影级 launch 影片和动态设计的工具。",
+   "tags": [
+    "开源工具",
+    "视频生成",
+    "AI Agent"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Bndrwe/bob",
+   "url": "https://github.com/Bndrwe/bob",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+   "heat": 0.957,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 1095.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 1,
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "66f29b036726",
+   "score": 7.71,
+   "title_zh": "",
+   "summary_zh": "bob 是一个专为 AI 代理构建的 3D 建模和光线追踪引擎，速度比 Blender 快 497 倍。",
+   "tags": [
+    "开源工具",
+    "3D 建模",
+    "渲染引擎"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "heat": 0.799,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 598.0,
+    "stars": 11044.0
+   },
+   "extra": {
+    "language": "Rust",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "1d1e6b20a53e",
+   "score": 7.52,
+   "title_zh": "",
+   "summary_zh": "anarlog 是一个本地优先的开源 AI 笔记本，支持 BYOK 和原生 Rust/GPUI。",
+   "tags": [
+    "开源工具",
+    "本地部署",
+    "隐私保护"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "nexu-io/opentv",
+   "url": "https://github.com/nexu-io/opentv",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+   "heat": 0.79,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 1614.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "age_days": 5,
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "06cddabc043d",
+   "score": 7.38,
+   "title_zh": "",
+   "summary_zh": "opentv 提供了 200+ 个可 remix 的短视频和动态漫画模板，支持本地低成本模型。",
+   "tags": [
+    "开源工具",
+    "视频模板",
+    "AI Agent"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "xorbitsai/inference v5.1.0",
+   "url": "https://github.com/xorbitsai/inference/releases/tag/v5.1.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-19T13:57:37Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "# What's new in 5.1.0 (2026-12-19) ## Highlights - **Xavier upgrades for multi-GPU caching and P/D serving.** Extend cache sharing and prefill/decode handoff to supported tensor- and pipeline-parallel configurations in vLLM, SGLang, and TensorRT-LLM. vLLM can read live peer GPU KV over NIXL, and direct P/D handoff now supports multiple KV cache groups, including supported DeepSeek V4 models. ([#6401](https://github.com/xorbitsai/inference/pull/6401), [#6433](https://github.com/xorbitsai/inference/pull/6433), [#6436](https://github.com/xorbitsai/inference/pull/6436), [#6448](https://github.com/xorbitsai/inference/pull/6448)) - **Cache- and load-aware request scheduling.** Concurrent chats in supported Xavier deployments can automatically reuse shared prefixes and in-flight prefill work to reduce repeated computation. vLLM bases prefill admission on estimated uncached input and replica pressure. Agents can optionally report expected tool waits to guide prefix retention and cache warmup. ([#6509](https://github.com/xorbitsai/inference/pull/6509), [#6505](https://github.com/xorbitsai/inference/pull/6505), [#6498](https://github.com/xorbitsai/inference/pull/6498)) - **Strata engine support for flexible Qwen4 deployment.** Serve Qwen4 using Strata's Compact or UD-Q4_K_XL builds. Launch recommendations consider GPU and host-memory budgets for supported text workloads, while supported deployments can automatically prepare the runtime and run configuration at launch. ([#6445](https:/…",
+    "level": "minor",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "fe39ec7d344f",
+   "score": 7.05,
+   "title_zh": "",
+   "summary_zh": "Xorbits AI 推理 v5.1.0 版本更新，支持多 GPU 缓存和 P/D 服务。",
+   "tags": [
+    "开源工具",
+    "推理加速",
+    "v5.1.0"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "heat": 0.553,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 83.0,
+    "stars": 52108.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "b43cfacc12a5",
+   "score": 7.03,
+   "title_zh": "",
+   "summary_zh": "agentic-awesome-skills 收录了 3823+ 个可复用的 AI 代理技能，支持多种 CLI 工具。",
+   "tags": [
+    "开源工具",
+    "AI Agent",
+    "技能库"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Patterns for building persistent agents",
+   "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+   "source": "rss",
+   "section": "opensource",
+   "via": "LangChain 博客",
+   "published": "2026-12-19T17:04:47Z",
+   "summary": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
+   "heat": 0.6,
+   "weight": 0.6,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "44f4ae2a5af1",
+   "score": 6.86,
+   "title_zh": "",
+   "summary_zh": "LangChain 博客介绍了使用 LangSmith 构建持久化智能体的六种模式及代码示例。",
+   "tags": [
+    "智能体",
+    "LangChain",
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "NVIDIA/physicsnemo",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+   "heat": 0.715,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 305.0,
+    "stars": 4093.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "cd1875d8c4ff",
+   "score": 6.75,
+   "title_zh": "",
+   "summary_zh": "PhysicsNeMo 是一个用于研究、训练和部署物理 AI 模型的开源框架。",
+   "tags": [
+    "开源工具",
+    "物理 AI",
+    "框架"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+   "url": "https://arxiv.org/abs/2612.21970",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-14T10:56:54Z",
+   "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL (Adaptively Rewriting Tasks Online for Agentic RL), a new paradigm in which every training task adapts its difficulty to the policy. When a task gives no signal, a coding agent reads its rollouts and rewrites the task's instruction, environment, reference solution, and verifier. Yet doing this well online is hard: each rewrite must exercise a real skill, match the policy's ability, and stay correctly graded, without stalling training. ArtRL meets this with four designs: trace-guided rewriting adds scaffolding where attempts get stuck and real domain requirements where all pass; two-level task memory, spanning each task's history and results on other tasks, calibrates difficulty; decoupled verification has a second agent write the verifier blind to the reference solution, so it checks what is asked, not how; and asynchronous task refresh runs alongside RL, adding zero wall-clock time. With RL alone (no SFT) on only 1,235 seed tasks, ArtRL lifts Qwen3.5-9B from 22.2% to 40.2% on Terminal-Bench 2.1, more than doubling the gain of fixed-task RL (31.0%) and setting open-source SOTA at this scale, with over 4x the gain of Tmax-9B, trained on 15K tasks (26.5%). On 35B-A3B and 122B-A10B, it rises from 31.7%…",
+   "heat": 0.557,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 23.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/facebookresearch/ArtRL"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "c5e6d4d7de3f",
+   "score": 6.39,
+   "title_zh": "ArtRL：在线自适应重写任务",
+   "summary_zh": "针对智能体强化学习中任务难度固定导致性能停滞的问题，ArtRL提出在线自适应重写任务的范式。该方法通过四个设计，让训练任务根据策略表现动态调整难度，从而在Terminal-Bench 2.1上显著提升了模型性能。",
+   "tags": [
+    "智能体",
+    "强化学习",
+    "任务自适应"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+   "url": "https://arxiv.org/abs/2612.21946",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-14T10:40:25Z",
+   "summary": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code executes and yields plausible outputs while violating mathematical, statistical, or economic assumptions, undermining research validity and capital safety. Yet existing repository-level benchmarks focus on general-purpose software infrastructure, leaving quantitative engineering reliability unmeasured. To fill this gap, we introduce SWE-Quant, a PR-grounded benchmark of 200 real-world 2026 tasks across 12 institutional quantitative repositories and 26,847 executable tests, evaluated offline under fail-closed grading with audited contracts. Across 19 models from 8 families, even the strongest frontier models resolve under 60% of tasks, with 72.0% of failures arising from silent quantitative or regression violations versus 9.7% general SE errors, confirming a persistent reliability gap in quantitative software engineering. The SWE-Quant dataset will be publicly released upon acceptance.",
+   "heat": 0.549,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 22.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "4f693c69dc82",
+   "score": 6.38,
+   "title_zh": "SWE-Quant：量化金融任务评测",
+   "summary_zh": "为解决量化金融领域代码缺陷常静默失效的问题，SWE-Quant构建了一个包含200个真实任务的基准。评测发现，即使是最强的前沿模型也仅能解决不到60%的任务，且72.0%的失败源于量化或回归违规。",
+   "tags": [
+    "智能体",
+    "评测",
+    "量化金融"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+   "url": "https://arxiv.org/abs/2612.28948",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-17T15:38:24Z",
+   "summary": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a multidimensional evaluation framework integrating clinical instruments with goal-oriented, client-state, and safety measures, refined via expert calibration and examined across multiple automated judges. We evaluated 22 text models and 11 speech systems, and we found frontier models were rated highly on empathy, yet rated relatively low among the CBT skills. We also observed that native interactive speech systems still trail cascaded text-to-speech pipelines, underscoring substantial room for improvement in end-to-end spoken counseling. By unifying stateful multi-session simulation, stage-aware clinical evaluation, and text-and-speech benchmarking, Omni-PsyBench provides a principled testbed for longitudinal, multimodal AI counseling systems. We release our evaluation code at https://github.com/Lingxi-mental-health/Omni-PsyBench",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "7f337cb09d12",
+   "score": 5.52,
+   "title_zh": "Omni-PsyBench：多会话咨询评测",
+   "summary_zh": "针对现有心理支持评测多局限于单次对话的问题，Omni-PsyBench构建了中文多会话认知行为疗法基准。评测发现，前沿模型在共情上得分高，但CBT技能得分低，且原生语音系统仍落后于级联文本转语音流程。",
+   "tags": [
+    "评测",
+    "多模态",
+    "语音"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Closed-Book Thinking: Cutting the Decoding Cost of Long-Context Reasoning with Notes",
+   "url": "https://arxiv.org/abs/2612.28085",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-12-17T07:25:19Z",
+   "summary": "Long-context reasoning is expensive because every generated token reads the document's key-value (KV) cache, even after the model has found the facts it needs. Shortening the reply removes decoding steps, but every remaining step still reads the whole document. We introduce closed-book thinking, a reading protocol that separates gathering evidence from reasoning over it. A tool call records relevant facts from the document. At call completion, the engine hides the document and skips its KV blocks for all remaining steps. Self-distilled supervised fine-tuning and reinforcement learning with a KV-read penalty teach the model to keep what the answer needs. Across Qwen3.6-27B and Gemma-4-31B, with and without thinking, trained closed-book matches or exceeds vanilla accuracy while reducing modeled decode time. On Qwen3.6-27B in thinking mode, it uses 0.17 times the decode time of vanilla thinking. Under matched cost-aware training, vanilla decoding only shortens replies, whereas closed-book also lowers per-step cost. Document visibility is a dimension of efficient reasoning complementary to reply length.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "82dde00321c1",
+   "score": 5.48,
+   "title_zh": "闭卷思考：长上下文推理加速",
+   "summary_zh": "为降低长上下文推理的解码成本，闭卷思考将证据收集与推理分离。通过记录关键事实并隐藏文档，该方法在保持准确性的同时大幅减少了解码时间，实现了高效推理。",
+   "tags": [
+    "推理加速",
+    "长上下文",
+    "高效推理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use",
+   "url": "https://arxiv.org/abs/2612.28037",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-17T06:48:19Z",
+   "summary": "Small on-device language models meet unfamiliar tools and often cannot send data away for retraining, so they would have to learn on the job. Such learning has mostly been studied in large models, one method at a time. We build an evaluation protocol and measure the learning potential of six small models (0.8B-1.7B nominal parameters): the most each gains when feedback is perfect. Each practises 1,200 multi-turn tool-use tasks built on the Berkeley Function Calling Leaderboard's (BFCL) tools but not its questions, learning by self-written notes, retrieved examples or fine-tuning (LoRA), while a perfect judge shows the answer or says only whether it succeeded. We test on unseen tasks and BFCL with paired tests, and release tasks, code and results. First, learning depends on whether a model can already solve a multi-turn task: three that could not learned almost nothing from notes or examples, but fine-tuning taught them; of the rest, LFM2.5-1.2B learned most reliably and Qwen3.5-0.8B the most. Second, only fine-tuning taught much, and its gains, up to 56 points on unseen practice-like tasks, shrank sharply on the benchmark. Fine-tuning on expert answers also taught every model to call tools when none fits and cost a reasoning model other skills. Third, models that cannot yet succeed must be shown the answer; those that can gained no less on BFCL's multi-turn questions from their own successes, which also spared the reasoning model. Learning on the job is real but mostly local…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "199fd8e76d95",
+   "score": 5.48,
+   "title_zh": "小模型工具学习潜力评测",
+   "summary_zh": "为评估小模型在设备端学习工具使用的潜力，研究构建了评测协议并测试了六种小模型。结果显示，学习效果取决于模型是否已能解决多轮任务，且微调是提升性能的主要方法，但泛化能力有限。",
+   "tags": [
+    "小模型",
+    "工具使用",
+    "微调"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-20",
+  "start": "2026-12-20",
+  "end": "2026-12-20",
+  "title": "OpenAI 介绍 ChatGPT 智能界面构建技术",
+  "generated_at": "2026-12-19T22:07:05Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
+  "club_period": {
+   "start": "2026-12-19",
+   "end": "2026-12-19"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 3 个 PR、提交 5 次",
+    "when": "12月19日",
+    "date": "2026-12-19",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 4 个有人参与开发，共新增 PR 2 个、合并 3 个，提交 5 次，新增代码 3472 行、删除 1342 行，5 位贡献者参与，其中 1 位是第一次贡献。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "hust-mirrors 合并 2 个 PR",
+    "when": "12月19日",
+    "date": "2026-12-19",
+    "body": "HUST OS Infra SIG的 hust-mirrors 仓库新增 PR 1 个、合并 2 个、提交 2 次、新增代码 238 行，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/hust-mirrors",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "AtomGit-Mobile4Android 合并 1 个 PR",
+    "when": "12月19日",
+    "date": "2026-12-19",
+    "body": "Agent SIG的 AtomGit-Mobile4Android 仓库合并 1 个、提交 1 次、新增代码 956 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/AtomGit-Mobile4Android",
+    "via": "GitHub"
+   },
+   {
+    "cat": "overseas",
+    "headline": "OpenAI 介绍 ChatGPT 智能界面构建技术",
+    "when": "12月18日",
+    "date": "2026-12-18",
+    "body": "OpenAI 介绍了 ChatGPT 智能界面的构建技术，包括新的响应格式、服务器端编译器和客户端运行时。",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "via": "OpenAI",
+    "id": "61fea0495474",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Anthropic 提供 1 亿美元验证 AI 生成的生物学猜想",
+    "when": "12月18日",
+    "date": "2026-12-18",
+    "body": "Anthropic 的 Claude AI 智能体生成了数万个新生物学假说，并提供最高 1 亿美元资金支持独立研究人员验证。",
+    "url": "https://www.solidot.org/story?sid=86206",
+    "via": "Solidot",
+    "id": "7d84f76ac94c",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Google DeepMind发布Gemini Helium模型",
+    "when": "12月19日",
+    "date": "2026-12-19",
+    "body": "Google DeepMind推出Gemini Helium模型，旨在低延迟和低成本下提供更强的性能，帮助用户更快完成复杂编码和多步骤工作流。",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "via": "Hacker News",
+    "id": "0c8ca3f8fed7",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "chonk.cpp优化MoE模型推理",
+    "when": "12月19日",
+    "date": "2026-12-19",
+    "body": "chonk.cpp通过CUDA扩展优化了MoE模型推理，在RTX 3090上实现了高吞吐量，支持稀疏混合专家模型。",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "via": "Hacker News",
+    "id": "b8e843efb5ec",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "cinetic生成电影级launch影片",
+    "when": "12月20日消息",
+    "date": "2026-12-20",
+    "body": "cinetic是一个通过代码生成电影级launch影片和动态设计的工具，由你的编码代理导演。",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "via": "GitHub Trending",
+    "id": "ac4f503169e5",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "bob为AI代理构建3D引擎",
+    "when": "12月20日消息",
+    "date": "2026-12-20",
+    "body": "bob是一个专为AI代理构建的3D建模和光线追踪引擎，速度比Blender快497倍。",
+    "url": "https://github.com/Bndrwe/bob",
+    "via": "GitHub 新项目",
+    "id": "66f29b036726",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "anarlog提供本地优先AI笔记本",
+    "when": "12月20日消息",
+    "date": "2026-12-20",
+    "body": "anarlog是一个本地优先的开源AI笔记本，支持BYOK和原生Rust/GPUI，用于私人会议。",
+    "url": "https://github.com/fastrepl/anarlog",
+    "via": "GitHub Trending",
+    "id": "1d1e6b20a53e",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "opentv提供可remix短视频模板",
+    "when": "12月20日消息",
+    "date": "2026-12-20",
+    "body": "opentv提供了200+个可remix的短视频和动态漫画模板，支持本地低成本模型，专为Claude Code等编码代理设计。",
+    "url": "https://github.com/nexu-io/opentv",
+    "via": "GitHub 新项目",
+    "id": "06cddabc043d",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Apple 研究纯语音语言模型的缩放规律",
+    "when": "12月18日",
+    "date": "2026-12-18",
+    "body": "研究纯语音语言模型的缩放规律，探索其在计算资源上的表现与文本语言模型的对比。",
+    "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+    "via": "Apple 机器学习研究",
+    "id": "935a236c6c67",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "ArtRL在线自适应重写任务",
+    "when": "12月20日消息",
+    "date": "2026-12-20",
+    "body": "ArtRL提出在线自适应重写任务的范式，通过动态调整训练任务难度，在Terminal-Bench 2.1上显著提升了模型性能。",
+    "url": "https://arxiv.org/abs/2612.21970",
+    "via": "arXiv · 智能体",
+    "id": "c5e6d4d7de3f",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "SWE-Quant评测量化金融任务",
+    "when": "12月20日消息",
+    "date": "2026-12-20",
+    "body": "SWE-Quant构建了包含200个真实任务的基准，评测发现即使是最强的前沿模型也仅能解决不到60%的任务。",
+    "url": "https://arxiv.org/abs/2612.21946",
+    "via": "arXiv · 智能体",
+    "id": "4f693c69dc82",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Omni-PsyBench 评测多会话咨询能力",
+    "when": "12月20日消息",
+    "date": "2026-12-20",
+    "body": "Omni-PsyBench构建了中文多会话认知行为疗法基准，评测发现前沿模型共情得分高但CBT技能得分低。",
+    "url": "https://arxiv.org/abs/2612.28948",
+    "via": "arXiv · 语音",
+    "id": "7f337cb09d12",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "COLING 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "International Conference on Computational Linguistics（COLING 2027，CCF-B 类，人工智能）Commitment deadline for long research p…的论文提交截止时间为北京时间12月24日 19:59。会议将于 May 9-14 (in-person) and 6-7 (virtual),… 在 Macau SAR, China / Online 举行。",
+    "url": "https://2027.coling-iccl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "NAACL 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。",
+    "url": "https://2027.naacl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICME 2027 论文截稿",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "The IEEE International Conference on Multimedia & Expo（ICME 2027，CCF-B 类，图形学与多媒体）论文提交截止时间为北京时间12月31日 19:59。会议将于 July 13-17, 2027 在 Xiamen, China 举行。",
+    "url": "https://2027.ieeeicme.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "61fea0495474": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "OpenAI 介绍 ChatGPT 智能界面构建技术",
+    "body": "OpenAI 介绍了 ChatGPT 智能界面的构建技术，包括新的响应格式、服务器端编译器和客户端运行时。"
+   },
+   "7bf2ffc13fe8": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "0c8ca3f8fed7": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "Google DeepMind发布Gemini Helium模型",
+    "body": "Google DeepMind推出Gemini Helium模型，旨在低延迟和低成本下提供更强的性能，帮助用户更快完成复杂编码和多步骤工作流。"
+   },
+   "c521006bdae9": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "b8e843efb5ec": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "chonk.cpp优化MoE模型推理",
+    "body": "chonk.cpp通过CUDA扩展优化了MoE模型推理，在RTX 3090上实现了高吞吐量，支持稀疏混合专家模型。"
+   },
+   "0e6c45633cc2": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 模型攻破加强版费马大定理",
+    "body": "OpenAI 尚未发布的前沿模型给悬赏 100 万美元的「加强版费马大定理」写出了两份证明。"
+   },
+   "7d84f76ac94c": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "Anthropic 提供 1 亿美元验证 AI 生成的生物学猜想",
+    "body": "Anthropic 的 Claude AI 智能体生成了数万个新生物学假说，并提供最高 1 亿美元资金支持独立研究人员验证。"
+   },
+   "935a236c6c67": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Apple 研究纯语音语言模型的缩放规律",
+    "body": "研究纯语音语言模型的缩放规律，探索其在计算资源上的表现与文本语言模型的对比。"
+   },
+   "70de648c4590": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI AI 智能体承担更多研究决策",
+    "body": "OpenAI 的 Codex 系统在 11 月做出的研究设计决策数量是 4 月的 16 倍，但仅披露了不到一半的重要决策。"
+   },
+   "64141e8cecdc": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Looped Transformers、Qwen4 和开源权重差距",
+    "body": "讨论了 Looped Transformers、Qwen4 在 DGX Spark 上的情况以及开源大模型与闭源大模型之间的差距。"
+   },
+   "ac4f503169e5": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "cinetic生成电影级launch影片",
+    "body": "cinetic是一个通过代码生成电影级launch影片和动态设计的工具，由你的编码代理导演。"
+   },
+   "66f29b036726": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "bob为AI代理构建3D引擎",
+    "body": "bob是一个专为AI代理构建的3D建模和光线追踪引擎，速度比Blender快497倍。"
+   },
+   "1d1e6b20a53e": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "anarlog提供本地优先AI笔记本",
+    "body": "anarlog是一个本地优先的开源AI笔记本，支持BYOK和原生Rust/GPUI，用于私人会议。"
+   },
+   "06cddabc043d": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "opentv提供可remix短视频模板",
+    "body": "opentv提供了200+个可remix的短视频和动态漫画模板，支持本地低成本模型，专为Claude Code等编码代理设计。"
+   },
+   "fe39ec7d344f": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Xorbits AI 推理发布 v5.1.0 版本",
+    "body": "Xorbits AI 推理 v5.1.0 版本更新，支持多 GPU 缓存和 P/D 服务。"
+   },
+   "b43cfacc12a5": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "agentic-awesome-skills收录AI代理技能",
+    "body": "agentic-awesome-skills收录了3823+个可复用的AI代理技能，支持多种CLI工具，提供本地目录发现和计划预览。"
+   },
+   "44f4ae2a5af1": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "LangChain 介绍构建持久化智能体的模式",
+    "body": "LangChain 博客介绍了使用 LangSmith 构建持久化智能体的六种模式及代码示例。"
+   },
+   "cd1875d8c4ff": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "PhysicsNeMo开源物理AI模型框架",
+    "body": "PhysicsNeMo是一个用于研究、训练和部署物理AI模型的开源框架。"
+   },
+   "c5e6d4d7de3f": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "ArtRL在线自适应重写任务",
+    "body": "ArtRL提出在线自适应重写任务的范式，通过动态调整训练任务难度，在Terminal-Bench 2.1上显著提升了模型性能。"
+   },
+   "4f693c69dc82": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "SWE-Quant评测量化金融任务",
+    "body": "SWE-Quant构建了包含200个真实任务的基准，评测发现即使是最强的前沿模型也仅能解决不到60%的任务。"
+   },
+   "7f337cb09d12": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Omni-PsyBench 评测多会话咨询能力",
+    "body": "Omni-PsyBench构建了中文多会话认知行为疗法基准，评测发现前沿模型共情得分高但CBT技能得分低。"
+   },
+   "82dde00321c1": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "闭卷思考降低长上下文推理成本",
+    "body": "闭卷思考将证据收集与推理分离，通过记录关键事实并隐藏文档，在保持准确性的同时大幅减少解码时间。"
+   },
+   "199fd8e76d95": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "小模型工具学习潜力评测",
+    "body": "研究测试了六种小模型，结果显示学习效果取决于模型是否已能解决多轮任务，微调是提升性能的主要方法。"
+   }
+  }
+ }
+}

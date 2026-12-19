@@ -1,0 +1,45 @@
+【每日科技快讯】12月20日 周日
+今日 AI 与开源要闻 15 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 3 个 PR、提交 5 次
+2. hust-mirrors 合并 2 个 PR
+3. AtomGit-Mobile4Android 合并 1 个 PR
+
+【海外动态】
+4. OpenAI 介绍 ChatGPT 智能界面构建技术
+→ OpenAI 介绍了 ChatGPT 智能界面的构建技术，包括新的响应格式、服务器端编译器和客户端运行时。
+5. Anthropic 提供 1 亿美元验证 AI 生成的生物学猜想
+→ Anthropic 的 Claude AI 智能体生成了数万个新生物学假说，并提供最高 1 亿美元资金支持独立研究人员验证。
+6. Google DeepMind发布Gemini Helium模型
+→ Google DeepMind推出Gemini Helium模型，旨在低延迟和低成本下提供更强的性能，帮助用户更快完成复杂编码和多步骤工作流。
+
+【开源项目】
+7. chonk.cpp优化MoE模型推理
+→ chonk.cpp通过CUDA扩展优化了MoE模型推理，在RTX 3090上实现了高吞吐量，支持稀疏混合专家模型。
+8. cinetic生成电影级launch影片
+→ cinetic是一个通过代码生成电影级launch影片和动态设计的工具，由你的编码代理导演。
+9. bob为AI代理构建3D引擎
+→ bob是一个专为AI代理构建的3D建模和光线追踪引擎，速度比Blender快497倍。
+10. anarlog提供本地优先AI笔记本
+→ anarlog是一个本地优先的开源AI笔记本，支持BYOK和原生Rust/GPUI，用于私人会议。
+11. opentv提供可remix短视频模板
+→ opentv提供了200+个可remix的短视频和动态漫画模板，支持本地低成本模型，专为Claude Code等编码代理设计。
+
+【学术前沿】
+12. Apple 研究纯语音语言模型的缩放规律
+→ 研究纯语音语言模型的缩放规律，探索其在计算资源上的表现与文本语言模型的对比。
+13. ArtRL在线自适应重写任务
+→ ArtRL提出在线自适应重写任务的范式，通过动态调整训练任务难度，在Terminal-Bench 2.1上显著提升了模型性能。
+14. SWE-Quant评测量化金融任务
+→ SWE-Quant构建了包含200个真实任务的基准，评测发现即使是最强的前沿模型也仅能解决不到60%的任务。
+15. Omni-PsyBench 评测多会话咨询能力
+→ Omni-PsyBench构建了中文多会话认知行为疗法基准，评测发现前沿模型共情得分高但CBT技能得分低。
+
+【活动预告】
+· 12月24日 COLING 2027 论文截稿
+· 12月24日 NAACL 2027 论文截稿
+· 12月31日 ICME 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-20-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。

@@ -12,57 +12,59 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.19（周六）
+## 每日快讯 · 12.20（周日）
 
-> 今日 AI 与开源要闻 **14** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-19-kuaixun.md) · [公众号排版版](daily/2026/2026-12-19-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-19.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **15** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-20-kuaixun.md) · [公众号排版版](daily/2026/2026-12-20-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-20.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月19日 周六
-今日 AI 与开源要闻 14 条，3 分钟速读
+【每日科技快讯】12月20日 周日
+今日 AI 与开源要闻 15 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 6 个 PR、提交 8 次
-2. AtomGit-mobile4Harmony 合并 4 个 PR
-3. OpenAtomClub 合并 2 个 PR
+1. 开放原子开源俱乐部合并 3 个 PR、提交 5 次
+2. hust-mirrors 合并 2 个 PR
+3. AtomGit-Mobile4Android 合并 1 个 PR
 
 【海外动态】
-4. Anthropic 发布 FlashProve 研究原型
-→ Anthropic 发布了 FlashProve 开源研究原型，新增更快证明器、更长上下文和架构隐藏等功能。
-5. OpenAI 推出 GPT-Live-1.2 全双工视频功能
-→ OpenAI 为 ChatGPT 和 API 增加了全双工视频功能，可实时查看用户分享的内容。
+4. OpenAI 介绍 ChatGPT 智能界面构建技术
+→ OpenAI 介绍了 ChatGPT 智能界面的构建技术，包括新的响应格式、服务器端编译器和客户端运行时。
+5. Anthropic 提供 1 亿美元验证 AI 生成的生物学猜想
+→ Anthropic 的 Claude AI 智能体生成了数万个新生物学假说，并提供最高 1 亿美元资金支持独立研究人员验证。
+6. Google DeepMind发布Gemini Helium模型
+→ Google DeepMind推出Gemini Helium模型，旨在低延迟和低成本下提供更强的性能，帮助用户更快完成复杂编码和多步骤工作流。
 
 【开源项目】
-6. Go开源工具替代OpenAI Skydive
-→ 一款约30 MB的Go语言工具，支持实时语音和点击标注，兼容多种大模型。
-7. vLLM Ascend 优化 MoE 集群异步负载均衡
-→ vLLM Ascend 通过 STAIR 调度、HIXL 原生传输和 ACL 图融合等技术，解决 MoE 负载不均衡问题。
-8. Dify：协作工作区
-→ Dify是一个协作工作区，支持构建智能体工作流和RAG管道，支持多种模型。
-9. LangChain 发布 raven-1 评估模型
-→ LangChain 发布了 raven-1 模型，用于评估智能体轨迹，成本仅为 Opus 5.5 的 1/450。
-10. gemini-skills：Gemini技能
-→ gemini-skills为Gemini API、SDK和模型/代理交互提供技能支持。
+7. chonk.cpp优化MoE模型推理
+→ chonk.cpp通过CUDA扩展优化了MoE模型推理，在RTX 3090上实现了高吞吐量，支持稀疏混合专家模型。
+8. cinetic生成电影级launch影片
+→ cinetic是一个通过代码生成电影级launch影片和动态设计的工具，由你的编码代理导演。
+9. bob为AI代理构建3D引擎
+→ bob是一个专为AI代理构建的3D建模和光线追踪引擎，速度比Blender快497倍。
+10. anarlog提供本地优先AI笔记本
+→ anarlog是一个本地优先的开源AI笔记本，支持BYOK和原生Rust/GPUI，用于私人会议。
+11. opentv提供可remix短视频模板
+→ opentv提供了200+个可remix的短视频和动态漫画模板，支持本地低成本模型，专为Claude Code等编码代理设计。
 
 【学术前沿】
-11. ARC-AGI-3D：3D环境任务执行基准
-→ ARC-AGI-3D基准包含12个场景和48个任务，用于评估智能体在3D环境中执行抽象目标任务的能力。
-12. ESPA：万亿参数模型个人助手
-→ ESPA通过分块输入令牌和跨内存层级分布模型权重，实现了在消费级设备上高效运行大模型。
-13. DuplexKV：全双工语音模型KV缓存淘汰
-→ DuplexKV分析了全双工语音模型中KV缓存的内容和淘汰策略，以优化内存使用。
-14. Google Research 分享 Gemini 数学研究里程碑
-→ Google Research 分享了 Gemini 在数论、博弈论等多个数学领域的研究里程碑，助力解决开放性问题。
+12. Apple 研究纯语音语言模型的缩放规律
+→ 研究纯语音语言模型的缩放规律，探索其在计算资源上的表现与文本语言模型的对比。
+13. ArtRL在线自适应重写任务
+→ ArtRL提出在线自适应重写任务的范式，通过动态调整训练任务难度，在Terminal-Bench 2.1上显著提升了模型性能。
+14. SWE-Quant评测量化金融任务
+→ SWE-Quant构建了包含200个真实任务的基准，评测发现即使是最强的前沿模型也仅能解决不到60%的任务。
+15. Omni-PsyBench 评测多会话咨询能力
+→ Omni-PsyBench构建了中文多会话认知行为疗法基准，评测发现前沿模型共情得分高但CBT技能得分低。
 
 【活动预告】
 · 12月24日 COLING 2027 论文截稿
 · 12月24日 NAACL 2027 论文截稿
 · 12月31日 ICME 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-19-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-20-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -72,39 +74,41 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 6 个 PR、提交 8 次**<br>12月18日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 3 个有人参与开发，共新增 PR 5 个、合并 6 个，提交 8 次，新增代码 2988 行、删除 291 行，3 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 3 个 PR、提交 5 次**<br>12月19日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 4 个有人参与开发，共新增 PR 2 个、合并 3 个，提交 5 次，新增代码 3472 行、删除 1342 行，5 位贡献者参与，其中 1 位是第一次贡献。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**AtomGit-mobile4Harmony 合并 4 个 PR**<br>12月18日，Agent SIG的 AtomGit-mobile4Harmony 仓库新增 PR 2 个、合并 4 个、提交 3 次、新增代码 2511 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/AtomGit-mobile4Harmony)）</sub>
+**hust-mirrors 合并 2 个 PR**<br>12月19日，HUST OS Infra SIG的 hust-mirrors 仓库新增 PR 1 个、合并 2 个、提交 2 次、新增代码 238 行，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/hust-mirrors)）</sub>
 
-**OpenAtomClub 合并 2 个 PR**<br>12月18日，HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 2 个、合并 2 个、提交 4 次、新增代码 58 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
+**AtomGit-Mobile4Android 合并 1 个 PR**<br>12月19日，Agent SIG的 AtomGit-Mobile4Android 仓库合并 1 个、提交 1 次、新增代码 956 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/AtomGit-Mobile4Android)）</sub>
 
 #### 海外动态
 
-**Anthropic 发布 FlashProve 研究原型**<br>12月17日，Anthropic 发布了 FlashProve 开源研究原型，新增更快证明器、更长上下文和架构隐藏等功能。<br><sub>（来源：[Anthropic 研究](https://www.anthropic.com/research/progress-on-flashprove)）</sub>
+**OpenAI 介绍 ChatGPT 智能界面构建技术**<br>12月18日，OpenAI 介绍了 ChatGPT 智能界面的构建技术，包括新的响应格式、服务器端编译器和客户端运行时。<br><sub>（来源：[OpenAI](https://openai.com/index/how-we-built-intelligent-ui)）</sub>
 
-**OpenAI 推出 GPT-Live-1.2 全双工视频功能**<br>12月18日，OpenAI 为 ChatGPT 和 API 增加了全双工视频功能，可实时查看用户分享的内容。<br><sub>（来源：[OpenAI](https://openai.com/index/introducing-gpt-live-1-2)）</sub>
+**Anthropic 提供 1 亿美元验证 AI 生成的生物学猜想**<br>12月18日，Anthropic 的 Claude AI 智能体生成了数万个新生物学假说，并提供最高 1 亿美元资金支持独立研究人员验证。<br><sub>（来源：[Solidot](https://www.solidot.org/story?sid=86206)）</sub>
+
+**Google DeepMind发布Gemini Helium模型**<br>12月19日，Google DeepMind推出Gemini Helium模型，旨在低延迟和低成本下提供更强的性能，帮助用户更快完成复杂编码和多步骤工作流。<br><sub>（来源：[Hacker News](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)）</sub>
 
 #### 开源项目
 
-**Go开源工具替代OpenAI Skydive**<br>12月18日，一款约30 MB的Go语言工具，支持实时语音和点击标注，兼容多种大模型。<br><sub>（来源：[Hacker News](https://github.com/web-casa/divemakeup)）</sub>
+**chonk.cpp优化MoE模型推理**<br>12月19日，chonk.cpp通过CUDA扩展优化了MoE模型推理，在RTX 3090上实现了高吞吐量，支持稀疏混合专家模型。<br><sub>（来源：[Hacker News](https://github.com/V3sr/chonk.cpp)）</sub>
 
-**vLLM Ascend 优化 MoE 集群异步负载均衡**<br>12月18日，vLLM Ascend 通过 STAIR 调度、HIXL 原生传输和 ACL 图融合等技术，解决 MoE 负载不均衡问题。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb)）</sub>
+**cinetic生成电影级launch影片**<br>12月20日消息，cinetic是一个通过代码生成电影级launch影片和动态设计的工具，由你的编码代理导演。<br><sub>（来源：[GitHub Trending](https://github.com/Leonxlnx/cinetic)）</sub>
 
-**Dify：协作工作区**<br>12月19日消息，Dify是一个协作工作区，支持构建智能体工作流和RAG管道，支持多种模型。<br><sub>（来源：[GitHub Trending](https://github.com/langgenius/dify)）</sub>
+**bob为AI代理构建3D引擎**<br>12月20日消息，bob是一个专为AI代理构建的3D建模和光线追踪引擎，速度比Blender快497倍。<br><sub>（来源：[GitHub 新项目](https://github.com/Bndrwe/bob)）</sub>
 
-**LangChain 发布 raven-1 评估模型**<br>12月19日，LangChain 发布了 raven-1 模型，用于评估智能体轨迹，成本仅为 Opus 5.5 的 1/450。<br><sub>（来源：[LangChain 博客](https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories)）</sub>
+**anarlog提供本地优先AI笔记本**<br>12月20日消息，anarlog是一个本地优先的开源AI笔记本，支持BYOK和原生Rust/GPUI，用于私人会议。<br><sub>（来源：[GitHub Trending](https://github.com/fastrepl/anarlog)）</sub>
 
-**gemini-skills：Gemini技能**<br>12月19日消息，gemini-skills为Gemini API、SDK和模型/代理交互提供技能支持。<br><sub>（来源：[GitHub Trending](https://github.com/google-gemini/gemini-skills)）</sub>
+**opentv提供可remix短视频模板**<br>12月20日消息，opentv提供了200+个可remix的短视频和动态漫画模板，支持本地低成本模型，专为Claude Code等编码代理设计。<br><sub>（来源：[GitHub 新项目](https://github.com/nexu-io/opentv)）</sub>
 
 #### 学术前沿
 
-**ARC-AGI-3D：3D环境任务执行基准**<br>12月17日，ARC-AGI-3D基准包含12个场景和48个任务，用于评估智能体在3D环境中执行抽象目标任务的能力。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.28817)）</sub>
+**Apple 研究纯语音语言模型的缩放规律**<br>12月18日，研究纯语音语言模型的缩放规律，探索其在计算资源上的表现与文本语言模型的对比。<br><sub>（来源：[Apple 机器学习研究](https://machinelearning.apple.com/research/scaling-laws-speech-models)）</sub>
 
-**ESPA：万亿参数模型个人助手**<br>12月18日，ESPA通过分块输入令牌和跨内存层级分布模型权重，实现了在消费级设备上高效运行大模型。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.29160)）</sub>
+**ArtRL在线自适应重写任务**<br>12月20日消息，ArtRL提出在线自适应重写任务的范式，通过动态调整训练任务难度，在Terminal-Bench 2.1上显著提升了模型性能。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.21970)）</sub>
 
-**DuplexKV：全双工语音模型KV缓存淘汰**<br>12月18日，DuplexKV分析了全双工语音模型中KV缓存的内容和淘汰策略，以优化内存使用。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.29415)）</sub>
+**SWE-Quant评测量化金融任务**<br>12月20日消息，SWE-Quant构建了包含200个真实任务的基准，评测发现即使是最强的前沿模型也仅能解决不到60%的任务。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.21946)）</sub>
 
-**Google Research 分享 Gemini 数学研究里程碑**<br>12月19日，Google Research 分享了 Gemini 在数论、博弈论等多个数学领域的研究里程碑，助力解决开放性问题。<br><sub>（来源：[Google Research](https://research.google/blog/mathematical-proof-discovery-with-gemini/)）</sub>
+**Omni-PsyBench 评测多会话咨询能力**<br>12月20日消息，Omni-PsyBench构建了中文多会话认知行为疗法基准，评测发现前沿模型共情得分高但CBT技能得分低。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.28948)）</sub>
 
 ### 活动预告
 
@@ -114,7 +118,7 @@
 
 **ICME 2027 论文截稿**<br>12月31日，The IEEE International Conference on Multimedia &amp; Expo（ICME 2027，CCF-B 类，图形学与多媒体）论文提交截止时间为北京时间12月31日 19:59。会议将于 July 13-17, 2027 在 Xiamen, China 举行。<br><sub>（来源：[会议官网](https://2027.ieeeicme.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月18日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-19 08:55（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月19日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-20 06:07（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 9 期 · 12.07–12.13
 
