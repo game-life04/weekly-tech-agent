@@ -1,0 +1,668 @@
+{
+ "kuaixun": {
+  "kind": "weekly",
+  "week": "2026-W51",
+  "number": 10,
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "title": "最强AI在CT报告生成上表现不佳",
+  "generated_at": "2026-12-20T22:22:11Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
+  "club_period": {
+   "start": "2026-12-14",
+   "end": "2026-12-20"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部一周合并 61 个 PR、提交 97 次",
+    "when": "12月14日至20日",
+    "date": "2026-12-20",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 17 个有人参与开发，共新增 PR 62 个、合并 61 个，提交 97 次，新增代码 11720 行、删除 3288 行，21 位贡献者参与，其中 3 位是第一次贡献。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "Open-Source-Dashboard 一周合并 14 个 PR",
+    "when": "12月14日至20日",
+    "date": "2026-12-20",
+    "body": "HUST OS Infra SIG的 Open-Source-Dashboard 仓库新增 PR 14 个、合并 14 个、提交 21 次、新增代码 529 行，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/Open-Source-Dashboard",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 一周合并 13 个 PR",
+    "when": "12月14日至20日",
+    "date": "2026-12-20",
+    "body": "HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 12 个、合并 13 个、提交 26 次、新增代码 1007 行，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "pwn.hust.college 一周合并 8 个 PR",
+    "when": "12月14日至20日",
+    "date": "2026-12-20",
+    "body": "pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 11 个、合并 8 个、提交 21 次、新增代码 1328 行，4 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/pwn.hust.college",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "DeepSeek-V4.1-Flash-1214 模型发布",
+    "when": "12月14日",
+    "date": "2026-12-14",
+    "body": "DeepSeek-V4.1-Flash-1214 模型通过工具调用显著减少等待时间，强化了自主执行长程复杂任务的能力。",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "via": "Hacker News",
+    "id": "da92d44b0bdb",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "国产开源 2B 模型集成全模态交互",
+    "when": "12月17日",
+    "date": "2026-12-17",
+    "body": "国产开源 2B 模型将全模态交互能力集成到百元开发板上，突破实时智能的算力下限。",
+    "url": "https://aiera.com.cn/2026/12/17/other/admin/128166/chatgpt-skydive%e6%9c%88%e8%b4%b9500%e5%88%80%e5%8f%aa%e5%a4%9f%e7%94%a82-7%e5%b0%8f%e6%97%b6%ef%bc%9f%e5%9b%bd%e4%ba%a7%e5%bc%80%e6%ba%902b%e6%8a%8a%e5%85%a8%e6%a8%a1%e6%80%81%e4%ba%a4%e4%ba%92/",
+    "via": "新智元",
+    "id": "6084030fc161",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Anthropic 提供最高 1 亿美元验证 AI 生成的生物学猜想",
+    "when": "12月18日",
+    "date": "2026-12-18",
+    "body": "Anthropic 的 Claude AI 智能体生成了数万个新生物学假说，并提供最高 1 亿美元资金支持独立研究人员验证。",
+    "url": "https://www.solidot.org/story?sid=86206",
+    "via": "Solidot",
+    "id": "7d84f76ac94c",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB",
+    "when": "12月18日",
+    "date": "2026-12-18",
+    "body": "vLLM Ascend 利用 STAIR 调度、HIXL 原生 FRACTAL_NZ 传输和 ACL 图融合解决 MoE 负载不均问题。",
+    "url": "https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb",
+    "via": "vLLM 博客",
+    "id": "a775be065629",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "在 RTX 3090 上以 107.9 tok/s 运行 Mistral 5 Nano (95B)",
+    "when": "12月19日",
+    "date": "2026-12-19",
+    "body": "chonk.cpp 通过 CUDA 扩展优化了 MoE 模型推理，在 RTX 3090 上实现了高吞吐量。",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "via": "Hacker News",
+    "id": "b8e843efb5ec",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "cinetic：生成电影级launch影片",
+    "when": "12月20日消息",
+    "date": "2026-12-20",
+    "body": "cinetic是一个通过代码生成电影级launch影片和动态设计的工具。",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "via": "GitHub Trending",
+    "id": "ac4f503169e5",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "bob：专为AI代理构建的3D引擎",
+    "when": "12月20日消息",
+    "date": "2026-12-20",
+    "body": "bob是一个专为AI代理构建的3D建模和光线追踪引擎，速度比Blender快497倍。",
+    "url": "https://github.com/Bndrwe/bob",
+    "via": "GitHub 新项目",
+    "id": "66f29b036726",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "LingSante-3.1-flash：医疗智能",
+    "when": "12月14日消息",
+    "date": "2026-12-14",
+    "body": "LingSante-3.1-flash 是一个包含 560B 总参数的混合专家模型，旨在强化医疗推理能力。",
+    "url": "https://arxiv.org/abs/2612.16318",
+    "via": "Hugging Face 热门论文",
+    "id": "e2109491df5e",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "最强AI在CT报告生成上表现不佳",
+    "when": "12月16日",
+    "date": "2026-12-16",
+    "body": "最强模型在70份胸部和腹部CT报告中仅生成13份无重大临床错误的报告，AI尚未能取代放射科医生。",
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+    "via": "Hacker News",
+    "id": "1e5d37b4eb06",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "AI 动摇了数十年的有效问题解决研究",
+    "when": "12月17日",
+    "date": "2026-12-17",
+    "body": "NeurIPS 2026 教育专题演讲指出，AI 的训练方式与生物学、艺术和工业设计中的问题解决研究相矛盾。",
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "via": "Hacker News",
+    "id": "ed6e0d7fb35e",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "COLING 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "International Conference on Computational Linguistics（COLING 2027，CCF-B 类，人工智能）Commitment deadline for long research p…的论文提交截止时间为北京时间12月24日 19:59。会议将于 May 9-14 (in-person) and 6-7 (virtual),… 在 Macau SAR, China / Online 举行。",
+    "url": "https://2027.coling-iccl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "NAACL 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。",
+    "url": "https://2027.naacl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICME 2027 论文截稿",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "The IEEE International Conference on Multimedia & Expo（ICME 2027，CCF-B 类，图形学与多媒体）论文提交截止时间为北京时间12月31日 19:59。会议将于 July 13-17, 2027 在 Xiamen, China 举行。",
+    "url": "https://2027.ieeeicme.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ACL 2027 论文截稿",
+    "when": "1月5日",
+    "date": "2027-01-05",
+    "body": "Annual Meeting of the Association for Computational Linguistics（ACL 2027，CCF-A 类，人工智能）ARR Submission的论文提交截止时间为北京时间1月5日 19:59。会议将于 August 20-22, 2027 在 Kyoto, Japan 举行。",
+    "url": "https://2027.aclweb.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "IJCAI 2027 论文截稿",
+    "when": "1月12日",
+    "date": "2027-01-12",
+    "body": "International Joint Conference on Artificial Intelligence（IJCAI 2027，CCF-B 类，人工智能）Separate satellite event: August 15-17,…的论文提交截止时间为北京时间1月12日 19:59，摘要截止时间为1月5日 19:59。会议将于 August 7-13, 2027 在 Kyoto, Japan 举行。",
+    "url": "https://2027.ijcai.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "65e7b41be407": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "45b73411fa91": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "ec7a01c578a5": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "245768652409": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "31b0d23d9382": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "1e5d37b4eb06": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "最强AI在CT报告生成上表现不佳",
+    "body": "最强模型在70份胸部和腹部CT报告中仅生成13份无重大临床错误的报告，AI尚未能取代放射科医生。"
+   },
+   "f4be694d489a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "0c86d7f693a0": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "9f87cdbb6118": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "9038985ec299": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "如何应对 AI 焦虑？",
+    "body": "讨论如何应对人工智能带来的焦虑情绪。"
+   },
+   "da92d44b0bdb": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "DeepSeek-V4.1-Flash-1214 模型发布",
+    "body": "DeepSeek-V4.1-Flash-1214 模型通过工具调用显著减少等待时间，强化了自主执行长程复杂任务的能力。"
+   },
+   "fa6ab7218d18": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "致国会：开源模型不应进行身份检查",
+    "body": "呼吁反对要求下载开源AI模型前收集个人详细信息的TRACE Act法案。"
+   },
+   "2949f964c2d0": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Gemini Agent 助手功能介绍",
+    "body": "介绍Gemini Agent提供的个人化、主动且强大的助手功能。"
+   },
+   "55ee60b033c2": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "66ab5d6ddd49": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "4f2b7baaa49c": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "AI攻击工具加剧技术债务风险",
+    "body": "基于AI的攻击平台让网络犯罪分子能快速找到企业信息安全隐患。"
+   },
+   "919eb5115e35": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "呼吁国会保护开源和开放权重AI",
+    "body": "签署者呼吁国会立法保护开源和开放权重AI，以维护美国AI生态系统的竞争力。"
+   },
+   "660c2cc01ba3": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Gemini Decision 2 发布",
+    "body": "Google发布Gemini Decision 2，提供更快的多模态路由、更低延迟和256K上下文支持。"
+   },
+   "cdb4f5ec1888": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "AI基准测试：谎言、该死的谎言与统计数据",
+    "body": "文章指出公开基准测试对AI支出和公众认知影响巨大，建议不要仅凭他人分数选择模型。"
+   },
+   "61fea0495474": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "7bf2ffc13fe8": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "如何帮助改进开源模型？",
+    "body": "讨论如何帮助改进开源模型。"
+   },
+   "0c8ca3f8fed7": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Gemini Helium：专为速度和效率打造的新模型",
+    "body": "Google DeepMind发布Gemini Helium，在低延迟和低成本下提供更强的性能。"
+   },
+   "c521006bdae9": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic 的 Rattle 语言",
+    "body": "Anthropic开源了一种类 Rust 的依赖类型语言 Rattle，旨在开发高性能且具有强正确性保证的程序。"
+   },
+   "143447d58a52": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "ed6e0d7fb35e": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "b7ec6400ecfb": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "63147797f78c": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "95fe6ff3de24": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "b8e843efb5ec": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": ""
+   },
+   "7516742295f0": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "ac4f503169e5": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "cinetic：生成电影级launch影片",
+    "body": "cinetic是一个通过代码生成电影级launch影片和动态设计的工具。"
+   },
+   "66f29b036726": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "bob：专为AI代理构建的3D引擎",
+    "body": "bob是一个专为AI代理构建的3D建模和光线追踪引擎，速度比Blender快497倍。"
+   },
+   "a775be065629": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": ""
+   },
+   "fd64bc35d321": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "dify：构建智能体工作流",
+    "body": "dify是一个协作工作区，支持构建智能体工作流和RAG管道，支持多种模型。"
+   },
+   "e80cf83ca20a": {
+    "v": "4f7b2f10",
+    "cat": "",
+    "headline": "OpenAI 推出 Skydive 语音操控助手",
+    "body": "OpenAI 为 Mac 版 ChatGPT 推出 Skydive 功能，用户可通过语音指令实时操控电脑。"
+   },
+   "1d1e6b20a53e": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "anarlog：本地优先的AI笔记本",
+    "body": "anarlog是一个本地优先的开源AI笔记本，支持BYOK和原生Rust/GPUI。"
+   },
+   "e69ed7faed8b": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "raven-1 评估智能体轨迹",
+    "body": "raven-1 评估智能体轨迹，成本仅为 Opus 5.5 的 1/450，准确率达 90%。"
+   },
+   "0972ca8a4b43": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Plumb：自主多智能体漏洞研究系统",
+    "body": "Plumb是一个自主多智能体0-day漏洞研究系统，支持实时部署和RCE验证。"
+   },
+   "b2c1babea039": {
+    "v": "4f7b2f10",
+    "cat": "",
+    "headline": "raven-1 架构与评估方法",
+    "body": "raven-1 将 70M 参数投影模型与剪枝混合专家决策模型配对，低成本评估长达 5M token 的智能体轨迹。"
+   },
+   "e7d182341543": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "geminidock：把Gemini.app变后台",
+    "body": "geminidock 项目把 macOS 本机 Gemini.app 任务模式变成纯后台、零弹窗的 CLI 与 MCP 子代理。"
+   },
+   "06cddabc043d": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "opentv：200+短视频模板",
+    "body": "opentv 提供了 200+ 个可 remix 的短视频和动态漫画模板，支持本地低成本模型。"
+   },
+   "5fe995bc8036": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "PageIndex：无向量文档索引",
+    "body": "PageIndex 是一种基于推理的文档索引工具，用于无向量的 RAG 场景。"
+   },
+   "fabc7d36dd96": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "freefall：语音屏幕智能体",
+    "body": "freefall 是 macOS 上可与任意模型配合使用的语音+屏幕智能体，是 OpenAI Skydive 的开源替代方案。"
+   },
+   "ccbf4dfa0e73": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "siri-llm：替换Siri模型",
+    "body": "siri-llm 项目把 Siri 的通用问答和画图改成用户自己的大模型。"
+   },
+   "ecba3800cba4": {
+    "v": "4f7b2f10",
+    "cat": "",
+    "headline": "vLLM 评估 DeepSeek-V4.1-Flash",
+    "body": "vLLM 在 Atlas 950 SuperPoD 上评估 DeepSeek-V4.1-Flash 的解码性能，覆盖 128K/1K 六种批量大小。"
+   },
+   "4834e1d182a3": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "DeskDive：开源屏幕录制",
+    "body": "DeskDive 是一个开源的 ~17 MB Rust 替代品，支持 Linux、Windows 和 macOS，录制延迟低于 6 ms。"
+   },
+   "7a8de0ac4081": {
+    "v": "4f7b2f10",
+    "cat": "",
+    "headline": "vLLM 性能分析",
+    "body": "vLLM 性能分析显示，延迟并非由 All-Reduce 引起，而是由图捕获和 MoE GEMM 导致。"
+   },
+   "fe39ec7d344f": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Xorbits AI 推理 v5.1.0",
+    "body": "Xorbits AI 推理 v5.1.0 版本更新，支持多 GPU 缓存和 P/D 服务。"
+   },
+   "7513864d4c75": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "text-to-cad：AI设计产品",
+    "body": "text-to-cad 项目允许用户通过文本设计物理产品。"
+   },
+   "ad101d958643": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "nn-zero-to-hero：神经网络教程",
+    "body": "karpathy 发布了 Neural Networks: Zero to Hero 教程。"
+   },
+   "e2109491df5e": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "LingSante-3.1-flash：医疗智能",
+    "body": "LingSante-3.1-flash 是一个包含 560B 总参数的混合专家模型，旨在强化医疗推理能力。"
+   },
+   "81097b1bd533": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "360°-JEPA：全景几何方法",
+    "body": "360°-JEPA 方法仅通过潜在预测来掌握 360 度全景几何，在 DINOv3-L 上提升了深度准确率。"
+   },
+   "ff4f743aab54": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OpenPhysics-Bench：物理基准",
+    "body": "OpenPhysics-Bench 基准包含 50 个物理研究任务，实验显示 AI 代理在 30 个开放问题上取得突破。"
+   },
+   "b1edeacd5ddd": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "多轮交互注意力对齐",
+    "body": "研究构建了 40,375 轮真实基准，测试模型预测用户关注点的能力，发现当前模型表现不佳。"
+   },
+   "337d6ea0b1c5": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "ESPA：万亿参数模型高效推理",
+    "body": "ESPA系统通过分块输入令牌和跨内存层级分布权重，在消费级设备上实现高效推理。"
+   },
+   "9258a0a28583": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "JiT-World：随用户移动生长的智能体世界模型",
+    "body": "JiT-World结合编码智能体和流式视频模型，按需构建3D框和NPC程序，实现随用户移动而生长的世界模型。"
+   },
+   "762ff652e1f1": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "NexTron：前沿模型新一代训练引擎",
+    "body": "NexTron基于RAM的GPU无关训练引擎通过分离主机RAM和GPU HBM，实现更大批次和更长上下文。"
+   },
+   "f06695a360af": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Qwen-SVG：统一多模态生成",
+    "body": "Qwen-SVG利用可执行代码作为视觉、语言和音频的共享表示，统一多模态生成任务。"
+   },
+   "d02e5f4c38d8": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 用 AI 造芯片",
+    "body": "OpenAI 首颗自研芯片 Jalapeño 每瓦性能达到英伟达旗舰 Vera Rubin NVL72 的 17 倍。"
+   },
+   "0e6c45633cc2": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 模型攻破费马大定理",
+    "body": "OpenAI 尚未发布的前沿模型给悬赏 100 万美元的「加强版费马大定理」写出了两份证明。"
+   },
+   "c5edac2e54b8": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "GPT-6.3 满分通关 ARC-AGI-3",
+    "body": "GPT-6.3 满分通关 ARC-AGI-3，同日攻克丘成桐四极小球面猜想。"
+   },
+   "f101f3c38555": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic Harness 实验",
+    "body": "Anthropic 让 1000 个 Agent 自建协作系统，输出 Token 用量降至此前方案的约三分之一。"
+   },
+   "5f22f3eb4795": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "GPT-6.3 Astra 还原碎纸机碎片",
+    "body": "GPT-6.3 Astra 能将 P-4 级碎纸机碎片在 20 分钟内完整复原，还原出姓名、证件号等隐私细节。"
+   },
+   "6084030fc161": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "国产开源 2B 模型集成全模态交互",
+    "body": "国产开源 2B 模型将全模态交互能力集成到百元开发板上，突破实时智能的算力下限。"
+   },
+   "7d84f76ac94c": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "",
+    "body": ""
+   },
+   "1f014ead066f": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "cdad63a89f95": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "开源AI系统解决量子物理难题",
+    "body": "开源AI系统在三个月内解决2800多个开放问题，包括量子纠缠和Fredkin门等猜想。"
+   },
+   "c8c58cb9c3f8": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "08d586953eec": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "776bd5396094": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "1fb0fa08007f": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "c7ff0569563c": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   }
+  }
+ }
+}

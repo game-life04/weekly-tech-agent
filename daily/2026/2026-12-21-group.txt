@@ -1,0 +1,50 @@
+【每日科技快讯】12月21日 周一
+今日 AI 与开源要闻 16 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 5 个 PR、提交 6 次
+2. OpenAtomClub 合并 2 个 PR
+3. Open-Source-Dashboard 合并 2 个 PR
+
+【国内动态】
+4. 面壁智能谈端侧智能落地
+→ 面壁智能联席首席科学家姚远认为端侧智能已进入规模化落地前夜。
+5. 华为盘古开源昇腾算子库
+→ 华为盘古开源昇腾算子库，重写 Indexer、SFA 和 mHC 算子，最高加速 3.5 倍。
+
+【海外动态】
+6. MITNC-1.0 许可证
+→ mitnc 项目发布了一种除 Anthropic 外任何人可用的 MIT 风格许可条款。
+7. MITNC 许可证限制 Anthropic
+→ 开源社区推出 MITNC 许可证，限制 Anthropic 及其关联方使用相关成果。
+
+【开源项目】
+8. LocalAI 发布 5.3.0 版本
+→ LocalAI 5.3.0 发布，优化 llama.cpp 后端，支持更快的提示读取和更多场景下的草稿功能。
+9. blender-anything 项目
+→ blender-anything 项目提供在 Blender 中以真实尺寸重建手机拍摄地点的功能。
+10. explainer-video 项目
+→ explainer-video 项目使用 Three.js 和 Canvas 代码复刻了 100 多个 YouTube 风格的视觉风格。
+11. livekit/agents 框架
+→ livekit/agents 是一个用于构建实时语音 AI 智能体的框架。
+12. knolo-core 框架
+→ knolo-core 是一个用于共享知识的开源 AI 智能体框架。
+
+【学术前沿】
+13. OpenAI 宣称解决千禧年数学难题
+→ OpenAI 称已解决困扰数学界数十年的难题，若验证成功将再次颠覆数学领域。
+14. FEAL 论文
+→ FEAL 论文提出了首个智能体实验室考试，用于评估智能体进行实验室实验的可靠性与安全性。
+15. Chao Phraya ASR：泰语与伊善语语音识别
+→ We describe Chao Phraya ASR, a 618M-parameter speech recogniser for Thai. It is obtained by fine-tuning Pathumma ASR RN…
+16. Duplex-Qwen3-4B：边说边听的半双工语言模型
+→ Duplex-Qwen3-4B基于Qwen3-4B构建，通过分离输出头在80毫秒时钟下运行，实现了边说边听的对话能力。
+
+【活动预告】
+· 12月24日 COLING 2027 论文截稿
+· 12月24日 NAACL 2027 论文截稿
+· 12月31日 ICME 2027 论文截稿
+
+上周快讯（12.14–12.20）已出：https://github.com/game-life04/weekly-tech-agent/blob/main/weekly/2026-W51.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-21-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。

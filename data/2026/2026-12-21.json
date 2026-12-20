@@ -1,0 +1,1495 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-20T22:22:11Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 405,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 56,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.6
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 2.1
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.5
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.geekpark.net/rss",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 3.6
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.2
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 42,
+   "error": "",
+   "seconds": 9.1
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 308,
+   "error": "",
+   "seconds": 22.4
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 18.7
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 32,
+   "error": "",
+   "seconds": 36.0
+  }
+ ],
+ "items": [
+  {
+   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-19T18:29:30Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 1792.0,
+    "comments": 535.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50968353",
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "09739d761cc8",
+   "score": 8.65,
+   "title_zh": "Opus 5.5 拒绝处理生物相关代码",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-19T16:14:51Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 2071.0,
+    "comments": 497.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50966598",
+    "llm_score": 9.0,
+    "excerpt_tried": true,
+    "evidence": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc Permissive MIT-style terms for everyone — except Anthropic, PBC. MITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)). On December 18, 2026, Anthropic announced ( Expanding our safeguards on AI research ) that starting with its next Opus model it will block public users from conducting…",
+    "llm_done": true
+   },
+   "id": "568875f64ac9",
+   "score": 8.64,
+   "title_zh": "",
+   "summary_zh": "除 Anthropic 外，任何人都可以使用 MIT 风格的许可条款。",
+   "tags": [
+    "开源工具",
+    "许可证"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-19T14:06:24Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 2837.0,
+    "comments": 934.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50965083",
+    "llm_done": true
+   },
+   "id": "7f42db00e1af",
+   "score": 8.06,
+   "title_zh": "Anthropic 正在成为科学自由的巨大威胁",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-19T01:45:19Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 808.0,
+    "comments": 818.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50960304",
+    "excerpt_tried": true,
+    "evidence": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development. By Sam McCandlish, Co-Founder and Responsible Scaling Officer We’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development. Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area. We aren’t bloc…",
+    "llm_done": true
+   },
+   "id": "4aadaedbd178",
+   "score": 7.85,
+   "title_zh": "扩大对 AI 研究的安全保障",
+   "summary_zh": "Anthropic 将阻止对下一代 Opus 模型进行预训练研究。",
+   "tags": [
+    "行业动态",
+    "安全"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "source": "rss",
+   "section": "news",
+   "via": "The Verge",
+   "published": "2026-12-20T11:59:15Z",
+   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "4ac8c9eabdd2",
+   "score": 7.53,
+   "title_zh": "OpenAI 宣称解决千禧年数学难题",
+   "summary_zh": "OpenAI 称已解决困扰数学界数十年的难题，若验证成功将再次颠覆数学领域。",
+   "tags": [
+    "行业动态",
+    "数学",
+    "OpenAI"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+   "url": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "rss",
+   "section": "news",
+   "via": "爱范儿",
+   "published": "2026-12-20T03:11:08Z",
+   "summary": "数学进入了一个新纪元。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "heat": 0.4,
+   "weight": 0.4,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "excerpt_tried": true,
+    "evidence": "OpenAI CEO Sam Altman 宣布，OpenAI 证明了有理数域上所有椭圆曲线的 BSD 秩猜想，并发布一篇 896 页论文。短短三个多月，AI 研究成果已触及七道千禧年大奖难题中的五道，论文还给出了计算椭圆曲线秩的可终止算法。 就在刚刚，OpenAI CEO Sam Altman 在 X 上公布了一项新的数学研究成果：OpenAI 宣布证明了有理数域上所有椭圆曲线的 BSD 秩猜想。 这是一道困扰数学界超过 60 年的数学难题。与之一起公布的，是一篇长达 896 页的数学论文，作者署名为 OpenAI。 图｜🔗 https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture 2000 年，克雷数学研究所公布了七道「千禧年大奖难题」，每道题悬赏 100 万美元。此后的二十多年里，只有俄罗斯数学家佩雷尔曼证明的庞加莱猜想得到正式认可。 短短三个多月，AI 公布的研究成果已经触及七道千禧年大奖难题中的五道。其中，纳维斯托克斯方程和黎曼假设已被克雷数学研究所列为正在跟进的难题。 人们也开始期待，下一个被 AI 攻克的千禧年难题，会不会是 P 与 NP 问题？ 给定一个正整数，能否找到一个三条边长度均为有理数、面积恰好等于这个整数的直角三角形？ 比如，面积为 6 的直角三角形很好找，三条边分别是 3、4、5。但如果把数字换成 157，甚至一个几十位的整数呢？ 数学家后来发现，这个看似简单的几何问题，可以转化为研究一种被称为椭圆曲线的数学对象。 20 世纪 60 年代，两位英国数学家 Birch 和 Swinnerton-Dyer 借助计算机进行大量数值实验，发现了一个惊人的规律：椭圆曲线上有理数解的代数结构，似乎与一个被称为 L 函数的数学对象存在深刻联系。 简单来说，数学家通过…",
+    "llm_done": true
+   },
+   "id": "c0cbfceca637",
+   "score": 7.29,
+   "title_zh": "OpenAI 宣称攻克 BSD 秩猜想",
+   "summary_zh": "OpenAI 证明有理数域上所有椭圆曲线的 BSD 秩猜想，并发布 896 页论文。",
+   "tags": [
+    "行业动态",
+    "数学",
+    "OpenAI"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+   "url": "https://www.qbitai.com/2026/12/518200.html",
+   "source": "qbitai",
+   "section": "news",
+   "via": "量子位",
+   "published": "2026-12-20T13:21:15Z",
+   "summary": "模型与硬件的协同边界，正在被重新定义",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "模型与硬件的协同边界，正在被重新定义 从端侧多模态模型首次结合NPU在手机上跑通，到百亿参数级的MoE大模型无损上端，曾经作为远景的端侧智能，已经悄然推进到规模化落地的前夜。 在这场演进中，面壁智能联席首席科学家、清华大学人工智能学院助理教授姚远在演讲中抛出了一个核心判断： 智能会走向与计算相似的终局，当智能密度持续提升并撞上用户需求的水位线时，就会自然跨入端侧通用智能的新时代，而现在正是端侧智能撞线的前夜。 正如计算设备依靠芯片电容密度的跃升，走过了从早期大型机到PC再到百亿级移动终端的小型化历程，用户对低延迟、隐私保护以及“智能归属于自己”的底层渴望，同样在倒逼智能向端侧迁移。 通过模型密度定律压缩参数、依托原生适配Transformer的NPU提升算力，再利用Infra层面的供需匹配机制打破存储墙的物理制约。 当曾经需要云端万亿参数才能实现的智能水平被装进手机，端侧智能的临界点究竟是如何被突破的？ 为了完整体现 姚远 的思考，在不改变原意的基础上，量子位对演讲内容进行了编辑整理，希望能给你带来更多启发。 MEET2027智能未来大会是由量子位主办的智能产业峰会，21位产业代表与会讨论。现场观众近1200人，线上直播观看300万+，获得了主流媒体的广泛关注与报道。 我们从2024年开始做端侧智能，如果说那个时候端侧智能还是一个远景，现在已经变成了一个近景。今天借着我们最近发布的新模型，跟大家分享一下我们的思考。 我们在封面选了人类第一次在月球上看地球的画面，也是想借着这个画面换一种视角，去看看智能会怎样发展。 在非常多成熟且成功的领域，大到商业航天，小到一节电池，我们对技术的追求一直是 强大、高效、普惠 。 智能是一个非常年轻的学科和行业，要想看清它的发展走向，比较好的方式是去观察那些发展时间较长、且已经比较成熟的领域，看看能否得到一些借鉴。 分析一项技术，审视供给和…",
+    "llm_done": true
+   },
+   "id": "c35b7f0e79a8",
+   "score": 7.26,
+   "title_zh": "端侧 AI 撞线前夜已至",
+   "summary_zh": "面壁智能姚远认为端侧智能已进入规模化落地前夜，模型与硬件协同边界被重新定义。",
+   "tags": [
+    "行业动态",
+    "端侧智能",
+    "面壁智能"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+   "url": "https://www.qbitai.com/2026/12/518186.html",
+   "source": "qbitai",
+   "section": "news",
+   "via": "量子位",
+   "published": "2026-12-20T13:10:09Z",
+   "summary": "从算得更少转向硬件代价最小",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "从算得更少转向硬件代价最小 一边是DeepSeek在昇腾950DT上跑起联合训练、开源一整套昇腾950算子库； 另一边，阶跃、MiniMax也先后让Step 5 Preview与MiniMax M4在昇腾950系列超节点上完成了Day0适配与高吞吐推理部署。 中国电信的Xing4.1-Preview，更是在整整8192张昇腾910C上完成了训练…… 一圈看下来，国内模型厂商往昇腾、国产生态的迁移，已然是彻彻底底的「正在进行时」～ 带着这个问题，我们扒了扒华为盘古最近的技术博客、仓库以及技术分享，发现他们不光在用，而且还低调地把压箱底的「作业」交了出来。 不仅505B (5050亿) 参数的openPangu 2.0 Pro是在昇腾上训练的，而且继11月openPangu昇腾950训推系统首发开源以后—— 盘古团队近期又开源了升级的盘古算子库，把当下大模型最主流的三个核心算子， Indexer、SFA和mHC ，在昇腾生态上全部做了重写。 这一手重写，三个算子在Atlas A3上相较各自原有的实现，跑出了 2到3.5 的加速比。 到了新一代昇腾950上，mHC相比三段式FP32方案，加速比也达到了 3.34 。 更重要的是，自DeepSeek去年底陆续提出DSA与mHC以来，这三个算子已经成为像DeepSeek-V4、GLM-5.3、混元4这类主流大模型的共同标配。 也就是说，这一波优化，不光是把盘古模型的芯片矩阵利用率一路拉高、同时带飞A3节点，让新一代950有了现成的优化方案，还给其他走同一条技术路线的国产模型，提供了一份现成的作业。 去年9月，DeepSeek发布V3.2-Exp的时候，昇腾不就已经Day 0适配了DSA，连Indexer和SFA的代码都一起放出来了吗？ 去年做Day 0适配时，主流模型的上下文多在几万到十来万，参数体量也没普遍冲到500B以上，首要目…",
+    "llm_done": true
+   },
+   "id": "08ad2db820d9",
+   "score": 7.26,
+   "title_zh": "华为盘古重写三大核心算子",
+   "summary_zh": "华为盘古开源昇腾算子库，重写 Indexer、SFA 和 mHC 算子，最高加速 3.5 倍。",
+   "tags": [
+    "开源工具",
+    "华为",
+    "昇腾"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "The year AI got better, and the backlash got worse",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "source": "rss",
+   "section": "news",
+   "via": "The Verge",
+   "published": "2026-12-19T15:00:00Z",
+   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "dd9271cab64a",
+   "score": 6.75,
+   "title_zh": "AI 能力提升与公众反弹加剧",
+   "summary_zh": "AI 从聊天机器人向智能体演进，模型能力显著提升，公众反弹情绪也随之加剧。",
+   "tags": [
+    "行业动态",
+    "AI",
+    "综述"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "开源社区推出“MIT+禁止Claude”许可证，限制Anthropic使用相关成果",
+   "url": "https://36kr.com/newsflashes/4120226075627525?f=rss",
+   "source": "rss",
+   "section": "news",
+   "via": "36氪",
+   "published": "2026-12-20T07:10:42Z",
+   "summary": "针对Anthropic宣布将在下一代Opus模型中限制用户开展大语言模型预训练研究，开源社区有人推出名为MITNC（MIT + NO CLAUDE）的新许可证。MIT许可证是一种广泛使用的开源软件许可，允许他人自由使用、复制、修改和分发代码，甚至用于商业用途，但要求保留版权声明和许可文本。MITNC在此基础上增加了排除条款，将Anthropic及其关联方、员工，以及为其利益运行的Claude、Claude Code等产品列为排除对象，禁止其使用相关代码、论文、数据集、模型权重等成果进行训练、微调和评估。（财联社）",
+   "heat": 0.4,
+   "weight": 0.4,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "f2110c80136d",
+   "score": 6.72,
+   "title_zh": "",
+   "summary_zh": "开源社区推出 MITNC 许可证，限制 Anthropic 及其关联方使用相关成果。",
+   "tags": [
+    "开源工具",
+    "Anthropic",
+    "许可证"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "TiElixir/blender-anything",
+   "url": "https://github.com/TiElixir/blender-anything",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+   "heat": 0.817,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 1570.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 4,
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "d5df28e298e5",
+   "score": 7.43,
+   "title_zh": "",
+   "summary_zh": "在手机上拍摄地点，以真实尺寸在 Blender 中重建。",
+   "tags": [
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "doorlessai/explainer-video",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+   "heat": 0.786,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 4375.0
+   },
+   "extra": {
+    "language": "HTML",
+    "age_days": 14,
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "bc05d69f7989",
+   "score": 7.37,
+   "title_zh": "",
+   "summary_zh": "使用纯 Three.js 和 Canvas 代码复刻 100 多个 YouTube 风格。",
+   "tags": [
+    "开源工具",
+    "视频生成"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "livekit/agents",
+   "url": "https://github.com/livekit/agents",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "A framework for building realtime voice AI agents 🤖🎙️📹",
+   "heat": 0.556,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 85.0,
+    "stars": 15889.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "e37f9f2c3a60",
+   "score": 7.03,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "HiveForensics-AI/knolo-core",
+   "url": "https://github.com/HiveForensics-AI/knolo-core",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+   "heat": 0.723,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 326.0,
+    "stars": 763.0
+   },
+   "extra": {
+    "language": "JavaScript",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "6e68f90df493",
+   "score": 6.77,
+   "title_zh": "",
+   "summary_zh": "AI 智能体用于共享知识的开源框架。",
+   "tags": [
+    "开源工具",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "mudler/LocalAI v5.3.0",
+   "url": "https://github.com/mudler/LocalAI/releases/tag/v5.3.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-18T23:37:30Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "LocalAI 5.3.0 is out! llama.cpp reads prompts faster on supported hardware and now drafts in more situations without extra setup. Saved agents can take work from a chat, ask you a question, and wait for your answer, while the new Workers pages show what your machines are doing as they do it. **Highlights:** - ⚡ Our own llama.cpp backend: upstream plus a patchset we maintain, with faster prompts, more drafting and three speed controls in the model editor. - 🤝 Hand a job to a saved agent from a messaging app, answer its questions, and approve its changes. - 📊 Watch live tokens per second, GPU use and power on the redesigned Workers and This machine pages. - 💾 Set disk limits and reclaim space. Distributed workers now do this by default. - 🔐 Sign in to personal MCP connectors with OAuth, and limit GitHub sign-in to your organizations. - 🖼️ Edit images through `POST /v1/images/edits`. ## 📌 TL;DR | Area | Summary | |---|---| | Inference | LocalAI's own patched llama.cpp backend: faster prompt processing on selected GPUs, drafting from the text by default, MTP with several streams. | | Agents | Background jobs from messaging apps, run limits with a waiting line, pause and resume. | | Cluster | Live telemetry and history, staged file reclaim, node weights, LAN pairing, sharing groups. | | API | Image edits, a loaded-model flag, fixes for Anthropic, Responses, Ollama and grammar handling. | | Add-ons | Forgejo connector, Talking Head, portable encrypted backups, trusted publishers.…",
+    "level": "minor",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "813f0b5e4608",
+   "score": 6.75,
+   "title_zh": "",
+   "summary_zh": "LocalAI 5.3.0 发布，优化 llama.cpp 后端，支持更快的提示读取和更多场景下的草稿功能。",
+   "tags": [
+    "开源工具",
+    "LocalAI",
+    "模型发布"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "apple/FLiTo",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "Hugging Face 热门模型",
+   "published": "",
+   "summary": "image-to-3d模型，许可证 apple-amlr",
+   "heat": 0.77,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 615.0,
+    "downloads": 0.0
+   },
+   "extra": {
+    "links": [
+     [
+      "国内镜像",
+      "https://hf-mirror.com/apple/FLiTo"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "59df7783d6a9",
+   "score": 6.74,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "heat": 0.693,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 256.0,
+    "stars": 6411.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "0384c0b3d699",
+   "score": 6.71,
+   "title_zh": "",
+   "summary_zh": "将任何网站逆向工程为类型化 API 客户端。",
+   "tags": [
+    "开源工具",
+    "API"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "antirez/ds4",
+   "url": "https://github.com/antirez/ds4",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+   "heat": 0.664,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 202.0,
+    "stars": 25034.0
+   },
+   "extra": {
+    "language": "C",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "5d240301aa20",
+   "score": 6.65,
+   "title_zh": "",
+   "summary_zh": "支持 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 和 PRO 本地推理引擎。",
+   "tags": [
+    "开源工具",
+    "推理加速"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "FEAL: The First Exam for Agentic Laboratories",
+   "url": "https://arxiv.org/abs/2612.25628",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-15T23:35:13Z",
+   "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detecting compromised data, and stopping safely. We built FEAL's virtual experiments from recorded measurements and instrument setups contributed by laboratories. Agents choose and perform measurements within a fixed budget, interpret the readings, and decide whether to report a result, investigate further, or stop and seek help. Scientists who have run the experiments review how the instruments behave and what counts as a successful run. We tested 12 models on 90 experiment families across 9 fields, with 2317 instances per model covering different specimens or operating conditions. GPT-6 Astra passed every instance in only 15/90 tasks, the highest task pass rate. Across all 90 experiments, 50.1% o…",
+   "heat": 0.696,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 52.0
+   },
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "41eff883f492",
+   "score": 6.1,
+   "title_zh": "FEAL：智能体实验室的首场考试",
+   "summary_zh": "为评估智能体独立进行实验室实验的可靠性与安全性，论文提出了首个智能体实验室考试（FEAL）。该测试通过构建虚拟实验，评估智能体在固定预算下选择测量、检测受损数据及安全停止的能力。在9个领域的90个实验家族中，GPT-6 Astra在15个任务中全部通过。",
+   "tags": [
+    "智能体",
+    "评测",
+    "实验室"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Chao Phraya ASR: Open Thai and Isan Speech Recognition from Public Data",
+   "url": "https://arxiv.org/abs/2612.28904",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-17T15:18:03Z",
+   "summary": "We describe Chao Phraya ASR, a 618M-parameter speech recogniser for Thai. It is obtained by fine-tuning Pathumma ASR RNNT 0.6B, an open Thai transducer, on 15,074 hours of public speech, most of which comes without a human transcript. Web and machine labels are kept when they agree with a teacher model or replaced when two teachers agree, and the spelling of a few frequent colloquial words is unified. The released weights interpolate between the starting and the fine-tuned model, with the interpolation weight chosen on development data. With greedy decoding the model reaches a weighted character error rate (CER) of 12.80% on six public Thai test sets, against 14.55% for the starting model and 13.47% for VISAI OpenSpeech with beam search under the same scoring. Most of the improvement is on meeting speech and Isan dialect. On Isan, whose test speakers also appear in the training split we use, the CER falls from 7.44% to 4.83%; our Isan training labels use standard Thai spelling, and scored against that spelling the CER would be 2.33%. Human-labelled recordings alone (2,354 hours, 885 of them Thai) already bring the weighted CER down to 13.03%; the machine-labelled ones help mainly on online video, and unifying the spelling has no measurable effect on the weighted CER. A second run of the full recipe gives 12.82%. Fine-tuning took 16 GPU-hours on H200 GPUs, whereas an earlier model that we trained from a multilingual checkpoint without Thai used about 130 GPU-hours and reached…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "a9dd0feffbd6",
+   "score": 6.02,
+   "title_zh": "Chao Phraya ASR：基于公开数据的泰语与伊善语语音识别",
+   "summary_zh": "",
+   "tags": [
+    "语音识别",
+    "泰语",
+    "ASR"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Duplex-Qwen3-4B: A Full-Duplex Language Model That Listens While It Speaks",
+   "url": "https://arxiv.org/abs/2612.28729",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-17T14:07:28Z",
+   "summary": "Spoken conversation is not a sequence of turns. People start before the other has finished, stop when they are interrupted, say \"mm-hmm\" without taking the floor, and wait through a pause when a sentence is unfinished. We present Duplex-Qwen3-4B, a full-duplex language model built from Qwen3-4B-Instruct-2507 that runs on an 80 ms clock. In every frame it reads one token from the other side, whose words arrive as they are heard, and writes one of its own, either a word piece or silence. A factored output head separates when to speak from what to say. The model is trained on 4,237 synthetic conversations (65.8 h) written from a registry of 397 turn-taking cases, spoken with TTS and force-aligned so that every word has a time, plus 1,000 synthetic collisions; no action in the data depends on words the speaker could not yet have heard. Every conversation is trained from both sides, so one checkpoint plays the assistant or the user, and two copies can talk to each other in self-play. Told to speak first, the model starts within 1 s in 99-100% of held-out openings; told to wait, it never does. In self-play it settles simultaneous starts with spoken backoffs and follows spoken timing rules. Because its input and output are token streams on a speech-rate clock, it is designed as the backbone of an open-source full-duplex speech-to-speech model. We release the weights and both datasets.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "d49ee75e1a5a",
+   "score": 6.01,
+   "title_zh": "Duplex-Qwen3-4B：边说边听的半双工语言模型",
+   "summary_zh": "论文提出了Duplex-Qwen3-4B，一个基于Qwen3-4B构建的半双工语言模型，能在80毫秒时钟下运行。该模型通过分离输出头，在每一帧读取对方的一个token并写入自己的token，实现了边说边听的对话能力。模型在自博弈中能自动处理同时开始和语序规则。",
+   "tags": [
+    "语音",
+    "对话",
+    "半双工"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression",
+   "url": "https://arxiv.org/abs/2612.27765",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-17T02:17:16Z",
+   "summary": "Key-value (KV) cache compression is essential for long-context language model inference, yet preserving current attention outputs does not necessarily preserve future attention behavior. In softmax attention, discrepancies in historical partition mass can remain invisible to static compression objectives and become consequential when new tokens are appended. We develop a continuation-aware compression framework based on append-observational distortion (AOD), establishing representation limits for separable attention kernels, deriving compositional fidelity guarantees for quantized attention states, and showing that independently compressed historical blocks can be maintained without accumulating cross-block compression error. This analysis motivates mixed-precision allocation based on future observable distortion rather than current attention-output error alone. Controlled experiments on Qwen2.5-7B and Llama-3.1-8B under matched physical storage caps show that AOD-guided allocation reduces mean held-out next-token KL divergence by approximately 10%--12% relative to current-output-error allocation. The packed compression framework achieves a fourfold reduction in pre-decode KV storage, while offline profiling substantially reduces compression overhead. Together, these results demonstrate the practical value of continuation fidelity as an optimization principle for LLM memory management.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "debc56bed358",
+   "score": 5.97,
+   "title_zh": "超越静态保真度：KV缓存压缩的追加观测失真",
+   "summary_zh": "针对长上下文语言模型推理中的KV缓存压缩问题，论文提出了基于追加观测失真（AOD）的压缩框架。该框架通过混合精度分配，在匹配物理存储限制下，将预解码KV存储量减少四倍，并使平均未观察到的下一个token KL散度降低约10%--12%。",
+   "tags": [
+    "推理加速",
+    "KV缓存",
+    "压缩"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
+   "url": "https://arxiv.org/abs/2612.27532",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-12-16T21:02:04Z",
+   "summary": "In a standard agent loop, context grows continuously as a task progresses. Even with prefix KV caching, repeatedly reading an expanding history incurs steep inference cost. Enlarging the context window only postpones capacity exhaustion, while compressing longer histories into a bounded summary risks losing critical details. Moreover, irrelevant or superseded history can interfere with reasoning, so a longer context does not necessarily improve quality. We introduce Penro Loop, a training-free context self-management method enabling the task-executing model to combine task semantics with inference cost, autonomously deciding when to organize context, what to retain, and when to recall original text via a multi-level summary directory. Across our two primary models, Penro Loop raises aggregate multi-turn data-analysis accuracy at 128K from 69.0% to 70.3% while cutting cost by 19%, and lifts average multi-stage software engineering score at 272K from 0.773 to 0.893 while cutting cost by 41%. At 1M, Penro Loop answers 16 and 15 more questions correctly across a continuous 145-question session on the two primary models while reducing cost by 93% and 86%. Across all four primary 1M runs (two data-analysis sessions and two software migrations), total cost drops by 90%. Cross-window experiments show that on both models evaluated across all three windows, Penro Loop achieves its highest data-analysis score at 272K. On the lightweight model DeepSeek-V4.1-Flash in the 1M 145-question…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "1cd2327c2866",
+   "score": 5.96,
+   "title_zh": "Penro Loop：有限上下文窗口内的无限循环",
+   "summary_zh": "为解决长上下文任务中推理成本高的问题，论文提出了Penro Loop，一种无需训练的上下文自管理方法。该方法允许任务执行模型结合任务语义与推理成本，自主决定何时组织上下文、保留什么内容。在1M上下文窗口下，该方法将成本降低了86%--93%。",
+   "tags": [
+    "长上下文",
+    "检索",
+    "推理加速"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-21",
+  "start": "2026-12-21",
+  "end": "2026-12-21",
+  "title": "MITNC-1.0 许可证",
+  "generated_at": "2026-12-20T22:22:11Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
+  "club_period": {
+   "start": "2026-12-20",
+   "end": "2026-12-20"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 5 个 PR、提交 6 次",
+    "when": "12月20日",
+    "date": "2026-12-20",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 6 个有人参与开发，共新增 PR 13 个、合并 5 个，提交 6 次，新增代码 397 行、删除 5 行，4 位贡献者参与，其中 1 位是第一次贡献。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 合并 2 个 PR",
+    "when": "12月20日",
+    "date": "2026-12-20",
+    "body": "HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 2 个、合并 2 个、提交 4 次、新增代码 58 行，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "Open-Source-Dashboard 合并 2 个 PR",
+    "when": "12月20日",
+    "date": "2026-12-20",
+    "body": "HUST OS Infra SIG的 Open-Source-Dashboard 仓库合并 2 个、提交 1 次，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/Open-Source-Dashboard",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "面壁智能谈端侧智能落地",
+    "when": "12月20日",
+    "date": "2026-12-20",
+    "body": "面壁智能联席首席科学家姚远认为端侧智能已进入规模化落地前夜。",
+    "url": "https://www.qbitai.com/2026/12/518200.html",
+    "via": "量子位",
+    "id": "c35b7f0e79a8",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "华为盘古开源昇腾算子库",
+    "when": "12月20日",
+    "date": "2026-12-20",
+    "body": "华为盘古开源昇腾算子库，重写 Indexer、SFA 和 mHC 算子，最高加速 3.5 倍。",
+    "url": "https://www.qbitai.com/2026/12/518186.html",
+    "via": "量子位",
+    "id": "08ad2db820d9",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "MITNC-1.0 许可证",
+    "when": "12月20日",
+    "date": "2026-12-20",
+    "body": "mitnc 项目发布了一种除 Anthropic 外任何人可用的 MIT 风格许可条款。",
+    "url": "https://github.com/the-shop/mitnc",
+    "via": "Hacker News",
+    "id": "568875f64ac9",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "MITNC 许可证限制 Anthropic",
+    "when": "12月20日",
+    "date": "2026-12-20",
+    "body": "开源社区推出 MITNC 许可证，限制 Anthropic 及其关联方使用相关成果。",
+    "url": "https://36kr.com/newsflashes/4120226075627525?f=rss",
+    "via": "36氪",
+    "id": "f2110c80136d",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "LocalAI 发布 5.3.0 版本",
+    "when": "12月19日",
+    "date": "2026-12-19",
+    "body": "LocalAI 5.3.0 发布，优化 llama.cpp 后端，支持更快的提示读取和更多场景下的草稿功能。",
+    "url": "https://github.com/mudler/LocalAI/releases/tag/v5.3.0",
+    "via": "GitHub 版本发布",
+    "id": "813f0b5e4608",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "blender-anything 项目",
+    "when": "12月21日消息",
+    "date": "2026-12-21",
+    "body": "blender-anything 项目提供在 Blender 中以真实尺寸重建手机拍摄地点的功能。",
+    "url": "https://github.com/TiElixir/blender-anything",
+    "via": "GitHub 新项目",
+    "id": "d5df28e298e5",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "explainer-video 项目",
+    "when": "12月21日消息",
+    "date": "2026-12-21",
+    "body": "explainer-video 项目使用 Three.js 和 Canvas 代码复刻了 100 多个 YouTube 风格的视觉风格。",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "via": "GitHub 新项目",
+    "id": "bc05d69f7989",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "livekit/agents 框架",
+    "when": "12月21日消息",
+    "date": "2026-12-21",
+    "body": "livekit/agents 是一个用于构建实时语音 AI 智能体的框架。",
+    "url": "https://github.com/livekit/agents",
+    "via": "GitHub Trending",
+    "id": "e37f9f2c3a60",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "knolo-core 框架",
+    "when": "12月21日消息",
+    "date": "2026-12-21",
+    "body": "knolo-core 是一个用于共享知识的开源 AI 智能体框架。",
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "via": "GitHub Trending",
+    "id": "6e68f90df493",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "OpenAI 宣称解决千禧年数学难题",
+    "when": "12月20日",
+    "date": "2026-12-20",
+    "body": "OpenAI 称已解决困扰数学界数十年的难题，若验证成功将再次颠覆数学领域。",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "via": "The Verge",
+    "id": "4ac8c9eabdd2",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "FEAL 论文",
+    "when": "12月21日消息",
+    "date": "2026-12-21",
+    "body": "FEAL 论文提出了首个智能体实验室考试，用于评估智能体进行实验室实验的可靠性与安全性。",
+    "url": "https://arxiv.org/abs/2612.25628",
+    "via": "arXiv · 智能体",
+    "id": "41eff883f492",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Chao Phraya ASR：泰语与伊善语语音识别",
+    "when": "12月21日消息",
+    "date": "2026-12-21",
+    "body": "We describe Chao Phraya ASR, a 618M-parameter speech recogniser for Thai. It is obtained by fine-tuning Pathumma ASR RN…",
+    "url": "https://arxiv.org/abs/2612.28904",
+    "via": "arXiv · 语音",
+    "id": "a9dd0feffbd6",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Duplex-Qwen3-4B：边说边听的半双工语言模型",
+    "when": "12月21日消息",
+    "date": "2026-12-21",
+    "body": "Duplex-Qwen3-4B基于Qwen3-4B构建，通过分离输出头在80毫秒时钟下运行，实现了边说边听的对话能力。",
+    "url": "https://arxiv.org/abs/2612.28729",
+    "via": "arXiv · 语音",
+    "id": "d49ee75e1a5a",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "COLING 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "International Conference on Computational Linguistics（COLING 2027，CCF-B 类，人工智能）Commitment deadline for long research p…的论文提交截止时间为北京时间12月24日 19:59。会议将于 May 9-14 (in-person) and 6-7 (virtual),… 在 Macau SAR, China / Online 举行。",
+    "url": "https://2027.coling-iccl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "NAACL 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。",
+    "url": "https://2027.naacl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICME 2027 论文截稿",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "The IEEE International Conference on Multimedia & Expo（ICME 2027，CCF-B 类，图形学与多媒体）论文提交截止时间为北京时间12月31日 19:59。会议将于 July 13-17, 2027 在 Xiamen, China 举行。",
+    "url": "https://2027.ieeeicme.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "09739d761cc8": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "568875f64ac9": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "MITNC-1.0 许可证",
+    "body": "mitnc 项目发布了一种除 Anthropic 外任何人可用的 MIT 风格许可条款。"
+   },
+   "7f42db00e1af": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "4aadaedbd178": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "4ac8c9eabdd2": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "c0cbfceca637": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OpenAI 证明 BSD 秩猜想",
+    "body": "OpenAI 证明了有理数域上所有椭圆曲线的 BSD 秩猜想，并发布一篇 896 页论文。",
+    "same": "4ac8c9eabdd2"
+   },
+   "c35b7f0e79a8": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "面壁智能谈端侧智能落地",
+    "body": "面壁智能联席首席科学家姚远认为端侧智能已进入规模化落地前夜。"
+   },
+   "08ad2db820d9": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "华为盘古开源昇腾算子库",
+    "body": "华为盘古开源昇腾算子库，重写 Indexer、SFA 和 mHC 算子，最高加速 3.5 倍。"
+   },
+   "dd9271cab64a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "AI 能力提升与公众反弹加剧",
+    "body": "AI 从聊天机器人向智能体演进，模型能力显著提升，公众反弹情绪也随之加剧。"
+   },
+   "f2110c80136d": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "MITNC 许可证限制 Anthropic",
+    "body": "开源社区推出 MITNC 许可证，限制 Anthropic 及其关联方使用相关成果。"
+   },
+   "d5df28e298e5": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "blender-anything 项目",
+    "body": "blender-anything 项目提供在 Blender 中以真实尺寸重建手机拍摄地点的功能。"
+   },
+   "bc05d69f7989": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "explainer-video 项目",
+    "body": "explainer-video 项目使用 Three.js 和 Canvas 代码复刻了 100 多个 YouTube 风格的视觉风格。"
+   },
+   "e37f9f2c3a60": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "livekit/agents 框架",
+    "body": "livekit/agents 是一个用于构建实时语音 AI 智能体的框架。"
+   },
+   "6e68f90df493": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "knolo-core 框架",
+    "body": "knolo-core 是一个用于共享知识的开源 AI 智能体框架。"
+   },
+   "813f0b5e4608": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "LocalAI 发布 5.3.0 版本",
+    "body": "LocalAI 5.3.0 发布，优化 llama.cpp 后端，支持更快的提示读取和更多场景下的草稿功能。"
+   },
+   "59df7783d6a9": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "apple/FLiTo 模型",
+    "body": "apple/FLiTo 是一个 image-to-3d 模型。"
+   },
+   "0384c0b3d699": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "reverse-api-engineer 项目",
+    "body": "reverse-api-engineer 项目可以将任何网站逆向工程为类型化 API 客户端。"
+   },
+   "5d240301aa20": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "ds4 引擎",
+    "body": "ds4 项目提供了支持 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 和 PRO 本地推理引擎。"
+   },
+   "41eff883f492": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "FEAL 论文",
+    "body": "FEAL 论文提出了首个智能体实验室考试，用于评估智能体进行实验室实验的可靠性与安全性。"
+   },
+   "a9dd0feffbd6": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Chao Phraya ASR：泰语与伊善语语音识别",
+    "body": ""
+   },
+   "d49ee75e1a5a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Duplex-Qwen3-4B：边说边听的半双工语言模型",
+    "body": "Duplex-Qwen3-4B基于Qwen3-4B构建，通过分离输出头在80毫秒时钟下运行，实现了边说边听的对话能力。"
+   },
+   "debc56bed358": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "KV缓存压缩的追加观测失真",
+    "body": "论文提出基于追加观测失真（AOD）的压缩框架，通过混合精度分配将预解码KV存储量减少四倍。"
+   },
+   "1cd2327c2866": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Penro Loop：有限上下文窗口内的无限循环",
+    "body": "Penro Loop是一种无需训练的上下文自管理方法，在1M上下文窗口下将推理成本降低了86%--93%。"
+   },
+   "c7ff0569563c": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "新质生产力等重点领域投资较快增长",
+    "body": "今年前11个月，新质生产力等重点领域投资较快增长，带动投资结构不断优化。"
+   }
+  }
+ }
+}
