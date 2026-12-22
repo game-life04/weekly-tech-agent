@@ -1,0 +1,1510 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-22T23:49:04Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 472,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 98,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 1.7
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.6
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 12.4
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.5
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.geekpark.net/rss",
+   "seconds": 1.2
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 2.2
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.7
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 56,
+   "error": "",
+   "seconds": 8.9
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 316,
+   "error": "",
+   "seconds": 23.2
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 19.9
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 34,
+   "error": "",
+   "seconds": 24.3
+  }
+ ],
+ "items": [
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "source": "rss",
+   "section": "news",
+   "via": "Simon Willison",
+   "published": "2026-12-21T23:47:39Z",
+   "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthr…",
+   "heat": 1.0,
+   "weight": 0.7,
+   "metrics": {
+    "points": 698.0,
+    "comments": 111.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50999634",
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "55d928539719",
+   "score": 8.81,
+   "title_zh": "Claude 5.6 Sonnet 和 Opus 发布，价格不变",
+   "summary_zh": "Anthropic 发布了 Claude 5.6 Sonnet 和 Opus 模型，能力大幅提升，并附带假日使用限制。",
+   "tags": [
+    "模型发布",
+    "Anthropic"
+   ],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "source": "rss",
+   "section": "news",
+   "via": "Mistral AI",
+   "published": "2026-12-22T12:00:42Z",
+   "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+   "heat": 1.0,
+   "weight": 0.85,
+   "metrics": {
+    "points": 1215.0,
+    "comments": 248.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51008586",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "5b1c7656bf21",
+   "score": 8.49,
+   "title_zh": "Mistral Discovery：让科学家掌握前沿 AI",
+   "summary_zh": "Mistral 推出新的研究团队 Mistral Discovery，专注于开放模型、数据集和工具的开发。",
+   "tags": [
+    "模型发布",
+    "Mistral AI"
+   ],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-22T02:25:42Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 833.0,
+    "comments": 130.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51000903",
+    "llm_done": true
+   },
+   "id": "bce70d79395d",
+   "score": 8.27,
+   "title_zh": "Anthropic 和 Opus 5.6 阻止研究家谱",
+   "summary_zh": "",
+   "tags": [
+    "模型发布",
+    "安全策略"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Kimi K3.2 Flash",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-22T02:10:43Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 886.0,
+    "comments": 173.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51000756",
+    "excerpt_tried": true,
+    "evidence": "Meet Kimi K3.2 Flash, our first Flash model for everyday work. 1M context, native image and video input support. Excels at coding, reasoning, and agentic tasks. Since the release of Kimi K3, many of you have asked for a faster, more affordable model for everyday use. Today, we're introducing Kimi K3.2 Flash , our first attempt to build a smaller model with a focus on speed and cost efficiency. With 1M context window and native support for image and video inputs , Kimi K3.2 Flash delivers strong performance across coding, reasoning, and agentic tasks. However, within the Kimi model family, K3.1 Pro is still stronger on more demanding tasks, and a performance gap remains between K3.2 Flash and other frontier models. Kimi K3.2 Flash is available today in Kimi Work , Kimi Code , Kimi.ai , and…",
+    "llm_done": true
+   },
+   "id": "9fa1d5892207",
+   "score": 8.26,
+   "title_zh": "",
+   "summary_zh": "Kimi 推出 K3.2 Flash 模型，支持 1M 上下文和原生图像视频输入，擅长编码、推理和智能体任务。",
+   "tags": [
+    "模型发布",
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "OpenRouter Introduces \"Verified ZDR\"",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-22T20:33:31Z",
+   "summary": "",
+   "heat": 0.911,
+   "weight": 0.6,
+   "metrics": {
+    "points": 288.0,
+    "comments": 111.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51012951",
+    "excerpt_tried": true,
+    "evidence": "Verified ZDR is a new Zero Data Retention tier on OpenRouter for providers that pass a quarterly independent audit or a stringent third-party risk management review. Starting today, OpenRouter is launching Verified ZDR , a new tier of Zero Data Retention for providers that meet a higher bar than our standard ZDR requirements. Turn it on, and your requests only go to those providers, across 127 models on day one. ZDR providers on OpenRouter give us contractual commitments not to keep your data. Agreements matter, but they only tell you what a provider promised, not what systems do. Verified ZDR adds requirements on top of the ZDR agreement, and every endpoint shows exactly which ones it meets. When you send a prompt through OpenRouter, it passes through a provider’s load balancers, gateway…",
+    "llm_done": true
+   },
+   "id": "8eb1633f835a",
+   "score": 8.26,
+   "title_zh": "OpenRouter 推出“已验证 ZDR”",
+   "summary_zh": "OpenRouter 推出“已验证 ZDR”层级，要求提供商通过季度独立审计或严格的风险管理审查。",
+   "tags": [
+    "行业动态",
+    "隐私保护"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+   "url": "https://twitter.com/littmath/status/2135122318204526837",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-21T23:59:00Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 699.0,
+    "comments": 141.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50999499",
+    "llm_done": true
+   },
+   "id": "0508b35f2164",
+   "score": 8.22,
+   "title_zh": "Opus 5.6 阻止任何数论和代数几何研究",
+   "summary_zh": "",
+   "tags": [
+    "模型发布",
+    "安全策略"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-22T19:00:00Z",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "c92f034bc159",
+   "score": 7.83,
+   "title_zh": "ChatGPT for Financial Services 升级 GPT-6.3 Astra",
+   "summary_zh": "OpenAI 推出面向金融服务的 ChatGPT 新版本，增强金融推理和搜索能力。",
+   "tags": [
+    "模型发布",
+    "OpenAI"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+   "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+   "source": "rss",
+   "section": "news",
+   "via": "Latent Space",
+   "published": "2026-12-22T03:18:21Z",
+   "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "04cec51922ff",
+   "score": 7.75,
+   "title_zh": "Claude Opus 5.6 和 Sonnet 5.6 达到 SOTA",
+   "summary_zh": "Claude 5.6 系列模型在智能和成本效率上表现优异，引发开发者对 Anthropic 限制的讨论。",
+   "tags": [
+    "模型发布",
+    "评测"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google DeepMind",
+   "published": "2026-12-22T14:02:46Z",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "425f3accf72f",
+   "score": 7.61,
+   "title_zh": "Google DeepMind 为 AI 代理引入实时安全监督",
+   "summary_zh": "Google DeepMind 评估了内置的安全监督代理，旨在为 AI 代理提供实时安全 oversight。",
+   "tags": [
+    "安全",
+    "Google Deep…"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "又一国产决策模型开源，游戏对战打赢OpenAI谷歌，支持1000万上下文",
+   "url": "https://zhidx.com/p/622896.html",
+   "source": "rss",
+   "section": "news",
+   "via": "智东西",
+   "published": "2026-12-22T11:57:36Z",
+   "summary": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月22日消息，昨天，北京AI独角兽 APUS AI（麒麟合盛） 发布并开源新一代 决策模型Reflex 4 。该模型基于Qwen4-35B-A3B打造，总参数量为350亿，激活参数量为30亿，最高支持 1000万Token上下文 。 据APUS AI披露，在实时坦克对战测试中，Reflex 4连续读取电脑屏幕截图，以毫秒级速度输出键盘操作指令，在多轮对局中 击败OpenAI Decision、谷歌Gemini Decision 2等决策模型 。 ▲Reflex 4自主操控电脑参与实时坦克对战（视频来源：APUS AI） 在APUS AI公布的 六项长上下文评测 中，Reflex 4以69.9%的平均得分，超过基座模型Qwen4-35B-A3B的69.5%和稠密模型Qwen3.8-27B的68.3%，其中 三项排名第一 。 ▲Reflex 4与两款千问模型的长上下文评测成绩对比（图源：APUS AI） 技术架构方面，APUS AI主要改造了基座模型的决策推理和长上下文处理机制。 一方面，模型通过 新增决策头 （Transformer…",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "561868592c13",
+   "score": 7.51,
+   "title_zh": "",
+   "summary_zh": "APUS AI 开源决策模型 Reflex 4，在实时坦克对战和长上下文评测中击败 OpenAI 和谷歌模型。",
+   "tags": [
+    "开源工具",
+    "决策模型"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "MengTo/Skills",
+   "url": "https://github.com/MengTo/Skills",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "heat": 0.852,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 918.0,
+    "stars": 13140.0
+   },
+   "extra": {
+    "language": "HTML",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "c0e748dce877",
+   "score": 7.62,
+   "title_zh": "",
+   "summary_zh": "为设计师和开发者提供使用 Codex、Claude、Cursor 等 AI 编码代理的技能。",
+   "tags": [
+    "开源工具",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Exploiting Activation Sparsity in Amazon Ergo",
+   "url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
+   "source": "rss",
+   "section": "opensource",
+   "via": "vLLM 博客",
+   "published": "2026-12-22T00:00:00Z",
+   "summary": "Ergo’s ReLU² activations let specialized vLLM kernels skip unused expert weights, speeding up memory-bound decode by up to 16% on Hopper and Blackwell GPUs.",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "43cf64123c4a",
+   "score": 7.61,
+   "title_zh": "",
+   "summary_zh": "vLLM 利用 Amazon Ergo 的 ReLU² 激活特性，优化解码速度，提升 16% 性能。",
+   "tags": [
+    "推理加速",
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Sudhendra/pretrain-index",
+   "url": "https://github.com/Sudhendra/pretrain-index",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+   "heat": 0.87,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 1731.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "age_days": 3,
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "05262383eada",
+   "score": 6.94,
+   "title_zh": "",
+   "summary_zh": "Markdown 优先的预训练知识库，包含 354 个规格、1,450 条边和 1,104 个实时验证来源。",
+   "tags": [
+    "开源工具",
+    "知识库"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "How to Build a Company Coding Agent with LangSmith",
+   "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+   "source": "rss",
+   "section": "opensource",
+   "via": "LangChain 博客",
+   "published": "2026-12-22T22:56:20Z",
+   "summary": "A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.",
+   "heat": 0.6,
+   "weight": 0.6,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "3ea4a146b36a",
+   "score": 6.91,
+   "title_zh": "",
+   "summary_zh": "LangSmith 提供构建公司级编码代理的指南，支持代码沙箱和人工审批。",
+   "tags": [
+    "智能体",
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "DeepSeek 包揽 OpenRouter 周榜前三，新模型首周调用量达 110 万亿 Token",
+   "url": "https://www.oschina.net/news/504473",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-22T11:40:19Z",
+   "summary": "根据 OpenRouter 数据测算，12 月 14 日至 20 日，OpenRouter 平台处理了 308 万亿 Token，环比增长 23.20%。其中，12 月 14 日更新的 DeepSeek V4.1 Flash 1214 首周处理 110 万亿 Token，占平台当周总量的 35.7%，排名第一。 排在它后面的是 DeepSeek 自己的旧版本：V4.1 Flash 1017 处理 50.7 万亿 Token，环比下降 ...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "ad46e54f378b",
+   "score": 6.91,
+   "title_zh": "",
+   "summary_zh": "DeepSeek V4.1 Flash 1214 首周处理 110 万亿 Token，占平台总量的 35.7%。",
+   "tags": [
+    "行业动态",
+    "DeepSeek"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "xzx34/PaperDraw",
+   "url": "https://github.com/xzx34/PaperDraw",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+   "heat": 0.712,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 1091.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 6,
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "2dd263adb0e4",
+   "score": 6.62,
+   "title_zh": "",
+   "summary_zh": "PaperDraw 是一个用于绘制研究论文图表和表格的框架，由 Claude Code 和 Codex 等代理操作。",
+   "tags": [
+    "开源工具",
+    "绘图"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "can1357/oh-my-pi",
+   "url": "https://github.com/can1357/oh-my-pi",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+   "heat": 0.614,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 136.0,
+    "stars": 41812.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "f6938d534ce5",
+   "score": 6.55,
+   "title_zh": "",
+   "summary_zh": "Stencil Labs 构建的与 IDE 集成的编码代理。",
+   "tags": [
+    "开源工具",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "vercel-labs/skills",
+   "url": "https://github.com/vercel-labs/skills",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "The open agent skills tool - npx skills",
+   "heat": 0.596,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 117.0,
+    "stars": 44706.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "14cee4dbf032",
+   "score": 6.51,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [
+    "开源工具",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+   "url": "https://arxiv.org/abs/2612.34628",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-21T12:11:29Z",
+   "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the…",
+   "heat": 0.905,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 174.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "c878c23fd92c",
+   "score": 7.45,
+   "title_zh": "自管理智能体团队实现集体智能",
+   "summary_zh": "针对多智能体系统中组织工作往往依赖单一设计者的问题，论文提出了自管理智能体团队（SMAT）。每个成员都拥有平等权限来决定成员的加入、暂停和离开，并共同管理共享上下文。实验表明，SMAT在多个基准测试中超越了独立运行和固定规模团队，且成本更低。",
+   "tags": [
+    "智能体",
+    "多智能体",
+    "长任务"
+   ],
+   "also_in": [
+    "Hugging Face 热门论文"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+   "url": "https://arxiv.org/abs/2612.35527",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-12-21T18:59:57Z",
+   "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation collapses from 71.50% (B=1) to 3.60% (B=32), exposing 96.40% of recall on the critical path. Meanwhile, adjacent queries select largely overlapping tokens, and retrieving every other step matches per-step top-1 predictions on 99.4% of decoding steps. We introduce StrideKV, which retrieves KV entries once every s steps on a fixed schedule shared across the batch. Retrieval steps select entries using the current query, while intervening steps reuse the GPU-resident working set across all requests simultaneously, eliminating selection, CPU-to-GPU transfer, and synchronization stalls. Across four models on 128K RULER and LongBench v2, StrideKV (s=2) matches ShadowKV accuracy closely (within 0.60 p…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "5037571d6fd7",
+   "score": 6.89,
+   "title_zh": "StrideKV：通过周期性重用检索缓存加速批量长上下文解码",
+   "summary_zh": "针对同步批量解码中重复检索和加载导致解码时间过长的问题，论文提出了StrideKV。该方法在固定的时间步长内检索KV条目，并在非检索步骤中跨所有请求同时重用GPU工作集。实验显示，StrideKV在保持准确性的同时，显著减少了选择、CPU到GPU传输和同步停顿。",
+   "tags": [
+    "长上下文",
+    "推理加速",
+    "KV Cache"
+   ],
+   "also_in": [
+    "arXiv · 高效推理"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference",
+   "url": "https://arxiv.org/abs/2612.34279",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-12-21T08:28:54Z",
+   "summary": "Deploying open-weight large language models on book-length documents, large codebases, and extended reasoning traces is central to modern AI workflows, yet standard Transformer attention scales quadratically in compute and linearly in memory, overwhelming commodity GPUs as inputs grow. Existing linear-time alternatives force a steep trade-off: state-space models require pretraining from scratch, while retrofit methods such as attention distillation or token pruning either demand costly backbone fine-tuning or sacrifice exact factual recall. LinTree bridges this gap with a plug-and-play linearization adapter that converts frozen open-weight models into constant-trunk-cost systems without modifying base parameters. Attached after the first layer, LinTree uses a query-guided hierarchical tree to compress long inputs into a fixed $256$-token prefix, keeping downstream backbone compute constant regardless of context length and supporting split-compute deployments. Phase-synchronized positional indexing and a local copy-pointer mechanism preserve token order and verbatim recall without retraining the trunk. Adapting a frozen 27B model takes $\\sim 2.5$ hours ($1{,}000$ steps) on one 80GB GPU using $8$K-token sequences. Across Gemma-3-27B-IT, Mistral-7B, and Qwen3-14B variants, LinTree extrapolates to $128$K tokens: where full-context baselines exhaust memory or lose retrieval ability, it sustains high needle-in-a-haystack accuracy in under two seconds ($3.6\\times$--$15.1\\times$ fas…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "1f7f98722fc6",
+   "score": 6.81,
+   "title_zh": "LinTree：用于常量成本长上下文推理的分层树压缩与相位同步前缀",
+   "summary_zh": "为解决标准Transformer注意力机制在长输入下计算和内存开销过大的问题，论文提出了LinTree。该插件式适配器将长输入压缩为固定256个token的前缀，并使用相位同步位置索引和局部拷贝指针机制保持顺序和事实召回。实验表明，LinTree在128K上下文下能以极快速度维持高精度。",
+   "tags": [
+    "长上下文",
+    "推理加速",
+    "模型压缩"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+   "url": "https://arxiv.org/abs/2612.18102",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-11T00:00:00Z",
+   "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-…",
+   "heat": 0.897,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 166.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/cyberplayground-bench/cyberplayground"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "5ae8e1e2a9f4",
+   "score": 6.73,
+   "title_zh": "CyberPlayground：仓库级智能体漏洞发现的可控基准",
+   "summary_zh": "针对现有基准测试数据源受限且缺乏真实性的问题，论文提出了CyberPlayground。该基准包含178个审计任务和501个合成漏洞，覆盖90个真实开源项目。通过合成新颖漏洞并系统验证其真实性，该基准能够灵活分析各因素如何影响智能体审计行为。",
+   "tags": [
+    "智能体",
+    "评测",
+    "代码安全"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+   "url": "https://arxiv.org/abs/2612.33656",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-20T00:00:00Z",
+   "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-supervised reranker to construct MegaCode, the largest semantically curated dataset for code search to date, with 193M positive (text, code) pairs, roughly an order of magnitude larger than prior curated corpora, and train a family of embedding models on it at four scales (0.5B-7B) with contrastive learning. Under the unified LLM-judged protocol, our fine-tuned 0.5B model achieves a higher average MRR@10 than the evaluated prior open code-retrieval embeddings with up to 8B parameters, while the fine-tuned 7B model outperforms the strongest baseline by 4.6 points.",
+   "heat": 0.759,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 75.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/GigaCode-AI/MegaCode-Embeddings"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "b671ed1e7a5a",
+   "score": 6.72,
+   "title_zh": "Hidden Positives：为何代码检索基准低估了模型质量",
+   "summary_zh": "",
+   "tags": [
+    "代码检索",
+    "评测",
+    "Embedding"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-23",
+  "start": "2026-12-23",
+  "end": "2026-12-23",
+  "title": "Claude 5.6 Sonnet 和 Opus 发布，价格不变",
+  "generated_at": "2026-12-22T23:49:04Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
+  "club_period": {
+   "start": "2026-12-22",
+   "end": "2026-12-22"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 7 个 PR、提交 12 次",
+    "when": "12月22日",
+    "date": "2026-12-22",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 4 个有人参与开发，共新增 PR 4 个、合并 7 个，提交 12 次，新增代码 170 行、删除 31 行，4 位贡献者参与，其中 1 位是第一次贡献。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "pwnhustcollege_skill 合并 4 个 PR",
+    "when": "12月22日",
+    "date": "2026-12-22",
+    "body": "pwn.hust.college SIG的 pwnhustcollege_skill 仓库合并 4 个、提交 4 次，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/pwnhustcollege_skill",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 合并 2 个 PR",
+    "when": "12月22日",
+    "date": "2026-12-22",
+    "body": "HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 2 个、合并 2 个、提交 5 次、新增代码 128 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "月之暗面发布K3.2 Flash模型",
+    "when": "12月22日",
+    "date": "2026-12-22",
+    "body": "月之暗面推出K3.2 Flash模型，支持1M上下文和原生图像视频输入，擅长编码、推理和智能体任务。",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "via": "Hacker News",
+    "id": "9fa1d5892207",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "APUS AI 开源决策模型 Reflex 4",
+    "when": "12月22日",
+    "date": "2026-12-22",
+    "body": "APUS AI 开源决策模型 Reflex 4，在实时坦克对战和长上下文评测中击败 OpenAI 和谷歌模型。",
+    "url": "https://zhidx.com/p/622896.html",
+    "via": "智东西",
+    "id": "561868592c13",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Claude 5.6 Sonnet 和 Opus 发布，价格不变",
+    "when": "12月22日",
+    "date": "2026-12-22",
+    "body": "Anthropic 发布了 Claude 5.6 Sonnet 和 Opus 模型，能力大幅提升，假日使用限制为 2 倍。",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "via": "Simon Willison",
+    "id": "55d928539719",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Mistral 推出科学研究团队 Mistral Discovery",
+    "when": "12月22日",
+    "date": "2026-12-22",
+    "body": "Mistral 推出新的研究团队 Mistral Discovery，专注于开放模型、数据集和工具的开发。",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "via": "Mistral AI",
+    "id": "5b1c7656bf21",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "ChatGPT for Financial Services 升级 GPT-6.3 Astra",
+    "when": "12月23日",
+    "date": "2026-12-23",
+    "body": "OpenAI 推出面向金融服务的 ChatGPT 新版本，增强金融推理和搜索能力。",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "via": "OpenAI",
+    "id": "c92f034bc159",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "vLLM 利用 Amazon Ergo 激活特性优化解码",
+    "when": "12月22日",
+    "date": "2026-12-22",
+    "body": "vLLM 利用 Amazon Ergo 的 ReLU² 激活特性，优化解码速度，提升 16% 性能。",
+    "url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
+    "via": "vLLM 博客",
+    "id": "43cf64123c4a",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "Skills：AI编码代理技能库",
+    "when": "12月23日消息",
+    "date": "2026-12-23",
+    "body": "Skills为设计师和开发者提供使用Codex、Claude、Cursor等AI编码代理的技能。",
+    "url": "https://github.com/MengTo/Skills",
+    "via": "GitHub Trending",
+    "id": "c0e748dce877",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "pretrain-index：Markdown优先知识库",
+    "when": "12月23日消息",
+    "date": "2026-12-23",
+    "body": "pretrain-index是一个Markdown优先的预训练知识库，包含354个规格、1,450条边和1,104个实时验证来源。",
+    "url": "https://github.com/Sudhendra/pretrain-index",
+    "via": "GitHub 新项目",
+    "id": "05262383eada",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "LangSmith 提供构建公司级编码代理指南",
+    "when": "12月23日",
+    "date": "2026-12-23",
+    "body": "LangSmith 提供构建公司级编码代理的指南，支持代码沙箱和人工审批。",
+    "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+    "via": "LangChain 博客",
+    "id": "3ea4a146b36a",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "PaperDraw：论文图表绘制框架",
+    "when": "12月23日消息",
+    "date": "2026-12-23",
+    "body": "PaperDraw是一个用于绘制研究论文图表和表格的框架，由Claude Code和Codex等代理操作。",
+    "url": "https://github.com/xzx34/PaperDraw",
+    "via": "GitHub 新项目",
+    "id": "2dd263adb0e4",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "自管理智能体团队实现集体智能",
+    "when": "12月21日",
+    "date": "2026-12-21",
+    "body": "论文提出自管理智能体团队（SMAT），每个成员拥有平等权限管理团队，实验表明其成本更低且性能更优。",
+    "url": "https://arxiv.org/abs/2612.34628",
+    "via": "arXiv · 智能体",
+    "id": "c878c23fd92c",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "LinTree实现常量成本长上下文推理",
+    "when": "12月21日",
+    "date": "2026-12-21",
+    "body": "LinTree将长输入压缩为固定256个token的前缀，在128K上下文下能以极快速度维持高精度。",
+    "url": "https://arxiv.org/abs/2612.34279",
+    "via": "arXiv · 长上下文与检索",
+    "id": "1f7f98722fc6",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "StrideKV加速批量长上下文解码",
+    "when": "12月22日",
+    "date": "2026-12-22",
+    "body": "StrideKV通过周期性重用检索缓存，在保持准确性的同时显著减少了同步批量解码的解码时间。",
+    "url": "https://arxiv.org/abs/2612.35527",
+    "via": "arXiv · 长上下文与检索",
+    "id": "5037571d6fd7",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "CyberPlayground：仓库级智能体漏洞发现基准",
+    "when": "12月23日消息",
+    "date": "2026-12-23",
+    "body": "论文提出CyberPlayground基准，包含178个审计任务和501个合成漏洞，覆盖90个真实开源项目，用于分析智能体审计行为。",
+    "url": "https://arxiv.org/abs/2612.18102",
+    "via": "Hugging Face 热门论文",
+    "id": "5ae8e1e2a9f4",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "COLING 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "International Conference on Computational Linguistics（COLING 2027，CCF-B 类，人工智能）Commitment deadline for long research p…的论文提交截止时间为北京时间12月24日 19:59。会议将于 May 9-14 (in-person) and 6-7 (virtual),… 在 Macau SAR, China / Online 举行。",
+    "url": "https://2027.coling-iccl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "NAACL 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。",
+    "url": "https://2027.naacl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICME 2027 论文截稿",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "The IEEE International Conference on Multimedia & Expo（ICME 2027，CCF-B 类，图形学与多媒体）论文提交截止时间为北京时间12月31日 19:59。会议将于 July 13-17, 2027 在 Xiamen, China 举行。",
+    "url": "https://2027.ieeeicme.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "55d928539719": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "",
+    "body": "Anthropic 发布了 Claude 5.6 Sonnet 和 Opus 模型，能力大幅提升，假日使用限制为 2 倍。"
+   },
+   "5b1c7656bf21": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "Mistral 推出科学研究团队 Mistral Discovery",
+    "body": "Mistral 推出新的研究团队 Mistral Discovery，专注于开放模型、数据集和工具的开发。"
+   },
+   "bce70d79395d": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "9fa1d5892207": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "月之暗面发布K3.2 Flash模型",
+    "body": "月之暗面推出K3.2 Flash模型，支持1M上下文和原生图像视频输入，擅长编码、推理和智能体任务。"
+   },
+   "8eb1633f835a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "0508b35f2164": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "c92f034bc159": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "",
+    "body": "OpenAI 推出面向金融服务的 ChatGPT 新版本，增强金融推理和搜索能力。"
+   },
+   "04cec51922ff": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Claude 5.6 系列模型达到 SOTA",
+    "body": "Claude 5.6 系列模型在智能和成本效率上表现优异，引发开发者对 Anthropic 限制的讨论。"
+   },
+   "425f3accf72f": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Google DeepMind 评估内置安全监督代理",
+    "body": "Google DeepMind 评估了内置的安全监督代理，旨在为 AI 代理提供实时安全 oversight。"
+   },
+   "561868592c13": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "APUS AI 开源决策模型 Reflex 4",
+    "body": "APUS AI 开源决策模型 Reflex 4，在实时坦克对战和长上下文评测中击败 OpenAI 和谷歌模型。"
+   },
+   "c0e748dce877": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Skills：AI编码代理技能库",
+    "body": "Skills为设计师和开发者提供使用Codex、Claude、Cursor等AI编码代理的技能。"
+   },
+   "43cf64123c4a": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "vLLM 利用 Amazon Ergo 激活特性优化解码",
+    "body": "vLLM 利用 Amazon Ergo 的 ReLU² 激活特性，优化解码速度，提升 16% 性能。"
+   },
+   "05262383eada": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "pretrain-index：Markdown优先知识库",
+    "body": "pretrain-index是一个Markdown优先的预训练知识库，包含354个规格、1,450条边和1,104个实时验证来源。"
+   },
+   "3ea4a146b36a": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "LangSmith 提供构建公司级编码代理指南",
+    "body": "LangSmith 提供构建公司级编码代理的指南，支持代码沙箱和人工审批。"
+   },
+   "ad46e54f378b": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "DeepSeek 包揽 OpenRouter 周榜前三",
+    "body": "DeepSeek V4.1 Flash 1214 首周处理 110 万亿 Token，占平台总量的 35.7%。"
+   },
+   "2dd263adb0e4": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "PaperDraw：论文图表绘制框架",
+    "body": "PaperDraw是一个用于绘制研究论文图表和表格的框架，由Claude Code和Codex等代理操作。"
+   },
+   "f6938d534ce5": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "oh-my-pi：IDE集成编码代理",
+    "body": "Stencil Labs构建了与IDE集成的编码代理，提供⌥快捷键操作。"
+   },
+   "14cee4dbf032": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "skills：开源代理技能工具",
+    "body": "skills是一个开源的代理技能工具，可通过npx skills运行。"
+   },
+   "c878c23fd92c": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "自管理智能体团队实现集体智能",
+    "body": "论文提出自管理智能体团队（SMAT），每个成员拥有平等权限管理团队，实验表明其成本更低且性能更优。"
+   },
+   "5037571d6fd7": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "StrideKV加速批量长上下文解码",
+    "body": "StrideKV通过周期性重用检索缓存，在保持准确性的同时显著减少了同步批量解码的解码时间。"
+   },
+   "1f7f98722fc6": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "LinTree实现常量成本长上下文推理",
+    "body": "LinTree将长输入压缩为固定256个token的前缀，在128K上下文下能以极快速度维持高精度。"
+   },
+   "5ae8e1e2a9f4": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "CyberPlayground：仓库级智能体漏洞发现基准",
+    "body": "论文提出CyberPlayground基准，包含178个审计任务和501个合成漏洞，覆盖90个真实开源项目，用于分析智能体审计行为。"
+   },
+   "b671ed1e7a5a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Hidden Positives：代码检索基准低估模型质量",
+    "body": "研究发现代码检索基准将有效替代实现视为负样本，导致模型质量被低估，并提出统一协议重新标注数据以解决评估不一致问题。"
+   }
+  }
+ }
+}

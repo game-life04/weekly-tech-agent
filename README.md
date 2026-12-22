@@ -12,59 +12,65 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.22（周二）
+## 每日快讯 · 12.23（周三）
 
-> 今日 AI 与开源要闻 **15** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-22-kuaixun.md) · [公众号排版版](daily/2026/2026-12-22-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-22.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **17** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-23-kuaixun.md) · [公众号排版版](daily/2026/2026-12-23-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-23.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月22日 周二
-今日 AI 与开源要闻 15 条，3 分钟速读
+【每日科技快讯】12月23日 周三
+今日 AI 与开源要闻 17 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 5 个 PR、提交 4 次
-2. AtomGit-Mobile4Android 合并 2 个 PR
-3. pwn.hust.college 合并 1 个 PR
+1. 开放原子开源俱乐部合并 7 个 PR、提交 12 次
+2. pwnhustcollege_skill 合并 4 个 PR
+3. OpenAtomClub 合并 2 个 PR
+
+【国内动态】
+4. 月之暗面发布K3.2 Flash模型
+→ 月之暗面推出K3.2 Flash模型，支持1M上下文和原生图像视频输入，擅长编码、推理和智能体任务。
+5. APUS AI 开源决策模型 Reflex 4
+→ APUS AI 开源决策模型 Reflex 4，在实时坦克对战和长上下文评测中击败 OpenAI 和谷歌模型。
 
 【海外动态】
-4. Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6
-→ Anthropic 推出两款更智能的模型，Opus 5.6 在复杂编程和 3D 设计方面表现更强，Sonnet 5.6 提升了日常报告和代码修复的质量。
-5. OpenAI 推出 Voyager 计划
-→ OpenAI 新的 Voyager 计划为公司和研究机构提供 AI 能力飞跃，以解决长期问题和实现不可能的结果。
-6. Anthropic 开源 Rattle 语言
-→ Anthropic 开源 Rattle 语言，旨在通过数学证明确保 AI 生成的代码从源码到处理器字节都严格正确。
+6. Claude 5.6 Sonnet 和 Opus 发布，价格不变
+→ Anthropic 发布了 Claude 5.6 Sonnet 和 Opus 模型，能力大幅提升，假日使用限制为 2 倍。
+7. Mistral 推出科学研究团队 Mistral Discovery
+→ Mistral 推出新的研究团队 Mistral Discovery，专注于开放模型、数据集和工具的开发。
+8. ChatGPT for Financial Services 升级 GPT-6.3 Astra
+→ OpenAI 推出面向金融服务的 ChatGPT 新版本，增强金融推理和搜索能力。
 
 【开源项目】
-7. NOCA：桌面浏览器终端工作流代理
-→ NVIDIA 开放计算机代理 NOCA 是一个用于桌面、浏览器和终端工作流的计算机使用代理和 CLI。
-8. garak：LLM 漏洞扫描器
-→ garak 是一个 LLM 漏洞扫描器，用于检测大语言模型的安全漏洞。
-9. jcode：高性能编码代理框架
-→ jcode 是一个用 Rust 编写的高性能编码代理框架，专为重型多代理开发工作流设计。
-10. omega：自主 AI 代理框架
-→ omega 是下一代开源框架，用于长期运行、自我改进的自主 AI 代理和代理团队。
-11. agent-governance-toolkit：AI 代理治理工具包
-→ AI Agent Governance Toolkit 提供策略执行、零信任身份、执行沙箱和可靠性工程功能。
+9. vLLM 利用 Amazon Ergo 激活特性优化解码
+→ vLLM 利用 Amazon Ergo 的 ReLU² 激活特性，优化解码速度，提升 16% 性能。
+10. Skills：AI编码代理技能库
+→ Skills为设计师和开发者提供使用Codex、Claude、Cursor等AI编码代理的技能。
+11. pretrain-index：Markdown优先知识库
+→ pretrain-index是一个Markdown优先的预训练知识库，包含354个规格、1,450条边和1,104个实时验证来源。
+12. LangSmith 提供构建公司级编码代理指南
+→ LangSmith 提供构建公司级编码代理的指南，支持代码沙箱和人工审批。
+13. PaperDraw：论文图表绘制框架
+→ PaperDraw是一个用于绘制研究论文图表和表格的框架，由Claude Code和Codex等代理操作。
 
 【学术前沿】
-12. GPT-Ada 帮助物理学家解决长期问题
-→ 物理学家利用 GPT-Ada 模型加速宇宙建模，并更接近实时模拟标准模型。
-13. Web2LongTraj：长时序智能体轨迹数据集
-→ Web2LongTraj 通过挖掘自然网页语料构建了源 grounded 的智能体轨迹，生成了超过 10.6B 的 token。
-14. Recurva：递归自改进算法
-→ Recurva 提出了一种算法无关的嵌套循环协议来实现显式递归自改进，通过模块化层分离可见反馈和密封评估。
-15. 递归任务演化：终端智能体任务构建
-→ 递归任务演化利用模型在现有任务上的尝试来决定构建下一个任务，在 Terminal-Bench 2.1 上提升了 pass@1。
+14. 自管理智能体团队实现集体智能
+→ 论文提出自管理智能体团队（SMAT），每个成员拥有平等权限管理团队，实验表明其成本更低且性能更优。
+15. LinTree实现常量成本长上下文推理
+→ LinTree将长输入压缩为固定256个token的前缀，在128K上下文下能以极快速度维持高精度。
+16. StrideKV加速批量长上下文解码
+→ StrideKV通过周期性重用检索缓存，在保持准确性的同时显著减少了同步批量解码的解码时间。
+17. CyberPlayground：仓库级智能体漏洞发现基准
+→ 论文提出CyberPlayground基准，包含178个审计任务和501个合成漏洞，覆盖90个真实开源项目，用于分析智能体审计行为。
 
 【活动预告】
 · 12月24日 COLING 2027 论文截稿
 · 12月24日 NAACL 2027 论文截稿
 · 12月31日 ICME 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-22-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-23-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -74,41 +80,47 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 5 个 PR、提交 4 次**<br>12月21日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 2 个有人参与开发，共新增 PR 7 个、合并 5 个，提交 4 次，新增代码 1333 行、删除 159 行，2 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 7 个 PR、提交 12 次**<br>12月22日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 4 个有人参与开发，共新增 PR 4 个、合并 7 个，提交 12 次，新增代码 170 行、删除 31 行，4 位贡献者参与，其中 1 位是第一次贡献。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**AtomGit-Mobile4Android 合并 2 个 PR**<br>12月21日，Agent SIG的 AtomGit-Mobile4Android 仓库新增 PR 2 个、合并 2 个、提交 2 次、新增代码 1164 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/AtomGit-Mobile4Android)）</sub>
+**pwnhustcollege\_skill 合并 4 个 PR**<br>12月22日，pwn.hust.college SIG的 pwnhustcollege\_skill 仓库合并 4 个、提交 4 次，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/pwnhustcollege_skill)）</sub>
 
-**pwn.hust.college 合并 1 个 PR**<br>12月21日，pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 1 个、合并 1 个、提交 2 次、新增代码 169 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/pwn.hust.college)）</sub>
+**OpenAtomClub 合并 2 个 PR**<br>12月22日，HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 2 个、合并 2 个、提交 5 次、新增代码 128 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
+
+#### 国内动态
+
+**月之暗面发布K3.2 Flash模型**<br>12月22日，月之暗面推出K3.2 Flash模型，支持1M上下文和原生图像视频输入，擅长编码、推理和智能体任务。<br><sub>（来源：[Hacker News](https://www.kimi.ai/blog/kimi-k3-2-flash)）</sub>
+
+**APUS AI 开源决策模型 Reflex 4**<br>12月22日，APUS AI 开源决策模型 Reflex 4，在实时坦克对战和长上下文评测中击败 OpenAI 和谷歌模型。<br><sub>（来源：[智东西](https://zhidx.com/p/622896.html)）</sub>
 
 #### 海外动态
 
-**Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6**<br>12月21日，Anthropic 推出两款更智能的模型，Opus 5.6 在复杂编程和 3D 设计方面表现更强，Sonnet 5.6 提升了日常报告和代码修复的质量。<br><sub>（来源：[Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)）</sub>
+**Claude 5.6 Sonnet 和 Opus 发布，价格不变**<br>12月22日，Anthropic 发布了 Claude 5.6 Sonnet 和 Opus 模型，能力大幅提升，假日使用限制为 2 倍。<br><sub>（来源：[Simon Willison](https://simonwillison.net/2026/Dec/21/claude-5-6/)）</sub>
 
-**OpenAI 推出 Voyager 计划**<br>12月21日，OpenAI 新的 Voyager 计划为公司和研究机构提供 AI 能力飞跃，以解决长期问题和实现不可能的结果。<br><sub>（来源：[OpenAI](https://openai.com/index/voyager)）</sub>
+**Mistral 推出科学研究团队 Mistral Discovery**<br>12月22日，Mistral 推出新的研究团队 Mistral Discovery，专注于开放模型、数据集和工具的开发。<br><sub>（来源：[Mistral AI](https://mistral.ai/news/mistral-discovery/)）</sub>
 
-**Anthropic 开源 Rattle 语言**<br>12月21日，Anthropic 开源 Rattle 语言，旨在通过数学证明确保 AI 生成的代码从源码到处理器字节都严格正确。<br><sub>（来源：[InfoQ 中文](https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z?utm_source=rss&utm_medium=article)）</sub>
+**ChatGPT for Financial Services 升级 GPT-6.3 Astra**<br>12月23日，OpenAI 推出面向金融服务的 ChatGPT 新版本，增强金融推理和搜索能力。<br><sub>（来源：[OpenAI](https://openai.com/index/chatgpt-financial-services-updates)）</sub>
 
 #### 开源项目
 
-**NOCA：桌面浏览器终端工作流代理**<br>12月21日，NVIDIA 开放计算机代理 NOCA 是一个用于桌面、浏览器和终端工作流的计算机使用代理和 CLI。<br><sub>（来源：[GitHub Trending](https://github.com/NVIDIA/NOCA)）</sub>
+**vLLM 利用 Amazon Ergo 激活特性优化解码**<br>12月22日，vLLM 利用 Amazon Ergo 的 ReLU² 激活特性，优化解码速度，提升 16% 性能。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity)）</sub>
 
-**garak：LLM 漏洞扫描器**<br>12月22日消息，garak 是一个 LLM 漏洞扫描器，用于检测大语言模型的安全漏洞。<br><sub>（来源：[GitHub Trending](https://github.com/NVIDIA/garak)）</sub>
+**Skills：AI编码代理技能库**<br>12月23日消息，Skills为设计师和开发者提供使用Codex、Claude、Cursor等AI编码代理的技能。<br><sub>（来源：[GitHub Trending](https://github.com/MengTo/Skills)）</sub>
 
-**jcode：高性能编码代理框架**<br>12月22日消息，jcode 是一个用 Rust 编写的高性能编码代理框架，专为重型多代理开发工作流设计。<br><sub>（来源：[GitHub Trending](https://github.com/1jehuang/jcode)）</sub>
+**pretrain-index：Markdown优先知识库**<br>12月23日消息，pretrain-index是一个Markdown优先的预训练知识库，包含354个规格、1,450条边和1,104个实时验证来源。<br><sub>（来源：[GitHub 新项目](https://github.com/Sudhendra/pretrain-index)）</sub>
 
-**omega：自主 AI 代理框架**<br>12月22日消息，omega 是下一代开源框架，用于长期运行、自我改进的自主 AI 代理和代理团队。<br><sub>（来源：[GitHub 新项目](https://github.com/future-agi/omega)）</sub>
+**LangSmith 提供构建公司级编码代理指南**<br>12月23日，LangSmith 提供构建公司级编码代理的指南，支持代码沙箱和人工审批。<br><sub>（来源：[LangChain 博客](https://www.langchain.com/blog/how-to-build-a-company-coding-agent)）</sub>
 
-**agent-governance-toolkit：AI 代理治理工具包**<br>12月22日消息，AI Agent Governance Toolkit 提供策略执行、零信任身份、执行沙箱和可靠性工程功能。<br><sub>（来源：[GitHub Trending](https://github.com/microsoft/agent-governance-toolkit)）</sub>
+**PaperDraw：论文图表绘制框架**<br>12月23日消息，PaperDraw是一个用于绘制研究论文图表和表格的框架，由Claude Code和Codex等代理操作。<br><sub>（来源：[GitHub 新项目](https://github.com/xzx34/PaperDraw)）</sub>
 
 #### 学术前沿
 
-**GPT-Ada 帮助物理学家解决长期问题**<br>12月21日，物理学家利用 GPT-Ada 模型加速宇宙建模，并更接近实时模拟标准模型。<br><sub>（来源：[OpenAI](https://openai.com/index/gpt-ada-physics)）</sub>
+**自管理智能体团队实现集体智能**<br>12月21日，论文提出自管理智能体团队（SMAT），每个成员拥有平等权限管理团队，实验表明其成本更低且性能更优。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.34628)）</sub>
 
-**Web2LongTraj：长时序智能体轨迹数据集**<br>12月22日消息，Web2LongTraj 通过挖掘自然网页语料构建了源 grounded 的智能体轨迹，生成了超过 10.6B 的 token。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.29491)）</sub>
+**LinTree实现常量成本长上下文推理**<br>12月21日，LinTree将长输入压缩为固定256个token的前缀，在128K上下文下能以极快速度维持高精度。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.34279)）</sub>
 
-**Recurva：递归自改进算法**<br>12月22日消息，Recurva 提出了一种算法无关的嵌套循环协议来实现显式递归自改进，通过模块化层分离可见反馈和密封评估。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.29132)）</sub>
+**StrideKV加速批量长上下文解码**<br>12月22日，StrideKV通过周期性重用检索缓存，在保持准确性的同时显著减少了同步批量解码的解码时间。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.35527)）</sub>
 
-**递归任务演化：终端智能体任务构建**<br>12月22日消息，递归任务演化利用模型在现有任务上的尝试来决定构建下一个任务，在 Terminal-Bench 2.1 上提升了 pass\@1。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.10994)）</sub>
+**CyberPlayground：仓库级智能体漏洞发现基准**<br>12月23日消息，论文提出CyberPlayground基准，包含178个审计任务和501个合成漏洞，覆盖90个真实开源项目，用于分析智能体审计行为。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.18102)）</sub>
 
 ### 活动预告
 
@@ -118,7 +130,7 @@
 
 **ICME 2027 论文截稿**<br>12月31日，The IEEE International Conference on Multimedia &amp; Expo（ICME 2027，CCF-B 类，图形学与多媒体）论文提交截止时间为北京时间12月31日 19:59。会议将于 July 13-17, 2027 在 Xiamen, China 举行。<br><sub>（来源：[会议官网](https://2027.ieeeicme.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月21日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-22 09:24（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月22日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-23 07:49（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 10 期 · 12.14–12.20
 
