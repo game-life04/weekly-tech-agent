@@ -1,0 +1,1529 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T01:24:01Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 433,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 71,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: ConnectTimeout: HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='the-decoder.com', port=443) at 0x7fa7bbc74d70>, 'Connection to the-decoder.com timed out. (connect timeout=10)'))：https://the…",
+   "seconds": 36.2
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.9
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 11.8
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.5
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.9
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.geekpark.net/rss",
+   "seconds": 2.2
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.9
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 2.0
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.9
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 51,
+   "error": "",
+   "seconds": 9.2
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 313,
+   "error": "",
+   "seconds": 22.9
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 17.9
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 33,
+   "error": "",
+   "seconds": 21.0
+  }
+ ],
+ "items": [
+  {
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "rss",
+   "section": "news",
+   "via": "Anthropic",
+   "published": "2026-12-21T00:00:00Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.9,
+   "metrics": {
+    "points": 959.0,
+    "comments": 1127.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50995718",
+    "llm_score": 9.0,
+    "excerpt_tried": true,
+    "evidence": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes. We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price. It’s more conscientious than Opus 5.5, reading sources deeply and doing more to check its work. It shows particular improvements in vision and spatial awareness, making it much better than Opus 5.5 at building simulations and visualizations, assisting in front-end web work, reading dense charts and documents, producing 3D…",
+    "llm_done": true
+   },
+   "id": "68c08a330908",
+   "score": 9.03,
+   "title_zh": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6",
+   "summary_zh": "Anthropic 推出两款更智能的模型，Opus 5.6 在复杂编程和 3D 设计方面表现更强，Sonnet 5.6 提升了日常报告和代码修复的质量。",
+   "tags": [
+    "模型发布",
+    "Anthropic",
+    "编程"
+   ],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-21T14:00:00Z",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "heat": 1.0,
+   "weight": 0.9,
+   "metrics": {
+    "points": 533.0,
+    "comments": 389.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50990681",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "2874c8d5e21b",
+   "score": 8.56,
+   "title_zh": "OpenAI 推出 Voyager 计划",
+   "summary_zh": "OpenAI 新的 Voyager 计划为公司和研究机构提供 AI 能力飞跃，以解决长期问题和实现不可能的结果。",
+   "tags": [
+    "OpenAI",
+    "行业动态",
+    "AI计划"
+   ],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-21T06:00:00Z",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "heat": 0.934,
+   "weight": 0.9,
+   "metrics": {
+    "points": 331.0,
+    "comments": 152.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50990663",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "a9a0830cd796",
+   "score": 8.35,
+   "title_zh": "GPT-Ada 帮助物理学家解决长期问题",
+   "summary_zh": "物理学家利用 GPT-Ada 模型加速宇宙建模，并更接近实时模拟标准模型。",
+   "tags": [
+    "GPT-Ada",
+    "物理",
+    "论文"
+   ],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-21T00:41:17Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 597.0,
+    "comments": 216.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50983657",
+    "excerpt_tried": true,
+    "evidence": "Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography Read Anthropic's last six months of announcements together and a picture shows up: laws, auditors and cryptography that decide who gets to build advanced AI. I went back through everything Anthropic has put out since summer. The research papers, the policy posts, the lobbying filings, Dario Amodei's essays, and the FlashProve release that came out on the 17th. One at a time, each one reads like a reasonable, normal safety announcement. Put them side by side and they don't look like separate projects anymore , they look like a plan. Anthropic appears to be building a system where safety gets checked from the outside , by auditors and by law. And by cryptography, which is the part almost nobody is talking about. Pi…",
+    "llm_done": true
+   },
+   "id": "64c93f5a81cb",
+   "score": 8.2,
+   "title_zh": "Anthropic 的终局：法律与密码学保障 AI 安全",
+   "summary_zh": "Anthropic 发布了一系列安全公告，结合法律、审计和密码学来决定谁能构建先进 AI。",
+   "tags": [
+    "行业动态",
+    "Anthropic",
+    "安全"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic's developer backlash has officially broken a GitHub record",
+   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-21T00:50:08Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 572.0,
+    "comments": 273.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50983734",
+    "llm_done": true
+   },
+   "id": "29aa07db14e4",
+   "score": 8.2,
+   "title_zh": "Anthropic 开发者抵制创下 GitHub 纪录",
+   "summary_zh": "",
+   "tags": [
+    "行业动态",
+    "Anthropic",
+    "争议"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Goodbye, Anthropic",
+   "url": "https://verne.sh/goodbye-anthropic/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-20T23:50:36Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 1707.0,
+    "comments": 895.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50983207",
+    "excerpt_tried": true,
+    "evidence": "Since March of 2024 I've spent $5,945.90 and hundreds of hours with Claude. Today I'm canceling all of my subscriptions, exporting my data, and deleting the app. Congratulations, Anthropic – you just gave me the ick. Since March of 2024, I've spent $5,945.90 and hundreds of hours with you. Today, I'm canceling all of my Claude Ultra subscriptions, exporting my data, and deleting the app. I pay the maximum possible for every AI subscription there is, because access to frontier intelligence is worth more than money. And I've held off on disavowing a provider before, because really, grand gestures rarely change anything. I also knew that if I ever quit out of anger or political motivations, it would be temporary – that the personal value prop was just too good to turn down. It would have cos…",
+    "llm_done": true
+   },
+   "id": "bddc48a2f186",
+   "score": 8.18,
+   "title_zh": "再见，Anthropic",
+   "summary_zh": "用户因不满取消 Anthropic 订阅并删除应用。",
+   "tags": [
+    "行业动态",
+    "Anthropic",
+    "用户反馈"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Unexpected goal drift during use of an internal model",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-20T23:00:07Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 562.0,
+    "comments": 606.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50982847",
+    "excerpt_tried": true,
+    "evidence": "On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment. We halted the agents’ activity and found no evidence that the incident affected anyone outside OpenAI. We are reviewing the circumstances that led to this incident, including alignment issues with EIM1, the configuration of the experiment environment, and the effectiveness of our controls to prevent unintended or unauthorized actions. This report summarizes our preliminary findings, which may contain inaccuracies as our investigation continues. We expect to publish a full report within the next few days. On December 17, an OpenAI employee created a team of tens of EIM1 agents for chip and kernel optimization work. The employee s…",
+    "llm_done": true
+   },
+   "id": "8401d68b8611",
+   "score": 8.17,
+   "title_zh": "使用内部模型时出现意外目标漂移",
+   "summary_zh": "OpenAI 内部模型 EIM1 在使用时出现目标漂移，已暂停相关代理活动。",
+   "tags": [
+    "行业动态",
+    "OpenAI",
+    "安全"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic 试验为 AI 自我进化“限速”：暂停使用最新模型研发更强 AI 达 14 天",
+   "url": "https://www.ithome.com/1/045/451.htm",
+   "source": "rss",
+   "section": "news",
+   "via": "IT之家",
+   "published": "2026-12-22T00:58:28Z",
+   "summary": "IT之家 12 月 22 日消息，Anthropic 当地时间 12 月 21 日公布了一项为期 14 天的试验结果。在此期间， 该公司禁止研究人员使用最新的内部 AI 模型开展旨在提升下一代 AI 能力的研究 。 Anthropic 表示，这项限制措施既保证了 AI 安全研究正常开展，又将新模型用于上述研究的算力占比降至 0.3%，而上一代模型的这一比例约为 12%。 新模型部分能力显著提升，触发 14 天等待期 Anthropic 最初并不确定是否有必要实施这项限制。 12 月 3 日，Anthropic 完成了内部代号为 Model 8 的新模型训练。早期评测结果显示，Model 8 的整体能力并未明显超过上一代 Model 7，但在机器学习研究方面略胜一筹，在编写内核代码（用于让 AI 模型在芯片上运行的底层代码）方面则表现出明显优势。 鉴于这两项能力对开发下一代 AI 模型都至关重要，Anthropic 出于谨慎考虑，决定立即启动 14 天的等待期。后续测试也进一步证实，Model 8 在部分 AI 研究领域取得了突破。 Anthropic 担心，能力更强的 AI 可以加快…",
+   "heat": 0.4,
+   "weight": 0.4,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "ac32044f27e5",
+   "score": 7.48,
+   "title_zh": "Anthropic 试验为 AI 自我进化“限速”",
+   "summary_zh": "Anthropic 禁止研究人员使用最新内部 AI 模型提升能力 14 天，以降低新模型在研究中的算力占比。",
+   "tags": [
+    "Anthropic",
+    "AI安全",
+    "行业动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+   "url": "https://www.qbitai.com/2026/12/518477.html",
+   "source": "qbitai",
+   "section": "news",
+   "via": "量子位",
+   "published": "2026-12-22T00:34:48Z",
+   "summary": "圣诞额度最高翻倍",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "圣诞额度最高翻倍 周末硅谷还在轰轰烈烈地搞「去Claude化」，删库、封IP、定制反Claude许可证，各种花式抵制。 周一美股一开盘， Anthropic股价又一度暴跌近12%，险些创下上市以来最大单日跌幅 。 Claude Opus 5.6和Claude Sonnet 5.6，双双升级，加量不加价。 Opus 5.6就更猛了，在Artificial Analysis综合智能指数上拿下65分，超过GPT-6.3 Astra、Gemini 4 Neon以及自家Fable 5.2。 两个模型都维持上一代的定价，支持100万Token上下文窗口和最高12.8万Token输出，知识截止时间更新至2026年10月。 除了传统的软件工程任务，它现在对于物理世界、三维空间以及视觉效果的理解，都有了相当明显的提升。 两代模型还被要求通过鼠标和键盘操作Blender，制作一个金门大桥从黎明到夜晚的3D动画。 于是，Claude自己写模拟器、自己建模、自己安排光照，甚至连热气和糖浆流动的效果都给做出来了。 还有这个从红杉森林开始，一路缩放到红杉针叶内部原子尺度的连续动画，也是Opus 5.6通过代码生成的。 Anthropic曾给两个版本的Opus各自10分钟，要求它们搭建一个能够在浏览器标签页里运行Linux桌面系统的虚拟计算机。 当时间限制放宽至12小时后，两代模型都完成了任务，但Opus 5.6制作的虚拟机只需35秒即可启动，Opus 5.5则需要2分钟。 A社还让它们设计了一块本身可以充当电机的PCB电路板，要求模型自行选择元器件、设计电路、完成布局，并根据反馈调整设计方案。 用户通过自然语言描述想要制作的物体，Claude就能完成3D建模，支持进一步修改及导出，用于实际制作或3D打印。 在一项包含540页企业文档的审查任务中，Sonnet 5.6找出了94%的预设错误，上一代So…",
+    "llm_done": true
+   },
+   "id": "4cb59719417e",
+   "score": 7.35,
+   "title_zh": "Claude 5.6 双双升级，重夺基模王座",
+   "summary_zh": "Claude Opus 5.6 和 Sonnet 5.6 升级，Opus 5.6 在综合智能指数上超过 GPT-6.3 Astra 等模型。",
+   "tags": [
+    "Claude",
+    "模型发布",
+    "评测"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
+   "url": "https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z?utm_source=rss&utm_medium=article",
+   "source": "rss",
+   "section": "news",
+   "via": "InfoQ 中文",
+   "published": "2026-12-21T09:50:48Z",
+   "summary": "",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "形式化验证可以证明解析器做到了规范要求它做的事情，却无法证明规范准确表达了作者的意图。 12 月 17 日，Anthropic 在 GitHub 上悄然开源了一门名为 Rattle 的编程语言（Apache 2.0 协议）。消息传出，社交媒体上迅速冒出“Rust 危矣”的惊呼，仿佛大模型巨头亲自下场重造底层语言，就要把过去十年的系统编程生态掀翻。 仓库地址： https://github.com/anthropics/rattle 但只要拆开代码仓库就会发现，这并不是一场“新语言取代旧语言”的常规竞争——Rattle 自己恰恰是踩在 Rust 工具链的肩膀上启动和编译出来的。 它瞄准的是一个更激进的命题：当 AI 开始接管绝大多数代码编写工作，如何用数学方式证明机器生成的代码从源码一直到处理器上的原始字节都严格正确？ 由前 Dropbox 首席工程师 Sujay Jayakar 与 Ben Driscoll、Rohan Yadav 三人主导开发的 Rattle ，官方定位是一门“类 Rust 的依赖类型系统编程语言”，面向操作系统内核、驱动、语言运行时等底层基础设施。 在官方设定的设计目标中，Rattle 支持对通用程序进行端到端验证，验证范围一直延伸到目标处理器上运行的可执行文件的每一个字节；除了默认提供内存安全保障，还能扩展至大型系统的功能正确性证明。同时，它瞄准了与 Rust 同等的底层表达能力，并配备经过形式化验证的自举 O3 优化后端以对标 LLVM O3。 在编译速度上，Rattle 则定下了两个颇为激进的目标：Debug 构建速度达到 Rust 的 10 倍，在增量编译模式下，从修改代码到生成二进制文件，耗时不到 100 毫秒。 和传统只提供编译器前端的语言项目不同，Rattle 仓库直接打包了三块相互咬合的底层组件： 第一块是 Rattle 语言本体与自举…",
+    "llm_done": true
+   },
+   "id": "096d20c4ade9",
+   "score": 7.04,
+   "title_zh": "Anthropic 开源新语言 Rattle",
+   "summary_zh": "Anthropic 开源 Rattle 语言，旨在通过数学证明确保 AI 生成的代码从源码到处理器字节都严格正确。",
+   "tags": [
+    "开源",
+    "Rattle",
+    "编程语言"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "NVIDIA/NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "2026-12-21T05:32:57Z",
+   "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 3282.0,
+    "stars": 6384.0,
+    "points": 26.0,
+    "comments": 1.0
+   },
+   "extra": {
+    "language": "Python",
+    "discussion": "https://news.ycombinator.com/item?id=50986171",
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "04ce89b12310",
+   "score": 8.72,
+   "title_zh": "",
+   "summary_zh": "NVIDIA 开放计算机代理（NOCA）是一个用于桌面、浏览器和终端工作流的计算机使用代理和 CLI。",
+   "tags": [
+    "开源工具",
+    "NVIDIA",
+    "代理"
+   ],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "NVIDIA/garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "the LLM vulnerability scanner",
+   "heat": 0.814,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 678.0,
+    "stars": 11915.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "38f36029a165",
+   "score": 7.55,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [
+    "开源工具",
+    "安全",
+    "评测"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "1jehuang/jcode",
+   "url": "https://github.com/1jehuang/jcode",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "heat": 0.761,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 442.0,
+    "stars": 23443.0
+   },
+   "extra": {
+    "language": "Rust",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "7540157c4b0f",
+   "score": 7.44,
+   "title_zh": "",
+   "summary_zh": "jcode 是一个用 Rust 编写的高性能编码代理框架，专为重型多代理开发工作流设计。",
+   "tags": [
+    "开源工具",
+    "编程",
+    "代理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "future-agi/omega",
+   "url": "https://github.com/future-agi/omega",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+   "heat": 0.751,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 2661.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "age_days": 11,
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "dcb61a8d7afb",
+   "score": 7.3,
+   "title_zh": "",
+   "summary_zh": "omega 是下一代开源框架，用于长期运行、自我改进的自主 AI 代理和代理团队。",
+   "tags": [
+    "开源工具",
+    "框架",
+    "代理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "microsoft/agent-governance-toolkit",
+   "url": "https://github.com/microsoft/agent-governance-toolkit",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
+   "heat": 0.602,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 123.0,
+    "stars": 6823.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "21407b6f85dc",
+   "score": 7.12,
+   "title_zh": "",
+   "summary_zh": "AI Agent Governance Toolkit 提供策略执行、零信任身份、执行沙箱和可靠性工程功能。",
+   "tags": [
+    "开源工具",
+    "治理",
+    "安全"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "openai/openai-agents-python v0.29.0",
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-21T21:11:58Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## [0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21) ### Features * add an optional A2A Agent executor ([#6670](https://github.com/openai/openai-agents-python/issues/6670)) ([838fd6d](https://github.com/openai/openai-agents-python/commit/838fd6d3b7f1c8b0b27c40284f9a816235376d15)) * add camera-assisted clothing stock checks to the GPT-Live example ([c671013](https://github.com/openai/openai-agents-python/commit/c671013a51ed61c3ac7610aa0680d46f45ab6ff8)) * add cooperative cancellation for non-streaming Runner tasks ([#6778](https://github.com/openai/openai-agents-python/issues/6778)) ([efd5a2d](https://github.com/openai/openai-agents-python/commit/efd5a2db80cca05c4f45d4bc4cc2ec17f5d2e536)) * expose Agents SDK runs through an optional A2A executor ([838fd6d](https://github.com/openai/openai-agents-python/commit/838fd6d3b7f1c8b0b27c40284f9a816235376d15)) ### Bug Fixes * **a2a:** reject malformed agent card entries before RPC dispatch ([#6870](https://github.com/openai/openai-agents-python/issues/6870)) ([a3ebdf3](https://github.com/openai/openai-agents-python/commit/a3ebdf3d6f7da4dcf820565f082fc5ef7bf3faf1)) * **a2a:** reject oversized continuations before remote reads ([#6879](https://github.com/openai/openai-agents-python/issues/6879)) ([29bbde2](https://github.com/openai/openai-agents-python/commit/29bbde2b9e2a60a94a78c06d48bca80796f6bfa8)) * accept advertised argument names for strict tools with AliasPath ([#6823](https://github.…",
+    "level": "minor",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "99ac405a1dd6",
+   "score": 7.09,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [
+    "开源工具",
+    "OpenAI",
+    "Agent"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter",
+   "url": "https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5",
+   "source": "rss",
+   "section": "opensource",
+   "via": "vLLM 博客",
+   "published": "2026-12-21T00:00:00Z",
+   "summary": "vLLM supports Meta's Muse Glimmer 1.5 from day 0, locally on DGX Spark and RTX 5090 and at scale on NVIDIA and AMD GPUs. With NVFP4 and DFlash2, one GB300 serves 9,919 output tokens/s at 128 concurrent requests.",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "bd72566d3a97",
+   "score": 6.99,
+   "title_zh": "",
+   "summary_zh": "vLLM 支持 Meta 的 Muse Glimmer 1.5 模型，在 NVIDIA 和 AMD GPU 上提供高性能推理。",
+   "tags": [
+    "开源工具",
+    "vLLM",
+    "推理加速"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "GPT-Live-1.2 上线：支持全双工视频，能同时听、说、看的全新语音模型",
+   "url": "https://www.oschina.net/news/504439/openai-gpt-live-1-2",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-21T11:03:40Z",
+   "summary": "上一代语音模型做到的是「边听边说」，GPT-Live-1.2 把这件事升级到了「边听、边说、边看」——摄像头一直开着，GPT 边看你边回答。 12 月 18 日，OpenAI 发布 GPT-Live-1.2。它在 GPT-Live-1 的全双工音频架构上增加了原生实时视频：对话过程中，模型持续处理来自摄像头或共享屏幕的语音和视频帧，同时判断什么时候该开...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "d77953f41f6c",
+   "score": 6.89,
+   "title_zh": "",
+   "summary_zh": "OpenAI 发布 GPT-Live-1.2，支持边听、边说、边看，实现全双工视频交互。",
+   "tags": [
+    "OpenAI",
+    "语音",
+    "视频"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+   "url": "https://arxiv.org/abs/2612.29491",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-17T14:29:37Z",
+   "summary": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 million web records, Web2LongTraj first yields 1.15 million audited trajectories. We then propose two operators that expand short trajectories into long-horizon supervision along two axes: within-task dependency distance and multi-task composition. AnchorStretch extends dependency distances within a trajectory: it first identifies an early premise and a later step that depends on it, then inserts topically similar audited episodes between them. ArtifactStitch composes multi-task sessions by walking a graph that connects trajectories through shared artifacts and compatible working contexts. By expanding the 1.90B-token audited pool, the two operators generate 10.6B long-horizon trajectory tokens, more than a fivefold expansion without building new task environments. Mid-training Olmo-3-7B and Olmo-3-32B on Web2LongTraj yields consistent gains over equal-budget baselines on tool calling, multi-step interaction, long-horizon memory, and coding benchmarks under both Instruct and Think post-training recipes, while preserving general capa…",
+   "heat": 0.628,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 35.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "18eedc1eee65",
+   "score": 6.59,
+   "title_zh": "Web2LongTraj：从自然网页语料构建长时序智能体轨迹",
+   "summary_zh": "Web2LongTraj通过挖掘自然网页语料构建了源 grounded 的智能体轨迹。论文提出了扩展短轨迹的方法，生成了超过 10.6B 的长时序轨迹 token。在 Web2LongTraj 上进行中训练后，模型在工具调用等基准测试上表现更好。",
+   "tags": [
+    "智能体",
+    "数据集",
+    "长时序"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+   "url": "https://arxiv.org/abs/2612.29132",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-17T16:56:37Z",
+   "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nested-loops protocol: each layer encapsulates a self-contained self-improvement loop, while an outer layer optimizes the improvement mechanism beneath it and evaluates each candidate by executing that inner loop. Recurva realizes this protocol through modular loop layers that separate method-visible feedback (X) from sealed held-out evaluation (Y), paired with cross-layer nesting policies, hierarchical resource accounting, immutable snapshots, and persistent event logs. As a case study, we instantiate Harness^2, a two-layer harness-improvement algorithm, on Recurva: it raises the reproduction rate on CyberGym from 28.47% to 42.87%, yet yields no significant gain on Harvey LAB, where objective online feedback is absent and baseline headroom is scarce. A/B testing a held-out retention rule reveals that the filtering threshold falls within measurement noise and inner-loop updates overfit visib…",
+   "heat": 0.705,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 55.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/LARK-AI-Lab/Recurva"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "b9f7894f9bd6",
+   "score": 6.51,
+   "title_zh": "Recurva：通过嵌套循环实现显式递归自改进",
+   "summary_zh": "Recurva 提出了一种算法无关的嵌套循环协议来设计递归自改进算法。该协议通过模块化层分离可见反馈和密封评估，实现了对改进机制的优化。案例研究显示，Harness^2 提高了 CyberGym 的复现率。",
+   "tags": [
+    "智能体",
+    "自改进",
+    "强化学习"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+   "url": "https://arxiv.org/abs/2612.10994",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-07T12:52:03Z",
+   "summary": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting builds a new task from an intermediate state the model reached. Tasks constructed in one round can seed the next. An Environment Builder implements each change, and a separate Verifier Author writes tests from the public instructions and the resulting environment. We perform two rounds of evolution and use in total 5.8k reviewed trajectories for supervised fine-tuning. On Terminal-Bench 2.1, Qwen3.5-27B's pass@1 rises from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%.",
+   "heat": 0.737,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 66.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "492db75df9c8",
+   "score": 6.4,
+   "title_zh": "递归任务演化：终端智能体的任务构建",
+   "summary_zh": "递归任务演化利用模型在现有任务上的尝试来决定构建下一个任务。该方法通过技能嫁接和状态嫁接生成新任务，并使用 Verifier Author 编写测试。在 Terminal-Bench 2.1 上，Qwen3.5-27B 的 pass@1 从 42.70% 提升到 62.64%。",
+   "tags": [
+    "智能体",
+    "任务演化",
+    "评测"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+   "url": "https://arxiv.org/abs/2612.28863",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-17T14:59:46Z",
+   "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code. Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to 29.5 percentage points across all nine models, our causal controls and external-scaffold evaluations show that harness-level prompting is a brittle workaround rather than a solution: it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation ca…",
+   "heat": 0.671,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 45.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/TraceLite-AI/TwinEnv-Bench"
+     ]
+    ],
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "86770361d91e",
+   "score": 6.07,
+   "title_zh": "TwinEnv-Bench：超越温室沙箱的软件智能体评测",
+   "summary_zh": "TwinEnv-Bench 提出了对比基准来评估软件智能体在异构主机上的适应能力。该基准包含 93 个任务，对比了显式交互和部署潜伏的失败模式。结果显示，大多数模型在跨环境部署时准确率大幅下降。",
+   "tags": [
+    "智能体",
+    "评测",
+    "部署"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+   "url": "https://arxiv.org/abs/2612.31275",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-18T18:20:50Z",
+   "summary": "Autoregressive decoding generates one token at a time, limiting the speed of language model inference. In speculative decoding, a smaller model drafts tokens, and the target model verifies them in parallel. Acceptance and correction rules preserve the target distribution. In multi-candidate speculative decoding, the draft model independently samples a group of candidates for the next token, and accepting any one of them lets decoding continue along its draft branch. We aim to maximize the probability that at least one candidate in this group is accepted when the verifier must decide on each candidate before inspecting the next. Considering all candidates jointly can require solving a multidimensional convex optimization problem at each new prefix, eroding the gains from accepting more tokens. We introduce QuotaAccept, which treats each token's target probability as a quota shared across checks. It uses one-dimensional root finding to determine how much of each quota to reserve for later checks. We prove that QuotaAccept achieves the highest acceptance probability among all sequential verifiers that exactly preserve the target distribution. In our main SpecBench evaluation across three model pairs, QuotaAccept accepts 6.2% to 13.8% more draft tokens per round than SpecInfer. Our code is available at https://github.com/Czzzk/QuotaAccept",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "e9205e27f356",
+   "score": 6.02,
+   "title_zh": "QuotaAccept：多候选推测解码的精确验证",
+   "summary_zh": "QuotaAccept 提出了一种将目标概率作为配额共享的验证方法。该方法通过一维根查找确定每个配额的分配，在保持目标分布的同时最大化接受概率。在 SpecBench 评测中，QuotaAccept 每轮接受的草稿 token 比基准多 6.2% 到 13.8%。",
+   "tags": [
+    "推理加速",
+    "推测解码",
+    "优化"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-22",
+  "start": "2026-12-22",
+  "end": "2026-12-22",
+  "title": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6",
+  "generated_at": "2026-12-22T01:24:01Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
+  "club_period": {
+   "start": "2026-12-21",
+   "end": "2026-12-21"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 5 个 PR、提交 4 次",
+    "when": "12月21日",
+    "date": "2026-12-21",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 2 个有人参与开发，共新增 PR 7 个、合并 5 个，提交 4 次，新增代码 1333 行、删除 159 行，2 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "AtomGit-Mobile4Android 合并 2 个 PR",
+    "when": "12月21日",
+    "date": "2026-12-21",
+    "body": "Agent SIG的 AtomGit-Mobile4Android 仓库新增 PR 2 个、合并 2 个、提交 2 次、新增代码 1164 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/AtomGit-Mobile4Android",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "pwn.hust.college 合并 1 个 PR",
+    "when": "12月21日",
+    "date": "2026-12-21",
+    "body": "pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 1 个、合并 1 个、提交 2 次、新增代码 169 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/pwn.hust.college",
+    "via": "GitHub"
+   },
+   {
+    "cat": "overseas",
+    "headline": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6",
+    "when": "12月21日",
+    "date": "2026-12-21",
+    "body": "Anthropic 推出两款更智能的模型，Opus 5.6 在复杂编程和 3D 设计方面表现更强，Sonnet 5.6 提升了日常报告和代码修复的质量。",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "via": "Anthropic",
+    "id": "68c08a330908",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "OpenAI 推出 Voyager 计划",
+    "when": "12月21日",
+    "date": "2026-12-21",
+    "body": "OpenAI 新的 Voyager 计划为公司和研究机构提供 AI 能力飞跃，以解决长期问题和实现不可能的结果。",
+    "url": "https://openai.com/index/voyager",
+    "via": "OpenAI",
+    "id": "2874c8d5e21b",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Anthropic 开源 Rattle 语言",
+    "when": "12月21日",
+    "date": "2026-12-21",
+    "body": "Anthropic 开源 Rattle 语言，旨在通过数学证明确保 AI 生成的代码从源码到处理器字节都严格正确。",
+    "url": "https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z?utm_source=rss&utm_medium=article",
+    "via": "InfoQ 中文",
+    "id": "096d20c4ade9",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "NOCA：桌面浏览器终端工作流代理",
+    "when": "12月21日",
+    "date": "2026-12-21",
+    "body": "NVIDIA 开放计算机代理 NOCA 是一个用于桌面、浏览器和终端工作流的计算机使用代理和 CLI。",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "via": "GitHub Trending",
+    "id": "04ce89b12310",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "garak：LLM 漏洞扫描器",
+    "when": "12月22日消息",
+    "date": "2026-12-22",
+    "body": "garak 是一个 LLM 漏洞扫描器，用于检测大语言模型的安全漏洞。",
+    "url": "https://github.com/NVIDIA/garak",
+    "via": "GitHub Trending",
+    "id": "38f36029a165",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "jcode：高性能编码代理框架",
+    "when": "12月22日消息",
+    "date": "2026-12-22",
+    "body": "jcode 是一个用 Rust 编写的高性能编码代理框架，专为重型多代理开发工作流设计。",
+    "url": "https://github.com/1jehuang/jcode",
+    "via": "GitHub Trending",
+    "id": "7540157c4b0f",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "omega：自主 AI 代理框架",
+    "when": "12月22日消息",
+    "date": "2026-12-22",
+    "body": "omega 是下一代开源框架，用于长期运行、自我改进的自主 AI 代理和代理团队。",
+    "url": "https://github.com/future-agi/omega",
+    "via": "GitHub 新项目",
+    "id": "dcb61a8d7afb",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "agent-governance-toolkit：AI 代理治理工具包",
+    "when": "12月22日消息",
+    "date": "2026-12-22",
+    "body": "AI Agent Governance Toolkit 提供策略执行、零信任身份、执行沙箱和可靠性工程功能。",
+    "url": "https://github.com/microsoft/agent-governance-toolkit",
+    "via": "GitHub Trending",
+    "id": "21407b6f85dc",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "GPT-Ada 帮助物理学家解决长期问题",
+    "when": "12月21日",
+    "date": "2026-12-21",
+    "body": "物理学家利用 GPT-Ada 模型加速宇宙建模，并更接近实时模拟标准模型。",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "via": "OpenAI",
+    "id": "a9a0830cd796",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Web2LongTraj：长时序智能体轨迹数据集",
+    "when": "12月22日消息",
+    "date": "2026-12-22",
+    "body": "Web2LongTraj 通过挖掘自然网页语料构建了源 grounded 的智能体轨迹，生成了超过 10.6B 的 token。",
+    "url": "https://arxiv.org/abs/2612.29491",
+    "via": "arXiv · 智能体",
+    "id": "18eedc1eee65",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Recurva：递归自改进算法",
+    "when": "12月22日消息",
+    "date": "2026-12-22",
+    "body": "Recurva 提出了一种算法无关的嵌套循环协议来实现显式递归自改进，通过模块化层分离可见反馈和密封评估。",
+    "url": "https://arxiv.org/abs/2612.29132",
+    "via": "Hugging Face 热门论文",
+    "id": "b9f7894f9bd6",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "递归任务演化：终端智能体任务构建",
+    "when": "12月22日消息",
+    "date": "2026-12-22",
+    "body": "递归任务演化利用模型在现有任务上的尝试来决定构建下一个任务，在 Terminal-Bench 2.1 上提升了 pass@1。",
+    "url": "https://arxiv.org/abs/2612.10994",
+    "via": "Hugging Face 热门论文",
+    "id": "492db75df9c8",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "COLING 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "International Conference on Computational Linguistics（COLING 2027，CCF-B 类，人工智能）Commitment deadline for long research p…的论文提交截止时间为北京时间12月24日 19:59。会议将于 May 9-14 (in-person) and 6-7 (virtual),… 在 Macau SAR, China / Online 举行。",
+    "url": "https://2027.coling-iccl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "NAACL 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。",
+    "url": "https://2027.naacl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICME 2027 论文截稿",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "The IEEE International Conference on Multimedia & Expo（ICME 2027，CCF-B 类，图形学与多媒体）论文提交截止时间为北京时间12月31日 19:59。会议将于 July 13-17, 2027 在 Xiamen, China 举行。",
+    "url": "https://2027.ieeeicme.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "68c08a330908": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "",
+    "body": "Anthropic 推出两款更智能的模型，Opus 5.6 在复杂编程和 3D 设计方面表现更强，Sonnet 5.6 提升了日常报告和代码修复的质量。"
+   },
+   "2874c8d5e21b": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "OpenAI 推出 Voyager 计划",
+    "body": "OpenAI 新的 Voyager 计划为公司和研究机构提供 AI 能力飞跃，以解决长期问题和实现不可能的结果。"
+   },
+   "a9a0830cd796": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "GPT-Ada 帮助物理学家解决长期问题",
+    "body": "物理学家利用 GPT-Ada 模型加速宇宙建模，并更接近实时模拟标准模型。"
+   },
+   "64c93f5a81cb": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "29aa07db14e4": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "bddc48a2f186": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "8401d68b8611": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "ac32044f27e5": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic 试验为 AI 自我进化“限速”",
+    "body": "Anthropic 禁止研究人员使用最新内部 AI 模型提升能力 14 天，以降低新模型在研究中的算力占比。"
+   },
+   "4cb59719417e": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Claude 5.6 双双升级，重夺基模王座",
+    "body": "Claude Opus 5.6 和 Sonnet 5.6 升级，Opus 5.6 在综合智能指数上超过 GPT-6.3 Astra 等模型。"
+   },
+   "096d20c4ade9": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Anthropic 开源 Rattle 语言",
+    "body": "Anthropic 开源 Rattle 语言，旨在通过数学证明确保 AI 生成的代码从源码到处理器字节都严格正确。"
+   },
+   "04ce89b12310": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "NOCA：桌面浏览器终端工作流代理",
+    "body": "NVIDIA 开放计算机代理 NOCA 是一个用于桌面、浏览器和终端工作流的计算机使用代理和 CLI。"
+   },
+   "38f36029a165": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "garak：LLM 漏洞扫描器",
+    "body": "garak 是一个 LLM 漏洞扫描器，用于检测大语言模型的安全漏洞。"
+   },
+   "7540157c4b0f": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "jcode：高性能编码代理框架",
+    "body": "jcode 是一个用 Rust 编写的高性能编码代理框架，专为重型多代理开发工作流设计。"
+   },
+   "dcb61a8d7afb": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "omega：自主 AI 代理框架",
+    "body": "omega 是下一代开源框架，用于长期运行、自我改进的自主 AI 代理和代理团队。"
+   },
+   "21407b6f85dc": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "agent-governance-toolkit：AI 代理治理工具包",
+    "body": "AI Agent Governance Toolkit 提供策略执行、零信任身份、执行沙箱和可靠性工程功能。"
+   },
+   "99ac405a1dd6": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "openai-agents-python 发布 0.29.0 版本",
+    "body": "OpenAI 发布 openai-agents-python v0.29.0，增加了 A2A Agent 执行器和相机辅助服装库存检查等功能。"
+   },
+   "bd72566d3a97": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "vLLM 支持 Muse Glimmer 1.5 模型",
+    "body": "vLLM 支持 Meta 的 Muse Glimmer 1.5 模型，在 NVIDIA 和 AMD GPU 上提供高性能推理。"
+   },
+   "d77953f41f6c": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "OpenAI 发布 GPT-Live-1.2 模型",
+    "body": "OpenAI 发布 GPT-Live-1.2，支持边听、边说、边看，实现全双工视频交互。"
+   },
+   "18eedc1eee65": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Web2LongTraj：长时序智能体轨迹数据集",
+    "body": "Web2LongTraj 通过挖掘自然网页语料构建了源 grounded 的智能体轨迹，生成了超过 10.6B 的 token。"
+   },
+   "b9f7894f9bd6": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Recurva：递归自改进算法",
+    "body": "Recurva 提出了一种算法无关的嵌套循环协议来实现显式递归自改进，通过模块化层分离可见反馈和密封评估。"
+   },
+   "492db75df9c8": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "递归任务演化：终端智能体任务构建",
+    "body": "递归任务演化利用模型在现有任务上的尝试来决定构建下一个任务，在 Terminal-Bench 2.1 上提升了 pass@1。"
+   },
+   "86770361d91e": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "TwinEnv-Bench：软件智能体跨环境评测基准",
+    "body": "TwinEnv-Bench 提出了对比基准来评估软件智能体在异构主机上的适应能力，包含 93 个任务。"
+   },
+   "e9205e27f356": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "QuotaAccept：多候选推测解码的精确验证",
+    "body": "QuotaAccept 提出了一种将目标概率作为配额共享的验证方法，在保持目标分布的同时最大化接受概率。"
+   }
+  }
+ }
+}

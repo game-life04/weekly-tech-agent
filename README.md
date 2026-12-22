@@ -12,64 +12,59 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.21（周一）
+## 每日快讯 · 12.22（周二）
 
-> 今日 AI 与开源要闻 **16** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-21-kuaixun.md) · [公众号排版版](daily/2026/2026-12-21-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-21.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **15** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-22-kuaixun.md) · [公众号排版版](daily/2026/2026-12-22-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-22.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月21日 周一
-今日 AI 与开源要闻 16 条，3 分钟速读
+【每日科技快讯】12月22日 周二
+今日 AI 与开源要闻 15 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 5 个 PR、提交 6 次
-2. OpenAtomClub 合并 2 个 PR
-3. Open-Source-Dashboard 合并 2 个 PR
-
-【国内动态】
-4. 面壁智能谈端侧智能落地
-→ 面壁智能联席首席科学家姚远认为端侧智能已进入规模化落地前夜。
-5. 华为盘古开源昇腾算子库
-→ 华为盘古开源昇腾算子库，重写 Indexer、SFA 和 mHC 算子，最高加速 3.5 倍。
+1. 开放原子开源俱乐部合并 5 个 PR、提交 4 次
+2. AtomGit-Mobile4Android 合并 2 个 PR
+3. pwn.hust.college 合并 1 个 PR
 
 【海外动态】
-6. MITNC-1.0 许可证
-→ mitnc 项目发布了一种除 Anthropic 外任何人可用的 MIT 风格许可条款。
-7. MITNC 许可证限制 Anthropic
-→ 开源社区推出 MITNC 许可证，限制 Anthropic 及其关联方使用相关成果。
+4. Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6
+→ Anthropic 推出两款更智能的模型，Opus 5.6 在复杂编程和 3D 设计方面表现更强，Sonnet 5.6 提升了日常报告和代码修复的质量。
+5. OpenAI 推出 Voyager 计划
+→ OpenAI 新的 Voyager 计划为公司和研究机构提供 AI 能力飞跃，以解决长期问题和实现不可能的结果。
+6. Anthropic 开源 Rattle 语言
+→ Anthropic 开源 Rattle 语言，旨在通过数学证明确保 AI 生成的代码从源码到处理器字节都严格正确。
 
 【开源项目】
-8. LocalAI 发布 5.3.0 版本
-→ LocalAI 5.3.0 发布，优化 llama.cpp 后端，支持更快的提示读取和更多场景下的草稿功能。
-9. blender-anything 项目
-→ blender-anything 项目提供在 Blender 中以真实尺寸重建手机拍摄地点的功能。
-10. explainer-video 项目
-→ explainer-video 项目使用 Three.js 和 Canvas 代码复刻了 100 多个 YouTube 风格的视觉风格。
-11. livekit/agents 框架
-→ livekit/agents 是一个用于构建实时语音 AI 智能体的框架。
-12. knolo-core 框架
-→ knolo-core 是一个用于共享知识的开源 AI 智能体框架。
+7. NOCA：桌面浏览器终端工作流代理
+→ NVIDIA 开放计算机代理 NOCA 是一个用于桌面、浏览器和终端工作流的计算机使用代理和 CLI。
+8. garak：LLM 漏洞扫描器
+→ garak 是一个 LLM 漏洞扫描器，用于检测大语言模型的安全漏洞。
+9. jcode：高性能编码代理框架
+→ jcode 是一个用 Rust 编写的高性能编码代理框架，专为重型多代理开发工作流设计。
+10. omega：自主 AI 代理框架
+→ omega 是下一代开源框架，用于长期运行、自我改进的自主 AI 代理和代理团队。
+11. agent-governance-toolkit：AI 代理治理工具包
+→ AI Agent Governance Toolkit 提供策略执行、零信任身份、执行沙箱和可靠性工程功能。
 
 【学术前沿】
-13. OpenAI 宣称解决千禧年数学难题
-→ OpenAI 称已解决困扰数学界数十年的难题，若验证成功将再次颠覆数学领域。
-14. FEAL 论文
-→ FEAL 论文提出了首个智能体实验室考试，用于评估智能体进行实验室实验的可靠性与安全性。
-15. Chao Phraya ASR：泰语与伊善语语音识别
-→ We describe Chao Phraya ASR, a 618M-parameter speech recogniser for Thai. It is obtained by fine-tuning Pathumma ASR RN…
-16. Duplex-Qwen3-4B：边说边听的半双工语言模型
-→ Duplex-Qwen3-4B基于Qwen3-4B构建，通过分离输出头在80毫秒时钟下运行，实现了边说边听的对话能力。
+12. GPT-Ada 帮助物理学家解决长期问题
+→ 物理学家利用 GPT-Ada 模型加速宇宙建模，并更接近实时模拟标准模型。
+13. Web2LongTraj：长时序智能体轨迹数据集
+→ Web2LongTraj 通过挖掘自然网页语料构建了源 grounded 的智能体轨迹，生成了超过 10.6B 的 token。
+14. Recurva：递归自改进算法
+→ Recurva 提出了一种算法无关的嵌套循环协议来实现显式递归自改进，通过模块化层分离可见反馈和密封评估。
+15. 递归任务演化：终端智能体任务构建
+→ 递归任务演化利用模型在现有任务上的尝试来决定构建下一个任务，在 Terminal-Bench 2.1 上提升了 pass@1。
 
 【活动预告】
 · 12月24日 COLING 2027 论文截稿
 · 12月24日 NAACL 2027 论文截稿
 · 12月31日 ICME 2027 论文截稿
 
-上周快讯（12.14–12.20）已出：https://github.com/game-life04/weekly-tech-agent/blob/main/weekly/2026-W51.md
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-21-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-22-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -79,45 +74,41 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 5 个 PR、提交 6 次**<br>12月20日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 6 个有人参与开发，共新增 PR 13 个、合并 5 个，提交 6 次，新增代码 397 行、删除 5 行，4 位贡献者参与，其中 1 位是第一次贡献。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 5 个 PR、提交 4 次**<br>12月21日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 2 个有人参与开发，共新增 PR 7 个、合并 5 个，提交 4 次，新增代码 1333 行、删除 159 行，2 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**OpenAtomClub 合并 2 个 PR**<br>12月20日，HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 2 个、合并 2 个、提交 4 次、新增代码 58 行，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
+**AtomGit-Mobile4Android 合并 2 个 PR**<br>12月21日，Agent SIG的 AtomGit-Mobile4Android 仓库新增 PR 2 个、合并 2 个、提交 2 次、新增代码 1164 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/AtomGit-Mobile4Android)）</sub>
 
-**Open-Source-Dashboard 合并 2 个 PR**<br>12月20日，HUST OS Infra SIG的 Open-Source-Dashboard 仓库合并 2 个、提交 1 次，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/Open-Source-Dashboard)）</sub>
-
-#### 国内动态
-
-**面壁智能谈端侧智能落地**<br>12月20日，面壁智能联席首席科学家姚远认为端侧智能已进入规模化落地前夜。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/518200.html)）</sub>
-
-**华为盘古开源昇腾算子库**<br>12月20日，华为盘古开源昇腾算子库，重写 Indexer、SFA 和 mHC 算子，最高加速 3.5 倍。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/518186.html)）</sub>
+**pwn.hust.college 合并 1 个 PR**<br>12月21日，pwn.hust.college SIG的 pwn.hust.college 仓库新增 PR 1 个、合并 1 个、提交 2 次、新增代码 169 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/pwn.hust.college)）</sub>
 
 #### 海外动态
 
-**MITNC-1.0 许可证**<br>12月20日，mitnc 项目发布了一种除 Anthropic 外任何人可用的 MIT 风格许可条款。<br><sub>（来源：[Hacker News](https://github.com/the-shop/mitnc)）</sub>
+**Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6**<br>12月21日，Anthropic 推出两款更智能的模型，Opus 5.6 在复杂编程和 3D 设计方面表现更强，Sonnet 5.6 提升了日常报告和代码修复的质量。<br><sub>（来源：[Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)）</sub>
 
-**MITNC 许可证限制 Anthropic**<br>12月20日，开源社区推出 MITNC 许可证，限制 Anthropic 及其关联方使用相关成果。<br><sub>（来源：[36氪](https://36kr.com/newsflashes/4120226075627525?f=rss)）</sub>
+**OpenAI 推出 Voyager 计划**<br>12月21日，OpenAI 新的 Voyager 计划为公司和研究机构提供 AI 能力飞跃，以解决长期问题和实现不可能的结果。<br><sub>（来源：[OpenAI](https://openai.com/index/voyager)）</sub>
+
+**Anthropic 开源 Rattle 语言**<br>12月21日，Anthropic 开源 Rattle 语言，旨在通过数学证明确保 AI 生成的代码从源码到处理器字节都严格正确。<br><sub>（来源：[InfoQ 中文](https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z?utm_source=rss&utm_medium=article)）</sub>
 
 #### 开源项目
 
-**LocalAI 发布 5.3.0 版本**<br>12月19日，LocalAI 5.3.0 发布，优化 llama.cpp 后端，支持更快的提示读取和更多场景下的草稿功能。<br><sub>（来源：[GitHub 版本发布](https://github.com/mudler/LocalAI/releases/tag/v5.3.0)）</sub>
+**NOCA：桌面浏览器终端工作流代理**<br>12月21日，NVIDIA 开放计算机代理 NOCA 是一个用于桌面、浏览器和终端工作流的计算机使用代理和 CLI。<br><sub>（来源：[GitHub Trending](https://github.com/NVIDIA/NOCA)）</sub>
 
-**blender-anything 项目**<br>12月21日消息，blender-anything 项目提供在 Blender 中以真实尺寸重建手机拍摄地点的功能。<br><sub>（来源：[GitHub 新项目](https://github.com/TiElixir/blender-anything)）</sub>
+**garak：LLM 漏洞扫描器**<br>12月22日消息，garak 是一个 LLM 漏洞扫描器，用于检测大语言模型的安全漏洞。<br><sub>（来源：[GitHub Trending](https://github.com/NVIDIA/garak)）</sub>
 
-**explainer-video 项目**<br>12月21日消息，explainer-video 项目使用 Three.js 和 Canvas 代码复刻了 100 多个 YouTube 风格的视觉风格。<br><sub>（来源：[GitHub 新项目](https://github.com/doorlessai/explainer-video)）</sub>
+**jcode：高性能编码代理框架**<br>12月22日消息，jcode 是一个用 Rust 编写的高性能编码代理框架，专为重型多代理开发工作流设计。<br><sub>（来源：[GitHub Trending](https://github.com/1jehuang/jcode)）</sub>
 
-**livekit/agents 框架**<br>12月21日消息，livekit/agents 是一个用于构建实时语音 AI 智能体的框架。<br><sub>（来源：[GitHub Trending](https://github.com/livekit/agents)）</sub>
+**omega：自主 AI 代理框架**<br>12月22日消息，omega 是下一代开源框架，用于长期运行、自我改进的自主 AI 代理和代理团队。<br><sub>（来源：[GitHub 新项目](https://github.com/future-agi/omega)）</sub>
 
-**knolo-core 框架**<br>12月21日消息，knolo-core 是一个用于共享知识的开源 AI 智能体框架。<br><sub>（来源：[GitHub Trending](https://github.com/HiveForensics-AI/knolo-core)）</sub>
+**agent-governance-toolkit：AI 代理治理工具包**<br>12月22日消息，AI Agent Governance Toolkit 提供策略执行、零信任身份、执行沙箱和可靠性工程功能。<br><sub>（来源：[GitHub Trending](https://github.com/microsoft/agent-governance-toolkit)）</sub>
 
 #### 学术前沿
 
-**OpenAI 宣称解决千禧年数学难题**<br>12月20日，OpenAI 称已解决困扰数学界数十年的难题，若验证成功将再次颠覆数学领域。<br><sub>（来源：[The Verge](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)）</sub>
+**GPT-Ada 帮助物理学家解决长期问题**<br>12月21日，物理学家利用 GPT-Ada 模型加速宇宙建模，并更接近实时模拟标准模型。<br><sub>（来源：[OpenAI](https://openai.com/index/gpt-ada-physics)）</sub>
 
-**FEAL 论文**<br>12月21日消息，FEAL 论文提出了首个智能体实验室考试，用于评估智能体进行实验室实验的可靠性与安全性。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.25628)）</sub>
+**Web2LongTraj：长时序智能体轨迹数据集**<br>12月22日消息，Web2LongTraj 通过挖掘自然网页语料构建了源 grounded 的智能体轨迹，生成了超过 10.6B 的 token。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.29491)）</sub>
 
-**Chao Phraya ASR：泰语与伊善语语音识别**<br>12月21日消息，We describe Chao Phraya ASR, a 618M-parameter speech recogniser for Thai. It is obtained by fine-tuning Pathumma ASR RN…<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.28904)）</sub>
+**Recurva：递归自改进算法**<br>12月22日消息，Recurva 提出了一种算法无关的嵌套循环协议来实现显式递归自改进，通过模块化层分离可见反馈和密封评估。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.29132)）</sub>
 
-**Duplex-Qwen3-4B：边说边听的半双工语言模型**<br>12月21日消息，Duplex-Qwen3-4B基于Qwen3-4B构建，通过分离输出头在80毫秒时钟下运行，实现了边说边听的对话能力。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.28729)）</sub>
+**递归任务演化：终端智能体任务构建**<br>12月22日消息，递归任务演化利用模型在现有任务上的尝试来决定构建下一个任务，在 Terminal-Bench 2.1 上提升了 pass\@1。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.10994)）</sub>
 
 ### 活动预告
 
@@ -127,7 +118,7 @@
 
 **ICME 2027 论文截稿**<br>12月31日，The IEEE International Conference on Multimedia &amp; Expo（ICME 2027，CCF-B 类，图形学与多媒体）论文提交截止时间为北京时间12月31日 19:59。会议将于 July 13-17, 2027 在 Xiamen, China 举行。<br><sub>（来源：[会议官网](https://2027.ieeeicme.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月20日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-21 06:22（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月21日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-22 09:24（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 10 期 · 12.14–12.20
 

@@ -1,0 +1,45 @@
+【每日科技快讯】12月22日 周二
+今日 AI 与开源要闻 15 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 5 个 PR、提交 4 次
+2. AtomGit-Mobile4Android 合并 2 个 PR
+3. pwn.hust.college 合并 1 个 PR
+
+【海外动态】
+4. Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6
+→ Anthropic 推出两款更智能的模型，Opus 5.6 在复杂编程和 3D 设计方面表现更强，Sonnet 5.6 提升了日常报告和代码修复的质量。
+5. OpenAI 推出 Voyager 计划
+→ OpenAI 新的 Voyager 计划为公司和研究机构提供 AI 能力飞跃，以解决长期问题和实现不可能的结果。
+6. Anthropic 开源 Rattle 语言
+→ Anthropic 开源 Rattle 语言，旨在通过数学证明确保 AI 生成的代码从源码到处理器字节都严格正确。
+
+【开源项目】
+7. NOCA：桌面浏览器终端工作流代理
+→ NVIDIA 开放计算机代理 NOCA 是一个用于桌面、浏览器和终端工作流的计算机使用代理和 CLI。
+8. garak：LLM 漏洞扫描器
+→ garak 是一个 LLM 漏洞扫描器，用于检测大语言模型的安全漏洞。
+9. jcode：高性能编码代理框架
+→ jcode 是一个用 Rust 编写的高性能编码代理框架，专为重型多代理开发工作流设计。
+10. omega：自主 AI 代理框架
+→ omega 是下一代开源框架，用于长期运行、自我改进的自主 AI 代理和代理团队。
+11. agent-governance-toolkit：AI 代理治理工具包
+→ AI Agent Governance Toolkit 提供策略执行、零信任身份、执行沙箱和可靠性工程功能。
+
+【学术前沿】
+12. GPT-Ada 帮助物理学家解决长期问题
+→ 物理学家利用 GPT-Ada 模型加速宇宙建模，并更接近实时模拟标准模型。
+13. Web2LongTraj：长时序智能体轨迹数据集
+→ Web2LongTraj 通过挖掘自然网页语料构建了源 grounded 的智能体轨迹，生成了超过 10.6B 的 token。
+14. Recurva：递归自改进算法
+→ Recurva 提出了一种算法无关的嵌套循环协议来实现显式递归自改进，通过模块化层分离可见反馈和密封评估。
+15. 递归任务演化：终端智能体任务构建
+→ 递归任务演化利用模型在现有任务上的尝试来决定构建下一个任务，在 Terminal-Bench 2.1 上提升了 pass@1。
+
+【活动预告】
+· 12月24日 COLING 2027 论文截稿
+· 12月24日 NAACL 2027 论文截稿
+· 12月31日 ICME 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-22-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。
