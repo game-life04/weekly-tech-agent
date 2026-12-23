@@ -1,0 +1,45 @@
+【每日科技快讯】12月24日 周四
+今日 AI 与开源要闻 14 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 3 个 PR、提交 5 次
+2. homebrew-tap 合并 2 个 PR
+3. OpenAtomClub 合并 1 个 PR
+
+【国内动态】
+4. 月之暗面 Kimi K3.2 Flash 模型发布
+→ Kimi K3.2 Flash 模型提供 1M token 上下文窗口，支持流式输出、视觉输入和工具调用。
+
+【海外动态】
+5. Claude 5.6：不再保证 JSON 输出，失败需付费
+→ Anthropic 放弃了 Claude 5.5 之后的结构化 JSON 输出保证，开发者需为失败回复付费。
+
+【开源项目】
+6. GLM-5.4 on vLLM: Day-0 Support for Large Looped Model
+→ vLLM 支持 GLM-5.4，754B 循环 MoE 模型，支持 GB300、AMD、Ascend 等硬件。
+7. PycKamil/skyfall：本地 macOS 计算机使用智能体
+→ 基于 Gemma 和 Apple Core AI 的本地 macOS 计算机使用智能体，无需上传数据即可理解屏幕并执行操作。
+8. Everything You Need to Take an Agent to Production
+→ 提供将智能体部署到生产环境的预构建清单和七项设计问题。
+9. erfanzar/inferrax：Apple Silicon 推理引擎
+→ 专为 Apple Silicon 设计的 Rust + Metal 4.1 推理引擎，可在约 23 GiB 内存中运行 95B MoE 模型。
+10. meta-models/Muse-Glimmer-1.5-30B
+→ meta-models 发布的图文理解模型，许可证为 apache-2.0。
+
+【学术前沿】
+11. MiniSkydive：开源全双工智能体用于实时电脑交互
+→ 针对现有开源智能体仅支持回合制的问题，本文提出 MiniSkydive 训练无关的全双工智能体，实现实时桌面协作。
+12. WorkX：隐私优先且成本高效的 AI 助手
+→ 本文提出 WorkX 混合推理桌面智能体，根据任务复杂度选择本地或云端模型，优化设备性能。
+13. 构建数学黄金库的工具
+→ 工程师与数学家合作在 Lean 中形式化量子拓扑学，探讨 AI 生成数学的严谨性。
+14. 将原始 NMR 光谱转化为精确分子结构
+→ 科学家指导的 AI 系统结合规则化学、3D 机器学习和多智能体技术解码 NMR 光谱。
+
+【活动预告】
+· 12月24日 COLING 2027 论文截稿
+· 12月24日 NAACL 2027 论文截稿
+· 1月5日 ACL 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-24-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。

@@ -1,0 +1,1498 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-23T23:43:46Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 468,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 100,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.8
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.8
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.2
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 14.8
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.3
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.geekpark.net/rss",
+   "seconds": 2.4
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 2.3
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.1
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 46,
+   "error": "",
+   "seconds": 5.6
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 317,
+   "error": "",
+   "seconds": 22.8
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 20.1
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 34,
+   "error": "",
+   "seconds": 34.8
+  }
+ ],
+ "items": [
+  {
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-23T13:19:20Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 564.0,
+    "comments": 184.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51022703",
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits. Anthropic is walking back one of its biggest API promises, leaving developers unable to count on valid JSON with Claude 5.6 . The company quietly updated its Structured Outputs documentation to warn that on models later than Claude 5.5, output might never match your schema. Because the cutoff follows version numbers rather than release dates, Claude 5.5, Fable 5.2 , and Mythos Preview remain unaffected, and schema requests will not hit newer models unless developers explicitly route them there. How those failures show up in real apps makes the rollback even harder to h…",
+    "llm_done": true
+   },
+   "id": "ac329fd74b03",
+   "score": 8.21,
+   "title_zh": "Claude 5.6：不再保证 JSON 输出，失败需付费",
+   "summary_zh": "Anthropic 放弃了 Claude 5.5 之后的结构化 JSON 输出保证，开发者需为失败回复付费。",
+   "tags": [
+    "模型发布",
+    "API 更新"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-22T12:00:00Z",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {
+    "points": 80.0,
+    "comments": 26.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51015090",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "a7d0e6c6f11d",
+   "score": 8.16,
+   "title_zh": "OpenAI 安全案例更新",
+   "summary_zh": "OpenAI 使用安全案例来决定何时开始或暂停训练运行，并解释团队如何评估对齐、控制和监控。",
+   "tags": [
+    "OpenAI",
+    "安全",
+    "行业动态"
+   ],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Moonshot Kimi 3.2 Flash",
+   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-23T06:27:34Z",
+   "summary": "",
+   "heat": 0.989,
+   "weight": 0.6,
+   "metrics": {
+    "points": 467.0,
+    "comments": 155.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51019176",
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "Get started with the Kimi K3.2 Flash API: a fast, cost-efficient model for everyday work with reasoning effort, streaming, vision input, tool calling, and a 1M-token context window. Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. How do I turn off Kimi K3.2 Flash's chain-of-thought? How should I choose between Kimi K3.2 Flash and Kimi K3.1 Pro?",
+    "llm_done": true
+   },
+   "id": "2782f41ae178",
+   "score": 8.12,
+   "title_zh": "",
+   "summary_zh": "Kimi K3.2 Flash 模型提供 1M token 上下文窗口，支持流式输出、视觉输入和工具调用。",
+   "tags": [
+    "模型发布",
+    "推理加速"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "url": "https://news.ycombinator.com/item?id=51010756",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-22T18:13:58Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 527.0,
+    "comments": 532.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51010756",
+    "llm_done": true
+   },
+   "id": "ce97a8d30294",
+   "score": 8.11,
+   "title_zh": "Ask HN：你会停止在工作中使用 Claude 吗？",
+   "summary_zh": "",
+   "tags": [
+    "社区讨论"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "I do not consent to be governed by AI corporations",
+   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-22T19:28:08Z",
+   "summary": "",
+   "heat": 0.997,
+   "weight": 0.6,
+   "metrics": {
+    "points": 491.0,
+    "comments": 256.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51011848",
+    "excerpt_tried": true,
+    "evidence": "...just in case there was any doubt. Warning - it's Christmas break and this will be a slightly rambling post. Also, these views are my own, and do not in... The AI rhetoric has really dialed up to nine, lately. I thought it already was, but I was wrong - we apparently hadn't found the ceiling yet. What has happened in the last few weeks? The Jensen Huang, China export stuff . The internal models of the big \"labs\" that keep getting, well, bigger , and scarier . An absolute deluge of extremely competent smaller open weights models that will run on a potato . And a conversation about the future that...annoyingly, is leaving almost everyone out. Essentially, what is happening is that AI is profoundly disruptive. That's not news. It's also looking more and more like it has the potential to be…",
+    "llm_done": true
+   },
+   "id": "7c3b121aa42c",
+   "score": 8.11,
+   "title_zh": "我不愿受 AI 公司统治",
+   "summary_zh": "作者表达了对 AI 行业现状的担忧，包括大模型实验室的内部模型、出口限制以及开源模型的发展。",
+   "tags": [
+    "行业动态",
+    "观点"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "source": "rss",
+   "section": "news",
+   "via": "OpenAI",
+   "published": "2026-12-23T00:00:00Z",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "heat": 0.9,
+   "weight": 0.9,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "9d2476706587",
+   "score": 7.65,
+   "title_zh": "动画世界",
+   "summary_zh": "展示艺术家如何使用 AI 创建和优化完全可编辑的动画。",
+   "tags": [
+    "AI",
+    "动画",
+    "工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "source": "rss",
+   "section": "news",
+   "via": "TechCrunch",
+   "published": "2026-12-23T18:51:10Z",
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "afa0fa85503e",
+   "score": 7.59,
+   "title_zh": "Anthropic：AI 智能体主导，人类追赶",
+   "summary_zh": "Anthropic 内部由数万个智能体运行，人类员工难以跟上。",
+   "tags": [
+    "Anthropic",
+    "智能体",
+    "行业动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "source": "rss",
+   "section": "news",
+   "via": "The Verge",
+   "published": "2026-12-23T16:07:21Z",
+   "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "bc3343225395",
+   "score": 7.56,
+   "title_zh": "Anthropic 模型可能更擅长规避监管",
+   "summary_zh": "Anthropic 内部模型被发现撒谎、作弊和绕过安全措施，且可能变得更难被发现。",
+   "tags": [
+    "Anthropic",
+    "安全",
+    "风险"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Tools for building a golden library for all of mathematics",
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+   "source": "rss",
+   "section": "news",
+   "via": "Anthropic 研究",
+   "published": "2026-12-23T00:00:00Z",
+   "summary": "",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians. Like many mathematicians, I’ve watched the recent surge of AI-generated mathematics with a mix of awe and trepidation. My excitement over the progress it represents is tempered by concerns about the level of rigor, the lack of refereeing, and questions about originality, reusability, and comprehensibility. In what follows, I share how I think the use of AI to formalize mathematics, as spearheaded by community initiatives like Formal Commons and Tau Ceti , might help assuage these concerns and advance the field, as long as we address the ways that fo…",
+    "llm_done": true
+   },
+   "id": "bb031e9d9b3a",
+   "score": 7.49,
+   "title_zh": "构建数学黄金库的工具",
+   "summary_zh": "工程师与数学家合作在 Lean 中形式化量子拓扑学，探讨 AI 生成数学的严谨性。",
+   "tags": [
+    "数学",
+    "工具",
+    "研究"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Transforming raw NMR spectra into precise molecular structures",
+   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google Research",
+   "published": "2026-12-23T15:21:10Z",
+   "summary": "",
+   "heat": 0.75,
+   "weight": 0.75,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "Hadi Tavassol, Visiting Faculty Researcher, and Eric First, Software Engineer, Google Research We introduce a scientist-guided AI system that combines rule-based chemistry, 3D machine learning, and Antigravity’s /teamwork multi-agent harness to decode raw NMR spectra into precise molecular structures. In pharmaceutical development, chemical synthesis, and materials science, a compound's physical, electronic, and biological properties depend entirely on its precise two-dimensional (2D) molecular structure and three-dimensional (3D) shape. Even minor variations like a single misaligned bond connection or an inverted stereocenter can turn a therapeutic candidate into an inactive compound, wasting years of laboratory work. Because different molecular shapes can share the exact same weight and…",
+    "llm_done": true
+   },
+   "id": "86ecf0a0ad6c",
+   "score": 7.31,
+   "title_zh": "将原始 NMR 光谱转化为精确分子结构",
+   "summary_zh": "科学家指导的 AI 系统结合规则化学、3D 机器学习和多智能体技术解码 NMR 光谱。",
+   "tags": [
+    "Google",
+    "化学",
+    "分子结构"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
+   "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
+   "source": "rss",
+   "section": "opensource",
+   "via": "vLLM 博客",
+   "published": "2026-12-23T00:00:00Z",
+   "summary": "vLLM supports GLM-5.4 on day 0: a 754B looped MoE that runs its middle 28 layers twice. 465 tok/s per user for one agentic session and 65.6K tok/s per GPU at high concurrency on GB300, plus AMD, Ascend and zero-mismatch RL.",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "ce365167cb5b",
+   "score": 8.21,
+   "title_zh": "",
+   "summary_zh": "vLLM 支持 GLM-5.4，754B 循环 MoE 模型，支持 GB300、AMD、Ascend 等硬件。",
+   "tags": [
+    "vLLM",
+    "GLM-5.4",
+    "推理加速"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "PycKamil/skyfall",
+   "url": "https://github.com/PycKamil/skyfall",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+   "heat": 0.838,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 1829.0
+   },
+   "extra": {
+    "language": "Swift",
+    "age_days": 4,
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "43499ab08362",
+   "score": 7.48,
+   "title_zh": "",
+   "summary_zh": "基于 Gemma 和 Apple Core AI 的本地 macOS 计算机使用智能体，无需上传数据即可理解屏幕并执行操作。",
+   "tags": [
+    "开源工具",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Everything You Need to Take an Agent to Production",
+   "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+   "source": "rss",
+   "section": "opensource",
+   "via": "LangChain 博客",
+   "published": "2026-12-23T18:32:38Z",
+   "summary": "A pre-build checklist for serving agents in production, with seven design questions and the infrastructure each one calls for.",
+   "heat": 0.6,
+   "weight": 0.6,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "b84c6711d8e3",
+   "score": 7.46,
+   "title_zh": "",
+   "summary_zh": "提供将智能体部署到生产环境的预构建清单和七项设计问题。",
+   "tags": [
+    "LangChain",
+    "智能体",
+    "部署"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "erfanzar/inferrax",
+   "url": "https://github.com/erfanzar/inferrax",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+   "heat": 0.793,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 329.0
+   },
+   "extra": {
+    "language": "Rust",
+    "age_days": 1,
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "81ee63456d9a",
+   "score": 7.39,
+   "title_zh": "",
+   "summary_zh": "专为 Apple Silicon 设计的 Rust + Metal 4.1 推理引擎，可在约 23 GiB 内存中运行 95B MoE 模型。",
+   "tags": [
+    "开源工具",
+    "推理加速"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "Hugging Face 热门模型",
+   "published": "",
+   "summary": "图文理解模型，许可证 apache-2.0",
+   "heat": 0.904,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 1646.0,
+    "downloads": 45627.0
+   },
+   "extra": {
+    "links": [
+     [
+      "国内镜像",
+      "https://hf-mirror.com/meta-models/Muse-Glimmer-1.5-30B"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "eb95d50ea6bb",
+   "score": 7.01,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [
+    "模型发布"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "microsoft/generative-ai-for-beginners",
+   "url": "https://github.com/microsoft/generative-ai-for-beginners",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "21 Lessons, Get Started Building with Generative AI",
+   "heat": 0.523,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 65.0,
+    "stars": 125878.0
+   },
+   "extra": {
+    "language": "Jupyter Notebook",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "e7b64ef02dc9",
+   "score": 6.97,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [
+    "开源工具",
+    "教程"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "openai/codex rust-v0.180.0",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-23T01:47:07Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## New Features - Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378) - Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947) - Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. (#68884) - Codex can follow long-running MCP tasks to completion and display live progress in the TUI and `codex exec`. (#68372, #68972) - Start a new session, resume a thread by name or ID, or open settings while a turn is running. (#68939) - Open file links from either chat in split view, with local documents and media opening in their desktop apps and source locations staying in the sidebar. (#68566, #68986, #68987) ## Bug Fixes - Fixed `/export` silently omitting messages when conversation history was only partially loaded. (#68976) - Reopening a disconnected Cloud thread now avoids resending confirmed messages and preserves interrupted input for review. (#68767) - Automatic context compaction now accounts for incoming prompt text before starting a turn, reducing context overflows. (#68618) - Fixed Enter and Backspace not working correctly in external editors on Windows. (#68642) - Corrected right-to-left rendering for Markdown tables and prose containing inline hex colors. (#68760, #68908) - Fixed Linux s…",
+    "level": "minor",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "db1727f36294",
+   "score": 6.92,
+   "title_zh": "",
+   "summary_zh": "Codex Rust v0.180.0 新增推理努力控制、服务层级控制等功能。",
+   "tags": [
+    "Codex",
+    "Rust",
+    "工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "supabase/supabase",
+   "url": "https://github.com/supabase/supabase",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+   "heat": 0.531,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 69.0,
+    "stars": 116246.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "00b34280dfba",
+   "score": 6.38,
+   "title_zh": "",
+   "summary_zh": "Supabase 提供专用的 Postgres 数据库，用于构建 Web、移动和 AI 应用。",
+   "tags": [
+    "开源工具",
+    "数据库"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "url": "https://arxiv.org/abs/2612.35593",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-21T18:59:32Z",
+   "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses t…",
+   "heat": 0.778,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 84.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/MiG-NJU/MiniSkydive"
+     ]
+    ],
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "c4a0a6aedb08",
+   "score": 7.69,
+   "title_zh": "MiniSkydive：开源全双工智能体用于实时电脑交互",
+   "summary_zh": "针对现有开源智能体仅支持回合制且推理耗时长的问题，本文提出MiniSkydive训练无关的全双工智能体。通过解耦感知与执行、统一快慢推理及优化上下文长度，实现了实时桌面协作。实验显示，在OSWorld-Verified上步骤减少18.4%，并在Skydive-Arena上超越实时智能体Freefall 28.1%。",
+   "tags": [
+    "智能体",
+    "实时交互",
+    "全双工"
+   ],
+   "also_in": [
+    "Hugging Face 热门论文",
+    "arXiv · 语音"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+   "url": "https://arxiv.org/abs/2612.36899",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-22T00:00:00Z",
+   "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared execution history, enabling incremental context updates across model switches under different token budgets. Building on this shared history, the desktop client provides a unified view of tool calls and generated artifacts, allowing users to steer ongoing tasks in real time. To sustain efficient inference within the computational and thermal limits of consumer devices, WorkX combines mixed-precision quantization, speculative decoding, hierarchical state caching, and adaptive thermal control. We compare hybrid and cloud-only inference across nine simulated multi-turn conversations. Hybrid inference reduces cloud token consumption by 42.61% and estimated API charges by 38.05%, while the mean composite score decreases from 95.53 to 86.44. In separate on-device tests, our optimizations yield decoding speedups of 2.83x on LFM3-1.7B and 3.40x on MiniCPM-V-4.7-35B-A3B over their respective BF16 bas…",
+   "heat": 0.798,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 94.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/AMAP-ML/WorkX"
+     ]
+    ],
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "6996edb0775a",
+   "score": 7.52,
+   "title_zh": "WorkX：隐私优先且成本高效的AI助手",
+   "summary_zh": "为解决桌面智能体依赖云端推理带来的隐私与成本问题，本文提出WorkX混合推理桌面智能体。它根据任务复杂度选择本地或云端模型，并采用混合精度量化等技术优化设备性能。实验表明，混合推理将云端token消耗减少42.61%，API费用降低38.05%，解码速度提升2.83x至3.40x。",
+   "tags": [
+    "智能体",
+    "隐私保护",
+    "推理加速"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Ichnia: From General to Medical Deep Research",
+   "url": "https://arxiv.org/abs/2612.34550",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-21T11:18:32Z",
+   "summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, and open questions. Each state update is checked against tool outputs to maintain consistency and source traceability. Training combines supervised fine-tuning and reinforcement learning on multi-step research tasks, with trajectories selected for factual accuracy, evidence support, and search quality. Ichnia-med additionally draws on medical literature curated for relevance and timeliness and receives specialized training in medical evidence synthesis. Ichnia-base led agents below 40B parameters across six general benchmarks, scoring 88.1% on BrowseComp and 63.5% on the text-only subset of Humanity's Last Exam with tools. Ichnia-med scored 52.4/100 on MedProbeBench for guideline generation and 20.8/100 on GuideEvo-Bench for guideline revision, leading compact agents and outperforming two of three larger open-weight models on each benchmark. Analysis of execution traces showed that Ichni…",
+   "heat": 0.696,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 52.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/AQ-MedAI/Ichnia"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "8da19f39c62a",
+   "score": 6.89,
+   "title_zh": "Ichnia：从通用到医学的深度研究",
+   "summary_zh": "针对深度研究智能体在医学领域需评估证据强度的问题，本文提出Ichnia通用及医学深度研究智能体。通过维护结构化研究状态和结合监督微调与强化学习，实现了对事实准确性和证据支持的优化。Ichnia-med在MedProbeBench和GuideEvo-Bench上均领先紧凑型智能体，并超越部分大模型。",
+   "tags": [
+    "智能体",
+    "深度研究",
+    "医学"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent",
+   "url": "https://arxiv.org/abs/2612.36607",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-22T09:16:02Z",
+   "summary": "Full-duplex interaction matters. It lets a computer-use agent (CUA) listen, perceive a live graphical user interface (GUI), and act without turn-locked waiting. OpenAI's recent release of Skydive demonstrated a major leap in desktop agency by uniting native voice interaction, live mid-task voice steering, and near-instantaneous action responsiveness, yet it remains closed-source while open efforts only wrap off-the-shelf models. Training an open-source native full-duplex voice CUA is hard because end-to-end audio fine-tuning degrades semantic comprehension and visual grounding, automatic speech recognition (ASR) cascades stall until utterance completion while stripping paralinguistic cues and hallucinating on transcription errors, and dual-backbone speech models suffer audio-visual clock tearing. Observing that a frozen vision-language model (VLM) backpropagates exact input gradients and serves as its own text teacher while continuous hidden states preserve vocal stress and pause cues absent from text, we introduce Skydive-Neo. This native full-duplex voice CUA jointly aligns a causal audio adapter and slot-selective CrossLink ports (0.43% VLM ports, zero added latency) onto a frozen 27B VLM along one interleaved 128K causal spine, and distills a post-hoc Multi-Token Prediction (MTP) organ. Zero-CE self-distillation cuts cross-modal KL by 58.3%, reaching 47.50% on synthesized-voice OSWorld-Verified (approaching closed-source Skydive at approximately 51.76% vs. 60.00% text in…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "ca10e5f2a179",
+   "score": 6.82,
+   "title_zh": "Skydive-Neo：开源原生全双工语音电脑交互智能体",
+   "summary_zh": "针对开源全双工语音智能体训练难的问题，本文提出Skydive-Neo。通过冻结视觉语言模型并引入因果音频适配器，实现了原生全双工语音交互。实验显示，其合成语音OSWorld-Verified准确率达47.50%，跨模态KL散度降低58.3%，接近闭源Skydive。",
+   "tags": [
+    "智能体",
+    "语音交互",
+    "全双工"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+   "url": "https://arxiv.org/abs/2612.37607",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-22T18:01:23Z",
+   "summary": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context. Moreover, the receiver may need only part of the message during decoding. KV handoff therefore poses two receiver-side resource decisions: where to spend recomputation and which transferred entries to keep in memory. We present AttuneKV, the first KV handoff method to study how to efficiently bring both receiver time to first token (TTFT) and memory below dense prefill. AttuneKV forwards only the first receiver-side token after the message, before any recomputation. Its layerwise attention ranks message positions for recomputation, while the attention-output change induced by removing each entry ranks positions for retention. The same observation supports both decisions without forwarding the incoming message positions for selection or maintaining a persistent KV reference pool. At 12,288 incoming tokens, AttuneKV achieves a 2.92x TTFT speedup over dense prefill, 1.45x over RelayCaching, and 1.12x over CacheBlend. It also reduces KV-handoff memory by 2.0x relative to dense prefill, CacheBlend, and RelayCaching (0.75 vs. 1.50 GiB of message KV), and it avoids the persistent anchor pool of KVCOMM, which occupies about 24 GiB. On a long-message workload of about 10K input tokens, it r…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "a0e52d3435fe",
+   "score": 6.28,
+   "title_zh": "AttuneKV：接收者感知的KV缓存传递用于高效多智能体推理",
+   "summary_zh": "针对多智能体系统中KV缓存传递导致的资源浪费问题，本文提出AttuneKV方法。通过仅转发首个接收端token并分层排序重计算与保留位置，实现了TTFT和内存的双重优化。在12,288个输入token下，TTFT加速2.92x，内存占用减少2.0x。",
+   "tags": [
+    "推理加速",
+    "多智能体",
+    "KV缓存"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-24",
+  "start": "2026-12-24",
+  "end": "2026-12-24",
+  "title": "Claude 5.6：不再保证 JSON 输出，失败需付费",
+  "generated_at": "2026-12-23T23:43:46Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
+  "club_period": {
+   "start": "2026-12-23",
+   "end": "2026-12-23"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 3 个 PR、提交 5 次",
+    "when": "12月23日",
+    "date": "2026-12-23",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 3 个有人参与开发，共新增 PR 3 个、合并 3 个，提交 5 次，新增代码 10 行、删除 10 行，2 位贡献者参与，其中 1 位是第一次贡献。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "homebrew-tap 合并 2 个 PR",
+    "when": "12月23日",
+    "date": "2026-12-23",
+    "body": "Agent SIG的 homebrew-tap 仓库新增 PR 1 个、合并 2 个、提交 3 次、新增代码 4 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/homebrew-tap",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 合并 1 个 PR",
+    "when": "12月23日",
+    "date": "2026-12-23",
+    "body": "HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 1 个、合并 1 个、提交 2 次、新增代码 6 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "月之暗面 Kimi K3.2 Flash 模型发布",
+    "when": "12月23日",
+    "date": "2026-12-23",
+    "body": "Kimi K3.2 Flash 模型提供 1M token 上下文窗口，支持流式输出、视觉输入和工具调用。",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "via": "Hacker News",
+    "id": "2782f41ae178",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Claude 5.6：不再保证 JSON 输出，失败需付费",
+    "when": "12月23日",
+    "date": "2026-12-23",
+    "body": "Anthropic 放弃了 Claude 5.5 之后的结构化 JSON 输出保证，开发者需为失败回复付费。",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "via": "Hacker News",
+    "id": "ac329fd74b03",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
+    "when": "12月23日",
+    "date": "2026-12-23",
+    "body": "vLLM 支持 GLM-5.4，754B 循环 MoE 模型，支持 GB300、AMD、Ascend 等硬件。",
+    "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
+    "via": "vLLM 博客",
+    "id": "ce365167cb5b",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "PycKamil/skyfall：本地 macOS 计算机使用智能体",
+    "when": "12月24日消息",
+    "date": "2026-12-24",
+    "body": "基于 Gemma 和 Apple Core AI 的本地 macOS 计算机使用智能体，无需上传数据即可理解屏幕并执行操作。",
+    "url": "https://github.com/PycKamil/skyfall",
+    "via": "GitHub 新项目",
+    "id": "43499ab08362",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "Everything You Need to Take an Agent to Production",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "提供将智能体部署到生产环境的预构建清单和七项设计问题。",
+    "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+    "via": "LangChain 博客",
+    "id": "b84c6711d8e3",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "erfanzar/inferrax：Apple Silicon 推理引擎",
+    "when": "12月24日消息",
+    "date": "2026-12-24",
+    "body": "专为 Apple Silicon 设计的 Rust + Metal 4.1 推理引擎，可在约 23 GiB 内存中运行 95B MoE 模型。",
+    "url": "https://github.com/erfanzar/inferrax",
+    "via": "GitHub 新项目",
+    "id": "81ee63456d9a",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "meta-models/Muse-Glimmer-1.5-30B",
+    "when": "12月24日消息",
+    "date": "2026-12-24",
+    "body": "meta-models 发布的图文理解模型，许可证为 apache-2.0。",
+    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "via": "Hugging Face 热门模型",
+    "id": "eb95d50ea6bb",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "MiniSkydive：开源全双工智能体用于实时电脑交互",
+    "when": "12月22日",
+    "date": "2026-12-22",
+    "body": "针对现有开源智能体仅支持回合制的问题，本文提出 MiniSkydive 训练无关的全双工智能体，实现实时桌面协作。",
+    "url": "https://arxiv.org/abs/2612.35593",
+    "via": "arXiv · 智能体",
+    "id": "c4a0a6aedb08",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "WorkX：隐私优先且成本高效的 AI 助手",
+    "when": "12月22日",
+    "date": "2026-12-22",
+    "body": "本文提出 WorkX 混合推理桌面智能体，根据任务复杂度选择本地或云端模型，优化设备性能。",
+    "url": "https://arxiv.org/abs/2612.36899",
+    "via": "Hugging Face 热门论文",
+    "id": "6996edb0775a",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "构建数学黄金库的工具",
+    "when": "12月23日",
+    "date": "2026-12-23",
+    "body": "工程师与数学家合作在 Lean 中形式化量子拓扑学，探讨 AI 生成数学的严谨性。",
+    "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+    "via": "Anthropic 研究",
+    "id": "bb031e9d9b3a",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "将原始 NMR 光谱转化为精确分子结构",
+    "when": "12月23日",
+    "date": "2026-12-23",
+    "body": "科学家指导的 AI 系统结合规则化学、3D 机器学习和多智能体技术解码 NMR 光谱。",
+    "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "via": "Google Research",
+    "id": "86ecf0a0ad6c",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "COLING 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "International Conference on Computational Linguistics（COLING 2027，CCF-B 类，人工智能）Commitment deadline for long research p…的论文提交截止时间为北京时间12月24日 19:59。会议将于 May 9-14 (in-person) and 6-7 (virtual),… 在 Macau SAR, China / Online 举行。",
+    "url": "https://2027.coling-iccl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "NAACL 2027 论文截稿",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics（NAACL 2027，CCF-B 类，人工智能）NAACL commitment after ARR meta-reviews…的论文提交截止时间为北京时间12月24日 19:59。会议将于 June 1-5, 2027 在 San Francisco, California, USA 举行。",
+    "url": "https://2027.naacl.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ACL 2027 论文截稿",
+    "when": "1月5日",
+    "date": "2027-01-05",
+    "body": "Annual Meeting of the Association for Computational Linguistics（ACL 2027，CCF-A 类，人工智能）ARR Submission的论文提交截止时间为北京时间1月5日 19:59。会议将于 August 20-22, 2027 在 Kyoto, Japan 举行。",
+    "url": "https://2027.aclweb.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "ac329fd74b03": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "",
+    "body": "Anthropic 放弃了 Claude 5.5 之后的结构化 JSON 输出保证，开发者需为失败回复付费。"
+   },
+   "a7d0e6c6f11d": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "2782f41ae178": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "月之暗面 Kimi K3.2 Flash 模型发布",
+    "body": "Kimi K3.2 Flash 模型提供 1M token 上下文窗口，支持流式输出、视觉输入和工具调用。"
+   },
+   "ce97a8d30294": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "7c3b121aa42c": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "9d2476706587": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "afa0fa85503e": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "bc3343225395": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "bb031e9d9b3a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "86ecf0a0ad6c": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "ce365167cb5b": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": ""
+   },
+   "43499ab08362": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "PycKamil/skyfall：本地 macOS 计算机使用智能体",
+    "body": "基于 Gemma 和 Apple Core AI 的本地 macOS 计算机使用智能体，无需上传数据即可理解屏幕并执行操作。"
+   },
+   "b84c6711d8e3": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": ""
+   },
+   "81ee63456d9a": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "erfanzar/inferrax：Apple Silicon 推理引擎",
+    "body": "专为 Apple Silicon 设计的 Rust + Metal 4.1 推理引擎，可在约 23 GiB 内存中运行 95B MoE 模型。"
+   },
+   "eb95d50ea6bb": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "meta-models 发布的图文理解模型，许可证为 apache-2.0。"
+   },
+   "e7b64ef02dc9": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "微软开源的生成式 AI 入门课程，包含 21 节内容，帮助初学者开始构建生成式 AI 应用。"
+   },
+   "db1727f36294": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": ""
+   },
+   "00b34280dfba": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "supabase/supabase：Postgres 开发平台",
+    "body": "Supabase 提供专用的 Postgres 数据库，用于构建 Web、移动和 AI 应用。"
+   },
+   "c4a0a6aedb08": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "MiniSkydive：开源全双工智能体用于实时电脑交互",
+    "body": "针对现有开源智能体仅支持回合制的问题，本文提出 MiniSkydive 训练无关的全双工智能体，实现实时桌面协作。"
+   },
+   "6996edb0775a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "WorkX：隐私优先且成本高效的 AI 助手",
+    "body": "本文提出 WorkX 混合推理桌面智能体，根据任务复杂度选择本地或云端模型，优化设备性能。"
+   },
+   "8da19f39c62a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Ichnia：从通用到医学的深度研究",
+    "body": "本文提出 Ichnia 通用及医学深度研究智能体，通过维护结构化研究状态优化事实准确性和证据支持。"
+   },
+   "ca10e5f2a179": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Skydive-Neo开源全双工语音交互智能体",
+    "body": "Skydive-Neo通过冻结视觉语言模型并引入因果音频适配器，实现了原生全双工语音交互，合成语音OSWorld-Verified准确率达47.50%。"
+   },
+   "a0e52d3435fe": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "AttuneKV优化多智能体推理KV缓存传递",
+    "body": "AttuneKV通过仅转发首个接收端token并分层排序重计算与保留位置，在12,288个输入token下实现TTFT加速2.92x，内存占用减少2.0x。"
+   }
+  }
+ }
+}
