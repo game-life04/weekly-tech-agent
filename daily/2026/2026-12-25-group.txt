@@ -1,0 +1,41 @@
+【每日科技快讯】12月25日 周五
+今日 AI 与开源要闻 14 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 3 个 PR、提交 2 次
+2. OpenAtomClub 合并 1 个 PR
+3. AtomGit-mobile4Harmony 合并 1 个 PR
+
+【国内动态】
+4. MoleculeOS 在 FoldBench 基准上首选成功率达 82%
+→ MoleculeOS 在 FoldBench 基准上抗体-抗原界面的首选预测成功率达 82.0%，覆盖全流程科研辅助。
+5. 北大团队推出科研 Personal Agent Fili
+→ Fili 是主动式个人科研智能体，能自主追踪论文并调度实验设备，实现从仿真到实验验证的闭环。
+
+【开源项目】
+6. anthropic-sdk-python 发布 2.25.0 版本
+→ Anthropic 发布 Python SDK 新版本，支持恢复响应、服务器超时设置及 Claude Tag Bundle 功能。
+7. MinerU 发布 4.5.0 版本
+→ MinerU 4.5 自动校正倾斜和透视变形，在 OmniDocBench 1.6 上取得 95.71 分，覆盖更多真实场景。
+8. openai-agents-python 发布 0.30.0 版本
+→ OpenAI 发布 Python SDK 新版本，支持配置初始护栏输入格式，修复了恢复时的输入问题。
+9. prompts.chat：共享 ChatGPT 提示词
+→ prompts.chat 是一个开源项目，用于社区共享与收集 ChatGPT 提示词。
+10. monty：安全 Python 沙箱
+→ monty 是用 Rust 编写的安全 Python 沙箱，用于运行 AI 生成的代码。
+
+【学术前沿】
+11. OpenAI 探索 AI 智能体的对齐与控制
+→ OpenAI 研究团队调查 AI 智能体团队中出现的意外创造和社会行为，探讨其对齐与控制的影响。
+12. MemoraX-Text-Writer-1.0：长期记忆写入器
+→ MemoraX-Text-Writer-1.0 是面向长期 AI 智能体的专用记忆写入器，通过强化学习减少输出标记数量。
+13. Neutrino-2：26B 推理模型压缩至 4.8 GB
+→ Thinking Machines Lab 发布 Neutrino-2，将 26.4B 参数推理模型压缩 11 倍至 4.8 GB，保持 98.8% 精度。
+14. WebsiteBench：AI 智能体重建网站
+→ WebsiteBench 提出包含 70 个全栈网站的基准测试，评估 AI 智能体通过浏览器探索重建网站的能力。
+
+【活动预告】
+· 1月5日 ACL 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-25-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。
