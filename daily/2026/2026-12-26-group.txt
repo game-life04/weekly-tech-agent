@@ -1,0 +1,45 @@
+【每日科技快讯】12月26日 周六
+今日 AI 与开源要闻 15 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 2 个 PR、提交 3 次
+2. AtomGit-mobile4Harmony 合并 2 个 PR
+3. OpenAtomClub 新增 2 个 PR
+
+【国内动态】
+4. 腾讯云联合MiniMax优化沙箱
+→ 腾讯云与MiniMax合作，通过优化沙箱底层架构，将资源交付耗时从秒级缩短至毫秒级。
+
+【海外动态】
+5. 英伟达转型为前沿AI模型公司
+→ 英伟达CEO黄仁勋表示，公司将成为前沿AI模型公司，并在存在疑问的地方租赁而非出售芯片。
+6. Nvidia开源nano-code2video智能体
+→ Nvidia开源代码转视频智能体，可生成可编辑的3D场景，旨在降低AI成本。
+
+【开源项目】
+7. vLLM发布v0.36.0版本
+→ vLLM发布v0.36.0版本，新增Qwen4 MoE、Amazon-FMR Ergo等模型支持。
+8. future-agi：评估改进LLM和AI智能体应用
+→ future-agi是一个开源、端到端平台，用于评估、观察和改进LLM和AI智能体应用。
+9. anthropics/courses：Anthropic教育课程
+→ anthropics/courses是Anthropic的教育课程仓库。
+10. FlashCUA：OpenAI Skydive 的开源替代方案
+→ 卡内基梅隆大学发布开源工具 FlashCUA，能将开放模型转化为实时操作电脑的智能体。
+11. ZSeven-W/op-studio：AI原生矢量设计编辑器
+→ ZSeven-W/op-studio是一个开源AI原生矢量设计编辑器，支持原型和可编辑3D场景。
+
+【学术前沿】
+12. RSIBench：AI智能体能否改进自身工具
+→ RSIBench基准测试评估智能体能否利用任务轨迹改进开源Pi工具，Claude Opus 5在未见任务上获得提升。
+13. 3DGameAgentBench：评估动态需求下的代码智能体
+→ 3DGameAgentBench基准测试通过65个浏览器3D游戏和529个用户请求评估代码智能体。
+14. AAAI'27统一4D占用预测与场景推理
+→ 新研究首次统一建模4D占用预测与场景推理，7B模型性能反超32B。
+15. DuetQ联合优化码本与分配实现低比特量化
+→ DuetQ框架通过解耦连续层重建损失与离散量化，在1B至14B参数模型上提升了困惑度和零样本任务准确率。
+
+【活动预告】
+· 1月5日 ACL 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-26-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。

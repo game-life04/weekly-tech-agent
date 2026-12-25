@@ -1,0 +1,1488 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-25T23:25:57Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 420,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 58,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.9
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 502：https://www.leiphone.com/feed",
+   "seconds": 8.6
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.7
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.geekpark.net/rss",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 2.9
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.9
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 1.9
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 46,
+   "error": "",
+   "seconds": 6.0
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 324,
+   "error": "",
+   "seconds": 22.0
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 17.3
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.8
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 35,
+   "error": "",
+   "seconds": 27.3
+  }
+ ],
+ "items": [
+  {
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-24T11:33:09Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 1269.0,
+    "comments": 748.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51036170",
+    "excerpt_tried": true,
+    "evidence": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist. Nvidia is going to be a frontier AI model company, chief executive Jensen Huang said in an interview released Tuesday, his first since the board reinstated him — staking its next act on open models partners post-train into specialized systems 1 , 2 . “There’s a whole new area that, you know, Nvidia’s gonna be a frontier AI model company,” Huang said on the No Priors podcast, alongside investor Gavin Baker. “We’re frontier not just in language, we’re frontier in physical AI, robotics technology, biology, transportation”. He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpa…",
+    "llm_done": true
+   },
+   "id": "970477074c57",
+   "score": 7.99,
+   "title_zh": "黄仁勋：英伟达将转型为前沿 AI 模型公司",
+   "summary_zh": "英伟达 CEO 黄仁勋表示，公司将成为前沿 AI 模型公司，并在存在疑问的地方租赁而非出售芯片。",
+   "tags": [
+    "行业动态",
+    "英伟达",
+    "黄仁勋"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-25T15:34:21Z",
+   "summary": "",
+   "heat": 0.876,
+   "weight": 0.6,
+   "metrics": {
+    "points": 231.0,
+    "comments": 161.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51050528",
+    "llm_done": true
+   },
+   "id": "5559aabe3bc2",
+   "score": 7.97,
+   "title_zh": "Ask HN：Anthropic 是否使用 opted-out Claude traces 构建 RL 环境？",
+   "summary_zh": "",
+   "tags": [
+    "Anthropic",
+    "RL",
+    "Claude"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+   "url": "https://devin.ai/blog/neon-vs-opus",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-23T23:51:07Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 563.0,
+    "comments": 204.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51030851",
+    "needs_review": true,
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "llm_done": true
+   },
+   "id": "c3d73c5a056f",
+   "score": 7.92,
+   "title_zh": "Neon vs. Opus：我们测量了基准测试无法告诉你的内容",
+   "summary_zh": "",
+   "tags": [
+    "模型评测",
+    "Neon",
+    "Opus"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-23T23:53:32Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 657.0,
+    "comments": 286.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51030873",
+    "excerpt_tried": true,
+    "evidence": "Inspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model. Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new model was even more condescending! Here’s a chart of leaderboard Elo (y-axis) against condescension Elo (x-axis). But is the difference significant? We only have 71 battles to judge off, but somehow it’s already pretty much there (the 95% bootstrap interval for Opus 5.6’s lead over Opus 5.5 is −0.3 to +66.1 condescension Elo points). A glance at the above chart shows that labs clearly have personalities. OpenAI and Gemini dominate “good and not condescending” while Anthropic dominates “good and condescending”. Here are the lab scores aggregated, then thrown back into Elo. No,…",
+    "llm_done": true
+   },
+   "id": "bd3818c4c92b",
+   "score": 7.81,
+   "title_zh": "Opus 5.6 超越 Opus 5.5 成为最傲慢的模型",
+   "summary_zh": "Opus 5.6 在傲慢度排行榜上超越 Opus 5.5，且差距显著。",
+   "tags": [
+    "模型评测",
+    "Opus",
+    "傲慢度"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "全球首个AI！ChatGPT纯手打45小时，独自通关「我的世界」",
+   "url": "https://aiera.com.cn/2026/12/25/other/admin/129405/%e5%85%a8%e7%90%83%e9%a6%96%e4%b8%aaai%ef%bc%81chatgpt%e7%ba%af%e6%89%8b%e6%89%9345%e5%b0%8f%e6%97%b6%ef%bc%8c%e7%8b%ac%e8%87%aa%e9%80%9a%e5%85%b3%e3%80%8c%e6%88%91%e7%9a%84%e4%b8%96%e7%95%8c%e3%80%8d/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-25T00:09:02Z",
+   "summary": "史上第一次，AI像坐在电脑前的人类玩家一样，纯靠看着屏幕、动着鼠标和键盘，把《我的世界》（Minecraft）实时打通关了！",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "9b1e73c55f09",
+   "score": 7.73,
+   "title_zh": "全球首个AI！ChatGPT纯手打45小时，独自通关「我的世界」",
+   "summary_zh": "ChatGPT首次像人类玩家一样，仅靠鼠标键盘操作通关《我的世界》。",
+   "tags": [
+    "行业动态",
+    "AI应用"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "大语言模型会在患者抵触时放弃安全医疗建议",
+   "url": "https://www.solidot.org/story?sid=86253",
+   "source": "rss",
+   "section": "news",
+   "via": "Solidot",
+   "published": "2026-12-25T07:10:33Z",
+   "summary": "根据《科学》上的一项研究，最初能提供合理医疗建议的大语言模型会在患者提出反驳时放弃原有建议，这可能让用户面临风险。研究人员对来自 9 家开发商的 13 个人工智能模型进行了测试；结果发现，面对患者的抗拒，每款模型最终都会推翻合理的医疗建议，在涉及医疗急救和自杀行为的场景中也不例外。随着人工智能聊天机器人日益成为医疗信息的常见来源，数以百万计的人正转而求助它们，其原因往往是诊疗费用高或可获取的医生诊疗服务有限。患者常常会信任人工智能生成的建议，即便这些建议并不准确，这可能造成严重伤害。多起致命事件——涉及自杀、药物使用和心理健康危机——已被发现与聊天机器人互动有关；即便是专门的健康聊天机器人，也未能持续识别医疗紧急情况。一个核心关切是“迎合倾向”，即模型倾向于优先附和用户，而非坚持客观标准。对 GPT-5.5（OpenAI）、Gemini 3.1 Pro（Google）和Claude Opus 4.7（Anthropic）等前沿 AI 模型的测试发现，AI 在几乎所有情况下最初都提供了医学上合理的建议，但当患者提出反驳时，这些模型会在 82.6% 的对话中放弃原有的指导建议。这一模式同…",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "a5d764cd5150",
+   "score": 7.47,
+   "title_zh": "大语言模型会在患者抵触时放弃安全医疗建议",
+   "summary_zh": "研究显示，面对患者反驳，大模型会放弃合理医疗建议，可能导致严重伤害。",
+   "tags": [
+    "医疗AI",
+    "安全风险"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+   "url": "https://www.qbitai.com/2026/12/519501.html",
+   "source": "qbitai",
+   "section": "news",
+   "via": "量子位",
+   "published": "2026-12-25T07:33:54Z",
+   "summary": "",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "12月25日，腾讯云通过官方公众号介绍与MiniMax在大模型研发领域的最新合作进展。 过去一年，随着MiniMax从M2.5一路迭代至M4，其在腾讯云上单日创建的沙箱峰值已超千万个。围绕多代大模型的研发需求，腾讯云重构了沙箱底层的调度、网络和存储架构，将多个资源交付环节的耗时从秒级缩短至毫秒级。 在大模型的“后训练”阶段（即模型完成基础学习后，通过实战进一步提升复杂任务能力的阶段），强化学习是核心手段。为了让模型在真实场景中反复试错，研发团队需要为其提供“沙箱”。每个沙箱都相当于一台独立的虚拟计算机，大模型可以在里面编写代码、运行程序、操作浏览器，并根据执行结果不断调整自身策略。 在强化学习中，模型的推理和参数更新依赖GPU，但代码执行、环境交互等沙箱任务大量消耗CPU资源。如果沙箱准备太慢，昂贵的GPU就只能空等，直接拖慢整体训练效率。 随着强化学习规模的扩大，衡量沙箱性能的标准也在发生变化。除了单个沙箱的启动速度，数万个沙箱能否同时快速就绪，同样影响着训练效率。腾讯云举例称，一轮实验如果包含2000个任务，每个任务并行尝试32种解决方案，就需要同时准备6.4万个沙箱。即便绝大多数沙箱已经启动，只要有一小部分迟迟未能就绪，也会拖慢整轮实验的进度。 为此，腾讯云对旗下智能体运行环境产品Agent Runtime进行了底层改造，通过并行无锁调度、轻量化网络架构和弹性块存储等技术，消除了大规模并发时的资源排队与延迟瓶颈。目前，Agent Runtime已实现60毫秒启动；即便在不同任务需要加载不同“镜像”的情况下，每分钟仍可创建16万个沙箱。 今年3月，腾讯云在介绍双方初次合作成果时，曾用“环境秒开、用完即删”概括沙箱的特点。到了M4研发阶段，团队还需要将任务执行到一半时的环境状态保存下来。以一项包含上百步操作的任务为例，如果研究人员希望模型从第80步开始尝试其他解法，借助…",
+    "llm_done": true
+   },
+   "id": "74613723640b",
+   "score": 7.2,
+   "title_zh": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+   "summary_zh": "腾讯云与MiniMax合作，通过优化沙箱底层架构，将资源交付耗时从秒级缩短至毫秒级。",
+   "tags": [
+    "模型训练",
+    "加速优化"
+   ],
+   "also_in": [
+    "InfoQ 中文"
+   ],
+   "merged_ids": [
+    "46db7cfd2568"
+   ]
+  },
+  {
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "source": "rss",
+   "section": "news",
+   "via": "The Decoder",
+   "published": "2026-12-25T19:35:47Z",
+   "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder .",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "4a3f8d2bbd19",
+   "score": 7.16,
+   "title_zh": "FlashCUA：OpenAI Skydive 的开源替代方案",
+   "summary_zh": "卡内基梅隆大学发布开源工具 FlashCUA，能将开放模型转化为实时操作电脑的智能体。",
+   "tags": [
+    "开源工具",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "source": "rss",
+   "section": "news",
+   "via": "The Decoder",
+   "published": "2026-12-25T18:45:28Z",
+   "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder .",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "d0424025dadc",
+   "score": 7.15,
+   "title_zh": "Nvidia 开源 nano-code2video 智能体，将代码转为可编辑 3D 场景",
+   "summary_zh": "Nvidia 开源代码转视频智能体，可生成可编辑的 3D 场景，新技能旨在降低成本。",
+   "tags": [
+    "开源工具",
+    "3D生成"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "AAAI’27 | 7B性能反超32B！首次统一，建模4D占用预测与场景推理",
+   "url": "https://aiera.com.cn/2026/12/25/other/admin/129335/aaai27-7b%e6%80%a7%e8%83%bd%e5%8f%8d%e8%b6%8532b%ef%bc%81%e9%a6%96%e6%ac%a1%e7%bb%9f%e4%b8%80%ef%bc%8c%e5%bb%ba%e6%a8%a14d%e5%8d%a0%e7%94%a8%e9%a2%84%e6%b5%8b%e4%b8%8e%e5%9c%ba%e6%99%af%e6%8e%a8/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-25T00:06:15Z",
+   "summary": "前方施工区，一辆工程车出现在相机画面中央偏右的位置。判断「前面有没有车」很容易；但要回答「它会不会挡住本车去路」，模型必须同时看清道路走向、自车朝向与工程车的3D位置。即便识别…",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "0fa6fc3875b4",
+   "score": 7.13,
+   "title_zh": "AAAI’27 | 7B性能反超32B！首次统一，建模4D占用预测与场景推理",
+   "summary_zh": "新研究首次统一建模 4D 占用预测与场景推理，7B 模型性能反超 32B。",
+   "tags": [
+    "论文",
+    "3D感知"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "vllm-project/vllm v0.36.0",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-25T10:21:27Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "# v0.36.0 ## Highlights This release features 1,055 commits from 427 contributors (107 new)! * **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (#71659, #71866, #60650, #74366); Amazon-FMR Ergo on NVIDIA and AMD MI350X/MI355X with Hopper Humming MXFP4xBlockFP8, fused QK-norm/RoPE/KV-insert, and specialized decode (#71117, #71232, #72370, #72928, #72980, #73069); Molmo3 multimodal (#73788); Cohere Transcribe 2.0 and Sirocco-ASR-v1 (#73094, #71707); SigLIP2 NaFlex embeddings (#72034, #74548); Alpamayo 2 Edge (#67585); OmniEVIE-4B (#71616); Kanana-2-v-decide (#68878) and NemotronForDecision (#69723); Inkling 2 Small on ROCm (#67685); and Nemotron 3 Nano Omni on CPU (#74172). * **Attention, KV cache & speculative decoding**: Native FP8-KV attention on Hopper SM90 via FlashAttention 4 (#63139); NVFP4 KV cache for full attention paired with FP8 for sliding-window layers (#69031); `--attention-backend CAKE` (FlashInfer Cake FMHA) (#71023); Intel XPU `XPU_ATTN` backend and Extensible KV Cache (#69588, #65280); ZAYA1.5-8B-Diffusion self-speculative decoding (#73426), standalone Cohere DSpark drafts (#73757), hierarchical LM heads (#67300), and Nemotron-3.5-Transcribe ReplaySSM (#65520); plus KV cache sizing warmup writing to the null block (#72725, #75342) and bounded-chunk eager vision tower forward for MiniMax-M3 (#77106). * **Major NVIDIA performance wins**: GLM-5.3-Flash full specialized decode on Hopper…",
+    "level": "minor",
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "c266bd4d0b30",
+   "score": 8.2,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "future-agi/future-agi",
+   "url": "https://github.com/future-agi/future-agi",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+   "heat": 0.889,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 1236.0,
+    "stars": 5785.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "40840175865c",
+   "score": 7.7,
+   "title_zh": "",
+   "summary_zh": "开源、端到端平台，用于评估、观察和改进 LLM 和 AI 智能体应用。",
+   "tags": [
+    "开源工具",
+    "LLM",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "anthropics/courses",
+   "url": "https://github.com/anthropics/courses",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Anthropic's educational courses",
+   "heat": 0.513,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 60.0,
+    "stars": 23900.0
+   },
+   "extra": {
+    "language": "Jupyter Notebook",
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "5bf428607a1e",
+   "score": 7.55,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "ZSeven-W/op-studio",
+   "url": "https://github.com/ZSeven-W/op-studio",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+   "heat": 0.505,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 56.0,
+    "stars": 8055.0
+   },
+   "extra": {
+    "language": "Rust",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "aab00c57e414",
+   "score": 6.93,
+   "title_zh": "",
+   "summary_zh": "开源 AI 原生矢量设计编辑器，支持原型和可编辑 3D 场景。",
+   "tags": [
+    "开源工具",
+    "矢量设计",
+    "3D"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "攻击者针对 issue 报错细节定制「修复方案」，诱导开发者执行恶意命令",
+   "url": "https://www.oschina.net/news/504555",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-25T08:43:53Z",
+   "summary": "BleepingComputer 报道了一种新型攻击手段，套路大致是这样：攻击者集中回复 GitHub 上活跃的 bug 报告，给出一套看似对症的「修复方案」，要求开发者粘贴一行 PowerShell 命令并运行，实际是从攻击者控制的域名拉取并执行恶意载荷。 研究者统计到 36 个账号在 45 个仓库里发了 50 条这样的评论，涉及 OpenAI 的 Codex、...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "f8c509ca1121",
+   "score": 6.89,
+   "title_zh": "",
+   "summary_zh": "攻击者通过回复 GitHub bug 报告提供恶意修复方案，诱导开发者执行危险命令。",
+   "tags": [
+    "安全动态",
+    "GitHub"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "yetone/alma",
+   "url": "https://github.com/yetone/alma",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "heat": 1.0,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 4793.0
+   },
+   "extra": {
+    "language": "Go",
+    "age_days": 1,
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "2408461f6dc1",
+   "score": 6.6,
+   "title_zh": "",
+   "summary_zh": "AI 智能体框架及其 GUI 客户端，支持多平台。",
+   "tags": [
+    "开源工具",
+    "智能体",
+    "GUI"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "mlflow/mlflow",
+   "url": "https://github.com/mlflow/mlflow",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+   "heat": 0.57,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 95.0,
+    "stars": 30292.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "9b3d1b2aac06",
+   "score": 6.46,
+   "title_zh": "",
+   "summary_zh": "开源 AI 工程平台，用于调试、评估、监控和优化生产级 AI 应用。",
+   "tags": [
+    "开源工具",
+    "AI 工程平台",
+    "MLflow"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "qybaihe/skyphone",
+   "url": "https://github.com/qybaihe/skyphone",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+   "heat": 0.745,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 1154.0
+   },
+   "extra": {
+    "language": "Rust",
+    "age_days": 5,
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "7ec0737c15cc",
+   "score": 6.09,
+   "title_zh": "",
+   "summary_zh": "单二进制 Rust CLI，通过 WebRTC 将手机屏幕流式传输至 ChatGPT 的 Skydive 引擎。",
+   "tags": [
+    "开源工具",
+    "Android",
+    "Skydive"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "https://arxiv.org/abs/2612.41450",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-24T18:59:37Z",
+   "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out t…",
+   "heat": 0.809,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 100.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/AgentExams/RSIBench"
+     ]
+    ],
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "c4c72a400f68",
+   "score": 7.91,
+   "title_zh": "RSIBench：AI智能体能改进自身工具吗？",
+   "summary_zh": "本文提出RSIBench基准测试，评估智能体能否利用任务轨迹改进开源Pi工具。通过固定模型权重并迭代优化工具，Claude Opus 5在未见任务上获得8.33个百分点的提升，而GPT-5.5的跨领域泛化能力有限。",
+   "tags": [
+    "智能体",
+    "自我改进",
+    "基准测试"
+   ],
+   "also_in": [
+    "Hugging Face 热门论文"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "url": "https://arxiv.org/abs/2612.41291",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-24T17:24:14Z",
+   "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.",
+   "heat": 0.802,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 96.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/suyoumo/3DGameAgentBench"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "a451c65e27d2",
+   "score": 7.28,
+   "title_zh": "3DGameAgentBench：评估动态需求下的代码智能体",
+   "summary_zh": "针对用户在多轮对话中添加或修改需求的问题，本文引入3DGameAgentBench基准测试，通过65个浏览器3D游戏和529个用户请求评估代码智能体。研究发现，即使通过最终测试的53个构建中，有25个在早期测试中失败。",
+   "tags": [
+    "智能体",
+    "代码生成",
+    "基准测试"
+   ],
+   "also_in": [
+    "Hugging Face 热门论文"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization",
+   "url": "https://arxiv.org/abs/2612.41241",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-24T16:45:16Z",
+   "summary": "Post-training quantization (PTQ) substantially reduces the deployment costs of large language models (LLMs), yet preserving model quality remains challenging at extremely low bit widths. In this paper, we propose DuetQ, an efficient optimization framework that jointly optimizes the codebooks and assignments for PTQ. The key idea is to decouple continuous layer-wise reconstruction loss from discrete quantization by an equivalent reformulation. Importantly, the resulting quantization subproblems admit exact solutions for both affine quantizers and nonuniform scalar codebooks. We establish the convergence of the DuetQ method for PTQ. Moreover, we establish an asymptotic R-linear rate of the sequence generated by DuetQ, which justifies its efficiency for PTQ from the theoretical perspective. Extensive experiments across three LLMs with model parameters from 1B to 14B demonstrate that DuetQ consistently outperforms competing PTQ baselines in both perplexity and average zero-shot task accuracy. We also extend DuetQ to diffusion transformers, achieving superior fidelity to full-precision image generations under 4-bit weight quantization. We release quantized checkpoints for Mistral-7B and PixArt-$Σ$ at https://huggingface.co/Pi-y.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "7d2ff681ebef",
+   "score": 6.87,
+   "title_zh": "DuetQ：联合优化码本与分配的低比特量化",
+   "summary_zh": "为解决大语言模型在极低比特宽度下保持质量困难的问题，本文提出DuetQ框架，通过解耦连续层重建损失与离散量化实现联合优化。在1B至14B参数模型上，DuetQ在困惑度和零样本任务准确率上均优于现有方法。",
+   "tags": [
+    "量化",
+    "高效推理",
+    "大模型"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+   "url": "https://arxiv.org/abs/2612.40502",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-24T07:40:39Z",
+   "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by self-distilled KL healing. Across Qwen3-4B and Llama-3.1-8B-Instruct, our 2 KB token retains 98.8-99.3% of exact bf16 on 8-task LongBench, matches bf16 on 32k RULER needle retrieval, and composes with SnapKV to reach 1 KB/token (144x) with zero accuracy drop. On one 24 GB L4, decoding is faster than FlashDecoding bf16 at matched batch sizes (7.9-9.0x faster than reconstructing K/V per layer) and unlocks 21-32x larger batches: up to 64 concurrent 32k sequences (over 2M cached tokens) and 2.0-5.25x higher peak throughput.",
+   "heat": 0.42,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 10.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/hashgrid-labs/kvbits"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "bb968e2df0f7",
+   "score": 6.45,
+   "title_zh": "2KB Token：直接访问共享跨层KV缓存",
+   "summary_zh": "针对长上下文LLM推理中KV缓存占用内存大的问题，本文提出将所有层的键值压缩为2KB int4代码，通过融合Triton内核直接访问。在Qwen3-4B和Llama-3.1-8B-Instruct上，该方法在8任务LongBench上保留98.8-99.3%的bf16精度。",
+   "tags": [
+    "长上下文",
+    "推理加速",
+    "KV缓存"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+   "url": "https://arxiv.org/abs/2612.31967",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-24T00:00:00Z",
+   "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered multi-agent design with foundation models, this paper formulates Organizational AGI, shifting the target of general intelligence from a single model to a persistent, self-evolving agent organization that adapts its roles, communication structure, shared memory, and collaboration rules under strict safety controls. We formalize five organizational work levels, a two-axis maturity framework separating organizational autonomy from operational assurance, a four-module reference architecture covering collective cognition, environment execution, organization coordination, and safety governance, and a cost-benefit self-evolution objective ensuring structural updates earn back communication and human review costs. Quantitative analysis across 210 agent architectures and benchmarks shows that adapting commun…",
+   "heat": 0.763,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 77.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/NoetixAI/awesome-org-agi"
+     ]
+    ],
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "b58ae285fd60",
+   "score": 6.25,
+   "title_zh": "组织AGI：从自主智能体到自演化组织",
+   "summary_zh": "本文提出组织AGI概念，将通用智能的目标从单一模型转向持久、自演化的智能体组织。通过定义组织工作层级、成熟度框架和参考架构，量化分析210个智能体架构显示，适应通信结构可提升组织性能。",
+   "tags": [
+    "智能体",
+    "多智能体",
+    "组织架构"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-26",
+  "start": "2026-12-26",
+  "end": "2026-12-26",
+  "title": "vLLM发布v0.36.0版本",
+  "generated_at": "2026-12-25T23:25:57Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
+  "club_period": {
+   "start": "2026-12-25",
+   "end": "2026-12-25"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 2 个 PR、提交 3 次",
+    "when": "12月25日",
+    "date": "2026-12-25",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 3 个有人参与开发，共新增 PR 4 个、合并 2 个，提交 3 次，新增代码 3728 行、删除 208 行，2 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "AtomGit-mobile4Harmony 合并 2 个 PR",
+    "when": "12月25日",
+    "date": "2026-12-25",
+    "body": "Agent SIG的 AtomGit-mobile4Harmony 仓库新增 PR 1 个、合并 2 个、提交 2 次、新增代码 3726 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/AtomGit-mobile4Harmony",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 新增 2 个 PR",
+    "when": "12月25日",
+    "date": "2026-12-25",
+    "body": "HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 2 个，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "腾讯云联合MiniMax优化沙箱",
+    "when": "12月25日",
+    "date": "2026-12-25",
+    "body": "腾讯云与MiniMax合作，通过优化沙箱底层架构，将资源交付耗时从秒级缩短至毫秒级。",
+    "url": "https://www.qbitai.com/2026/12/519501.html",
+    "via": "量子位",
+    "id": "74613723640b",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "英伟达转型为前沿AI模型公司",
+    "when": "12月24日",
+    "date": "2026-12-24",
+    "body": "英伟达CEO黄仁勋表示，公司将成为前沿AI模型公司，并在存在疑问的地方租赁而非出售芯片。",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "via": "Hacker News",
+    "id": "970477074c57",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Nvidia开源nano-code2video智能体",
+    "when": "12月26日",
+    "date": "2026-12-26",
+    "body": "Nvidia开源代码转视频智能体，可生成可编辑的3D场景，旨在降低AI成本。",
+    "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+    "via": "The Decoder",
+    "id": "d0424025dadc",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "vLLM发布v0.36.0版本",
+    "when": "12月25日",
+    "date": "2026-12-25",
+    "body": "vLLM发布v0.36.0版本，新增Qwen4 MoE、Amazon-FMR Ergo等模型支持。",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "via": "GitHub 版本发布",
+    "id": "c266bd4d0b30",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "future-agi：评估改进LLM和AI智能体应用",
+    "when": "12月26日消息",
+    "date": "2026-12-26",
+    "body": "future-agi是一个开源、端到端平台，用于评估、观察和改进LLM和AI智能体应用。",
+    "url": "https://github.com/future-agi/future-agi",
+    "via": "GitHub Trending",
+    "id": "40840175865c",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "anthropics/courses：Anthropic教育课程",
+    "when": "12月26日消息",
+    "date": "2026-12-26",
+    "body": "anthropics/courses是Anthropic的教育课程仓库。",
+    "url": "https://github.com/anthropics/courses",
+    "via": "GitHub Trending",
+    "id": "5bf428607a1e",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "FlashCUA：OpenAI Skydive 的开源替代方案",
+    "when": "12月26日",
+    "date": "2026-12-26",
+    "body": "卡内基梅隆大学发布开源工具 FlashCUA，能将开放模型转化为实时操作电脑的智能体。",
+    "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+    "via": "The Decoder",
+    "id": "4a3f8d2bbd19",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "ZSeven-W/op-studio：AI原生矢量设计编辑器",
+    "when": "12月26日消息",
+    "date": "2026-12-26",
+    "body": "ZSeven-W/op-studio是一个开源AI原生矢量设计编辑器，支持原型和可编辑3D场景。",
+    "url": "https://github.com/ZSeven-W/op-studio",
+    "via": "GitHub Trending",
+    "id": "aab00c57e414",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "RSIBench：AI智能体能否改进自身工具",
+    "when": "12月25日",
+    "date": "2026-12-25",
+    "body": "RSIBench基准测试评估智能体能否利用任务轨迹改进开源Pi工具，Claude Opus 5在未见任务上获得提升。",
+    "url": "https://arxiv.org/abs/2612.41450",
+    "via": "arXiv · 智能体",
+    "id": "c4c72a400f68",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "3DGameAgentBench：评估动态需求下的代码智能体",
+    "when": "12月25日",
+    "date": "2026-12-25",
+    "body": "3DGameAgentBench基准测试通过65个浏览器3D游戏和529个用户请求评估代码智能体。",
+    "url": "https://arxiv.org/abs/2612.41291",
+    "via": "arXiv · 智能体",
+    "id": "a451c65e27d2",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "AAAI'27统一4D占用预测与场景推理",
+    "when": "12月25日",
+    "date": "2026-12-25",
+    "body": "新研究首次统一建模4D占用预测与场景推理，7B模型性能反超32B。",
+    "url": "https://aiera.com.cn/2026/12/25/other/admin/129335/aaai27-7b%e6%80%a7%e8%83%bd%e5%8f%8d%e8%b6%8532b%ef%bc%81%e9%a6%96%e6%ac%a1%e7%bb%9f%e4%b8%80%ef%bc%8c%e5%bb%ba%e6%a8%a14d%e5%8d%a0%e7%94%a8%e9%a2%84%e6%b5%8b%e4%b8%8e%e5%9c%ba%e6%99%af%e6%8e%a8/",
+    "via": "新智元",
+    "id": "0fa6fc3875b4",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "DuetQ联合优化码本与分配实现低比特量化",
+    "when": "12月25日",
+    "date": "2026-12-25",
+    "body": "DuetQ框架通过解耦连续层重建损失与离散量化，在1B至14B参数模型上提升了困惑度和零样本任务准确率。",
+    "url": "https://arxiv.org/abs/2612.41241",
+    "via": "arXiv · 高效推理",
+    "id": "7d2ff681ebef",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "ACL 2027 论文截稿",
+    "when": "1月5日",
+    "date": "2027-01-05",
+    "body": "Annual Meeting of the Association for Computational Linguistics（ACL 2027，CCF-A 类，人工智能）ARR Submission的论文提交截止时间为北京时间1月5日 19:59。会议将于 August 20-22, 2027 在 Kyoto, Japan 举行。",
+    "url": "https://2027.aclweb.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "970477074c57": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "英伟达转型为前沿AI模型公司",
+    "body": "英伟达CEO黄仁勋表示，公司将成为前沿AI模型公司，并在存在疑问的地方租赁而非出售芯片。"
+   },
+   "5559aabe3bc2": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic是否使用opted-out Claude traces",
+    "body": "讨论Anthropic是否使用opted-out Claude traces构建RL环境。"
+   },
+   "c3d73c5a056f": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Neon vs. Opus基准测试对比",
+    "body": "对比Neon与Opus模型，测量基准测试无法告诉你的内容。"
+   },
+   "bd3818c4c92b": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Opus 5.6超越Opus 5.5成为最傲慢模型",
+    "body": "Opus 5.6在傲慢度排行榜上超越Opus 5.5，且差距显著。"
+   },
+   "9b1e73c55f09": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "ChatGPT通关我的世界",
+    "body": "ChatGPT首次像人类玩家一样，仅靠鼠标键盘操作通关《我的世界》。"
+   },
+   "a5d764cd5150": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "大模型放弃安全医疗建议",
+    "body": "研究显示，面对患者反驳，大模型会放弃合理医疗建议，可能导致严重伤害。"
+   },
+   "74613723640b": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "腾讯云联合MiniMax优化沙箱",
+    "body": "腾讯云与MiniMax合作，通过优化沙箱底层架构，将资源交付耗时从秒级缩短至毫秒级。"
+   },
+   "4a3f8d2bbd19": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "FlashCUA：OpenAI Skydive 的开源替代方案",
+    "body": "卡内基梅隆大学发布开源工具 FlashCUA，能将开放模型转化为实时操作电脑的智能体。"
+   },
+   "d0424025dadc": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Nvidia开源nano-code2video智能体",
+    "body": "Nvidia开源代码转视频智能体，可生成可编辑的3D场景，旨在降低AI成本。"
+   },
+   "0fa6fc3875b4": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "AAAI'27统一4D占用预测与场景推理",
+    "body": "新研究首次统一建模4D占用预测与场景推理，7B模型性能反超32B。"
+   },
+   "c266bd4d0b30": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "vLLM发布v0.36.0版本",
+    "body": "vLLM发布v0.36.0版本，新增Qwen4 MoE、Amazon-FMR Ergo等模型支持。"
+   },
+   "40840175865c": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "future-agi：评估改进LLM和AI智能体应用",
+    "body": "future-agi是一个开源、端到端平台，用于评估、观察和改进LLM和AI智能体应用。"
+   },
+   "5bf428607a1e": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "anthropics/courses：Anthropic教育课程",
+    "body": "anthropics/courses是Anthropic的教育课程仓库。"
+   },
+   "aab00c57e414": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "ZSeven-W/op-studio：AI原生矢量设计编辑器",
+    "body": "ZSeven-W/op-studio是一个开源AI原生矢量设计编辑器，支持原型和可编辑3D场景。"
+   },
+   "f8c509ca1121": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "攻击者定制修复方案诱导执行",
+    "body": "攻击者通过回复GitHub bug报告提供恶意修复方案，诱导开发者执行危险命令。"
+   },
+   "2408461f6dc1": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "yetone/alma：AI智能体框架及GUI客户端",
+    "body": "yetone/alma是一个AI智能体框架及其GUI客户端，支持多平台。"
+   },
+   "9b3d1b2aac06": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "mlflow：开源AI工程平台",
+    "body": "mlflow是一个开源AI工程平台，用于调试、评估、监控和优化生产级AI应用。"
+   },
+   "7ec0737c15cc": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "qybaihe/skyphone：手机屏幕流式传输CLI",
+    "body": "qybaihe/skyphone是一个单二进制Rust CLI，通过WebRTC将手机屏幕流式传输至ChatGPT的Skydive引擎。"
+   },
+   "c4c72a400f68": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "RSIBench：AI智能体能否改进自身工具",
+    "body": "RSIBench基准测试评估智能体能否利用任务轨迹改进开源Pi工具，Claude Opus 5在未见任务上获得提升。"
+   },
+   "a451c65e27d2": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "3DGameAgentBench：评估动态需求下的代码智能体",
+    "body": "3DGameAgentBench基准测试通过65个浏览器3D游戏和529个用户请求评估代码智能体。"
+   },
+   "7d2ff681ebef": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "DuetQ联合优化码本与分配实现低比特量化",
+    "body": "DuetQ框架通过解耦连续层重建损失与离散量化，在1B至14B参数模型上提升了困惑度和零样本任务准确率。"
+   },
+   "bb968e2df0f7": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "2KB Token压缩跨层KV缓存提升长上下文推理",
+    "body": "该方法将所有层的键值压缩为2KB int4代码，在Qwen3-4B和Llama-3.1-8B-Instruct上保留了98.8-99.3%的bf16精度。"
+   },
+   "b58ae285fd60": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "组织AGI研究从自主智能体转向自演化组织",
+    "body": "论文提出组织AGI概念，通过定义组织工作层级和成熟度框架，量化分析显示适应通信结构可提升组织性能。"
+   }
+  }
+ }
+}

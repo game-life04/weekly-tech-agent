@@ -12,55 +12,59 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.25（周五）
+## 每日快讯 · 12.26（周六）
 
-> 今日 AI 与开源要闻 **14** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-25-kuaixun.md) · [公众号排版版](daily/2026/2026-12-25-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-25.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **15** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-26-kuaixun.md) · [公众号排版版](daily/2026/2026-12-26-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-26.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月25日 周五
-今日 AI 与开源要闻 14 条，3 分钟速读
+【每日科技快讯】12月26日 周六
+今日 AI 与开源要闻 15 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 3 个 PR、提交 2 次
-2. OpenAtomClub 合并 1 个 PR
-3. AtomGit-mobile4Harmony 合并 1 个 PR
+1. 开放原子开源俱乐部合并 2 个 PR、提交 3 次
+2. AtomGit-mobile4Harmony 合并 2 个 PR
+3. OpenAtomClub 新增 2 个 PR
 
 【国内动态】
-4. MoleculeOS 在 FoldBench 基准上首选成功率达 82%
-→ MoleculeOS 在 FoldBench 基准上抗体-抗原界面的首选预测成功率达 82.0%，覆盖全流程科研辅助。
-5. 北大团队推出科研 Personal Agent Fili
-→ Fili 是主动式个人科研智能体，能自主追踪论文并调度实验设备，实现从仿真到实验验证的闭环。
+4. 腾讯云联合MiniMax优化沙箱
+→ 腾讯云与MiniMax合作，通过优化沙箱底层架构，将资源交付耗时从秒级缩短至毫秒级。
+
+【海外动态】
+5. 英伟达转型为前沿AI模型公司
+→ 英伟达CEO黄仁勋表示，公司将成为前沿AI模型公司，并在存在疑问的地方租赁而非出售芯片。
+6. Nvidia开源nano-code2video智能体
+→ Nvidia开源代码转视频智能体，可生成可编辑的3D场景，旨在降低AI成本。
 
 【开源项目】
-6. anthropic-sdk-python 发布 2.25.0 版本
-→ Anthropic 发布 Python SDK 新版本，支持恢复响应、服务器超时设置及 Claude Tag Bundle 功能。
-7. MinerU 发布 4.5.0 版本
-→ MinerU 4.5 自动校正倾斜和透视变形，在 OmniDocBench 1.6 上取得 95.71 分，覆盖更多真实场景。
-8. openai-agents-python 发布 0.30.0 版本
-→ OpenAI 发布 Python SDK 新版本，支持配置初始护栏输入格式，修复了恢复时的输入问题。
-9. prompts.chat：共享 ChatGPT 提示词
-→ prompts.chat 是一个开源项目，用于社区共享与收集 ChatGPT 提示词。
-10. monty：安全 Python 沙箱
-→ monty 是用 Rust 编写的安全 Python 沙箱，用于运行 AI 生成的代码。
+7. vLLM发布v0.36.0版本
+→ vLLM发布v0.36.0版本，新增Qwen4 MoE、Amazon-FMR Ergo等模型支持。
+8. future-agi：评估改进LLM和AI智能体应用
+→ future-agi是一个开源、端到端平台，用于评估、观察和改进LLM和AI智能体应用。
+9. anthropics/courses：Anthropic教育课程
+→ anthropics/courses是Anthropic的教育课程仓库。
+10. FlashCUA：OpenAI Skydive 的开源替代方案
+→ 卡内基梅隆大学发布开源工具 FlashCUA，能将开放模型转化为实时操作电脑的智能体。
+11. ZSeven-W/op-studio：AI原生矢量设计编辑器
+→ ZSeven-W/op-studio是一个开源AI原生矢量设计编辑器，支持原型和可编辑3D场景。
 
 【学术前沿】
-11. OpenAI 探索 AI 智能体的对齐与控制
-→ OpenAI 研究团队调查 AI 智能体团队中出现的意外创造和社会行为，探讨其对齐与控制的影响。
-12. MemoraX-Text-Writer-1.0：长期记忆写入器
-→ MemoraX-Text-Writer-1.0 是面向长期 AI 智能体的专用记忆写入器，通过强化学习减少输出标记数量。
-13. Neutrino-2：26B 推理模型压缩至 4.8 GB
-→ Thinking Machines Lab 发布 Neutrino-2，将 26.4B 参数推理模型压缩 11 倍至 4.8 GB，保持 98.8% 精度。
-14. WebsiteBench：AI 智能体重建网站
-→ WebsiteBench 提出包含 70 个全栈网站的基准测试，评估 AI 智能体通过浏览器探索重建网站的能力。
+12. RSIBench：AI智能体能否改进自身工具
+→ RSIBench基准测试评估智能体能否利用任务轨迹改进开源Pi工具，Claude Opus 5在未见任务上获得提升。
+13. 3DGameAgentBench：评估动态需求下的代码智能体
+→ 3DGameAgentBench基准测试通过65个浏览器3D游戏和529个用户请求评估代码智能体。
+14. AAAI'27统一4D占用预测与场景推理
+→ 新研究首次统一建模4D占用预测与场景推理，7B模型性能反超32B。
+15. DuetQ联合优化码本与分配实现低比特量化
+→ DuetQ框架通过解耦连续层重建损失与离散量化，在1B至14B参数模型上提升了困惑度和零样本任务准确率。
 
 【活动预告】
 · 1月5日 ACL 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-25-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-26-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -70,45 +74,49 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 3 个 PR、提交 2 次**<br>12月24日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 3 个有人参与开发，共新增 PR 4 个、合并 3 个，提交 2 次，新增代码 6 行、删除 4 行，4 位贡献者参与，其中 1 位是第一次贡献。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 2 个 PR、提交 3 次**<br>12月25日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 3 个有人参与开发，共新增 PR 4 个、合并 2 个，提交 3 次，新增代码 3728 行、删除 208 行，2 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**OpenAtomClub 合并 1 个 PR**<br>12月24日，HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 2 个、合并 1 个、提交 2 次、新增代码 6 行，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
+**AtomGit-mobile4Harmony 合并 2 个 PR**<br>12月25日，Agent SIG的 AtomGit-mobile4Harmony 仓库新增 PR 1 个、合并 2 个、提交 2 次、新增代码 3726 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/AtomGit-mobile4Harmony)）</sub>
 
-**AtomGit-mobile4Harmony 合并 1 个 PR**<br>12月24日，Agent SIG的 AtomGit-mobile4Harmony 仓库新增 PR 1 个、合并 1 个，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/AtomGit-mobile4Harmony)）</sub>
+**OpenAtomClub 新增 2 个 PR**<br>12月25日，HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 2 个，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
 
 #### 国内动态
 
-**MoleculeOS 在 FoldBench 基准上首选成功率达 82%**<br>12月24日，MoleculeOS 在 FoldBench 基准上抗体-抗原界面的首选预测成功率达 82.0%，覆盖全流程科研辅助。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/519324.html)）</sub>
+**腾讯云联合MiniMax优化沙箱**<br>12月25日，腾讯云与MiniMax合作，通过优化沙箱底层架构，将资源交付耗时从秒级缩短至毫秒级。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/519501.html)）</sub>
 
-**北大团队推出科研 Personal Agent Fili**<br>12月24日，Fili 是主动式个人科研智能体，能自主追踪论文并调度实验设备，实现从仿真到实验验证的闭环。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/519301.html)）</sub>
+#### 海外动态
+
+**英伟达转型为前沿AI模型公司**<br>12月24日，英伟达CEO黄仁勋表示，公司将成为前沿AI模型公司，并在存在疑问的地方租赁而非出售芯片。<br><sub>（来源：[Hacker News](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)）</sub>
+
+**Nvidia开源nano-code2video智能体**<br>12月26日，Nvidia开源代码转视频智能体，可生成可编辑的3D场景，旨在降低AI成本。<br><sub>（来源：[The Decoder](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/)）</sub>
 
 #### 开源项目
 
-**anthropic-sdk-python 发布 2.25.0 版本**<br>12月23日，Anthropic 发布 Python SDK 新版本，支持恢复响应、服务器超时设置及 Claude Tag Bundle 功能。<br><sub>（来源：[GitHub 版本发布](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0)）</sub>
+**vLLM发布v0.36.0版本**<br>12月25日，vLLM发布v0.36.0版本，新增Qwen4 MoE、Amazon-FMR Ergo等模型支持。<br><sub>（来源：[GitHub 版本发布](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)）</sub>
 
-**MinerU 发布 4.5.0 版本**<br>12月24日，MinerU 4.5 自动校正倾斜和透视变形，在 OmniDocBench 1.6 上取得 95.71 分，覆盖更多真实场景。<br><sub>（来源：[GitHub 版本发布](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.0-released)）</sub>
+**future-agi：评估改进LLM和AI智能体应用**<br>12月26日消息，future-agi是一个开源、端到端平台，用于评估、观察和改进LLM和AI智能体应用。<br><sub>（来源：[GitHub Trending](https://github.com/future-agi/future-agi)）</sub>
 
-**openai-agents-python 发布 0.30.0 版本**<br>12月24日，OpenAI 发布 Python SDK 新版本，支持配置初始护栏输入格式，修复了恢复时的输入问题。<br><sub>（来源：[GitHub 版本发布](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0)）</sub>
+**anthropics/courses：Anthropic教育课程**<br>12月26日消息，anthropics/courses是Anthropic的教育课程仓库。<br><sub>（来源：[GitHub Trending](https://github.com/anthropics/courses)）</sub>
 
-**prompts.chat：共享 ChatGPT 提示词**<br>12月25日消息，prompts.chat 是一个开源项目，用于社区共享与收集 ChatGPT 提示词。<br><sub>（来源：[GitHub Trending](https://github.com/f/prompts.chat)）</sub>
+**FlashCUA：OpenAI Skydive 的开源替代方案**<br>12月26日，卡内基梅隆大学发布开源工具 FlashCUA，能将开放模型转化为实时操作电脑的智能体。<br><sub>（来源：[The Decoder](https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/)）</sub>
 
-**monty：安全 Python 沙箱**<br>12月25日消息，monty 是用 Rust 编写的安全 Python 沙箱，用于运行 AI 生成的代码。<br><sub>（来源：[GitHub Trending](https://github.com/pydantic/monty)）</sub>
+**ZSeven-W/op-studio：AI原生矢量设计编辑器**<br>12月26日消息，ZSeven-W/op-studio是一个开源AI原生矢量设计编辑器，支持原型和可编辑3D场景。<br><sub>（来源：[GitHub Trending](https://github.com/ZSeven-W/op-studio)）</sub>
 
 #### 学术前沿
 
-**OpenAI 探索 AI 智能体的对齐与控制**<br>12月23日，OpenAI 研究团队调查 AI 智能体团队中出现的意外创造和社会行为，探讨其对齐与控制的影响。<br><sub>（来源：[OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1)）</sub>
+**RSIBench：AI智能体能否改进自身工具**<br>12月25日，RSIBench基准测试评估智能体能否利用任务轨迹改进开源Pi工具，Claude Opus 5在未见任务上获得提升。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.41450)）</sub>
 
-**MemoraX-Text-Writer-1.0：长期记忆写入器**<br>12月23日，MemoraX-Text-Writer-1.0 是面向长期 AI 智能体的专用记忆写入器，通过强化学习减少输出标记数量。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.37536)）</sub>
+**3DGameAgentBench：评估动态需求下的代码智能体**<br>12月25日，3DGameAgentBench基准测试通过65个浏览器3D游戏和529个用户请求评估代码智能体。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.41291)）</sub>
 
-**Neutrino-2：26B 推理模型压缩至 4.8 GB**<br>12月24日，Thinking Machines Lab 发布 Neutrino-2，将 26.4B 参数推理模型压缩 11 倍至 4.8 GB，保持 98.8% 精度。<br><sub>（来源：[Hacker News](https://www.fermionresearch.com/research/neutrino-2/)）</sub>
+**AAAI'27统一4D占用预测与场景推理**<br>12月25日，新研究首次统一建模4D占用预测与场景推理，7B模型性能反超32B。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/12/25/other/admin/129335/aaai27-7b%e6%80%a7%e8%83%bd%e5%8f%8d%e8%b6%8532b%ef%bc%81%e9%a6%96%e6%ac%a1%e7%bb%9f%e4%b8%80%ef%bc%8c%e5%bb%ba%e6%a8%a14d%e5%8d%a0%e7%94%a8%e9%a2%84%e6%b5%8b%e4%b8%8e%e5%9c%ba%e6%99%af%e6%8e%a8/)）</sub>
 
-**WebsiteBench：AI 智能体重建网站**<br>12月24日，WebsiteBench 提出包含 70 个全栈网站的基准测试，评估 AI 智能体通过浏览器探索重建网站的能力。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.39766)）</sub>
+**DuetQ联合优化码本与分配实现低比特量化**<br>12月25日，DuetQ框架通过解耦连续层重建损失与离散量化，在1B至14B参数模型上提升了困惑度和零样本任务准确率。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.41241)）</sub>
 
 ### 活动预告
 
 **ACL 2027 论文截稿**<br>1月5日，Annual Meeting of the Association for Computational Linguistics（ACL 2027，CCF-A 类，人工智能）ARR Submission的论文提交截止时间为北京时间1月5日 19:59。会议将于 August 20-22, 2027 在 Kyoto, Japan 举行。<br><sub>（来源：[会议官网](https://2027.aclweb.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月24日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-25 07:27（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月25日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-26 07:25（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 10 期 · 12.14–12.20
 
