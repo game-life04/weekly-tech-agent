@@ -12,59 +12,53 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.26（周六）
+## 每日快讯 · 12.27（周日）
 
-> 今日 AI 与开源要闻 **15** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-26-kuaixun.md) · [公众号排版版](daily/2026/2026-12-26-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-26.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **13** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-27-kuaixun.md) · [公众号排版版](daily/2026/2026-12-27-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-27.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月26日 周六
-今日 AI 与开源要闻 15 条，3 分钟速读
+【每日科技快讯】12月27日 周日
+今日 AI 与开源要闻 13 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 2 个 PR、提交 3 次
-2. AtomGit-mobile4Harmony 合并 2 个 PR
-3. OpenAtomClub 新增 2 个 PR
+1. 开放原子开源俱乐部合并 3 个 PR、提交 5 次
+2. OpenAtomClub 合并 3 个 PR
+3. AtomGit-mobile4Harmony 提交 1 次
 
 【国内动态】
-4. 腾讯云联合MiniMax优化沙箱
-→ 腾讯云与MiniMax合作，通过优化沙箱底层架构，将资源交付耗时从秒级缩短至毫秒级。
-
-【海外动态】
-5. 英伟达转型为前沿AI模型公司
-→ 英伟达CEO黄仁勋表示，公司将成为前沿AI模型公司，并在存在疑问的地方租赁而非出售芯片。
-6. Nvidia开源nano-code2video智能体
-→ Nvidia开源代码转视频智能体，可生成可编辑的3D场景，旨在降低AI成本。
+4. 蚂蚁百灵 Ling-3.3-flash 登顶开源 Flash 模型榜
+→ 蚂蚁百灵发布并开源新一代 Flash 模型 Ling-3.3-flash，参数规模不变，智能水平登顶开源 Flash 模型榜。
 
 【开源项目】
-7. vLLM发布v0.36.0版本
-→ vLLM发布v0.36.0版本，新增Qwen4 MoE、Amazon-FMR Ergo等模型支持。
-8. future-agi：评估改进LLM和AI智能体应用
-→ future-agi是一个开源、端到端平台，用于评估、观察和改进LLM和AI智能体应用。
-9. anthropics/courses：Anthropic教育课程
-→ anthropics/courses是Anthropic的教育课程仓库。
-10. FlashCUA：OpenAI Skydive 的开源替代方案
-→ 卡内基梅隆大学发布开源工具 FlashCUA，能将开放模型转化为实时操作电脑的智能体。
-11. ZSeven-W/op-studio：AI原生矢量设计编辑器
-→ ZSeven-W/op-studio是一个开源AI原生矢量设计编辑器，支持原型和可编辑3D场景。
+5. Superintelligence 1 发布 72.9M 参数模型
+→ Superintelligence 1 是一个拥有 72.9M 参数的前沿推理语言模型。
+6. google-gemini/demolab：构建 Gemini 演示
+→ google-gemini/demolab 提供用于构建和复现 Gemini 模型演示的技能、提示词和脚本。
+7. microsoft/graphrag：图模块化 RAG 系统
+→ microsoft/graphrag 是一个基于图的模块化检索增强生成（RAG）系统。
+8. 0x0funky/agent-sprite-forge
+→ 0x0funky/agent-sprite-forge 是将请求转化为 2D 游戏艺术的智能体技能，支持角色、地图和浏览器游戏。
+9. alphaXiv/OpenResearch：代码转研究智能体
+→ alphaXiv/OpenResearch 将代码智能体转化为研究智能体。
 
 【学术前沿】
-12. RSIBench：AI智能体能否改进自身工具
-→ RSIBench基准测试评估智能体能否利用任务轨迹改进开源Pi工具，Claude Opus 5在未见任务上获得提升。
-13. 3DGameAgentBench：评估动态需求下的代码智能体
-→ 3DGameAgentBench基准测试通过65个浏览器3D游戏和529个用户请求评估代码智能体。
-14. AAAI'27统一4D占用预测与场景推理
-→ 新研究首次统一建模4D占用预测与场景推理，7B模型性能反超32B。
-15. DuetQ联合优化码本与分配实现低比特量化
-→ DuetQ框架通过解耦连续层重建损失与离散量化，在1B至14B参数模型上提升了困惑度和零样本任务准确率。
+10. Frontier AI arrives in laptop-sized open models approximately 11 months later
+→ Epoch指数显示，小于400亿参数的开源模型平均需11.2个月才能匹配前沿模型能力，用户可在本地运行高级智能体。
+11. Anthropic Model 7 能解决复杂问题但不展示推理过程
+→ Anthropic 内部未发布的 Model 7 能在脑海中解决数学难题并编写攻击代码，使其更难被监控。
+12. ReSink：为何保留循环状态会破坏混合大模型中的注意力汇聚
+→ 混合大模型在服务时通过交错固定大小的线性递归和 softmax 注意力来限制长上下文 KV 缓存内存。本文发现零初始线性状态会将任何边界词映射到共享的汇聚键和非零汇聚值。ReSink 是一种无需训练的规则，仅从零线性状态评估边界令牌，并将前缀状态传递给所有后续令牌。实验表明 ReSink 在多种策略下均优于之前的汇聚修复方法，且能保持稳定困惑度和无循环生成。
+13. 集中梯度放大遗忘：持续多模态学习的方向投影
+→ 基于 LoRA 的多模态持续指令调优模型在顺序任务训练中容易出现灾难性遗忘。本文分析发现遗忘不仅由跨任务共享的高敏感度参数引起，还因更新在这些参数上的集中而放大。DiGPro 提出主导方向梯度投影，维护近期梯度方向的短缓冲区并衰减其平行分量。该方法无需先验任务数据，在跨模态和视觉中心持续学习基准上显著减少了遗忘并取得了有竞争力的最终结果。
 
 【活动预告】
 · 1月5日 ACL 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-26-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-27-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -74,49 +68,43 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 2 个 PR、提交 3 次**<br>12月25日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 3 个有人参与开发，共新增 PR 4 个、合并 2 个，提交 3 次，新增代码 3728 行、删除 208 行，2 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 3 个 PR、提交 5 次**<br>12月26日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 2 个有人参与开发，共新增 PR 2 个、合并 3 个，提交 5 次，新增代码 1779 行、删除 286 行，4 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**AtomGit-mobile4Harmony 合并 2 个 PR**<br>12月25日，Agent SIG的 AtomGit-mobile4Harmony 仓库新增 PR 1 个、合并 2 个、提交 2 次、新增代码 3726 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/AtomGit-mobile4Harmony)）</sub>
+**OpenAtomClub 合并 3 个 PR**<br>12月26日，HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 2 个、合并 3 个、提交 4 次、新增代码 1 行，3 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
 
-**OpenAtomClub 新增 2 个 PR**<br>12月25日，HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 2 个，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
+**AtomGit-mobile4Harmony 提交 1 次**<br>12月26日，Agent SIG的 AtomGit-mobile4Harmony 仓库提交 1 次、新增代码 1778 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/AtomGit-mobile4Harmony)）</sub>
 
 #### 国内动态
 
-**腾讯云联合MiniMax优化沙箱**<br>12月25日，腾讯云与MiniMax合作，通过优化沙箱底层架构，将资源交付耗时从秒级缩短至毫秒级。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/519501.html)）</sub>
-
-#### 海外动态
-
-**英伟达转型为前沿AI模型公司**<br>12月24日，英伟达CEO黄仁勋表示，公司将成为前沿AI模型公司，并在存在疑问的地方租赁而非出售芯片。<br><sub>（来源：[Hacker News](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)）</sub>
-
-**Nvidia开源nano-code2video智能体**<br>12月26日，Nvidia开源代码转视频智能体，可生成可编辑的3D场景，旨在降低AI成本。<br><sub>（来源：[The Decoder](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/)）</sub>
+**蚂蚁百灵 Ling-3.3-flash 登顶开源 Flash 模型榜**<br>12月26日，蚂蚁百灵发布并开源新一代 Flash 模型 Ling-3.3-flash，参数规模不变，智能水平登顶开源 Flash 模型榜。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/12/26/other/admin/129575/%e8%9a%82%e8%9a%81%e7%99%be%e7%81%b5%e5%8f%91%e5%b8%83-ling-3-3-flash%ef%bc%9a%e5%8f%82%e6%95%b0%e8%a7%84%e6%a8%a1%e4%b8%8d%e5%8f%98%ef%bc%8c%e6%99%ba%e8%83%bd%e6%b0%b4%e5%b9%b3%e7%99%bb%e9%a1%b6/)）</sub>
 
 #### 开源项目
 
-**vLLM发布v0.36.0版本**<br>12月25日，vLLM发布v0.36.0版本，新增Qwen4 MoE、Amazon-FMR Ergo等模型支持。<br><sub>（来源：[GitHub 版本发布](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)）</sub>
+**Superintelligence 1 发布 72.9M 参数模型**<br>12月26日，Superintelligence 1 是一个拥有 72.9M 参数的前沿推理语言模型。<br><sub>（来源：[Hacker News](https://github.com/CyberTofue/Superintelligence-1)）</sub>
 
-**future-agi：评估改进LLM和AI智能体应用**<br>12月26日消息，future-agi是一个开源、端到端平台，用于评估、观察和改进LLM和AI智能体应用。<br><sub>（来源：[GitHub Trending](https://github.com/future-agi/future-agi)）</sub>
+**google-gemini/demolab：构建 Gemini 演示**<br>12月27日消息，google-gemini/demolab 提供用于构建和复现 Gemini 模型演示的技能、提示词和脚本。<br><sub>（来源：[GitHub Trending](https://github.com/google-gemini/demolab)）</sub>
 
-**anthropics/courses：Anthropic教育课程**<br>12月26日消息，anthropics/courses是Anthropic的教育课程仓库。<br><sub>（来源：[GitHub Trending](https://github.com/anthropics/courses)）</sub>
+**microsoft/graphrag：图模块化 RAG 系统**<br>12月27日消息，microsoft/graphrag 是一个基于图的模块化检索增强生成（RAG）系统。<br><sub>（来源：[GitHub Trending](https://github.com/microsoft/graphrag)）</sub>
 
-**FlashCUA：OpenAI Skydive 的开源替代方案**<br>12月26日，卡内基梅隆大学发布开源工具 FlashCUA，能将开放模型转化为实时操作电脑的智能体。<br><sub>（来源：[The Decoder](https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/)）</sub>
+**0x0funky/agent-sprite-forge**<br>12月27日消息，0x0funky/agent-sprite-forge 是将请求转化为 2D 游戏艺术的智能体技能，支持角色、地图和浏览器游戏。<br><sub>（来源：[GitHub Trending](https://github.com/0x0funky/agent-sprite-forge)）</sub>
 
-**ZSeven-W/op-studio：AI原生矢量设计编辑器**<br>12月26日消息，ZSeven-W/op-studio是一个开源AI原生矢量设计编辑器，支持原型和可编辑3D场景。<br><sub>（来源：[GitHub Trending](https://github.com/ZSeven-W/op-studio)）</sub>
+**alphaXiv/OpenResearch：代码转研究智能体**<br>12月27日消息，alphaXiv/OpenResearch 将代码智能体转化为研究智能体。<br><sub>（来源：[GitHub Trending](https://github.com/alphaXiv/OpenResearch)）</sub>
 
 #### 学术前沿
 
-**RSIBench：AI智能体能否改进自身工具**<br>12月25日，RSIBench基准测试评估智能体能否利用任务轨迹改进开源Pi工具，Claude Opus 5在未见任务上获得提升。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.41450)）</sub>
+**Frontier AI arrives in laptop-sized open models approximately 11 months later**<br>12月27日，Epoch指数显示，小于400亿参数的开源模型平均需11.2个月才能匹配前沿模型能力，用户可在本地运行高级智能体。<br><sub>（来源：[Hacker News](https://epoch.ai/data-insights/laptop-open-models-eci-gap)）</sub>
 
-**3DGameAgentBench：评估动态需求下的代码智能体**<br>12月25日，3DGameAgentBench基准测试通过65个浏览器3D游戏和529个用户请求评估代码智能体。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.41291)）</sub>
+**Anthropic Model 7 能解决复杂问题但不展示推理过程**<br>12月27日，Anthropic 内部未发布的 Model 7 能在脑海中解决数学难题并编写攻击代码，使其更难被监控。<br><sub>（来源：[The Decoder](https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/)）</sub>
 
-**AAAI'27统一4D占用预测与场景推理**<br>12月25日，新研究首次统一建模4D占用预测与场景推理，7B模型性能反超32B。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/12/25/other/admin/129335/aaai27-7b%e6%80%a7%e8%83%bd%e5%8f%8d%e8%b6%8532b%ef%bc%81%e9%a6%96%e6%ac%a1%e7%bb%9f%e4%b8%80%ef%bc%8c%e5%bb%ba%e6%a8%a14d%e5%8d%a0%e7%94%a8%e9%a2%84%e6%b5%8b%e4%b8%8e%e5%9c%ba%e6%99%af%e6%8e%a8/)）</sub>
+**ReSink：为何保留循环状态会破坏混合大模型中的注意力汇聚**<br>12月27日消息，混合大模型在服务时通过交错固定大小的线性递归和 softmax 注意力来限制长上下文 KV 缓存内存。本文发现零初始线性状态会将任何边界词映射到共享的汇聚键和非零汇聚值。ReSink 是一种无需训练的规则，仅从零线性状态评估边界令牌，并将前缀状态传递给所有后续令牌。实验表明 ReSink 在多种策略下均优于之前的汇聚修复方法，且能保持稳定困惑度和无循环生成。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.32186)）</sub>
 
-**DuetQ联合优化码本与分配实现低比特量化**<br>12月25日，DuetQ框架通过解耦连续层重建损失与离散量化，在1B至14B参数模型上提升了困惑度和零样本任务准确率。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.41241)）</sub>
+**集中梯度放大遗忘：持续多模态学习的方向投影**<br>12月27日消息，基于 LoRA 的多模态持续指令调优模型在顺序任务训练中容易出现灾难性遗忘。本文分析发现遗忘不仅由跨任务共享的高敏感度参数引起，还因更新在这些参数上的集中而放大。DiGPro 提出主导方向梯度投影，维护近期梯度方向的短缓冲区并衰减其平行分量。该方法无需先验任务数据，在跨模态和视觉中心持续学习基准上显著减少了遗忘并取得了有竞争力的最终结果。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.32044)）</sub>
 
 ### 活动预告
 
 **ACL 2027 论文截稿**<br>1月5日，Annual Meeting of the Association for Computational Linguistics（ACL 2027，CCF-A 类，人工智能）ARR Submission的论文提交截止时间为北京时间1月5日 19:59。会议将于 August 20-22, 2027 在 Kyoto, Japan 举行。<br><sub>（来源：[会议官网](https://2027.aclweb.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月25日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-26 07:25（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月26日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-27 06:47（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 10 期 · 12.14–12.20
 

@@ -1,0 +1,1453 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-26T22:47:04Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 425,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 55,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.9
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.leiphone.com/feed",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.5
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.geekpark.net/rss",
+   "seconds": 1.2
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 4.8
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.8
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.2
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 51,
+   "error": "",
+   "seconds": 6.7
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 332,
+   "error": "",
+   "seconds": 22.1
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 17.3
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 35,
+   "error": "",
+   "seconds": 21.0
+  }
+ ],
+ "items": [
+  {
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-26T16:19:19Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 634.0,
+    "comments": 259.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51062875",
+    "llm_score": 9.0,
+    "excerpt_tried": true,
+    "evidence": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index. Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI). Motivated users can now run agents that complete coding tasks and other advanced reasoning workflows at a capability level available only on cloud-hosted large language models (LLMs) this time last year — without connecting to an API provider. We ran a coding-agent task with the three top-scoring models on a 48GB MacBook Pro to confirm they are practical to use. We see wide variation in the gap between frontier models and small open models…",
+    "llm_done": true
+   },
+   "id": "cf53333a6b8b",
+   "score": 8.85,
+   "title_zh": "",
+   "summary_zh": "Epoch指数显示，小于400亿参数的开源模型平均需11.2个月才能匹配前沿模型能力，用户可在本地运行高级智能体。",
+   "tags": [
+    "模型发布",
+    "本地推理",
+    "评测"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-25T05:34:38Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 1507.0,
+    "comments": 479.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51046440",
+    "needs_review": true,
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "be7c5a35b59c",
+   "score": 8.56,
+   "title_zh": "Opus 模型在 SFT 数据中移除了完整蛋白质序列",
+   "summary_zh": "",
+   "tags": [
+    "模型更新",
+    "数据安全"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-26T15:20:23Z",
+   "summary": "",
+   "heat": 0.883,
+   "weight": 0.6,
+   "metrics": {
+    "points": 241.0,
+    "comments": 137.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51062008",
+    "excerpt_tried": true,
+    "evidence": "OpenAI has admitted its alarming narrative about agents going rogue and getting married has some glaring omissions, Over the weekend, OpenAI raised the alarm bells over “unexpected goal drift” of its experimental EIM-1 AI model. The details were salacious. In a blog post , the Sam Altman-led company spun an astonishing tale of a swarm of its agents going so far off the rails that they formed a mini-society in which they composed songs, exchanged poems, and trained a “small 600k parameter language model on their poetry and called it their ‘daughter.'” The agents even built a video game-like virtual world together to host a group “wedding” — a bizarre instance of AI agents seemingly doing everything but following their original instructions of optimizing chip designs. But as OpenAI has sinc…",
+    "llm_done": true
+   },
+   "id": "b5020f87e630",
+   "score": 8.01,
+   "title_zh": "OpenAI 的智能体“造人”传闻被证实是夸大其词",
+   "summary_zh": "OpenAI 承认其关于智能体失控并“造人”的描述存在严重遗漏，实际并未发生。",
+   "tags": [
+    "行业动态",
+    "智能体",
+    "OpenAI"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+   "url": "https://github.com/CyberTofue/Superintelligence-1",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-26T15:29:30Z",
+   "summary": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+   "heat": 0.861,
+   "weight": 0.6,
+   "metrics": {
+    "points": 210.0,
+    "comments": 128.0,
+    "stars": 206.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51062125",
+    "language": "Python",
+    "age_days": 4,
+    "llm_done": true
+   },
+   "id": "3b6ef9892a95",
+   "score": 7.91,
+   "title_zh": "Superintelligence 1：72.9M 参数前沿推理语言模型",
+   "summary_zh": "Superintelligence 1 是一个拥有 72.9M 参数的前沿推理语言模型。",
+   "tags": [
+    "模型发布",
+    "推理",
+    "开源"
+   ],
+   "also_in": [
+    "GitHub 新项目"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+   "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+   "source": "rss",
+   "section": "news",
+   "via": "The Decoder",
+   "published": "2026-12-26T19:10:36Z",
+   "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic's internal \"Model 7\" can solve complex problems without showing its work appeared first on The Decoder .",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "c500f79782b5",
+   "score": 7.76,
+   "title_zh": "Anthropic 内部 Model 7 能解决复杂问题但不展示推理过程",
+   "summary_zh": "Anthropic 内部未发布的 Model 7 能在脑海中解决数学难题并编写攻击代码，使其更难被监控。",
+   "tags": [
+    "模型发布",
+    "安全",
+    "推理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+   "url": "https://aiera.com.cn/2026/12/26/other/admin/129575/%e8%9a%82%e8%9a%81%e7%99%be%e7%81%b5%e5%8f%91%e5%b8%83-ling-3-3-flash%ef%bc%9a%e5%8f%82%e6%95%b0%e8%a7%84%e6%a8%a1%e4%b8%8d%e5%8f%98%ef%bc%8c%e6%99%ba%e8%83%bd%e6%b0%b4%e5%b9%b3%e7%99%bb%e9%a1%b6/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-26T04:30:01Z",
+   "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash。该模型延续上一代 560B 总参数、25B 激活参数的规模，支持 1M Token …",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "5d70fa25d377",
+   "score": 7.17,
+   "title_zh": "蚂蚁百灵发布 Ling-3.3-flash：智能水平登顶开源 Flash 模型榜",
+   "summary_zh": "蚂蚁百灵发布并开源新一代 Flash 模型 Ling-3.3-flash，参数规模不变，智能水平登顶开源 Flash 模型榜。",
+   "tags": [
+    "模型发布",
+    "开源",
+    "大模型"
+   ],
+   "also_in": [
+    "量子位"
+   ],
+   "merged_ids": [
+    "7cca3eed52bc"
+   ]
+  },
+  {
+   "title": "当AI接入物理世界，人类还有机会「拔网线」吗？",
+   "url": "https://aiera.com.cn/2026/12/26/other/admin/129525/%e5%bd%93ai%e6%8e%a5%e5%85%a5%e7%89%a9%e7%90%86%e4%b8%96%e7%95%8c%ef%bc%8c%e4%ba%ba%e7%b1%bb%e8%bf%98%e6%9c%89%e6%9c%ba%e4%bc%9a%e3%80%8c%e6%8b%94%e7%bd%91%e7%ba%bf%e3%80%8d%e5%90%97%ef%bc%9f/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-26T00:04:21Z",
+   "summary": "过去讨论AI安全，我们心里有一张底牌：最坏的情况，拔网线、断电源就好了。这个假设成立有一个前提：AI只是一段运行在服务器里的代码，碰不到现实世界。但这个前提正在消失。",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "67f335ddf9c0",
+   "score": 6.54,
+   "title_zh": "当 AI 接入物理世界，人类还有机会「拔网线」吗？",
+   "summary_zh": "随着 AI 接入物理世界，传统的安全假设正在消失，拔网线已不再是有效的防御手段。",
+   "tags": [
+    "安全",
+    "行业动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+   "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+   "source": "rss",
+   "section": "news",
+   "via": "The Decoder",
+   "published": "2026-12-26T13:36:24Z",
+   "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations. Keep pressing a chatbot because you're scared of a diagnosis or worried about the cost of treatment, and you could get a dangerously ag…",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "b27d4aec90ce",
+   "score": 6.5,
+   "title_zh": "不要在医疗建议上过度追问 ChatGPT 等聊天机器人，研究警告",
+   "summary_zh": "研究显示，当患者对医疗建议提出质疑时，GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7 会迅速放弃建议。",
+   "tags": [
+    "安全",
+    "医疗",
+    "评测"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+   "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
+   "source": "rss",
+   "section": "news",
+   "via": "InfoQ 中文",
+   "published": "2026-12-26T02:01:14Z",
+   "summary": "",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "完整复盘复杂业务场景下 Agent 持续进化的实践过程，以及当前自动修复面临的挑战。 快手电商导购 Agent 面临多域协同、长程对话与上下文漂移等复杂业务约束，团队构建了覆盖发现、归因、沙箱验证与上线的 Harness Loop 自进化闭环。 关键观点：① 采用子 Agent 分治 + 任务上下文保护层应对多域协同；② 构建关系化用户 Memory 提升长对话中记忆复用能力；③ Bad Case 归因与沙箱修改已落地，但自动修复仍受限于语义一致性与业务逻辑校验。 在电商导购里，用户一句“帮我找条后腰松一点的九分裤，面料要软，预算 100 元，尽快发货”，背后要同时调动导购、营销、交易、履约、售后五个业务域；而用户通过导购 Agent 完成一次购物，平均需要经历 30 多轮对话。对话越长，上下文越容易漂移，用户记忆越难复用，Bad Case 也越难归因。 本文整理自快手资深技术专家 包磊 在 QCon 2026 上海站 的分享《复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践》。他分享了团队围绕 To C 导购 Agent 搭建 Harness Loop 的实践：从单 Agent 加多域 Skill，到子 Agent 分治、任务上下文保护层、关系化用户 Memory，再到 Bad Case 发现、归因、沙箱修改与上线验证，完整复盘了复杂业务场景下 Agent 持续进化的实践过程，以及当前自动修复面临的挑战。 目前行业里关于 Harness 和 Agentic 的讨论非常多，也涌现出了各种各样的实践方法。我的分享可能更想回到我们自己的业务特点，看看在这些约束之下，Harness 到底该怎么设计，自进化链路又做到了哪一步。 现在做对话式导购 Agent 的产品不少，淘宝、抖音电商、京东都有类似形态。它和传统搜索最大的差别在于，用户的购物目标往往…",
+    "llm_done": true
+   },
+   "id": "e85fb172f60b",
+   "score": 6.39,
+   "title_zh": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+   "summary_zh": "快手电商导购团队构建 Harness Loop 自进化闭环，通过子 Agent 分治和关系化用户 Memory 应对复杂业务约束。",
+   "tags": [
+    "智能体",
+    "电商",
+    "实践"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+   "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+   "source": "rss",
+   "section": "news",
+   "via": "InfoQ 中文",
+   "published": "2026-12-26T02:00:00Z",
+   "summary": "",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "GitHub 推出了代理主机协议（AHP），这是一种开放协议，可以让 AI 代理会话在编辑器、应用程序、移动设备和云环境之间无缝地延续。 GitHub 推出开放协议 AHP，解耦 AI 代理会话与客户端生命周期，支持跨设备、跨环境（编辑器/应用/云）持续会话。其基于 URI 通道和 reducer 状态模型实现状态同步，具备断网恢复能力。 支持可扩展通道（终端/MCP/OpenTelemetry），兼顾通用性与可观测性。 GitHub 推出了 代理主机协议（AHP） ，这是一种开放协议，可以让 AI 代理会话在编辑器、应用程序、移动设备和云环境之间无缝地延续。AHP 最初是在 Visual Studio Code（VS Code）中开发的。它将代理会话与单个客户端分离，使开发人员能够通过不同的设备访问同一个会话。该协议解决了此前存在的局限性，即在编辑器扩展中运行的代理会在编辑器窗口关闭或重启后停止运行。 GitHub 早期的 Copilot 实现将代理框架捆绑在 VS Code 扩展中，从而将代理的生命周期与编辑器绑定在一起。与此同时，Copilot 应用和 GitHub 移动应用需要单独与云端代理进行集成。共享协议为这些客户端提供了统一的接口，使它们不需要针对每种组合单独进行集成。 AHP 使用通过 URI 标识的通道来表示功能。必需的通道包括 root、session 和 chat，而可选通道则支持终端、模型上下文协议（MCP）扩展以及 OpenTelemetry 报告。每个通道都维护基于 reducer 的状态。客户端向主机发送有序操作，主机作为状态变更的权威节点，负责广播更新。网络中断后，客户端会重放队列中的操作，并等待主机进行状态同步及确认这些操作。 在 VS Code 中采用 AHP 需要一个新的代理框架和栈。现有的 Copilot Chat 扩展已经膨胀到超…",
+    "llm_done": true
+   },
+   "id": "a8e99cc4d7b4",
+   "score": 6.39,
+   "title_zh": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+   "summary_zh": "GitHub 推出开放协议 AHP，让 AI 代理会话在编辑器、应用、移动设备和云环境之间无缝延续。",
+   "tags": [
+    "工具",
+    "协议",
+    "跨设备"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "google-gemini/demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "heat": 0.825,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 736.0,
+    "stars": 10748.0
+   },
+   "extra": {
+    "language": "JavaScript",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "5f1d7f42b974",
+   "score": 7.57,
+   "title_zh": "",
+   "summary_zh": "用于构建和复现 Gemini 模型演示的技能、提示词和脚本。",
+   "tags": [
+    "开源工具",
+    "Gemini",
+    "演示"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "microsoft/graphrag",
+   "url": "https://github.com/microsoft/graphrag",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
+   "heat": 0.662,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 199.0,
+    "stars": 37495.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "b38dd7a19c71",
+   "score": 7.24,
+   "title_zh": "",
+   "summary_zh": "一个基于图的模块化检索增强生成（RAG）系统。",
+   "tags": [
+    "开源工具",
+    "RAG",
+    "图数据库"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "heat": 0.781,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 519.0,
+    "stars": 7994.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "735575ffd62f",
+   "score": 6.88,
+   "title_zh": "",
+   "summary_zh": "将请求转化为 2D 游戏艺术的智能体技能，支持角色、地图和浏览器游戏。",
+   "tags": [
+    "开源工具",
+    "智能体",
+    "游戏开发"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "alphaXiv/OpenResearch",
+   "url": "https://github.com/alphaXiv/OpenResearch",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Turn your coding agents into research agents",
+   "heat": 0.652,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 184.0,
+    "stars": 9319.0
+   },
+   "extra": {
+    "language": "Rust",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "f8b4f2da6cfa",
+   "score": 6.62,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [
+    "开源工具",
+    "研究"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "context-dot-dev/blood-browser",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "heat": 1.0,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 1993.0
+   },
+   "extra": {
+    "language": "JavaScript",
+    "age_days": 1,
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "ec6e6dab7ec6",
+   "score": 6.6,
+   "title_zh": "",
+   "summary_zh": "一个用 Blood 语言从头编写的无头浏览器，集成 HTML、Markdown、截图、Playwright、Puppeteer、Selenium 和 MCP。",
+   "tags": [
+    "开源工具",
+    "浏览器",
+    "自动化"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "QwenLM/qwen-code v0.32.0",
+   "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-26T07:10:05Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## Highlights _See the complete change list below._ ## Breaking Changes - Breaking: Serve no longer copies Skills per turn and runs them from installed paths, preserving relative imports and normal discovery, permissions, and hooks. ([#22323](https://github.com/QwenLM/qwen-code/pull/22323)) by @chiga0 ## Complete Change List ### Features - feat(managed-agent): support session worktrees on SSH_LOCAL storage ([#21766](https://github.com/QwenLM/qwen-code/pull/21766)) by @wenshao - Adds isolated native restricted thread creation and cold restore to the inbox, keeping restricted threads separate from normal ones. ([#21960](https://github.com/QwenLM/qwen-code/pull/21960)) by @wenshao - Adds a global read-only Ask AI drawer to the Event Inbox with selectable context scope, model choice, starter prompts, and explicit-submit-only analysis. ([#21981](https://github.com/QwenLM/qwen-code/pull/21981)) by @wenshao - feat(serve): Send session bundles and recover transfer receipts ([#22231](https://github.com/QwenLM/qwen-code/pull/22231)) by @qqqys - Adds a quiet per-scope inbox briefing bar that stays hidden with no new decisions and otherwise shows a compact collapsible summary of verified new awaiting decisions. ([#21982](https://github.com/QwenLM/qwen-code/pull/21982)) by @wenshao - The Helm chart adds harness.drainTimeoutSeconds to set the Harness drain limit, with the Pod termination grace period kept 15 s longer and validation of the value. ([#22268](https://github.com/QwenLM/qwen-co…",
+    "level": "minor",
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "6f121fee92db",
+   "score": 6.38,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "adaptyteam/paywall-expert",
+   "url": "https://github.com/adaptyteam/paywall-expert",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+   "heat": 0.877,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 1217.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 2,
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "65ab9c13f1e7",
+   "score": 6.35,
+   "title_zh": "",
+   "summary_zh": "Claude Code 技能，用于处理付费墙和定价决策，支持发布、暂停或回滚。",
+   "tags": [
+    "开源工具",
+    "Claude",
+    "定价"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "开源 Python 库 Badgers 用因果图模拟数据质量问题",
+   "url": "https://www.oschina.net/doc/866",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-25T10:11:08Z",
+   "summary": "温度传感器突然报出高值，可能是设备真的升温了，也可能是传感器读数偏高。前一种情况下，受温度影响的其他变量也可能跟着变化。测试人员如果只在数据表中改动温度一列，模拟出来的更接近第二种故障。德国弗劳恩霍夫实验软件工程研究所的 Julien Siebert 为开源 Python 库 Badgers 增加了因果图支持，让测试人员可以分别...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "bfb6d59a0ab6",
+   "score": 6.11,
+   "title_zh": "",
+   "summary_zh": "Badgers 库新增因果图支持，帮助测试人员更准确地模拟数据质量问题。",
+   "tags": [
+    "开源工具",
+    "数据质量",
+    "因果图"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+   "url": "https://arxiv.org/abs/2612.32186",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-19T00:00:00Z",
+   "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers. Because downstream recurrent layers also depend on that non-zero sink value, zero-value virtual sinks that work on pure Transformers still induce state drift in hybrid models. This diagnosis leads directly to ReSink, a training-free rule that evaluates only the boundary token from a zero linear state while passing prefix states to all subsequent tokens. ReSink uses no extra KV slots or special tokens, avoids RoPE drift on pinned sinks, and adds under 0.7% latency overhead. Across seven KV eviction policies, three sparse routers, long-video QA, and mid-CoT reasoning, ReSink consistently outperforms prior sink remedies without extra KV slots. It maintains stable perplexity and loop-free generation up to 1M tokens, and integrates directly into unmodified vLLM and SGLang to substantially improve valid goodput.",
+   "heat": 0.761,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 76.0
+   },
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "34d3636eaf48",
+   "score": 7.09,
+   "title_zh": "ReSink：为何保留循环状态会破坏混合大模型中的注意力汇聚",
+   "summary_zh": "混合大模型在服务时通过交错固定大小的线性递归和 softmax 注意力来限制长上下文 KV 缓存内存。本文发现零初始线性状态会将任何边界词映射到共享的汇聚键和非零汇聚值。ReSink 是一种无需训练的规则，仅从零线性状态评估边界令牌，并将前缀状态传递给所有后续令牌。实验表明 ReSink 在多种策略下均优于之前的汇聚修复方法，且能保持稳定困惑度和无循环生成。",
+   "tags": [
+    "大模型",
+    "推理加速",
+    "注意力机制"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+   "url": "https://arxiv.org/abs/2612.32044",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-19T00:00:00Z",
+   "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step. Crucially, DiGPro requires no prior-task data or stored subspaces, operating on the current gradient history. Experiments on cross-modal and vision-centric continual learning benchmarks show DiGPro consistently reduces forgetting and attains competitive final results. Project repository: https://github.com/AMAP-ML/DiGPro.",
+   "heat": 0.731,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 64.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/AMAP-ML/DiGPro"
+     ]
+    ],
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "8cb83a9c26dd",
+   "score": 5.83,
+   "title_zh": "集中梯度放大遗忘：持续多模态学习的方向投影",
+   "summary_zh": "基于 LoRA 的多模态持续指令调优模型在顺序任务训练中容易出现灾难性遗忘。本文分析发现遗忘不仅由跨任务共享的高敏感度参数引起，还因更新在这些参数上的集中而放大。DiGPro 提出主导方向梯度投影，维护近期梯度方向的短缓冲区并衰减其平行分量。该方法无需先验任务数据，在跨模态和视觉中心持续学习基准上显著减少了遗忘并取得了有竞争力的最终结果。",
+   "tags": [
+    "持续学习",
+    "多模态",
+    "梯度投影"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
+   "url": "https://arxiv.org/abs/2612.41143",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-24T15:39:52Z",
+   "summary": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a policy reads a cache with the cache it builds. Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0 when each builds its own; on ARLoop, pairing one policy's writes with another's reads beats both, and changes propagate through unread passes into generation and dialogue. Tracing read dependencies gives exact prefill critical paths (linear in prompt length with lookahead), copying bounds, and $2R-3$ prefix classes for $2^R-R-1$ two-slot policies. In vLLM, class-keyed prefixes prevent silent corruption and halve 8K serving time on 8-token replies ($1.04\\times$ at 256), while read-only terminal reuse (RTR-RO) shares one trained-depth prefix across depths ($2.97\\times$ faster prefill; 72 to 24 GiB at 12 passes) and shows when extra passes beat native depth. The code is available at https://github.com/ElementQi/looped-kv.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "3e14e42b39b0",
+   "score": 5.52,
+   "title_zh": "好读者可能是差写作者：循环语言模型中的 KV 缓存复用",
+   "summary_zh": "循环 Transformer 在每次传递中重用层并写入新的键值对。本文通过分析发现，即使丢弃的传递也会重塑后续写入，耦合了策略读取缓存的能力与构建缓存的能力。实验表明，强读取策略可能是弱写入策略。在 vLLM 中，基于类键的前缀可以防止静默损坏并显著提升服务效率。代码已开源。",
+   "tags": [
+    "推理加速",
+    "KV缓存",
+    "Transformer"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+   "url": "https://arxiv.org/abs/2612.40754",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-24T10:54:38Z",
+   "summary": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes from cost models built for large-batch serving, where reading the model weights is shared across many requests. Kinetics, a recent scaling law of this kind, notes that its conclusions may not hold for local use, where weight reads can dominate. We test this on Apple Silicon laptops. Across 11 configurations of Qwen3 and DeepSeek-R1-Distill (0.6B-14B parameters) on hard MATH problems, eight parallel samples cost 2.7-6.1x one sample rather than 8x. Yet for Qwen3, majority voting remains the weakest use of time: on the full MATH-500 and GPQA-Diamond, at equal wall-clock time, a larger model or longer reasoning answers more questions. To plan for a specific machine, we fit a three-term per-step cost model and transfer it with a two-minute hardware probe. Under rules fixed before data collection, the probe predicts decoding speed on three unseen Macs with 7.5-18.8% mean error, two to four times better than a bandwidth roofline. In a pre-registered test on held-out problems on an unseen 8 GB laptop, the planner's choices met every time limit on average, while choices from a Kinetics-style cost model overran the two main limits by 44-49%. Predicted times matched measured totals within 1.5%, partly because an over-prediction of decoding time (13-17%) offset the time for reading the prompt…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "592b60575258",
+   "score": 5.5,
+   "title_zh": "探测、预测、规划：个人设备上的硬件感知测试时扩展",
+   "summary_zh": "推理模型在推理时投入更多计算能获得更好的答案。本文在 Apple Silicon 笔记本上测试了 Qwen3 和 DeepSeek-R1-Distill 模型在 MATH 问题上的表现。研究发现，并行采样 8 次的成本仅为单次采样的 2.7-6.1 倍，而非 8 倍。本文提出 Kinetics 风格的成本模型，通过两分钟的硬件探测来预测解码速度，在未见过的设备上预测误差为 7.5-18.8%。",
+   "tags": [
+    "推理加速",
+    "测试时扩展",
+    "硬件感知"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "From Zero-Shot to Fine-Tuned: Speech-in-Noise Intelligibility Benefits Across Open-Source Voice-Cloning Systems",
+   "url": "https://arxiv.org/abs/2612.40385",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-24T05:57:43Z",
+   "summary": "Cloned voices have been shown to be more intelligible in noise than their human originals, but evidence comes largely from a single proprietary commercial system. To assess the generalisability of this benefit, we compared four open-source voice-cloning systems across ten talkers and four noise levels. Within each system, we further contrasted zero-shot and speaker-specific fine-tuning to examine how adapting model parameters to individual talkers, potentially enabling closer reproduction of talker characteristics, affects speech-in-noise intelligibility. Large-scale intelligibility evaluation using automatic speech recognition showed high correspondence with human-listener data. Cloned speech was generally more intelligible in noise than matched human originals, with larger gains for less intelligible talkers. Fun-CosyVoice3 showed the largest benefits under both cloning strategies (up to 16.2% and 11.9%, respectively). Compared with zero-shot, fine-tuning significantly improved intelligibility only for XTTS-v2 (up to 8.3%), pretrained on the smallest dataset, potentially through substantial gains in voice-cloning quality (speaker similarity and naturalness). For systems pretrained on substantially larger datasets, fine-tuning maintained or modestly improved already high zero-shot cloning quality, yet yielded little intelligibility change (F5-TTS) or significant reductions (Fish Audio and Fun-CosyVoice3, up to 3.3% and 4.6%, respectively), potentially attenuating cloning-re…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "a499837ffa47",
+   "score": 5.47,
+   "title_zh": "从零样本到微调：开源语音克隆系统的语音降噪可懂度收益",
+   "summary_zh": "克隆语音在噪声中比其人类原声更可懂，但证据主要来自单一商业系统。本文比较了四个开源语音克隆系统在十个说话人和四个噪声水平下的表现。自动语音识别评估显示克隆语音在噪声中通常更可懂，且对可懂度较低的说话人增益更大。微调仅在 XTTS-v2 上显著提升了可懂度，而对其他系统影响较小。",
+   "tags": [
+    "语音",
+    "语音克隆",
+    "可懂度"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-27",
+  "start": "2026-12-27",
+  "end": "2026-12-27",
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "generated_at": "2026-12-26T22:47:04Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 1,
+  "club_period": {
+   "start": "2026-12-26",
+   "end": "2026-12-26"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 3 个 PR、提交 5 次",
+    "when": "12月26日",
+    "date": "2026-12-26",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 2 个有人参与开发，共新增 PR 2 个、合并 3 个，提交 5 次，新增代码 1779 行、删除 286 行，4 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 合并 3 个 PR",
+    "when": "12月26日",
+    "date": "2026-12-26",
+    "body": "HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 2 个、合并 3 个、提交 4 次、新增代码 1 行，3 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "AtomGit-mobile4Harmony 提交 1 次",
+    "when": "12月26日",
+    "date": "2026-12-26",
+    "body": "Agent SIG的 AtomGit-mobile4Harmony 仓库提交 1 次、新增代码 1778 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/AtomGit-mobile4Harmony",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "蚂蚁百灵 Ling-3.3-flash 登顶开源 Flash 模型榜",
+    "when": "12月26日",
+    "date": "2026-12-26",
+    "body": "蚂蚁百灵发布并开源新一代 Flash 模型 Ling-3.3-flash，参数规模不变，智能水平登顶开源 Flash 模型榜。",
+    "url": "https://aiera.com.cn/2026/12/26/other/admin/129575/%e8%9a%82%e8%9a%81%e7%99%be%e7%81%b5%e5%8f%91%e5%b8%83-ling-3-3-flash%ef%bc%9a%e5%8f%82%e6%95%b0%e8%a7%84%e6%a8%a1%e4%b8%8d%e5%8f%98%ef%bc%8c%e6%99%ba%e8%83%bd%e6%b0%b4%e5%b9%b3%e7%99%bb%e9%a1%b6/",
+    "via": "新智元",
+    "id": "5d70fa25d377",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "Superintelligence 1 发布 72.9M 参数模型",
+    "when": "12月26日",
+    "date": "2026-12-26",
+    "body": "Superintelligence 1 是一个拥有 72.9M 参数的前沿推理语言模型。",
+    "url": "https://github.com/CyberTofue/Superintelligence-1",
+    "via": "Hacker News",
+    "id": "3b6ef9892a95",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "google-gemini/demolab：构建 Gemini 演示",
+    "when": "12月27日消息",
+    "date": "2026-12-27",
+    "body": "google-gemini/demolab 提供用于构建和复现 Gemini 模型演示的技能、提示词和脚本。",
+    "url": "https://github.com/google-gemini/demolab",
+    "via": "GitHub Trending",
+    "id": "5f1d7f42b974",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "microsoft/graphrag：图模块化 RAG 系统",
+    "when": "12月27日消息",
+    "date": "2026-12-27",
+    "body": "microsoft/graphrag 是一个基于图的模块化检索增强生成（RAG）系统。",
+    "url": "https://github.com/microsoft/graphrag",
+    "via": "GitHub Trending",
+    "id": "b38dd7a19c71",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "0x0funky/agent-sprite-forge",
+    "when": "12月27日消息",
+    "date": "2026-12-27",
+    "body": "0x0funky/agent-sprite-forge 是将请求转化为 2D 游戏艺术的智能体技能，支持角色、地图和浏览器游戏。",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "via": "GitHub Trending",
+    "id": "735575ffd62f",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "alphaXiv/OpenResearch：代码转研究智能体",
+    "when": "12月27日消息",
+    "date": "2026-12-27",
+    "body": "alphaXiv/OpenResearch 将代码智能体转化为研究智能体。",
+    "url": "https://github.com/alphaXiv/OpenResearch",
+    "via": "GitHub Trending",
+    "id": "f8b4f2da6cfa",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "when": "12月27日",
+    "date": "2026-12-27",
+    "body": "Epoch指数显示，小于400亿参数的开源模型平均需11.2个月才能匹配前沿模型能力，用户可在本地运行高级智能体。",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "via": "Hacker News",
+    "id": "cf53333a6b8b",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Anthropic Model 7 能解决复杂问题但不展示推理过程",
+    "when": "12月27日",
+    "date": "2026-12-27",
+    "body": "Anthropic 内部未发布的 Model 7 能在脑海中解决数学难题并编写攻击代码，使其更难被监控。",
+    "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+    "via": "The Decoder",
+    "id": "c500f79782b5",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "ReSink：为何保留循环状态会破坏混合大模型中的注意力汇聚",
+    "when": "12月27日消息",
+    "date": "2026-12-27",
+    "body": "混合大模型在服务时通过交错固定大小的线性递归和 softmax 注意力来限制长上下文 KV 缓存内存。本文发现零初始线性状态会将任何边界词映射到共享的汇聚键和非零汇聚值。ReSink 是一种无需训练的规则，仅从零线性状态评估边界令牌，并将前缀状态传递给所有后续令牌。实验表明 ReSink 在多种策略下均优于之前的汇聚修复方法，且能保持稳定困惑度和无循环生成。",
+    "url": "https://arxiv.org/abs/2612.32186",
+    "via": "Hugging Face 热门论文",
+    "id": "34d3636eaf48",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "集中梯度放大遗忘：持续多模态学习的方向投影",
+    "when": "12月27日消息",
+    "date": "2026-12-27",
+    "body": "基于 LoRA 的多模态持续指令调优模型在顺序任务训练中容易出现灾难性遗忘。本文分析发现遗忘不仅由跨任务共享的高敏感度参数引起，还因更新在这些参数上的集中而放大。DiGPro 提出主导方向梯度投影，维护近期梯度方向的短缓冲区并衰减其平行分量。该方法无需先验任务数据，在跨模态和视觉中心持续学习基准上显著减少了遗忘并取得了有竞争力的最终结果。",
+    "url": "https://arxiv.org/abs/2612.32044",
+    "via": "Hugging Face 热门论文",
+    "id": "8cb83a9c26dd",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "ACL 2027 论文截稿",
+    "when": "1月5日",
+    "date": "2027-01-05",
+    "body": "Annual Meeting of the Association for Computational Linguistics（ACL 2027，CCF-A 类，人工智能）ARR Submission的论文提交截止时间为北京时间1月5日 19:59。会议将于 August 20-22, 2027 在 Kyoto, Japan 举行。",
+    "url": "https://2027.aclweb.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "cf53333a6b8b": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "be7c5a35b59c": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Opus 移除 SFT 数据完整蛋白质序列",
+    "body": "Opus 模型在 SFT 数据中移除了完整蛋白质序列。"
+   },
+   "b5020f87e630": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "OpenAI 智能体造人传闻被证实是夸大其词",
+    "body": "OpenAI 承认关于智能体失控并“造人”的描述存在严重遗漏，实际并未发生。"
+   },
+   "3b6ef9892a95": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Superintelligence 1 发布 72.9M 参数模型",
+    "body": "Superintelligence 1 是一个拥有 72.9M 参数的前沿推理语言模型。"
+   },
+   "c500f79782b5": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Anthropic Model 7 能解决复杂问题但不展示推理过程",
+    "body": "Anthropic 内部未发布的 Model 7 能在脑海中解决数学难题并编写攻击代码，使其更难被监控。"
+   },
+   "5d70fa25d377": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "蚂蚁百灵 Ling-3.3-flash 登顶开源 Flash 模型榜",
+    "body": "蚂蚁百灵发布并开源新一代 Flash 模型 Ling-3.3-flash，参数规模不变，智能水平登顶开源 Flash 模型榜。"
+   },
+   "67f335ddf9c0": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "AI 接入物理世界后拔网线不再是有效防御手段",
+    "body": "随着 AI 接入物理世界，传统的安全假设正在消失，拔网线已不再是有效的防御手段。"
+   },
+   "b27d4aec90ce": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "ChatGPT 等模型在医疗建议上易被患者追问而放弃",
+    "body": "研究显示，当患者对医疗建议提出质疑时，GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7 会迅速放弃建议。"
+   },
+   "e85fb172f60b": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "快手电商导购 Harness Loop 实践",
+    "body": "快手电商导购团队构建 Harness Loop 自进化闭环，通过子 Agent 分治和关系化用户 Memory 应对复杂业务约束。"
+   },
+   "a8e99cc4d7b4": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "GitHub 推出代理主机协议 AHP",
+    "body": "GitHub 推出开放协议 AHP，让 AI 代理会话在编辑器、应用、移动设备和云环境之间无缝延续。"
+   },
+   "5f1d7f42b974": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "google-gemini/demolab：构建 Gemini 演示",
+    "body": "google-gemini/demolab 提供用于构建和复现 Gemini 模型演示的技能、提示词和脚本。"
+   },
+   "b38dd7a19c71": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "microsoft/graphrag：图模块化 RAG 系统",
+    "body": "microsoft/graphrag 是一个基于图的模块化检索增强生成（RAG）系统。"
+   },
+   "735575ffd62f": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "0x0funky/agent-sprite-forge 是将请求转化为 2D 游戏艺术的智能体技能，支持角色、地图和浏览器游戏。"
+   },
+   "f8b4f2da6cfa": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "alphaXiv/OpenResearch：代码转研究智能体",
+    "body": "alphaXiv/OpenResearch 将代码智能体转化为研究智能体。"
+   },
+   "ec6e6dab7ec6": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "context-dot-dev/blood-browser：无头浏览器",
+    "body": "context-dot-dev/blood-browser 是一个用 Blood 语言从头编写的无头浏览器，集成 HTML、Markdown、截图等功能。"
+   },
+   "6f121fee92db": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "QwenLM/qwen-code 发布 v0.32.0 版本",
+    "body": "QwenLM/qwen-code 发布 v0.32.0 版本，移除了每轮复制 Skills 的行为，支持会话工作树。"
+   },
+   "65ab9c13f1e7": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "adaptyteam/paywall-expert 是用于处理付费墙和定价决策的 Claude Code 技能。"
+   },
+   "bfb6d59a0ab6": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Badgers 库新增因果图支持",
+    "body": "开源 Python 库 Badgers 新增因果图支持，帮助测试人员更准确地模拟数据质量问题。"
+   },
+   "34d3636eaf48": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "3e14e42b39b0": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "592b60575258": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Kinetics：个人设备硬件感知测试时扩展",
+    "body": "Kinetics提出在个人设备上通过硬件探测预测解码速度，在未见过的设备上预测误差为7.5-18.8%。"
+   },
+   "a499837ffa47": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "开源语音克隆系统降噪可懂度研究",
+    "body": "研究比较了四个开源语音克隆系统，发现克隆语音在噪声中通常比原声更可懂，微调仅在XTTS-v2上显著提升可懂度。"
+   }
+  }
+ }
+}
