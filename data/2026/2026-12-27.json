@@ -1136,13 +1136,13 @@
   "start": "2026-12-27",
   "end": "2026-12-27",
   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-  "generated_at": "2026-12-26T22:47:04Z",
+  "generated_at": "2026-12-27T01:02:50Z",
   "models": [
    "glm-4.7-flash"
   ],
   "prompt": "4f7b2f10",
-  "tries": 1,
-  "pending": 1,
+  "tries": 2,
+  "pending": 0,
   "club_period": {
    "start": "2026-12-26",
    "end": "2026-12-26"
@@ -1296,10 +1296,10 @@
    },
    {
     "cat": "papers",
-    "headline": "集中梯度放大遗忘：持续多模态学习的方向投影",
+    "headline": "DiGPro 减少多模态持续学习遗忘",
     "when": "12月27日消息",
     "date": "2026-12-27",
-    "body": "基于 LoRA 的多模态持续指令调优模型在顺序任务训练中容易出现灾难性遗忘。本文分析发现遗忘不仅由跨任务共享的高敏感度参数引起，还因更新在这些参数上的集中而放大。DiGPro 提出主导方向梯度投影，维护近期梯度方向的短缓冲区并衰减其平行分量。该方法无需先验任务数据，在跨模态和视觉中心持续学习基准上显著减少了遗忘并取得了有竞争力的最终结果。",
+    "body": "DiGPro 提出主导方向梯度投影，维护近期梯度方向的短缓冲区并衰减其平行分量，在跨模态和视觉中心持续学习基准上显著减少了遗忘。",
     "url": "https://arxiv.org/abs/2612.32044",
     "via": "Hugging Face 热门论文",
     "id": "8cb83a9c26dd",
@@ -1429,6 +1429,12 @@
     "cat": "papers",
     "headline": "",
     "body": ""
+   },
+   "8cb83a9c26dd": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "DiGPro 减少多模态持续学习遗忘",
+    "body": "DiGPro 提出主导方向梯度投影，维护近期梯度方向的短缓冲区并衰减其平行分量，在跨模态和视觉中心持续学习基准上显著减少了遗忘。"
    },
    "3e14e42b39b0": {
     "v": "4f7b2f10",
