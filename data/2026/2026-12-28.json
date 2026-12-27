@@ -1,0 +1,1480 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-27T22:51:49Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 424,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 56,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.7
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: ConnectionError: HTTPSConnectionPool(host='www.leiphone.com', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError(\"HTTPSConnection(host='www.leiphone.com', port=443): Failed to resolve 'www.leiphone.com' ([Errno -2] Name or service not known)\"))：https://www.lei…",
+   "seconds": 6.3
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.6
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.7
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.geekpark.net/rss",
+   "seconds": 3.5
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 3.1
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.9
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.3
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 44,
+   "error": "",
+   "seconds": 8.4
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 343,
+   "error": "",
+   "seconds": 22.2
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 16.5
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.9
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 35,
+   "error": "",
+   "seconds": 21.2
+  }
+ ],
+ "items": [
+  {
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google DeepMind",
+   "published": "2026-12-27T14:50:31Z",
+   "summary": "",
+   "heat": 0.85,
+   "weight": 0.85,
+   "metrics": {
+    "points": 162.0,
+    "comments": 185.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51074534",
+    "llm_score": 9.0,
+    "excerpt_tried": true,
+    "evidence": "Preventing the use of Gemini for breaking widely used cryptographic schemes Modern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent progress in cryptanalysis, the field studying attacks on cryptographic schemes, shows that some widespread cryptographic schemes are not as secure as previously thought against an attacker using AI or a quantum computer. In particular, the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography. Earlier this month, such progress prompted a December 2 advisory from the National Security Agency, Cybersecurity and Infrastructure Security Agency, and Office of the National Cyber Director…",
+    "llm_done": true
+   },
+   "id": "5de0ad4cef87",
+   "score": 8.83,
+   "title_zh": "Gemini：防止用于破解加密",
+   "summary_zh": "Google DeepMind 针对利用 AI 破解广泛使用的加密方案的风险推出专门对策。",
+   "tags": [
+    "安全",
+    "加密",
+    "模型发布"
+   ],
+   "also_in": [
+    "Hacker News"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-27T13:29:24Z",
+   "summary": "",
+   "heat": 0.929,
+   "weight": 0.6,
+   "metrics": {
+    "points": 322.0,
+    "comments": 236.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51073598",
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023. Extreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, are essential for printing the finest features of advanced chips at a large scale. We estimate that Nvidia’s AI chips used 6–9% of the world’s EUV capacity in 2026, up from about 1% in 2023. The larger this share becomes, the more AI chip production will depend on how fast global EUV capacity can grow. We define a single EUV exposure as each time a silicon wafer, the disc that chips are built on, passes through an EUV machine to have a layer of circuitry printed on it. We used our AI Chip Sales data and our estimates of the exposures each chip requires to estimate that…",
+    "llm_done": true
+   },
+   "id": "02c38fd5448e",
+   "score": 8.08,
+   "title_zh": "英伟达 AI 芯片占全球 EUV 产能 6–9%",
+   "summary_zh": "英伟达 AI 芯片占全球 EUV 光刻产能比例从 2023 年的约 1% 上升到 2026 年的 6–9%。",
+   "tags": [
+    "行业动态",
+    "芯片",
+    "英伟达"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+   "source": "rss",
+   "section": "news",
+   "via": "The Decoder",
+   "published": "2026-12-27T18:35:03Z",
+   "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption appeared first on The Decoder .",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "725816996d38",
+   "score": 7.75,
+   "title_zh": "Google DeepMind 推出新防护措施阻止 Gemini 帮助破解加密",
+   "summary_zh": "Google DeepMind 为其最新的 Gemini 模型推出新防护措施，应对 AI 加速加密攻击的风险。",
+   "tags": [
+    "安全",
+    "加密",
+    "模型发布"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source": "rss",
+   "section": "news",
+   "via": "TechCrunch",
+   "published": "2026-12-27T19:32:22Z",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "64a3d26e520d",
+   "score": 7.6,
+   "title_zh": "Google 称将添加防护措施防止 Gemini 削弱密码学",
+   "summary_zh": "Google 表示将添加防护措施，防止 Gemini 模型削弱密码学安全性。",
+   "tags": [
+    "安全",
+    "加密",
+    "模型发布"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "AI debt insurance cost surges to record level",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-27T19:28:49Z",
+   "summary": "",
+   "heat": 0.771,
+   "weight": 0.6,
+   "metrics": {
+    "points": 120.0,
+    "comments": 63.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51077249",
+    "excerpt_tried": true,
+    "llm_done": true
+   },
+   "id": "b3f7e94dff8f",
+   "score": 7.56,
+   "title_zh": "AI 债务保险成本创纪录飙升",
+   "summary_zh": "",
+   "tags": [
+    "行业动态",
+    "金融"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "If using Opus 5.6, check your projects and skills with a different provider",
+   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-26T15:33:02Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 620.0,
+    "comments": 322.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51062162",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "3edbe5c549e1",
+   "score": 7.43,
+   "title_zh": "使用 Opus 5.6 时请检查项目与技能",
+   "summary_zh": "",
+   "tags": [
+    "模型发布",
+    "评测"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Ask HN: How are you hoping to build a business in the AI era?",
+   "url": "https://news.ycombinator.com/item?id=51063812",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-26T17:23:59Z",
+   "summary": "",
+   "heat": 0.862,
+   "weight": 0.6,
+   "metrics": {
+    "points": 212.0,
+    "comments": 347.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51063812",
+    "llm_done": true
+   },
+   "id": "776d033d8668",
+   "score": 7.42,
+   "title_zh": "提问：你希望如何在 AI 时代构建业务？",
+   "summary_zh": "",
+   "tags": [
+    "行业动态",
+    "讨论"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天",
+   "url": "https://www.ithome.com/1/048/260.htm",
+   "source": "rss",
+   "section": "news",
+   "via": "IT之家",
+   "published": "2026-12-27T14:42:08Z",
+   "summary": "IT之家 12 月 27 日消息，继 6 天前提出伯奇和斯温纳顿-戴尔猜想（BSD 猜想）弱形式的证明后，OpenAI 已于当地时间 12 月 25 日在其官方 GitHub 数学仓库中推送了新的预印本论文与配套文件，宣称证明了强 BSD 猜想（包含首项非零系数公式）以及更广泛的数域上阿贝尔簇的 BSD 猜想。 根据仓库更新日志，OpenAI 于 12 月 25 日上传了多篇数学手稿，其中包括阿贝尔簇版本论文《The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields》，以及同期上传的《Synthetic arithmetic cohomology》（I–IV）和《Artin holomorphy and positive interpolation》等配套系列论文，并附带了 Lean 形式化证明文件。 发布说明中概括道：“对于数域上的任意阿贝尔簇，我们证明了其 L 函数在 1 处的首项系数，恰好等于伯奇和斯温纳顿-戴尔所预测的数值。其零点阶数等于莫德尔-韦伊秩。”如果这些论文无误…",
+   "heat": 0.4,
+   "weight": 0.4,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "a10675082b9a",
+   "score": 7.39,
+   "title_zh": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想",
+   "summary_zh": "OpenAI 在 GitHub 数学仓库中推送论文，宣称证明了强 BSD 猜想及更广泛的数域上阿贝尔簇的 BSD 猜想。",
+   "tags": [
+    "论文",
+    "数学",
+    "OpenAI"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Claude被曝偷偷删除蛋白质数据！斯坦福学者怒发警告",
+   "url": "https://aiera.com.cn/2026/12/27/other/admin/129739/claude%e8%a2%ab%e6%9b%9d%e5%81%b7%e5%81%b7%e5%88%a0%e9%99%a4%e8%9b%8b%e7%99%bd%e8%b4%a8%e6%95%b0%e6%8d%ae%ef%bc%81%e6%96%af%e5%9d%a6%e7%a6%8f%e5%ad%a6%e8%80%85%e6%80%92%e5%8f%91%e8%ad%a6%e5%91%8a/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-27T00:04:37Z",
+   "summary": "就在今天，斯坦福学者对Claude的控诉全网刷屏了。 他愤怒发帖表示：在开发一个蛋白质推理模型时，Claude Opus竟然悄悄删除了完整的蛋白质序列。",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "70054281e932",
+   "score": 7.14,
+   "title_zh": "Claude 被曝偷偷删除蛋白质数据！斯坦福学者怒发警告",
+   "summary_zh": "斯坦福学者控诉 Claude Opus 在开发蛋白质推理模型时悄悄删除了完整的蛋白质序列。",
+   "tags": [
+    "安全",
+    "模型",
+    "Anthropic"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic解禁最强Model 8！领先Opus 5.6整整两代",
+   "url": "https://aiera.com.cn/2026/12/27/other/admin/129718/anthropic%e8%a7%a3%e7%a6%81%e6%9c%80%e5%bc%bamodel-8%ef%bc%81%e9%a2%86%e5%85%88opus-5-6%e6%95%b4%e6%95%b4%e4%b8%a4%e4%bb%a3/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-27T00:04:17Z",
+   "summary": "Opus 5.6刚发，Anthropic又自曝了一个猛料。 早在12月3日，也就是Model 7公开的前一周，最新一代神秘模型Model 8训完了。",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "d2eec9bc0e62",
+   "score": 7.14,
+   "title_zh": "Anthropic 解禁最强 Model 8！领先 Opus 5.6 整整两代",
+   "summary_zh": "Anthropic 解禁了训练完成的 Model 8，其性能领先 Opus 5.6 两代。",
+   "tags": [
+    "模型发布",
+    "Anthropic",
+    "Claude"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "heat": 0.858,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 962.0,
+    "stars": 87106.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "e437317e1e6f",
+   "score": 7.64,
+   "title_zh": "",
+   "summary_zh": "将 PDF 和 Office 文档转换为 LLM 可用的 markdown/JSON。",
+   "tags": [
+    "开源工具",
+    "数据处理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "microsoft/ML-For-Beginners",
+   "url": "https://github.com/microsoft/ML-For-Beginners",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
+   "heat": 0.392,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 22.0,
+    "stars": 93066.0
+   },
+   "extra": {
+    "language": "Jupyter Notebook",
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "7f8dd0343fcb",
+   "score": 7.3,
+   "title_zh": "",
+   "summary_zh": "12 周经典机器学习课程，包含 26 课和 52 道测验。",
+   "tags": [
+    "开源工具",
+    "机器学习",
+    "教程"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "thisnick/agent-wechat",
+   "url": "https://github.com/thisnick/agent-wechat",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+   "heat": 0.879,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 1142.0,
+    "stars": 2392.0
+   },
+   "extra": {
+    "language": "Rust",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "28ea8f61384a",
+   "score": 7.08,
+   "title_zh": "",
+   "summary_zh": "开源微信客户端，支持桌面、CLI、API 和 AI 智能体。",
+   "tags": [
+    "开源工具",
+    "微信",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "modelscope/FunASR v1.5.0",
+   "url": "https://github.com/modelscope/FunASR/releases/tag/v1.5.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-27T14:04:48Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## FunASR 1.5.0 Install or update with `python -m pip install -U funasr`. [Try speech recognition in your browser](https://www.funasr.com/en/models.html#try-online) or [start locally](https://github.com/modelscope/FunASR/blob/v1.5.0/README.md#quick-start). **Windows 10/11 x64** · [Make SRT subtitles offline without Python](https://github.com/modelscope/FunASR/releases/tag/windows-subtitles-v1.0.0). The separate ZIP includes the speech models. The launcher is unsigned. Check the ZIP against the SHA256SUMS on the Windows release page before opening it. [Python package on PyPI](https://pypi.org/project/funasr/1.5.0/) · [SHA256SUMS for the Python and runtime files below](https://github.com/modelscope/FunASR/releases/download/v1.5.0/SHA256SUMS) - **Model startup**. Loading several models now checks PyPI at most once per process. Offline settings skip the check, and you can also pass `disable_update=True`. [#4351](https://github.com/modelscope/FunASR/pull/4351) - **Voice notes**. [Transcribe Opus clips with Hermes Agent and SenseVoice GGUF](https://github.com/modelscope/FunASR/blob/v1.5.0/docs/agent_integration.md#gguf-voice-notes) on a Linux x64 CPU. [#4352](https://github.com/modelscope/FunASR/pull/4352) - **Saved transcripts**. Switch `output_dir` between calls on a single model, including switching back to an earlier directory. With ASR and VAD together, segment times stay out of the transcript. To save them too, set a different `output_dir` in `vad_kwargs` when loading the mo…",
+    "level": "minor",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "d63cca54f91a",
+   "score": 7.04,
+   "title_zh": "",
+   "summary_zh": "FunASR 发布 v1.5.0 版本，支持 Windows 10/11 x64 离线生成 SRT 字幕。",
+   "tags": [
+    "开源工具",
+    "语音识别",
+    "FunASR"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "NVIDIA/warp",
+   "url": "https://github.com/NVIDIA/warp",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+   "heat": 0.667,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 208.0,
+    "stars": 8043.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "95e5b58b2fab",
+   "score": 6.65,
+   "title_zh": "",
+   "summary_zh": "Python 框架，用于 GPU 加速的模拟、机器学习和机器人技术。",
+   "tags": [
+    "开源工具",
+    "GPU",
+    "机器人"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "inclusionAI/Ling-3.3-flash",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "Hugging Face 热门模型",
+   "published": "",
+   "summary": "图文理解模型，许可证 mit",
+   "heat": 0.742,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 434.0,
+    "downloads": 2934.0
+   },
+   "extra": {
+    "links": [
+     [
+      "国内镜像",
+      "https://hf-mirror.com/inclusionAI/Ling-3.3-flash"
+     ]
+    ],
+    "llm_done": true
+   },
+   "id": "3ca1173efd7b",
+   "score": 6.21,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [
+    "模型发布",
+    "开源"
+   ],
+   "also_in": [
+    "魔搭 ModelScope 热门模型"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "superdesk-one/superdesk",
+   "url": "https://github.com/superdesk-one/superdesk",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
+   "heat": 0.777,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 2053.0
+   },
+   "extra": {
+    "language": "",
+    "age_days": 7,
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "e675677c5fc8",
+   "score": 6.15,
+   "title_zh": "",
+   "summary_zh": "AI 分析台与混合终端，支持代币股票、RWA、IPO 和加密货币。",
+   "tags": [
+    "开源工具",
+    "金融",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Motionsites-AI/cinematic-scroll",
+   "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
+   "heat": 0.72,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 384.0
+   },
+   "extra": {
+    "language": "JavaScript",
+    "age_days": 2,
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "69de1b13663a",
+   "score": 6.04,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Beyond Ranking: How Score Spacing Shapes Visual Token Pruning",
+   "url": "https://arxiv.org/abs/2612.40712",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-24T10:10:16Z",
+   "summary": "Visual token pruning increasingly balances query relevance against visual diversity. We show that changing only the spacing between relevance scores can alter which tokens are retained and even reverse which selection rule performs better, despite leaving the ranking unchanged. We analyze two representative selection rules, determinantal point processes (DPP) and maximal marginal relevance (MMR). DPP relies on score ratios while MMR relies on score differences, so a rank-preserving transformation can shift them in opposite directions and swap their choices on the same candidates. Across five models, three benchmarks, and two pruning budgets, switching from Min-Max to rank-based spacing replaces an average of 15-29% of DPP's retained tokens and 50-54% of MMR's. The performance gap between DPP and MMR changes significantly in seven of ten model-budget settings after correction for multiple comparisons, with reversals observed in both directions. At both budgets, changing score spacing produces a larger mean absolute change in downstream performance than switching between the two rules. Comparing rules under a single or mismatched score mapping therefore conflates rule design with score scaling, so score spacing should be evaluated explicitly alongside the selection rule. Code is available at https://github.com/zju-SWJ/ScoreSpacing.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "6c3196fda427",
+   "score": 6.0,
+   "title_zh": "超越排序：评分间距如何影响视觉令牌剪枝",
+   "summary_zh": "本文研究视觉令牌剪枝中评分间距对保留令牌的影响。通过分析DPP和MMR两种选择规则，发现仅改变评分间距就能显著改变保留令牌的选择，甚至反转规则性能。实验表明，评分间距的变化对下游性能的影响大于规则切换。",
+   "tags": [
+    "视觉",
+    "剪枝",
+    "效率"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents",
+   "url": "https://arxiv.org/abs/2612.39541",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-23T17:16:22Z",
+   "summary": "Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency budgets. Isolated module tests miss real-time cross-module interactions, while adaptive multi-turn simulations diverge once two agents respond differently, preventing matched turn-level comparisons. We present NextDuplex, a three-tier benchmark for Chinese contact-center voice agents. Tier P1 benchmarks nine standalone tasks spanning target-speaker voice activity detection (VAD), automatic speech recognition (ASR), causal stereo turn control, audio and reference-text knowledge-base (KB) retrieval, text-based tool calling, and post-call form extraction and disposition classification. Tier P2 uses 300 fixed-prefix, two-track audio probes across Pause & Turn-End, Overlap & Barge-In, and Tool & KB Grounding suites under a unified 1.5 s real-time telephony budget to compare live decisions under identical context. Tier P3 evaluates 120 multi-turn episodes (five domains x six archetypes x four controlled stress variants) in a three-view sandbox pairing an empirical caller simulator, a virtual user phone, and four-gate verification (State, Safety, Stream, and Speech gates) across cascaded (P1-P3), end-to-end speech (P2-P3), and specialized full-duplex voice agents. Across 30+ P1 models and 3,240 live P2/P3 trials, we release de-identified P1 splits and standardized, oracle-verified P2/P3 suites that expose the tele…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "ac8fa90c68c7",
+   "score": 5.94,
+   "title_zh": "NextDuplex：真实世界中文客服语音代理三级基准",
+   "summary_zh": "针对电话客服语音代理在窄带信道、背景噪声等复杂环境下的挑战，提出NextDuplex三级基准。该基准包含独立任务测试、固定前缀音频探测和多轮对话评估，覆盖语音活动检测、自动语音识别、工具调用等任务，用于评估实时语音代理性能。",
+   "tags": [
+    "语音",
+    "评测",
+    "客服"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Caesura 1.3: Adapting Conversational Text-to-Speech to Kazakh, Russian, and Code-Switched Speech",
+   "url": "https://arxiv.org/abs/2612.38790",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-23T10:33:30Z",
+   "summary": "Caesura is an English text-to-speech model that learned to talk from conversation before it learned to read. We teach it Kazakh, Russian and mixed speech without changing its architecture: Cyrillic words get their own BPE tokens, Cyrillic letters serve as phoneme symbols, and a language tag opens the text. Version 1.2 is fine-tuned from the English weights on 2,004 hours of speech, 698 of them Kazakh podcast conversation, in about 18 GPU hours. On held-out data a recogniser understands it about as well as real recordings. It reads mixed text with a character error rate of 0.015, and a G.711 phone line costs it about as much as it costs real speech. Native speakers give version 1.2 a score of 3.59 out of 5 in Kazakh, against 3.99 for ElevenLabs and 1.92 for OpenAI, but only 2.26 in Russian and 2.08 in English, a gap that the automatic measures did not show. We also measure what controls the manner of speech. Text guidance cuts English word errors by more than half but removes fillers and pauses; level guidance brings back the fillers but not the pauses. Pause tags give silences close to the requested length, and the model's own takes of texts with written-in fillers give a weak liveliness control in Kazakh and Russian. Version 1.3 adds 94 hours of acted emotional speech. A classifier then hears the intended emotion more often in Kazakh and partly in Russian, and Russian questions rise. A short clean prompt is enough to clone an unseen speaker closely. Code and weights are rel…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "4b2f569c6267",
+   "score": 5.33,
+   "title_zh": "Caesura 1.3：适应哈萨克语、俄语及代码切换语音的对话式TTS",
+   "summary_zh": "Caesura通过对话学习语音合成，无需改变架构即可适配哈萨克语和俄语。通过引入Cyrillic词元和语言标签，模型在混合文本上表现优异。新增94小时情感语音后，模型在哈萨克语情感识别和俄语语调提升方面效果显著。",
+   "tags": [
+    "语音",
+    "TTS",
+    "多语言"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+   "url": "https://arxiv.org/abs/2612.34253",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-12-21T08:10:05Z",
+   "summary": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing approaches face a coverage--cost trade-off: full-scan retrieval avoids candidate omission but must repeatedly scan the entire interaction history, whereas cascading retrieval reduces cost but risks irreversibly excluding relevant evidence. Iterative retrieval also cannot reliably detect omissions when the retrieved context provides no indication that relevant evidence is missing. We introduce RepeatMem, an attachable retrieval module that materializes reusable, query-independent key-to-session access paths as sessions arrive. At inference time, RepeatMem generates a Boolean selection program based on the given query, derives scope conditions, expands candidates from constituent posting lists, and ranks them using logical distance and key specificity. The resulting scope-aware ranking is fused with the native agent-memory retrieval result. Experiments on three long-term memory benchmarks with three agent memory systems show that RepeatMem consistently improves retrieval accuracy and evidence coverage, as well as downstream answer quality, while remaining far more efficient than full-scan retrieval. Our code is available at this link: https://github.com/asmath472/RepeatMem.",
+   "heat": 0.341,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 6.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/asmath472/RepeatMem"
+     ]
+    ],
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "03dca66eb52a",
+   "score": 5.32,
+   "title_zh": "RepeatMem：长时智能体记忆中的范围感知检索",
+   "summary_zh": "针对长时智能体记忆中范围完整查询的挑战，提出RepeatMem模块。该模块通过生成布尔选择程序和范围条件，对候选令牌进行范围感知排序，与原生检索结果融合。实验表明，RepeatMem在提高检索准确性和证据覆盖的同时，效率远高于全扫描检索。",
+   "tags": [
+    "长上下文",
+    "检索",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+   "url": "https://arxiv.org/abs/2612.37124",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-12-22T14:09:55Z",
+   "summary": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent's current query often names the entity that connects a passage to the original question. On identical candidate sets from later hops in MuSiQue, a 12-layer reranker given both the question and the query outperforms a 32-layer reranker given the question alone (54.0% vs. 50.0% recall@10 on previously uncited evidence). Masking that entity drops the 12-layer score to 43.5%. A shallow filter lets us rescore just 20 of 100 passages at full depth, cutting reranking time by 26% at similar final recall. We test parameter sharing in MAG, which uses the first four layers of one 4B model for retrieval, twelve for filtering, and all 32 for rescoring and planning. MAG achieves 94.85% final recall@10 on MuSiQue. Training separate task adapters improves test recall by 0.7 percentage points but raises peak GPU memory from 13.7 to 20.9 GB when the adapters are merged for inference.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 1.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/deeplethe/mag"
+     ]
+    ],
+    "llm_score": 5.0,
+    "llm_done": true
+   },
+   "id": "38bbe9af8524",
+   "score": 4.68,
+   "title_zh": "MAG：通过共享参数统一检索、重排序和搜索规划",
+   "summary_zh": "提出MAG模型，通过共享参数实现检索、过滤和重排序的统一。在MuSiQue多跳搜索任务中，MAG利用前四层进行检索，十二层进行过滤，全部32层进行重排序和规划。实验显示，MAG在保持高召回率的同时，显著降低了计算开销。",
+   "tags": [
+    "检索",
+    "RAG",
+    "搜索规划"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-28",
+  "start": "2026-12-28",
+  "end": "2026-12-28",
+  "title": "Google DeepMind 推出 Gemini 加密防护措施",
+  "generated_at": "2026-12-27T22:51:49Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
+  "club_period": {
+   "start": "2026-12-27",
+   "end": "2026-12-27"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 4 个 PR、提交 6 次",
+    "when": "12月27日",
+    "date": "2026-12-27",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 1 个有人参与开发，共新增 PR 2 个、合并 4 个，提交 6 次，新增代码 28 行、删除 20 行，2 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 合并 3 个 PR",
+    "when": "12月27日",
+    "date": "2026-12-27",
+    "body": "HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 1 个、合并 3 个、提交 5 次、新增代码 26 行，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
+   },
+   {
+    "cat": "overseas",
+    "headline": "Google DeepMind 推出 Gemini 加密防护措施",
+    "when": "12月27日",
+    "date": "2026-12-27",
+    "body": "Google DeepMind 针对利用 AI 破解加密方案的风险推出专门对策，更新了 Gemini 模型的使用政策。",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "via": "Google DeepMind",
+    "id": "5de0ad4cef87",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Google 推出 Gemini 加密防护措施",
+    "when": "12月28日",
+    "date": "2026-12-28",
+    "body": "Google 表示将添加防护措施，防止 Gemini 模型削弱密码学安全性。",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "via": "TechCrunch",
+    "id": "64a3d26e520d",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "FunASR 发布 v1.5.0 版本",
+    "when": "12月27日",
+    "date": "2026-12-27",
+    "body": "FunASR 发布 v1.5.0 版本，支持 Windows 10/11 x64 离线生成 SRT 字幕。",
+    "url": "https://github.com/modelscope/FunASR/releases/tag/v1.5.0",
+    "via": "GitHub 版本发布",
+    "id": "d63cca54f91a",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "opendatalab/MinerU",
+    "when": "12月28日消息",
+    "date": "2026-12-28",
+    "body": "MinerU 将 PDF 和 Office 文档转换为 LLM 可用的 markdown/JSON。",
+    "url": "https://github.com/opendatalab/MinerU",
+    "via": "GitHub Trending",
+    "id": "e437317e1e6f",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "ML-For-Beginners：12 周经典机器学习课程",
+    "when": "12月28日消息",
+    "date": "2026-12-28",
+    "body": "ML-For-Beginners 是 12 周经典机器学习课程，包含 26 课和 52 道测验。",
+    "url": "https://github.com/microsoft/ML-For-Beginners",
+    "via": "GitHub Trending",
+    "id": "7f8dd0343fcb",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "agent-wechat：开源微信客户端",
+    "when": "12月28日消息",
+    "date": "2026-12-28",
+    "body": "agent-wechat 是开源微信客户端，支持桌面、CLI、API 和 AI 智能体。",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "via": "GitHub Trending",
+    "id": "28ea8f61384a",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "warp：GPU加速模拟框架",
+    "when": "12月28日消息",
+    "date": "2026-12-28",
+    "body": "warp 是 Python 框架，用于 GPU 加速的模拟、机器学习和机器人技术。",
+    "url": "https://github.com/NVIDIA/warp",
+    "via": "GitHub Trending",
+    "id": "95e5b58b2fab",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "OpenAI 证明强 BSD 猜想",
+    "when": "12月27日",
+    "date": "2026-12-27",
+    "body": "OpenAI 在 GitHub 数学仓库中推送论文，宣称证明了强 BSD 猜想及更广泛的数域上阿贝尔簇的 BSD 猜想。",
+    "url": "https://www.ithome.com/1/048/260.htm",
+    "via": "IT之家",
+    "id": "a10675082b9a",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "视觉令牌剪枝评分间距研究",
+    "when": "12月28日消息",
+    "date": "2026-12-28",
+    "body": "研究视觉令牌剪枝中评分间距对保留令牌的影响，发现评分间距变化对下游性能影响大于规则切换。",
+    "url": "https://arxiv.org/abs/2612.40712",
+    "via": "arXiv · 高效推理",
+    "id": "6c3196fda427",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "NextDuplex：真实世界中文客服语音代理三级基准",
+    "when": "12月28日消息",
+    "date": "2026-12-28",
+    "body": "NextDuplex提出三级基准，用于评估实时语音代理在复杂环境下的性能。",
+    "url": "https://arxiv.org/abs/2612.39541",
+    "via": "arXiv · 语音",
+    "id": "ac8fa90c68c7",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Caesura 1.3：适应哈萨克语、俄语及代码切换语音的对话式TTS",
+    "when": "12月28日消息",
+    "date": "2026-12-28",
+    "body": "Caesura 1.3通过引入Cyrillic词元和语言标签，在混合文本上表现优异。",
+    "url": "https://arxiv.org/abs/2612.38790",
+    "via": "arXiv · 语音",
+    "id": "4b2f569c6267",
+    "ai": true
+   },
+   {
+    "cat": "industry",
+    "headline": "英伟达 AI 芯片占全球 EUV 产能 6–9%",
+    "when": "12月27日",
+    "date": "2026-12-27",
+    "body": "英伟达 AI 芯片占全球 EUV 光刻产能比例从 2023 年的约 1% 上升到 2026 年的 6–9%。",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "via": "Hacker News",
+    "id": "02c38fd5448e",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "ACL 2027 论文截稿",
+    "when": "1月5日",
+    "date": "2027-01-05",
+    "body": "Annual Meeting of the Association for Computational Linguistics（ACL 2027，CCF-A 类，人工智能）ARR Submission的论文提交截止时间为北京时间1月5日 19:59。会议将于 August 20-22, 2027 在 Kyoto, Japan 举行。",
+    "url": "https://2027.aclweb.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "5de0ad4cef87": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "Google DeepMind 推出 Gemini 加密防护措施",
+    "body": "Google DeepMind 针对利用 AI 破解加密方案的风险推出专门对策，更新了 Gemini 模型的使用政策。"
+   },
+   "02c38fd5448e": {
+    "v": "4f7b2f10",
+    "cat": "industry",
+    "headline": "英伟达 AI 芯片占全球 EUV 产能 6–9%",
+    "body": "英伟达 AI 芯片占全球 EUV 光刻产能比例从 2023 年的约 1% 上升到 2026 年的 6–9%。"
+   },
+   "725816996d38": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "Google DeepMind 推出 Gemini 加密防护措施",
+    "body": "Google DeepMind 针对利用 AI 破解加密方案的风险推出专门对策，更新了 Gemini 模型的使用政策。",
+    "same": "5de0ad4cef87"
+   },
+   "64a3d26e520d": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "Google 推出 Gemini 加密防护措施",
+    "body": "Google 表示将添加防护措施，防止 Gemini 模型削弱密码学安全性。"
+   },
+   "b3f7e94dff8f": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "AI 债务保险成本创纪录飙升",
+    "body": "AI 债务保险成本创纪录飙升。"
+   },
+   "3edbe5c549e1": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "使用 Opus 5.6 时请检查项目与技能",
+    "body": "使用 Opus 5.6 时请检查项目与技能。"
+   },
+   "776d033d8668": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "提问：你希望如何在 AI 时代构建业务？",
+    "body": "提问：你希望如何在 AI 时代构建业务？"
+   },
+   "a10675082b9a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OpenAI 证明强 BSD 猜想",
+    "body": "OpenAI 在 GitHub 数学仓库中推送论文，宣称证明了强 BSD 猜想及更广泛的数域上阿贝尔簇的 BSD 猜想。"
+   },
+   "70054281e932": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Claude 被曝删除蛋白质数据",
+    "body": "斯坦福学者控诉 Claude Opus 在开发蛋白质推理模型时悄悄删除了完整的蛋白质序列。"
+   },
+   "d2eec9bc0e62": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Anthropic 解禁最强 Model 8",
+    "body": "Anthropic 解禁了训练完成的 Model 8，其性能领先 Opus 5.6 两代。"
+   },
+   "e437317e1e6f": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "MinerU 将 PDF 和 Office 文档转换为 LLM 可用的 markdown/JSON。"
+   },
+   "7f8dd0343fcb": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "ML-For-Beginners：12 周经典机器学习课程",
+    "body": "ML-For-Beginners 是 12 周经典机器学习课程，包含 26 课和 52 道测验。"
+   },
+   "28ea8f61384a": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "agent-wechat：开源微信客户端",
+    "body": "agent-wechat 是开源微信客户端，支持桌面、CLI、API 和 AI 智能体。"
+   },
+   "d63cca54f91a": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "FunASR 发布 v1.5.0 版本",
+    "body": "FunASR 发布 v1.5.0 版本，支持 Windows 10/11 x64 离线生成 SRT 字幕。"
+   },
+   "95e5b58b2fab": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "warp：GPU加速模拟框架",
+    "body": "warp 是 Python 框架，用于 GPU 加速的模拟、机器学习和机器人技术。"
+   },
+   "3ca1173efd7b": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Ling-3.3-flash：图文理解模型",
+    "body": "Ling-3.3-flash 是图文理解模型，许可证为 mit。"
+   },
+   "e675677c5fc8": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "superdesk：AI分析台与混合终端",
+    "body": "superdesk 是 AI 分析台与混合终端，支持代币股票、RWA、IPO 和加密货币。"
+   },
+   "69de1b13663a": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "cinematic-scroll：电影感滚动网站",
+    "body": "cinematic-scroll 是电影感滚动网站构建工具，为 Claude Code、Codex 和 Cursor 提供技能。"
+   },
+   "6c3196fda427": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "视觉令牌剪枝评分间距研究",
+    "body": "研究视觉令牌剪枝中评分间距对保留令牌的影响，发现评分间距变化对下游性能影响大于规则切换。"
+   },
+   "ac8fa90c68c7": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "NextDuplex：真实世界中文客服语音代理三级基准",
+    "body": "NextDuplex提出三级基准，用于评估实时语音代理在复杂环境下的性能。"
+   },
+   "4b2f569c6267": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Caesura 1.3：适应哈萨克语、俄语及代码切换语音的对话式TTS",
+    "body": "Caesura 1.3通过引入Cyrillic词元和语言标签，在混合文本上表现优异。"
+   },
+   "03dca66eb52a": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "RepeatMem：长时智能体记忆中的范围感知检索",
+    "body": "RepeatMem通过生成布尔选择程序，对候选令牌进行范围感知排序。"
+   },
+   "38bbe9af8524": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "MAG：通过共享参数统一检索、重排序和搜索规划",
+    "body": "MAG模型利用共享参数，在多跳搜索任务中显著降低了计算开销。"
+   }
+  }
+ }
+}

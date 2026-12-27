@@ -12,53 +12,59 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.27（周日）
+## 每日快讯 · 12.28（周一）
 
-> 今日 AI 与开源要闻 **13** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-27-kuaixun.md) · [公众号排版版](daily/2026/2026-12-27-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-27.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **14** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-28-kuaixun.md) · [公众号排版版](daily/2026/2026-12-28-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-28.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月27日 周日
-今日 AI 与开源要闻 13 条，3 分钟速读
+【每日科技快讯】12月28日 周一
+今日 AI 与开源要闻 14 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 3 个 PR、提交 5 次
+1. 开放原子开源俱乐部合并 4 个 PR、提交 6 次
 2. OpenAtomClub 合并 3 个 PR
-3. AtomGit-mobile4Harmony 提交 1 次
 
-【国内动态】
-4. 蚂蚁百灵 Ling-3.3-flash 登顶开源 Flash 模型榜
-→ 蚂蚁百灵发布并开源新一代 Flash 模型 Ling-3.3-flash，参数规模不变，智能水平登顶开源 Flash 模型榜。
+【海外动态】
+3. Google DeepMind 推出 Gemini 加密防护措施
+→ Google DeepMind 针对利用 AI 破解加密方案的风险推出专门对策，更新了 Gemini 模型的使用政策。
+4. Google 推出 Gemini 加密防护措施
+→ Google 表示将添加防护措施，防止 Gemini 模型削弱密码学安全性。
 
 【开源项目】
-5. Superintelligence 1 发布 72.9M 参数模型
-→ Superintelligence 1 是一个拥有 72.9M 参数的前沿推理语言模型。
-6. google-gemini/demolab：构建 Gemini 演示
-→ google-gemini/demolab 提供用于构建和复现 Gemini 模型演示的技能、提示词和脚本。
-7. microsoft/graphrag：图模块化 RAG 系统
-→ microsoft/graphrag 是一个基于图的模块化检索增强生成（RAG）系统。
-8. 0x0funky/agent-sprite-forge
-→ 0x0funky/agent-sprite-forge 是将请求转化为 2D 游戏艺术的智能体技能，支持角色、地图和浏览器游戏。
-9. alphaXiv/OpenResearch：代码转研究智能体
-→ alphaXiv/OpenResearch 将代码智能体转化为研究智能体。
+5. FunASR 发布 v1.5.0 版本
+→ FunASR 发布 v1.5.0 版本，支持 Windows 10/11 x64 离线生成 SRT 字幕。
+6. opendatalab/MinerU
+→ MinerU 将 PDF 和 Office 文档转换为 LLM 可用的 markdown/JSON。
+7. ML-For-Beginners：12 周经典机器学习课程
+→ ML-For-Beginners 是 12 周经典机器学习课程，包含 26 课和 52 道测验。
+8. agent-wechat：开源微信客户端
+→ agent-wechat 是开源微信客户端，支持桌面、CLI、API 和 AI 智能体。
+9. warp：GPU加速模拟框架
+→ warp 是 Python 框架，用于 GPU 加速的模拟、机器学习和机器人技术。
 
 【学术前沿】
-10. Frontier AI arrives in laptop-sized open models approximately 11 months later
-→ Epoch指数显示，小于400亿参数的开源模型平均需11.2个月才能匹配前沿模型能力，用户可在本地运行高级智能体。
-11. Anthropic Model 7 能解决复杂问题但不展示推理过程
-→ Anthropic 内部未发布的 Model 7 能在脑海中解决数学难题并编写攻击代码，使其更难被监控。
-12. ReSink：为何保留循环状态会破坏混合大模型中的注意力汇聚
-→ 混合大模型在服务时通过交错固定大小的线性递归和 softmax 注意力来限制长上下文 KV 缓存内存。本文发现零初始线性状态会将任何边界词映射到共享的汇聚键和非零汇聚值。ReSink 是一种无需训练的规则，仅从零线性状态评估边界令牌，并将前缀状态传递给所有后续令牌。实验表明 ReSink 在多种策略下均优于之前的汇聚修复方法，且能保持稳定困惑度和无循环生成。
-13. DiGPro 减少多模态持续学习遗忘
-→ DiGPro 提出主导方向梯度投影，维护近期梯度方向的短缓冲区并衰减其平行分量，在跨模态和视觉中心持续学习基准上显著减少了遗忘。
+10. OpenAI 证明强 BSD 猜想
+→ OpenAI 在 GitHub 数学仓库中推送论文，宣称证明了强 BSD 猜想及更广泛的数域上阿贝尔簇的 BSD 猜想。
+11. 视觉令牌剪枝评分间距研究
+→ 研究视觉令牌剪枝中评分间距对保留令牌的影响，发现评分间距变化对下游性能影响大于规则切换。
+12. NextDuplex：真实世界中文客服语音代理三级基准
+→ NextDuplex提出三级基准，用于评估实时语音代理在复杂环境下的性能。
+13. Caesura 1.3：适应哈萨克语、俄语及代码切换语音的对话式TTS
+→ Caesura 1.3通过引入Cyrillic词元和语言标签，在混合文本上表现优异。
+
+【产业纵横】
+14. 英伟达 AI 芯片占全球 EUV 产能 6–9%
+→ 英伟达 AI 芯片占全球 EUV 光刻产能比例从 2023 年的约 1% 上升到 2026 年的 6–9%。
 
 【活动预告】
 · 1月5日 ACL 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-27-kuaixun.md
+上周快讯（12.21–12.27）已出：https://github.com/game-life04/weekly-tech-agent/blob/main/weekly/2026-W52.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-28-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -68,80 +74,91 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 3 个 PR、提交 5 次**<br>12月26日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 2 个有人参与开发，共新增 PR 2 个、合并 3 个，提交 5 次，新增代码 1779 行、删除 286 行，4 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 4 个 PR、提交 6 次**<br>12月27日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 1 个有人参与开发，共新增 PR 2 个、合并 4 个，提交 6 次，新增代码 28 行、删除 20 行，2 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**OpenAtomClub 合并 3 个 PR**<br>12月26日，HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 2 个、合并 3 个、提交 4 次、新增代码 1 行，3 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
+**OpenAtomClub 合并 3 个 PR**<br>12月27日，HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 1 个、合并 3 个、提交 5 次、新增代码 26 行，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
 
-**AtomGit-mobile4Harmony 提交 1 次**<br>12月26日，Agent SIG的 AtomGit-mobile4Harmony 仓库提交 1 次、新增代码 1778 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/AtomGit-mobile4Harmony)）</sub>
+#### 海外动态
 
-#### 国内动态
+**Google DeepMind 推出 Gemini 加密防护措施**<br>12月27日，Google DeepMind 针对利用 AI 破解加密方案的风险推出专门对策，更新了 Gemini 模型的使用政策。<br><sub>（来源：[Google DeepMind](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)）</sub>
 
-**蚂蚁百灵 Ling-3.3-flash 登顶开源 Flash 模型榜**<br>12月26日，蚂蚁百灵发布并开源新一代 Flash 模型 Ling-3.3-flash，参数规模不变，智能水平登顶开源 Flash 模型榜。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/12/26/other/admin/129575/%e8%9a%82%e8%9a%81%e7%99%be%e7%81%b5%e5%8f%91%e5%b8%83-ling-3-3-flash%ef%bc%9a%e5%8f%82%e6%95%b0%e8%a7%84%e6%a8%a1%e4%b8%8d%e5%8f%98%ef%bc%8c%e6%99%ba%e8%83%bd%e6%b0%b4%e5%b9%b3%e7%99%bb%e9%a1%b6/)）</sub>
+**Google 推出 Gemini 加密防护措施**<br>12月28日，Google 表示将添加防护措施，防止 Gemini 模型削弱密码学安全性。<br><sub>（来源：[TechCrunch](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)）</sub>
 
 #### 开源项目
 
-**Superintelligence 1 发布 72.9M 参数模型**<br>12月26日，Superintelligence 1 是一个拥有 72.9M 参数的前沿推理语言模型。<br><sub>（来源：[Hacker News](https://github.com/CyberTofue/Superintelligence-1)）</sub>
+**FunASR 发布 v1.5.0 版本**<br>12月27日，FunASR 发布 v1.5.0 版本，支持 Windows 10/11 x64 离线生成 SRT 字幕。<br><sub>（来源：[GitHub 版本发布](https://github.com/modelscope/FunASR/releases/tag/v1.5.0)）</sub>
 
-**google-gemini/demolab：构建 Gemini 演示**<br>12月27日消息，google-gemini/demolab 提供用于构建和复现 Gemini 模型演示的技能、提示词和脚本。<br><sub>（来源：[GitHub Trending](https://github.com/google-gemini/demolab)）</sub>
+**opendatalab/MinerU**<br>12月28日消息，MinerU 将 PDF 和 Office 文档转换为 LLM 可用的 markdown/JSON。<br><sub>（来源：[GitHub Trending](https://github.com/opendatalab/MinerU)）</sub>
 
-**microsoft/graphrag：图模块化 RAG 系统**<br>12月27日消息，microsoft/graphrag 是一个基于图的模块化检索增强生成（RAG）系统。<br><sub>（来源：[GitHub Trending](https://github.com/microsoft/graphrag)）</sub>
+**ML-For-Beginners：12 周经典机器学习课程**<br>12月28日消息，ML-For-Beginners 是 12 周经典机器学习课程，包含 26 课和 52 道测验。<br><sub>（来源：[GitHub Trending](https://github.com/microsoft/ML-For-Beginners)）</sub>
 
-**0x0funky/agent-sprite-forge**<br>12月27日消息，0x0funky/agent-sprite-forge 是将请求转化为 2D 游戏艺术的智能体技能，支持角色、地图和浏览器游戏。<br><sub>（来源：[GitHub Trending](https://github.com/0x0funky/agent-sprite-forge)）</sub>
+**agent-wechat：开源微信客户端**<br>12月28日消息，agent-wechat 是开源微信客户端，支持桌面、CLI、API 和 AI 智能体。<br><sub>（来源：[GitHub Trending](https://github.com/thisnick/agent-wechat)）</sub>
 
-**alphaXiv/OpenResearch：代码转研究智能体**<br>12月27日消息，alphaXiv/OpenResearch 将代码智能体转化为研究智能体。<br><sub>（来源：[GitHub Trending](https://github.com/alphaXiv/OpenResearch)）</sub>
+**warp：GPU加速模拟框架**<br>12月28日消息，warp 是 Python 框架，用于 GPU 加速的模拟、机器学习和机器人技术。<br><sub>（来源：[GitHub Trending](https://github.com/NVIDIA/warp)）</sub>
 
 #### 学术前沿
 
-**Frontier AI arrives in laptop-sized open models approximately 11 months later**<br>12月27日，Epoch指数显示，小于400亿参数的开源模型平均需11.2个月才能匹配前沿模型能力，用户可在本地运行高级智能体。<br><sub>（来源：[Hacker News](https://epoch.ai/data-insights/laptop-open-models-eci-gap)）</sub>
+**OpenAI 证明强 BSD 猜想**<br>12月27日，OpenAI 在 GitHub 数学仓库中推送论文，宣称证明了强 BSD 猜想及更广泛的数域上阿贝尔簇的 BSD 猜想。<br><sub>（来源：[IT之家](https://www.ithome.com/1/048/260.htm)）</sub>
 
-**Anthropic Model 7 能解决复杂问题但不展示推理过程**<br>12月27日，Anthropic 内部未发布的 Model 7 能在脑海中解决数学难题并编写攻击代码，使其更难被监控。<br><sub>（来源：[The Decoder](https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/)）</sub>
+**视觉令牌剪枝评分间距研究**<br>12月28日消息，研究视觉令牌剪枝中评分间距对保留令牌的影响，发现评分间距变化对下游性能影响大于规则切换。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.40712)）</sub>
 
-**ReSink：为何保留循环状态会破坏混合大模型中的注意力汇聚**<br>12月27日消息，混合大模型在服务时通过交错固定大小的线性递归和 softmax 注意力来限制长上下文 KV 缓存内存。本文发现零初始线性状态会将任何边界词映射到共享的汇聚键和非零汇聚值。ReSink 是一种无需训练的规则，仅从零线性状态评估边界令牌，并将前缀状态传递给所有后续令牌。实验表明 ReSink 在多种策略下均优于之前的汇聚修复方法，且能保持稳定困惑度和无循环生成。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.32186)）</sub>
+**NextDuplex：真实世界中文客服语音代理三级基准**<br>12月28日消息，NextDuplex提出三级基准，用于评估实时语音代理在复杂环境下的性能。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.39541)）</sub>
 
-**DiGPro 减少多模态持续学习遗忘**<br>12月27日消息，DiGPro 提出主导方向梯度投影，维护近期梯度方向的短缓冲区并衰减其平行分量，在跨模态和视觉中心持续学习基准上显著减少了遗忘。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.32044)）</sub>
+**Caesura 1.3：适应哈萨克语、俄语及代码切换语音的对话式TTS**<br>12月28日消息，Caesura 1.3通过引入Cyrillic词元和语言标签，在混合文本上表现优异。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.38790)）</sub>
+
+#### 产业纵横
+
+**英伟达 AI 芯片占全球 EUV 产能 6–9%**<br>12月27日，英伟达 AI 芯片占全球 EUV 光刻产能比例从 2023 年的约 1% 上升到 2026 年的 6–9%。<br><sub>（来源：[Hacker News](https://epoch.ai/data-insights/nvidia-euv-capacity-share)）</sub>
 
 ### 活动预告
 
 **ACL 2027 论文截稿**<br>1月5日，Annual Meeting of the Association for Computational Linguistics（ACL 2027，CCF-A 类，人工智能）ARR Submission的论文提交截止时间为北京时间1月5日 19:59。会议将于 August 20-22, 2027 在 Kyoto, Japan 举行。<br><sub>（来源：[会议官网](https://2027.aclweb.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月26日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-27 09:02（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月27日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-28 06:51（北京时间）自动生成。</sub>
 
-## 每周快讯 第 10 期 · 12.14–12.20
+## 每周快讯 第 11 期 · 12.21–12.27
 
-> 本期头条：最强AI在CT报告生成上表现不佳<br>
-> 上周 AI 与开源要闻 **19** 条，5 分钟速读。<br>
-> [阅读全文](weekly/2026-W51.md) · [公众号排版版](weekly/2026-W51.html) · [往期快讯](weekly/README.md)
+> 本期头条：Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6<br>
+> 上周 AI 与开源要闻 **24** 条，5 分钟速读。<br>
+> [阅读全文](weekly/2026-W52.md) · [公众号排版版](weekly/2026-W52.html) · [往期快讯](weekly/README.md)
 
 **俱乐部动态**<br>
-✨ [开放原子开源俱乐部一周合并 61 个 PR、提交 97 次](https://osd.openatom.club/)<br>
-✨ [Open-Source-Dashboard 一周合并 14 个 PR](https://github.com/hust-open-atom-club/Open-Source-Dashboard)<br>
-✨ [OpenAtomClub 一周合并 13 个 PR](https://github.com/hust-open-atom-club/OpenAtomClub)<br>
-✨ [pwn.hust.college 一周合并 8 个 PR](https://github.com/hust-open-atom-club/pwn.hust.college)
+✨ [开放原子开源俱乐部一周合并 27 个 PR、提交 39 次](https://osd.openatom.club/)<br>
+✨ [OpenAtomClub 一周合并 10 个 PR](https://github.com/hust-open-atom-club/OpenAtomClub)<br>
+✨ [homebrew-tap 一周合并 5 个 PR](https://github.com/hust-open-atom-club/homebrew-tap)<br>
+✨ [pwnhustcollege\_skill 一周合并 4 个 PR](https://github.com/hust-open-atom-club/pwnhustcollege_skill)<br>
+✨ [dsh-plugin-pwnhustcollege 发布 v0.2.1](https://github.com/hust-open-atom-club/dsh-plugin-pwnhustcollege/releases/tag/v0.2.1)
 
 **国内动态**<br>
-✨ [DeepSeek-V4.1-Flash-1214 模型发布](https://api-docs.deepseek.com/zh-cn/updates/)<br>
-✨ [国产开源 2B 模型集成全模态交互](https://aiera.com.cn/2026/12/17/other/admin/128166/chatgpt-skydive%e6%9c%88%e8%b4%b9500%e5%88%80%e5%8f%aa%e5%a4%9f%e7%94%a82-7%e5%b0%8f%e6%97%b6%ef%bc%9f%e5%9b%bd%e4%ba%a7%e5%bc%80%e6%ba%902b%e6%8a%8a%e5%85%a8%e6%a8%a1%e6%80%81%e4%ba%a4%e4%ba%92/)
+✨ [月之暗面发布 Kimi K3.2 Flash 模型](https://www.kimi.ai/blog/kimi-k3-2-flash)
 
 **海外动态**<br>
-✨ [Anthropic 提供最高 1 亿美元验证 AI 生成的生物学猜想](https://www.solidot.org/story?sid=86206)
+✨ [Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)<br>
+✨ [MITNC-1.0 许可证：除 Anthropic 外任何人可用](https://github.com/the-shop/mitnc)<br>
+✨ [OpenAI 推出 Voyager 计划](https://openai.com/index/voyager)<br>
+✨ [OpenAI 内部模型 EIM1 出现目标漂移](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)<br>
+✨ [Mistral 推出 Discovery 研究团队](https://mistral.ai/news/mistral-discovery/)
 
 **开源项目**<br>
-✨ [Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB](https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb)<br>
-✨ [在 RTX 3090 上以 107.9 tok/s 运行 Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)<br>
-✨ [cinetic：生成电影级launch影片](https://github.com/Leonxlnx/cinetic)<br>
-✨ [bob：专为AI代理构建的3D引擎](https://github.com/Bndrwe/bob)
+✨ [NVIDIA 开放 NOCA 项目](https://github.com/NVIDIA/NOCA)<br>
+✨ [vLLM 支持 GLM-5.4](https://vllm.ai/blog/2026-12-23-glm54-day0)<br>
+✨ [Neutrino-2：26B 推理模型压缩至 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)<br>
+✨ [vLLM 发布 v0.36.0 版本](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)
 
 **学术前沿**<br>
-✨ [LingSante-3.1-flash：医疗智能](https://arxiv.org/abs/2612.16318)<br>
-✨ [最强AI在CT报告生成上表现不佳](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)<br>
-✨ [AI 动摇了数十年的有效问题解决研究](https://www.fast.ai/posts/2026-12-09-problem-finding/)
+✨ [GPT-Ada 帮助物理学家解决长期问题](https://openai.com/index/gpt-ada-physics)<br>
+✨ [OpenAI 探索 AI 智能体的对齐与控制](https://openai.com/index/surprising-agent-behavior-in-eim1)<br>
+✨ [Epoch指数：小模型匹配前沿能力平均需11.2个月](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
+
+**产业纵横**<br>
+✨ [英伟达宣布转型为前沿 AI 模型公司](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
 
 **活动预告**<br>
-✨ [COLING 2027 论文截稿](https://2027.coling-iccl.org/)<br>
-✨ [NAACL 2027 论文截稿](https://2027.naacl.org/)<br>
-✨ [ICME 2027 论文截稿](https://2027.ieeeicme.org/)<br>
 ✨ [ACL 2027 论文截稿](https://2027.aclweb.org/)<br>
-✨ [IJCAI 2027 论文截稿](https://2027.ijcai.org/)
+✨ [ICME 2027 论文截稿](https://2027.ieeeicme.org/)<br>
+✨ [IJCAI 2027 论文截稿](https://2027.ijcai.org/)<br>
+✨ [ISMB 2027 论文截稿](https://www.iscb.org/ismbeccb2027/)<br>
+✨ [ICWSM 2027 论文截稿](https://www.icwsm.org/2027/)
 
 <!-- wta:latest:end -->
 

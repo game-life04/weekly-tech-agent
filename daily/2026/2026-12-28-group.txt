@@ -1,0 +1,45 @@
+【每日科技快讯】12月28日 周一
+今日 AI 与开源要闻 14 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 4 个 PR、提交 6 次
+2. OpenAtomClub 合并 3 个 PR
+
+【海外动态】
+3. Google DeepMind 推出 Gemini 加密防护措施
+→ Google DeepMind 针对利用 AI 破解加密方案的风险推出专门对策，更新了 Gemini 模型的使用政策。
+4. Google 推出 Gemini 加密防护措施
+→ Google 表示将添加防护措施，防止 Gemini 模型削弱密码学安全性。
+
+【开源项目】
+5. FunASR 发布 v1.5.0 版本
+→ FunASR 发布 v1.5.0 版本，支持 Windows 10/11 x64 离线生成 SRT 字幕。
+6. opendatalab/MinerU
+→ MinerU 将 PDF 和 Office 文档转换为 LLM 可用的 markdown/JSON。
+7. ML-For-Beginners：12 周经典机器学习课程
+→ ML-For-Beginners 是 12 周经典机器学习课程，包含 26 课和 52 道测验。
+8. agent-wechat：开源微信客户端
+→ agent-wechat 是开源微信客户端，支持桌面、CLI、API 和 AI 智能体。
+9. warp：GPU加速模拟框架
+→ warp 是 Python 框架，用于 GPU 加速的模拟、机器学习和机器人技术。
+
+【学术前沿】
+10. OpenAI 证明强 BSD 猜想
+→ OpenAI 在 GitHub 数学仓库中推送论文，宣称证明了强 BSD 猜想及更广泛的数域上阿贝尔簇的 BSD 猜想。
+11. 视觉令牌剪枝评分间距研究
+→ 研究视觉令牌剪枝中评分间距对保留令牌的影响，发现评分间距变化对下游性能影响大于规则切换。
+12. NextDuplex：真实世界中文客服语音代理三级基准
+→ NextDuplex提出三级基准，用于评估实时语音代理在复杂环境下的性能。
+13. Caesura 1.3：适应哈萨克语、俄语及代码切换语音的对话式TTS
+→ Caesura 1.3通过引入Cyrillic词元和语言标签，在混合文本上表现优异。
+
+【产业纵横】
+14. 英伟达 AI 芯片占全球 EUV 产能 6–9%
+→ 英伟达 AI 芯片占全球 EUV 光刻产能比例从 2023 年的约 1% 上升到 2026 年的 6–9%。
+
+【活动预告】
+· 1月5日 ACL 2027 论文截稿
+
+上周快讯（12.21–12.27）已出：https://github.com/game-life04/weekly-tech-agent/blob/main/weekly/2026-W52.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-28-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。
