@@ -1,0 +1,1424 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T02:23:54Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 436,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 74,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.7
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.leiphone.com/feed",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.8
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.geekpark.net/rss",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.9
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 3.1
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.1
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 44,
+   "error": "",
+   "seconds": 9.1
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 335,
+   "error": "",
+   "seconds": 22.1
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 17.1
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.7
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 33,
+   "error": "",
+   "seconds": 19.8
+  }
+ ],
+ "items": [
+  {
+   "title": "SomebodyGPT – Humans Replace AI",
+   "url": "https://somebodygpt.com/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-28T12:39:41Z",
+   "summary": "",
+   "heat": 0.957,
+   "weight": 0.6,
+   "metrics": {
+    "points": 383.0,
+    "comments": 176.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51086663",
+    "excerpt_tried": true,
+    "evidence": "A fake AI that’s slower, moodier and wrong more often. Ask it anything, or take a 60-second shift and be the AI yourself. Free, no sign-up. Our most human AI yet: slower, moodier and wrong more often. It’s a fake AI, or a nisemono AI as it would be called in Japanese. Ask anything, the way you’d ask ChatGPT. Then take a shift and be the upgrade yourself. Whoever is on shift gets your question and has 60 seconds to answer it, in text or a drawing. Asking costs credits and answering earns them. You start with 25. Yes. No sign-up and no email. You get a random name, and a code to move to another device. Anything you’d ask any other AI. No names, contact details or meeting up, and nothing hateful or sexual. About · See the best answers · Terms · Privacy",
+    "llm_done": true
+   },
+   "id": "faab4eb0f411",
+   "score": 8.23,
+   "title_zh": "SomebodyGPT：人类代替 AI",
+   "summary_zh": "一个假的 AI，由人类轮流扮演，回答问题或画画。",
+   "tags": [
+    "AI 应用",
+    "趣味工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-28T02:32:15Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 2942.0,
+    "comments": 768.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51080837",
+    "llm_done": true
+   },
+   "id": "1246803ee50e",
+   "score": 8.22,
+   "title_zh": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+   "summary_zh": "",
+   "tags": [
+    "安全事件",
+    "Claude"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Claymation with Three.js",
+   "url": "https://github.com/fournarin/claymation",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-28T16:52:49Z",
+   "summary": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 622.0,
+    "comments": 103.0,
+    "stars": 1003.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51090336",
+    "language": "JavaScript",
+    "age_days": 17,
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "69b0e0a11ba7",
+   "score": 8.22,
+   "title_zh": "Three.js 黏土动画",
+   "summary_zh": "在 Three.js 中制作黏土定格动画的工具。",
+   "tags": [
+    "开源工具",
+    "3D 动画"
+   ],
+   "also_in": [
+    "GitHub 新项目"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-28T19:51:59Z",
+   "summary": "",
+   "heat": 0.917,
+   "weight": 0.6,
+   "metrics": {
+    "points": 298.0,
+    "comments": 167.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51093131",
+    "excerpt_tried": true,
+    "evidence": "In a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels like a lost golden age Today, I came across a year-end reflection by Liu Shengyu (刘胜与) , a researcher at DeepSeek specializing in kernel development and optimization. I thought it would be worth sharing with readers as a window into how a Chinese AI engineer sees the debate over open- versus closed-source models, the China-US AI race, and his own place in it all. Liu is the former captain of Peking University’s Weiming Supercomputing Team. He joined DeepSeek in April 2025 and was responsible for delivering the primary attention kernel for DeepSeek V4.1. In September, Liu published a widely read essay titled I Had to Bury My Talent in…",
+    "llm_done": true
+   },
+   "id": "f5251a2c4dcc",
+   "score": 8.2,
+   "title_zh": "DeepSeek 工程师的思考",
+   "summary_zh": "DeepSeek 工程师刘胜与反思中美 AI 竞争与开源模型。",
+   "tags": [
+    "行业动态",
+    "深度思考"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+   "url": "https://www.qbitai.com/2026/12/519952.html",
+   "source": "qbitai",
+   "section": "news",
+   "via": "量子位",
+   "published": "2026-12-28T09:03:02Z",
+   "summary": "工业仿真迎来Scaling新维度",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "工业仿真迎来Scaling新维度 AI可以同时提出成百上千种设计方案，但我们总不能把每一种都制造出来，再逐一验证。 能不能让AI自己设计、自己仿真、自己优化，最终交付一套经得起真实世界检验的方案？ 近期，TensorWorld 物原科技发布了通用物理基础模型 TensorAxiom 。 在团队公布的实验中，AI仅用 5分54秒，就完成了12轮汽车气动优化 ，整车压差阻力预测值降低 16.19% 。 经传统数值求解器OpenFOAM复核，整车总阻力降低了 14.89% 。作为参照，OpenAI在与马自达合作优化CX-5的气动性能时，同等验证口径下的总阻力预测降幅约为 9.3% 。 从飞机机翼、芯片散热到机械结构， 10项工程设计任务，每一项都在20分钟内完成了自动闭环优化。 支撑这一切的，是一个从物理学第一性原理出发，经过超一亿个仿真样本预训练的通用物理基础模型，能 覆盖12个领域、30项仿真任务，达到工业级精度，仿真速度最高可达传统数值求解器的1000倍。 当AI提出的每一个设计方案都能在数秒内获得物理反馈，从一个想法到一件真正可用的工业产品，中间的试错周期就有机会被大幅压缩。 用神经网络加速物理场计算，本身不算新鲜事。谷歌DeepMind的GraphCast、微软的Aurora、英伟达的DoMINO，都曾在气象预测和工业流体等领域展现过速度优势。 但这类模型大多服务于 单一物理场 。真正的难题在于，让同一模型在面对不同控制方程和工况时，依然保持工程决策所需的精度。 就拿造车来说。OpenAI在和马自达合作优化汽车设计时，采用4组AI智能体并行修改马自达CX-5的车身细节，却发现 AI同时尝试的方案越多，仿真越跟不上 。 为了突破仿真速度的限制，OpenAI又利用公开的 汽车气动数据集DrivAerML 开展了一组实验，让Astra借助已有的仿真数据，自行构建能够快速预测…",
+    "llm_done": true
+   },
+   "id": "45436f0b42e3",
+   "score": 7.18,
+   "title_zh": "",
+   "summary_zh": "TensorWorld发布通用物理基础模型TensorAxiom，在12项工程设计任务中实现20分钟内自动闭环优化，仿真速度最高达传统求解器1000倍。",
+   "tags": [
+    "模型发布",
+    "工业仿真",
+    "物理基础模型"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+   "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+   "source": "rss",
+   "section": "news",
+   "via": "The Decoder",
+   "published": "2026-12-28T18:41:12Z",
+   "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points. The article Vague prompts are holding your AI coding agent back, new benchmark shows appeared first on The Decoder .",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "de83641b4d28",
+   "score": 7.12,
+   "title_zh": "模糊提示词阻碍AI编程智能体，新基准测试显示",
+   "summary_zh": "Senior SWE-bench基准测试发现，模糊指令导致AI编程任务正确率低，更精确的指令能将正确方案比例平均提升24.6个百分点。",
+   "tags": [
+    "评测",
+    "智能体",
+    "编程"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "手搓“豆包手机”iPhone版！40B模型本地可跑",
+   "url": "https://zhidx.com/p/624338.html",
+   "source": "rss",
+   "section": "news",
+   "via": "智东西",
+   "published": "2026-12-28T12:13:50Z",
+   "summary": "智东西 编译 | 孙小雯 编辑 | 云鹏 智东西12月28日消息，近日，一位美国独立开发者开源了一款iPhone版“Skydive”，用户无需借助Mac屏幕镜像，即可通过语音指挥AI操控手机。 ▲Mobile Dive开源主页（图源：GitHub） 这款产品叫作Mobile Dive。在其官网展示的案例中，用户对着iPhone说一句“告诉Sam，我要晚到10分钟”，AI就能自行切换App、找到对应的聊天窗口，输入并发送消息。 该款应用的开发者名为Pallav Agarwal，是一名常驻纽约的软件工程师，曾开发AI聊天应用Pal Chat等产品。12月19日，Pallav首次推出Mobile Dive。 在此后不到10天内，他又连续推出三项升级，先后将依赖Mac镜像的Skydive搬上iPhone、通过OpenRouter支持自选云端模型，并让40亿参数小模型在手机本地运行。 ▲Pallav宣布Mobile Dive的三次升级（图源：X） 目前，Mobile Dive支持Skydive、OpenRouter和Local三种模式。其中，Local模式调用的是微软专为操控安卓手机开发的Si…",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "f02d1f2acf01",
+   "score": 6.89,
+   "title_zh": "",
+   "summary_zh": "开发者Pallav Agarwal开源Mobile Dive，支持语音操控手机，并实现40亿参数模型在手机本地运行。",
+   "tags": [
+    "开源工具",
+    "手机操控",
+    "移动端"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "一段手机视频，GPT-6.3 Astra AI 还原出可漫步的 3D 卧室",
+   "url": "https://www.ithome.com/1/048/865.htm",
+   "source": "rss",
+   "section": "news",
+   "via": "IT之家",
+   "published": "2026-12-29T01:45:11Z",
+   "summary": "IT之家 12 月 29 日消息，科技媒体 XDA-Developers 昨日（12 月 28 日）发布博文， 报道称 GPT-6.3 Astra 仅凭一段手机视频，就生成了可以“走进去”的卧室 3D 模型。 作者马赫努尔 · 费萨尔（Mahnoor Faisal）用 iPhone（文中并未提及具体型号）拍摄了一段卧室环视视频，交给 OpenAI 的 GPT-6.3 Astra，让它生成可交互的 3D 模型。结果显示，该模型还原了卧室的大量细节，并能按要求设计新的桌面方案。 GPT-6.3 Astra 是 OpenAI 本月初发布的模型，网友已解锁该模型的多种用途，包括但不限于从碎纸堆中重建被撕碎的文件、仅凭手部动作推测手机 PIN 码，以及只用手机摄像头播放黑胶唱片。 作者在提示词中提出了明确要求：尽可能忠实还原卧室，保留零散物品、瑕疵与杂乱。交互方式上，她希望能用鼠标和 WASD 键以第一人称视角行走，也能切换到可旋转、平移和缩放的“娃娃屋”视角。 打开模拟后，起始视角与站在卧室门口所见一致。具体还原的细节包括： 床上随手搭放的豹纹毯，以及只剩三个的枕头。 门后挂着的睡衣，花色与…",
+   "heat": 0.4,
+   "weight": 0.4,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "edfcdd8326bc",
+   "score": 6.87,
+   "title_zh": "GPT-6.3 Astra：仅凭一段视频还原3D卧室",
+   "summary_zh": "GPT-6.3 Astra仅凭一段手机视频，生成了可交互的3D卧室模型，还原了大量细节。",
+   "tags": [
+    "模型发布",
+    "3D重建",
+    "视频理解"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+   "url": "https://latent.space/p/ai-media-2026/",
+   "source": "rss",
+   "section": "news",
+   "via": "Latent Space",
+   "published": "2026-12-28T15:00:00Z",
+   "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "6959d5a446ba",
+   "score": 6.64,
+   "title_zh": "AI娱乐与交互世界崛起，2026年AI媒体展望",
+   "summary_zh": "2026年AI歌曲和微短剧流行，视频模型生成可实时探索的交互世界。",
+   "tags": [
+    "行业动态",
+    "AI娱乐",
+    "交互世界"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+   "url": "https://www.qbitai.com/2026/12/519915.html",
+   "source": "qbitai",
+   "section": "news",
+   "via": "量子位",
+   "published": "2026-12-28T07:02:16Z",
+   "summary": "成本节省率最高达66.5%",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "evidence": "成本节省率最高达66.5% openJiuwen的JiuwenRouter系列近日在两个公开模型路由评测中取得领先成绩。 在LLMRouterBench性能与成本榜， JiuwenRouter 每轮任务平均分66.25%，不低于榜上最强单模型的65.96%，每轮费用从125.60美元降至 42.03美元 ，成本节省率 66.54%，排名第一 ； △图1 LLMRouterBench官网榜单（2026-12-22截图）：JiuwenRouter在性能与成本榜中排名第一，榜单首行为其质量优先档：平均分69.77%、每轮费用119.50美元；在平均分不低于最强单模型的前提下，其成本节省率最高达66.5%、帕累托距离约0.000。 在TwinRouterBench动态榜，面向编程Agent的 JiuwenRouterV3 在SWE-bench Verified固定100题中解出 80题 ，解决率在6个上榜条目中最高；按榜单锁价，记录的模型费用 17.80美元 ，为该榜最低。 △图2 TwinRouterBench官网榜单（2026-12-22截图）：JiuwenRouterV3以80%解决率、17.799美元总费用排名第一，账单含12美元未解罚金共29.799美元；Best Overall、Best Budget、Best Value三项均由其获得。 一句话概括JiuwenRouter的思路：路由不是替任务挑选“最强”的模型，而是在每一道题、每一个步骤上，判断多花的钱能否换回足够多的质量。 LLMRouterBench是由上海人工智能实验室推出的面向LLM模型路由的大规模基准与统一评测框架，其中性能与成本榜是一个离线回放基准： 汇总13个候选模型在AIME、LiveMathBench、GPQA、HLE、LiveCodeBench、MMLU-Pro、SWE-bench、Simple…"
+   },
+   "id": "97c912f81b32",
+   "score": 6.56,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
+   "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+   "source": "rss",
+   "section": "opensource",
+   "via": "vLLM 博客",
+   "published": "2026-12-29T00:00:00Z",
+   "summary": "Serving MAGI-2 on vLLM-Omni. We measured how expert precision, sparse attention and weight prefetching affect memory use and generation time.",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0
+   },
+   "id": "559c2d99924e",
+   "score": 7.81,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "anthropics/claude-code-action",
+   "url": "https://github.com/anthropics/claude-code-action",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "",
+   "heat": 0.593,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 114.0,
+    "stars": 11299.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "bee16ef8e7d0",
+   "score": 7.71,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "lusor-ai/lusor",
+   "url": "https://github.com/lusor-ai/lusor",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+   "heat": 0.852,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 920.0,
+    "stars": 2663.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "2360dc474a48",
+   "score": 7.02,
+   "title_zh": "",
+   "summary_zh": "在云端大规模部署真实的 iPhone 和 Android 设备。",
+   "tags": [
+    "开源工具",
+    "移动端",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "sergebulaev/linkedin-skills",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "heat": 0.851,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 910.0,
+    "stars": 8987.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "9d96f83e88c7",
+   "score": 7.02,
+   "title_zh": "",
+   "summary_zh": "Claude 技能，用于撰写帖子、评论和发布计划。",
+   "tags": [
+    "开源工具",
+    "Claude",
+    "社交媒体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "QwenLM/qwen-code v0.34.0",
+   "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-29T01:00:39Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## Highlights _See the complete change list below._ ## Breaking Changes No known breaking changes. ## Complete Change List ### Features - feat(serve): let create_sub_session specify reasoning effort ([#22558](https://github.com/QwenLM/qwen-code/pull/22558)) by @callmeYe - feat(managed): Cache verified workspace pull request lists and revalidate stale results ([#22717](https://github.com/QwenLM/qwen-code/pull/22717)) by @wenshao - feat(web-shell): Run approved plans in a fresh sub-session ([#22386](https://github.com/QwenLM/qwen-code/pull/22386)) by @callmeYe - Adds a standalone, fail-closed detector that identifies pull requests changing only non-directive JS/TS comments and inert docs, ready for CI wiring later. ([#22823](https://github.com/QwenLM/qwen-code/pull/22823)) by @yiliang114 - feat(managed-agent): add platform packages to every new Session ([#22786](https://github.com/QwenLM/qwen-code/pull/22786)) by @doudouOUC - In Web Shell AUTO mode, the approval menu can now grant access to another trusted workspace for the current session, showing the exact path covered. ([#22417](https://github.com/QwenLM/qwen-code/pull/22417)) by @callmeYe - Desktop adds a native tray task center showing daemon status, active tasks, and recent sessions, and guards active work before quitting, stopping, or updating. ([#22529](https://github.com/QwenLM/qwen-code/pull/22529)) by @wenshao - feat(cli): End every one-shot run with a result and its exit code ([#22827](https://github.com/QwenLM/qwe…",
+    "level": "minor",
+    "llm_score": 6.0
+   },
+   "id": "e1b07c8e960e",
+   "score": 6.52,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "anhao/ai-pose-gallery-zh",
+   "url": "https://github.com/anhao/ai-pose-gallery-zh",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+   "heat": 0.835,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 800.0,
+    "stars": 12754.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "3cc3a9872664",
+   "score": 6.39,
+   "title_zh": "",
+   "summary_zh": "开源 AI 角色参考工作台，包含 1000 张原创角色图。",
+   "tags": [
+    "开源工具",
+    "图像生成",
+    "角色设计"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "farrashaykar/not-just-x",
+   "url": "https://github.com/farrashaykar/not-just-x",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+   "heat": 0.883,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 637.0
+   },
+   "extra": {
+    "language": "JavaScript",
+    "age_days": 1,
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "53e1a03fc6d1",
+   "score": 6.37,
+   "title_zh": "",
+   "summary_zh": "反垃圾和人性化技能，支持英语、印尼语和中文。",
+   "tags": [
+    "开源工具",
+    "内容创作"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Claude Code 负责人分享工作流：95% 的活交给 Projects，审批交给另一个 Claude",
+   "url": "https://www.oschina.net/news/504599",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-28T11:25:59Z",
+   "summary": "Claude Code 负责人 Boris Cherny 近日发了一条推文串，分享自己现在怎么用 Claude Code。开篇写的是：「我在 2024 年创建了 Claude Code。此后团队打造了很多新功能，模型也强了很多。距上次分享我的用法之后变了很多，现在的我用法和一年前不一样。」 据介绍，他现在 95% 的工作在 Projects 里完成，剩下 5% 用 Tag，已...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0
+   },
+   "id": "cd4e47344df6",
+   "score": 6.28,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+   "url": "https://arxiv.org/abs/2612.39625",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-23T17:59:36Z",
+   "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic b…",
+   "heat": 0.717,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 59.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/inclusionAI/Agent-Venus"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "9311168b9032",
+   "score": 6.72,
+   "title_zh": "Agent-Venus：提升高效智能体的能力与安全边界",
+   "summary_zh": "针对大模型智能体在现实任务中能力与安全难以兼顾的问题，Agent-Venus 提出了一种内在安全的混合专家架构。该方法通过递归自我改进循环和统一安全分类法训练智能体，在多个基准测试中显著提升了性能并减少了生成令牌。",
+   "tags": [
+    "智能体",
+    "安全",
+    "高效推理"
+   ],
+   "also_in": [
+    "Hugging Face 热门论文"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "url": "https://arxiv.org/abs/2612.41368",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-24T18:21:59Z",
+   "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24…",
+   "heat": 0.623,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 34.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "cddec89a2f72",
+   "score": 6.58,
+   "title_zh": "RSI-Galaxy：通用智能体的进化、扩展与内化框架",
+   "summary_zh": "为了解决复杂工具使用环境中长周期智能体执行不可靠的问题，RSI-Galaxy 提出了一个递归自我改进框架。该框架通过插件式固定主循环、大规模任务库构建以及训练时蒸馏，显著提升了智能体在自动化基准测试中的表现。",
+   "tags": [
+    "智能体",
+    "框架",
+    "工具使用"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+   "url": "https://arxiv.org/abs/2612.35112",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-21T00:00:00Z",
+   "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through plugin-level recursive self-improvement. Specifically, a step proposer reads a task agent's sessions and edits the plugins, using sources that human supply on request, and validation tasks periodically decide whether the edited library is kept or rolled back. An outer proposer further revises the strategy that guides later step proposers, which lets the evolution mechanism evolve itself. The engine also guards against fitting plugins to individual tasks and isolates roles and services. Evolved with Qwen3.8-27B, med-e1 consistently improves the agent on MedXpertQA, HealthBench Professional, and MentalHealthBench over the same agent without plugins. The evolved plugins also transfer to base models from several other model families. These results show that integrating generalizable medical plugins is an effective way to improve the performance of medical agents. We release the engine and the…",
+   "heat": 0.734,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 65.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/uni-medical/med-e1"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "83af0da86fb4",
+   "score": 6.44,
+   "title_zh": "med-e1：通过递归自我改进构建医疗智能体的行动基础设施",
+   "summary_zh": "针对医疗智能体构建和维护行动基础设施的难题，med-e1 提出了一个包含插件库和进化引擎的解决方案。该引擎通过插件级递归自我改进，使智能体在多个医疗基准测试中持续提升性能，并实现了插件在不同模型家族间的迁移。",
+   "tags": [
+    "医疗",
+    "智能体",
+    "插件"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+   "url": "https://arxiv.org/abs/2612.41890",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-25T07:40:15Z",
+   "summary": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nodes from an online agentic user simulator equipped with read-only environment perception, asynchronous timing decisions, and first-person appraisal to generate real-time spoken instructions in live sandboxes, while further exploring a node-free simulated back-brain for low-resource training. We also explore a multi-stage post-training pipeline spanning mixed SFT and online RL, combining Predicate Graph process rewards with Sibling Branching counterfactual replay to address sparse terminal credit assignment, node-criticality differentiation, and fatal delegation error attribution across heterogeneous harnesses. Post-trained models substantially outperform their base models and match frontier…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "a740dc12c4b5",
+   "score": 5.98,
+   "title_zh": "Chronicle：实时双脑语音智能体的统一数据、后训练与评估框架",
+   "summary_zh": "为解决实时双脑语音智能体的训练与评估难题，Chronicle 提出了一个集数据合成、后训练和评估于一体的框架。该框架通过在线强化学习和反事实重放等技术，显著提升了智能体在语音交互和异步任务中的表现。",
+   "tags": [
+    "语音",
+    "智能体",
+    "评估"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Where Does the Adapter Go? Disentangling Sub-Step Deletion from Group-Scale Collateral Damage in Quantized LoRA Merging via Subspace-Compensated Folding",
+   "url": "https://arxiv.org/abs/2612.41870",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-25T07:19:30Z",
+   "summary": "Low-rank adaptation (LoRA and QLoRA) trains a rank-$r$ update $Δ= (α/r) B A$ over group-quantized weights $W_0 \\in \\mathcal{Q}_{b,G}$, yet deployment forces a trade-off: an unmerged floating-point sidecar adds 27.7%-31.4% batch-1 latency on embedded models, whereas naive dequantize-merge-requantize (DMR) into 3-4-bit weights degrades accuracy. Prior work conflates sub-step entrywise deletion with scale-perturbation drift on untouched base weights and lacks a calibration-free fix for unconstrained adapters. We close both gaps. First, an eight-arm counterfactual protocol with a No-Adapter Requantization Control snaps $W_0$ onto DMR's post-merge scales before attaching exact $Δ$, proving via the Sub-Step Deletion Law $p_{\\mathrm{del}}(κ_g) = \\mathrm{erf}((2\\sqrt{2}κ_g)^{-1})$ (0.05 pp MAE across 34 configurations) that 98%-100% of 3-4-bit LoRA entries vanish inside half a grid step while weight Frobenius error anticorrelates with KL divergence ($ρ_{\\mathrm{Spearman}} = -0.83$ to $-0.91$). Second, Subspace-Compensated Folding (SCF-Merge) pairs Scale-Aware Grid Optimization (SAGO) with Woodbury $O(d_{\\mathrm{in}} r^2)$ Cholesky error feedback on a Rayleigh-normalized Adapter-Gramian $H_{\\mathrm{free}} = I + η\\tilde{F}^\\top \\tilde{F}$. Using zero calibration data and zero extra runtime bytes, SCF-Merge cuts 4-bit post-merge KL divergence by 75.7%-87.9% (95.1%-97.3% calibrated) across Qwen2.5-1.5B, SmolLM2-1.7B, and Pythia-1.4B (5 seeds) and by 82.2%-95.8% on production Shoonya-350…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "dcc0227eb0c4",
+   "score": 5.97,
+   "title_zh": "适配器去哪里？通过子空间补偿折叠解耦量化 LoRA 合并中的子步删除与连带损伤",
+   "summary_zh": "针对量化 LoRA 合并中精度下降和延迟增加的权衡问题，本文提出了一种无需校准的子空间补偿折叠方法。该方法通过分析子步删除规律和优化缩放感知网格，在保持精度的同时大幅降低了合并后的 KL 散度。",
+   "tags": [
+    "量化",
+    "高效推理",
+    "LoRA"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-29",
+  "start": "2026-12-29",
+  "end": "2026-12-29",
+  "title": "Three.js 黏土定格动画工具",
+  "generated_at": "2026-12-29T02:23:54Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 11,
+  "club_period": {
+   "start": "2026-12-28",
+   "end": "2026-12-28"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 6 个 PR、提交 8 次",
+    "when": "12月28日",
+    "date": "2026-12-28",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 1 个有人参与开发，共新增 PR 7 个、合并 6 个，提交 8 次，新增代码 622 行、删除 677 行，4 位贡献者参与，其中 2 位是第一次贡献。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 合并 5 个 PR",
+    "when": "12月28日",
+    "date": "2026-12-28",
+    "body": "HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 5 个、合并 5 个、提交 8 次、新增代码 622 行，4 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+    "when": "12月28日",
+    "date": "2026-12-28",
+    "body": "TensorWorld发布通用物理基础模型TensorAxiom，在12项工程设计任务中实现20分钟内自动闭环优化，仿真速度最高达传统求解器1000倍。",
+    "url": "https://www.qbitai.com/2026/12/519952.html",
+    "via": "量子位",
+    "id": "45436f0b42e3",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "手搓“豆包手机”iPhone版！40B模型本地可跑",
+    "when": "12月28日",
+    "date": "2026-12-28",
+    "body": "开发者Pallav Agarwal开源Mobile Dive，支持语音操控手机，并实现40亿参数模型在手机本地运行。",
+    "url": "https://zhidx.com/p/624338.html",
+    "via": "智东西",
+    "id": "f02d1f2acf01",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+    "when": "12月28日",
+    "date": "2026-12-28",
+    "body": "成本节省率最高达66.5%。",
+    "url": "https://www.qbitai.com/2026/12/519915.html",
+    "via": "量子位",
+    "id": "97c912f81b32",
+    "ai": false
+   },
+   {
+    "cat": "domestic",
+    "headline": "GPT-6.3 Astra：仅凭一段视频还原3D卧室",
+    "when": "12月29日",
+    "date": "2026-12-29",
+    "body": "GPT-6.3 Astra仅凭一段手机视频，生成了可交互的3D卧室模型，还原了大量细节。",
+    "url": "https://www.ithome.com/1/048/865.htm",
+    "via": "IT之家",
+    "id": "edfcdd8326bc",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "AI娱乐与交互世界崛起，2026年AI媒体展望",
+    "when": "12月28日",
+    "date": "2026-12-28",
+    "body": "2026年AI歌曲和微短剧流行，视频模型生成可实时探索的交互世界。",
+    "url": "https://latent.space/p/ai-media-2026/",
+    "via": "Latent Space",
+    "id": "6959d5a446ba",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "模糊提示词阻碍AI编程智能体，新基准测试显示",
+    "when": "12月29日",
+    "date": "2026-12-29",
+    "body": "Senior SWE-bench基准测试发现，模糊指令导致AI编程任务正确率低，更精确的指令能将正确方案比例平均提升24.6个百分点。",
+    "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+    "via": "The Decoder",
+    "id": "de83641b4d28",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "Three.js 黏土定格动画工具",
+    "when": "12月29日",
+    "date": "2026-12-29",
+    "body": "Three.js 黏土定格动画工具，绘制内容后可生成动画。",
+    "url": "https://github.com/fournarin/claymation",
+    "via": "Hacker News",
+    "id": "69b0e0a11ba7",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
+    "when": "12月29日",
+    "date": "2026-12-29",
+    "body": "Serving MAGI-2 on vLLM-Omni. We measured how expert precision, sparse attention and weight prefetching affect memory us…",
+    "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+    "via": "vLLM 博客",
+    "id": "559c2d99924e",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "anthropics/claude-code-action",
+    "when": "12月29日消息",
+    "date": "2026-12-29",
+    "body": "Anthropic 官方 GitHub 仓库。",
+    "url": "https://github.com/anthropics/claude-code-action",
+    "via": "GitHub Trending",
+    "id": "bee16ef8e7d0",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "lusor-ai/lusor",
+    "when": "12月29日消息",
+    "date": "2026-12-29",
+    "body": "lusor-ai/lusor 项目，在云端大规模部署真实的 iPhone 和 Android 设备。",
+    "url": "https://github.com/lusor-ai/lusor",
+    "via": "GitHub Trending",
+    "id": "2360dc474a48",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "sergebulaev/linkedin-skills",
+    "when": "12月29日消息",
+    "date": "2026-12-29",
+    "body": "sergebulaev/linkedin-skills 项目，Claude 技能，用于撰写帖子、评论和发布计划。",
+    "url": "https://github.com/sergebulaev/linkedin-skills",
+    "via": "GitHub Trending",
+    "id": "9d96f83e88c7",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Agent-Venus 提升高效智能体能力与安全",
+    "when": "12月29日消息",
+    "date": "2026-12-29",
+    "body": "Agent-Venus 提出内在安全的混合专家架构，通过递归自我改进提升智能体性能。",
+    "url": "https://arxiv.org/abs/2612.39625",
+    "via": "arXiv · 智能体",
+    "id": "9311168b9032",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "RSI-Galaxy 通用智能体进化框架",
+    "when": "12月29日消息",
+    "date": "2026-12-29",
+    "body": "RSI-Galaxy 提出递归自我改进框架，通过插件式固定主循环提升智能体表现。",
+    "url": "https://arxiv.org/abs/2612.41368",
+    "via": "arXiv · 智能体",
+    "id": "cddec89a2f72",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "med-e1 构建医疗智能体行动基础设施",
+    "when": "12月29日消息",
+    "date": "2026-12-29",
+    "body": "med-e1 提出插件库和进化引擎，通过递归自我改进提升医疗智能体性能。",
+    "url": "https://arxiv.org/abs/2612.35112",
+    "via": "Hugging Face 热门论文",
+    "id": "83af0da86fb4",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Chronicle：实时双脑语音智能体的统一数据、后训练与评估框架",
+    "when": "12月29日消息",
+    "date": "2026-12-29",
+    "body": "为解决实时双脑语音智能体的训练与评估难题，Chronicle 提出了一个集数据合成、后训练和评估于一体的框架。该框架通过在线强化学习和反事实重放等技术，显著提升了智能体在语音交互和异步任务中的表现。",
+    "url": "https://arxiv.org/abs/2612.41890",
+    "via": "arXiv · 语音",
+    "id": "a740dc12c4b5",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "ACL 2027 论文截稿",
+    "when": "1月5日",
+    "date": "2027-01-05",
+    "body": "Annual Meeting of the Association for Computational Linguistics（ACL 2027，CCF-A 类，人工智能）ARR Submission的论文提交截止时间为北京时间1月5日 19:59。会议将于 August 20-22, 2027 在 Kyoto, Japan 举行。",
+    "url": "https://2027.aclweb.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICME 2027 论文截稿",
+    "when": "1月11日",
+    "date": "2027-01-11",
+    "body": "The IEEE International Conference on Multimedia & Expo（ICME 2027，CCF-B 类，图形学与多媒体）论文提交截止时间为北京时间1月11日 19:59。会议将于 July 13-17, 2027 在 Xiamen, China 举行。",
+    "url": "https://2027.ieeeicme.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "faab4eb0f411": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "1246803ee50e": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "69b0e0a11ba7": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Three.js 黏土定格动画工具",
+    "body": "Three.js 黏土定格动画工具，绘制内容后可生成动画。"
+   },
+   "f5251a2c4dcc": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "bee16ef8e7d0": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "Anthropic 官方 GitHub 仓库。"
+   },
+   "2360dc474a48": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "lusor-ai/lusor 项目，在云端大规模部署真实的 iPhone 和 Android 设备。"
+   },
+   "9d96f83e88c7": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "sergebulaev/linkedin-skills 项目，Claude 技能，用于撰写帖子、评论和发布计划。"
+   },
+   "3cc3a9872664": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "anhao/ai-pose-gallery-zh 项目，开源 AI 角色参考工作台，包含 1000 张原创角色图。"
+   },
+   "53e1a03fc6d1": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "farrashaykar/not-just-x 项目，反垃圾和人性化技能，支持英语、印尼语和中文。"
+   },
+   "9311168b9032": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Agent-Venus 提升高效智能体能力与安全",
+    "body": "Agent-Venus 提出内在安全的混合专家架构，通过递归自我改进提升智能体性能。"
+   },
+   "cddec89a2f72": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "RSI-Galaxy 通用智能体进化框架",
+    "body": "RSI-Galaxy 提出递归自我改进框架，通过插件式固定主循环提升智能体表现。"
+   },
+   "83af0da86fb4": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "med-e1 构建医疗智能体行动基础设施",
+    "body": "med-e1 提出插件库和进化引擎，通过递归自我改进提升医疗智能体性能。"
+   }
+  }
+ }
+}

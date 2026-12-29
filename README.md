@@ -12,59 +12,65 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.28（周一）
+## 每日快讯 · 12.29（周二）
 
-> 今日 AI 与开源要闻 **14** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-28-kuaixun.md) · [公众号排版版](daily/2026/2026-12-28-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-28.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **17** 条，3 分钟速读。<br>
+> [单独打开](daily/2026/2026-12-29-kuaixun.md) · [公众号排版版](daily/2026/2026-12-29-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-29.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月28日 周一
-今日 AI 与开源要闻 14 条，3 分钟速读
+【每日科技快讯】12月29日 周二
+今日 AI 与开源要闻 17 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 4 个 PR、提交 6 次
-2. OpenAtomClub 合并 3 个 PR
+1. 开放原子开源俱乐部合并 6 个 PR、提交 8 次
+2. OpenAtomClub 合并 5 个 PR
+
+【国内动态】
+3. 全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环
+→ TensorWorld发布通用物理基础模型TensorAxiom，在12项工程设计任务中实现20分钟内自动闭环优化，仿真速度最高达传统求解器1000倍。
+4. 手搓“豆包手机”iPhone版！40B模型本地可跑
+→ 开发者Pallav Agarwal开源Mobile Dive，支持语音操控手机，并实现40亿参数模型在手机本地运行。
+5. openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本
+→ 成本节省率最高达66.5%。
+6. GPT-6.3 Astra：仅凭一段视频还原3D卧室
+→ GPT-6.3 Astra仅凭一段手机视频，生成了可交互的3D卧室模型，还原了大量细节。
 
 【海外动态】
-3. Google DeepMind 推出 Gemini 加密防护措施
-→ Google DeepMind 针对利用 AI 破解加密方案的风险推出专门对策，更新了 Gemini 模型的使用政策。
-4. Google 推出 Gemini 加密防护措施
-→ Google 表示将添加防护措施，防止 Gemini 模型削弱密码学安全性。
+7. AI娱乐与交互世界崛起，2026年AI媒体展望
+→ 2026年AI歌曲和微短剧流行，视频模型生成可实时探索的交互世界。
+8. 模糊提示词阻碍AI编程智能体，新基准测试显示
+→ Senior SWE-bench基准测试发现，模糊指令导致AI编程任务正确率低，更精确的指令能将正确方案比例平均提升24.6个百分点。
 
 【开源项目】
-5. FunASR 发布 v1.5.0 版本
-→ FunASR 发布 v1.5.0 版本，支持 Windows 10/11 x64 离线生成 SRT 字幕。
-6. opendatalab/MinerU
-→ MinerU 将 PDF 和 Office 文档转换为 LLM 可用的 markdown/JSON。
-7. ML-For-Beginners：12 周经典机器学习课程
-→ ML-For-Beginners 是 12 周经典机器学习课程，包含 26 课和 52 道测验。
-8. agent-wechat：开源微信客户端
-→ agent-wechat 是开源微信客户端，支持桌面、CLI、API 和 AI 智能体。
-9. warp：GPU加速模拟框架
-→ warp 是 Python 框架，用于 GPU 加速的模拟、机器学习和机器人技术。
+9. Three.js 黏土定格动画工具
+→ Three.js 黏土定格动画工具，绘制内容后可生成动画。
+10. MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model
+→ Serving MAGI-2 on vLLM-Omni. We measured how expert precision, sparse attention and weight prefetching affect memory us…
+11. anthropics/claude-code-action
+→ Anthropic 官方 GitHub 仓库。
+12. lusor-ai/lusor
+→ lusor-ai/lusor 项目，在云端大规模部署真实的 iPhone 和 Android 设备。
+13. sergebulaev/linkedin-skills
+→ sergebulaev/linkedin-skills 项目，Claude 技能，用于撰写帖子、评论和发布计划。
 
 【学术前沿】
-10. OpenAI 证明强 BSD 猜想
-→ OpenAI 在 GitHub 数学仓库中推送论文，宣称证明了强 BSD 猜想及更广泛的数域上阿贝尔簇的 BSD 猜想。
-11. 视觉令牌剪枝评分间距研究
-→ 研究视觉令牌剪枝中评分间距对保留令牌的影响，发现评分间距变化对下游性能影响大于规则切换。
-12. NextDuplex：真实世界中文客服语音代理三级基准
-→ NextDuplex提出三级基准，用于评估实时语音代理在复杂环境下的性能。
-13. Caesura 1.3：适应哈萨克语、俄语及代码切换语音的对话式TTS
-→ Caesura 1.3通过引入Cyrillic词元和语言标签，在混合文本上表现优异。
-
-【产业纵横】
-14. 英伟达 AI 芯片占全球 EUV 产能 6–9%
-→ 英伟达 AI 芯片占全球 EUV 光刻产能比例从 2023 年的约 1% 上升到 2026 年的 6–9%。
+14. Agent-Venus 提升高效智能体能力与安全
+→ Agent-Venus 提出内在安全的混合专家架构，通过递归自我改进提升智能体性能。
+15. RSI-Galaxy 通用智能体进化框架
+→ RSI-Galaxy 提出递归自我改进框架，通过插件式固定主循环提升智能体表现。
+16. med-e1 构建医疗智能体行动基础设施
+→ med-e1 提出插件库和进化引擎，通过递归自我改进提升医疗智能体性能。
+17. Chronicle：实时双脑语音智能体的统一数据、后训练与评估框架
+→ 为解决实时双脑语音智能体的训练与评估难题，Chronicle 提出了一个集数据合成、后训练和评估于一体的框架。该框架通过在线强化学习和反事实重放等技术，显著提升了智能体在语音交互和异步任务中的表现。
 
 【活动预告】
 · 1月5日 ACL 2027 论文截稿
+· 1月11日 ICME 2027 论文截稿
 
-上周快讯（12.21–12.27）已出：https://github.com/game-life04/weekly-tech-agent/blob/main/weekly/2026-W52.md
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-28-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-29-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -74,47 +80,55 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 4 个 PR、提交 6 次**<br>12月27日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 1 个有人参与开发，共新增 PR 2 个、合并 4 个，提交 6 次，新增代码 28 行、删除 20 行，2 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 6 个 PR、提交 8 次**<br>12月28日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 1 个有人参与开发，共新增 PR 7 个、合并 6 个，提交 8 次，新增代码 622 行、删除 677 行，4 位贡献者参与，其中 2 位是第一次贡献。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**OpenAtomClub 合并 3 个 PR**<br>12月27日，HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 1 个、合并 3 个、提交 5 次、新增代码 26 行，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
+**OpenAtomClub 合并 5 个 PR**<br>12月28日，HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 5 个、合并 5 个、提交 8 次、新增代码 622 行，4 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
+
+#### 国内动态
+
+**全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环**<br>12月28日，TensorWorld发布通用物理基础模型TensorAxiom，在12项工程设计任务中实现20分钟内自动闭环优化，仿真速度最高达传统求解器1000倍。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/519952.html)）</sub>
+
+**手搓“豆包手机”iPhone版！40B模型本地可跑**<br>12月28日，开发者Pallav Agarwal开源Mobile Dive，支持语音操控手机，并实现40亿参数模型在手机本地运行。<br><sub>（来源：[智东西](https://zhidx.com/p/624338.html)）</sub>
+
+**openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本**<br>12月28日，成本节省率最高达66.5%。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/519915.html)）</sub>
+
+**GPT-6.3 Astra：仅凭一段视频还原3D卧室**<br>12月29日，GPT-6.3 Astra仅凭一段手机视频，生成了可交互的3D卧室模型，还原了大量细节。<br><sub>（来源：[IT之家](https://www.ithome.com/1/048/865.htm)）</sub>
 
 #### 海外动态
 
-**Google DeepMind 推出 Gemini 加密防护措施**<br>12月27日，Google DeepMind 针对利用 AI 破解加密方案的风险推出专门对策，更新了 Gemini 模型的使用政策。<br><sub>（来源：[Google DeepMind](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)）</sub>
+**AI娱乐与交互世界崛起，2026年AI媒体展望**<br>12月28日，2026年AI歌曲和微短剧流行，视频模型生成可实时探索的交互世界。<br><sub>（来源：[Latent Space](https://latent.space/p/ai-media-2026/)）</sub>
 
-**Google 推出 Gemini 加密防护措施**<br>12月28日，Google 表示将添加防护措施，防止 Gemini 模型削弱密码学安全性。<br><sub>（来源：[TechCrunch](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)）</sub>
+**模糊提示词阻碍AI编程智能体，新基准测试显示**<br>12月29日，Senior SWE-bench基准测试发现，模糊指令导致AI编程任务正确率低，更精确的指令能将正确方案比例平均提升24.6个百分点。<br><sub>（来源：[The Decoder](https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/)）</sub>
 
 #### 开源项目
 
-**FunASR 发布 v1.5.0 版本**<br>12月27日，FunASR 发布 v1.5.0 版本，支持 Windows 10/11 x64 离线生成 SRT 字幕。<br><sub>（来源：[GitHub 版本发布](https://github.com/modelscope/FunASR/releases/tag/v1.5.0)）</sub>
+**Three.js 黏土定格动画工具**<br>12月29日，Three.js 黏土定格动画工具，绘制内容后可生成动画。<br><sub>（来源：[Hacker News](https://github.com/fournarin/claymation)）</sub>
 
-**opendatalab/MinerU**<br>12月28日消息，MinerU 将 PDF 和 Office 文档转换为 LLM 可用的 markdown/JSON。<br><sub>（来源：[GitHub Trending](https://github.com/opendatalab/MinerU)）</sub>
+**MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model**<br>12月29日，Serving MAGI-2 on vLLM-Omni. We measured how expert precision, sparse attention and weight prefetching affect memory us…<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-29-magi2-day0)）</sub>
 
-**ML-For-Beginners：12 周经典机器学习课程**<br>12月28日消息，ML-For-Beginners 是 12 周经典机器学习课程，包含 26 课和 52 道测验。<br><sub>（来源：[GitHub Trending](https://github.com/microsoft/ML-For-Beginners)）</sub>
+**anthropics/claude-code-action**<br>12月29日消息，Anthropic 官方 GitHub 仓库。<br><sub>（来源：[GitHub Trending](https://github.com/anthropics/claude-code-action)）</sub>
 
-**agent-wechat：开源微信客户端**<br>12月28日消息，agent-wechat 是开源微信客户端，支持桌面、CLI、API 和 AI 智能体。<br><sub>（来源：[GitHub Trending](https://github.com/thisnick/agent-wechat)）</sub>
+**lusor-ai/lusor**<br>12月29日消息，lusor-ai/lusor 项目，在云端大规模部署真实的 iPhone 和 Android 设备。<br><sub>（来源：[GitHub Trending](https://github.com/lusor-ai/lusor)）</sub>
 
-**warp：GPU加速模拟框架**<br>12月28日消息，warp 是 Python 框架，用于 GPU 加速的模拟、机器学习和机器人技术。<br><sub>（来源：[GitHub Trending](https://github.com/NVIDIA/warp)）</sub>
+**sergebulaev/linkedin-skills**<br>12月29日消息，sergebulaev/linkedin-skills 项目，Claude 技能，用于撰写帖子、评论和发布计划。<br><sub>（来源：[GitHub Trending](https://github.com/sergebulaev/linkedin-skills)）</sub>
 
 #### 学术前沿
 
-**OpenAI 证明强 BSD 猜想**<br>12月27日，OpenAI 在 GitHub 数学仓库中推送论文，宣称证明了强 BSD 猜想及更广泛的数域上阿贝尔簇的 BSD 猜想。<br><sub>（来源：[IT之家](https://www.ithome.com/1/048/260.htm)）</sub>
+**Agent-Venus 提升高效智能体能力与安全**<br>12月29日消息，Agent-Venus 提出内在安全的混合专家架构，通过递归自我改进提升智能体性能。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.39625)）</sub>
 
-**视觉令牌剪枝评分间距研究**<br>12月28日消息，研究视觉令牌剪枝中评分间距对保留令牌的影响，发现评分间距变化对下游性能影响大于规则切换。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.40712)）</sub>
+**RSI-Galaxy 通用智能体进化框架**<br>12月29日消息，RSI-Galaxy 提出递归自我改进框架，通过插件式固定主循环提升智能体表现。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.41368)）</sub>
 
-**NextDuplex：真实世界中文客服语音代理三级基准**<br>12月28日消息，NextDuplex提出三级基准，用于评估实时语音代理在复杂环境下的性能。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.39541)）</sub>
+**med-e1 构建医疗智能体行动基础设施**<br>12月29日消息，med-e1 提出插件库和进化引擎，通过递归自我改进提升医疗智能体性能。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.35112)）</sub>
 
-**Caesura 1.3：适应哈萨克语、俄语及代码切换语音的对话式TTS**<br>12月28日消息，Caesura 1.3通过引入Cyrillic词元和语言标签，在混合文本上表现优异。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.38790)）</sub>
-
-#### 产业纵横
-
-**英伟达 AI 芯片占全球 EUV 产能 6–9%**<br>12月27日，英伟达 AI 芯片占全球 EUV 光刻产能比例从 2023 年的约 1% 上升到 2026 年的 6–9%。<br><sub>（来源：[Hacker News](https://epoch.ai/data-insights/nvidia-euv-capacity-share)）</sub>
+**Chronicle：实时双脑语音智能体的统一数据、后训练与评估框架**<br>12月29日消息，为解决实时双脑语音智能体的训练与评估难题，Chronicle 提出了一个集数据合成、后训练和评估于一体的框架。该框架通过在线强化学习和反事实重放等技术，显著提升了智能体在语音交互和异步任务中的表现。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.41890)）</sub>
 
 ### 活动预告
 
 **ACL 2027 论文截稿**<br>1月5日，Annual Meeting of the Association for Computational Linguistics（ACL 2027，CCF-A 类，人工智能）ARR Submission的论文提交截止时间为北京时间1月5日 19:59。会议将于 August 20-22, 2027 在 Kyoto, Japan 举行。<br><sub>（来源：[会议官网](https://2027.aclweb.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月27日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-28 06:51（北京时间）自动生成。</sub>
+**ICME 2027 论文截稿**<br>1月11日，The IEEE International Conference on Multimedia &amp; Expo（ICME 2027，CCF-B 类，图形学与多媒体）论文提交截止时间为北京时间1月11日 19:59。会议将于 July 13-17, 2027 在 Xiamen, China 举行。<br><sub>（来源：[会议官网](https://2027.ieeeicme.org/)）</sub>
+
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月28日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-29 10:23（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 11 期 · 12.21–12.27
 
