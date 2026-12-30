@@ -1,0 +1,1477 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T00:36:40Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 453,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 85,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.4
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.leiphone.com/feed",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 8.9
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.geekpark.net/rss",
+   "seconds": 7.7
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 2.5
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.9
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 1.8
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 50,
+   "error": "",
+   "seconds": 4.3
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 338,
+   "error": "",
+   "seconds": 22.8
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 17.8
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 2.0
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 34,
+   "error": "",
+   "seconds": 20.3
+  }
+ ],
+ "items": [
+  {
+   "title": "Fraude – Anthropic Wall of Shame",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-28T20:39:57Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 527.0,
+    "comments": 111.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51093899",
+    "excerpt_tried": true,
+    "evidence": "Fraude — Anthropic Wall of Shame. A bilingual public evidence archive of primary sources and community reports.",
+    "llm_done": true
+   },
+   "id": "eca08f1f21c1",
+   "score": 8.14,
+   "title_zh": "Fraude：Anthropic 黑名单",
+   "summary_zh": "Fraude 是一个双语公共证据档案，包含主要来源和社区报告。",
+   "tags": [
+    "Anthropic",
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-28T20:36:56Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 1126.0,
+    "comments": 383.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51093851",
+    "excerpt_tried": true,
+    "evidence": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check Did Claude Desktop's hidden device check run on your computer? Made by Rokas , who is also making Nopular , a free daily game launching on 10 January. In December 2026, LiteLoaderCC found an encrypted module called Umber Finch inside Claude Desktop. Anthropic's servers could unlock it after you signed in, and it could then collect details about your computer. An Anthropic engineer said it was a test on some accounts to catch account farms and resellers, that it didn't read chats, and that it has been turned off. Version 20.3155.2 removed it. This script reads the records Claude Desktop saved on your computer and searches its logs for the line written when the…",
+    "llm_done": true
+   },
+   "id": "8560bb7bb9f9",
+   "score": 8.13,
+   "title_zh": "检查 Claude Desktop 是否运行了隐藏设备检查",
+   "summary_zh": "Claude Desktop 内部包含名为 Umber Finch 的加密模块，登录后 Anthropic 服务器可解锁并收集电脑信息。",
+   "tags": [
+    "Claude Desk…",
+    "隐私安全"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-28T12:36:17Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 2042.0,
+    "comments": 591.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51086611",
+    "llm_done": true
+   },
+   "id": "d1369d6ffca7",
+   "score": 7.99,
+   "title_zh": "Anthropic 正在窃取研究人员的工作并封禁他们的账号？",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+   "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-29T15:20:13Z",
+   "summary": "",
+   "heat": 0.887,
+   "weight": 0.6,
+   "metrics": {
+    "points": 247.0,
+    "comments": 178.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51104927",
+    "excerpt_tried": true,
+    "evidence": "Lots of new projects gets spawned on GitHub on a daily basis now. Tools, scripts, GUI applications, and much more. Much of it is vibe coded by people who cannot program. This is a serious problem. The \"AI\" industry has created a serious new problem in software development. Because some of these \"AI\" tools are good at spotting errors in software, many people have begun to trust these tools blindly, not knowing that the very same tools also create errors in software. Not only that, errors are one thing, malicious code is another. You absolutely cannot trust any code output from an \"AI\" system whatsoever. You're deluded if you think you can. One of the main advantages of Open Source software is that everyone can look at and read the code. But it is a serious and big mistake to believe that j…",
+    "llm_done": true
+   },
+   "id": "c2aa18d722c6",
+   "score": 7.98,
+   "title_zh": "小心，即使开源项目也不能完全信任 vibe coded 的项目",
+   "summary_zh": "AI 工具能发现错误，但也会制造错误，甚至生成恶意代码，不能盲目信任 AI 输出的代码。",
+   "tags": [
+    "AI 代码",
+    "安全风险"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google AI",
+   "published": "2026-12-29T15:00:00Z",
+   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+   "heat": 0.75,
+   "weight": 0.75,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "ccba761a2ad2",
+   "score": 7.9,
+   "title_zh": "Google AI 2026 年 60 大发布",
+   "summary_zh": "展示 Google AI 在 2026 年的月度发布时间线，包含 Gemini 4 等产品。",
+   "tags": [
+    "模型发布",
+    "行业动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "source": "rss",
+   "section": "news",
+   "via": "The Decoder",
+   "published": "2026-12-29T19:06:07Z",
+   "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathematics\" with AI appeared first on The Decoder .",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "b496e4c838c2",
+   "score": 7.74,
+   "title_zh": "有人可能用 AI 证明了数学大统一理论的一部分",
+   "summary_zh": "匿名作者在 GitHub 上发布了一个涉及 1800 万行代码的 Langlands 程序证明。",
+   "tags": [
+    "论文",
+    "数学"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "双榜开源第一！蚂蚁发新模型，让智能体边听边说边干活",
+   "url": "https://zhidx.com/p/624896.html",
+   "source": "rss",
+   "section": "news",
+   "via": "智东西",
+   "published": "2026-12-29T12:06:33Z",
+   "summary": "智东西 作者 | 王涵 编辑 | 李水青 智东西12月29日报道，今天，蚂蚁开源 中英双语全双工语音模型LLaDA3.0-Live 。该模型支持 边听边说 ，能够在输出语音的同时持续接收用户输入，并根据对话状态判断是继续表达、暂停倾听，还是及时回应用户。 LLaDA3.0-Live在Artificial Analysis智能指数的Conversational Dynamics对话动态评测中获得 94.3分 ，在Full-Duplex-Bench v3任务委派评测中取得 53.0%的首次成功率， 两项成绩均在技术报告对比的开源模型中排名第一。 开源地址： Hugging Face： https://huggingface.co/inclusionAI/LLaDA3.0-Live ModelScope： https://modelscope.cn/models/inclusionAI/LLaDA3.0-Live GitHub： https://github.com/inclusionAI/LLaDA3.0-Live arxiv： https://arxiv.org/abs/2612.44…",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "21781732c205",
+   "score": 7.51,
+   "title_zh": "",
+   "summary_zh": "支持边听边说，在两项评测中均获开源模型第一。",
+   "tags": [
+    "模型发布",
+    "语音",
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+   "url": "https://www.solidot.org/story?sid=86291",
+   "source": "rss",
+   "section": "news",
+   "via": "Solidot",
+   "published": "2026-12-29T15:02:49Z",
+   "summary": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与，或客户数据、用户数据及训练数据被未经授权访问，也没有发现任何证据表明攻击者接触过其它模型，包括尚未发布的下一代模型产品。Google 正与执法部门合作对此次事件展开调查，查明攻击者身份。",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "fef09c14d36e",
+   "score": 6.94,
+   "title_zh": "Google 称 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+   "summary_zh": "黑客利用员工凭证漏洞窃取了部分模型代码，未发现数据泄露。",
+   "tags": [
+    "安全",
+    "行业动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "谷歌两款 Gemini 4 模型部分代码失窃，消息称 FBI 已介入调查",
+   "url": "https://www.ithome.com/1/049/450.htm",
+   "source": "rss",
+   "section": "news",
+   "via": "IT之家",
+   "published": "2026-12-29T23:34:02Z",
+   "summary": "IT之家 12 月 30 日消息，据彭博社今天（30 日）早间报道，谷歌披露，一名黑客攻入部署 Gemini 模型的云端测试环境，窃取了模型代码副本。 越来越多的不法分子盯上 AI 模型开发商，试图攻入内部系统，获取尚未发布的模型。当地时间 29 日，谷歌云首席信息安全官克里斯 · 贝茨发文透露，谷歌近期发现有人试图窃取谷歌及其他开发商的代码。他还提到，有人试图对谷歌的 AI 模型进行蒸馏。 谷歌在《测试环境数据遭未经授权外传》一文中披露，黑客利用员工登录凭证方面的漏洞攻入系统，获取了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 部分版本的代码副本。圣诞假期期间，谷歌发现系统遭入侵，随即阻断了黑客的访问。 IT之家获悉，当地时间 29 日，谷歌股价在纽约市场下跌 1.6%。 据谷歌介绍， 尚未发现黑客篡改 AI 模型或访问客户数据、训练数据的迹象 ，各项产品和业务运转正常。谷歌正配合执法部门调查入侵事件，追查黑客身份， 美国联邦调查局（FBI）也参与了调查 。 报道指出，此次黑客凭借员工登录凭证攻入谷歌系统，再次说明传统入侵手段依然奏效。 相关阅读： 《…",
+   "heat": 0.4,
+   "weight": 0.4,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "26ca0d8ab243",
+   "score": 6.87,
+   "title_zh": "谷歌两款 Gemini 4 模型部分代码失窃，FBI 已介入调查",
+   "summary_zh": "黑客攻入云端测试环境窃取代码，FBI 正参与调查。",
+   "tags": [
+    "安全",
+    "行业动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "全盘托出！昇腾破百万后，openPangu把「国芯训国模」秘籍全开源了",
+   "url": "https://aiera.com.cn/2026/12/30/other/admin/130291/%e5%85%a8%e7%9b%98%e6%89%98%e5%87%ba%ef%bc%81%e6%98%87%e8%85%be%e7%a0%b4%e7%99%be%e4%b8%87%e5%90%8e%ef%bc%8copenpangu%e6%8a%8a%e3%80%8c%e5%9b%bd%e8%8a%af%e8%ae%ad%e5%9b%bd%e6%a8%a1%e3%80%8d%e7%a7%98/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-30T00:05:18Z",
+   "summary": "12月12日，2026昇腾开源软件大会上，华为副总裁张熙伟说了一句话： 明年，国内大模型参数将从万亿级迈向10万亿级。",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "llm_done": true
+   },
+   "id": "a438843104b9",
+   "score": 6.75,
+   "title_zh": "openPangu 把「国芯训国模」秘籍全开源了",
+   "summary_zh": "",
+   "tags": [
+    "开源工具",
+    "行业动态"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation",
+   "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+   "source": "rss",
+   "section": "opensource",
+   "via": "vLLM 博客",
+   "published": "2026-12-30T00:00:00Z",
+   "summary": "The Cloud TPU backend for vLLM-Omni serves FLUX, Qwen-Image, Wan, and LTX-2 on TPU v7x with Pallas attention, sequence and CFG parallelism, and opt-in compilation for FLUX, Qwen-Image, and Wan.",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "c66b46189a5f",
+   "score": 7.83,
+   "title_zh": "",
+   "summary_zh": "支持在 TPU v7x 上服务 FLUX、Qwen-Image 等模型。",
+   "tags": [
+    "开源工具",
+    "推理加速"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "google/langextract",
+   "url": "https://github.com/google/langextract",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
+   "heat": 0.58,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 103.0,
+    "stars": 40113.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "05726461df48",
+   "score": 7.08,
+   "title_zh": "",
+   "summary_zh": "使用 LLM 从非结构化文本中提取结构化信息，并带有精确来源和交互式可视化。",
+   "tags": [
+    "开源工具",
+    "LLM"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "蚂蚁开源全双工语音模型 LLaDA3.0-Live，AI 说到一半能听你插话",
+   "url": "https://www.oschina.net/news/504633",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-29T09:59:17Z",
+   "summary": "蚂蚁集团开源发布中英双语全双工语音模型 LLaDA3.0-Live。它能一边说话一边继续接收用户的声音，用户插话它能停，用户只应一声\"嗯\"它知道不该停。 LLaDA3.0-Live 架构主要包括三部分： 听的部分是持续工作的流式音频编码器，每 400 毫秒处理一段新声音，AI 正在播放回复时新的语音照样送进来。 判断的部分叫 Thinker，结...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "a0da7c8e7cbc",
+   "score": 6.89,
+   "title_zh": "",
+   "summary_zh": "支持边听边说，能识别用户插话并做出反应。",
+   "tags": [
+    "模型发布",
+    "语音",
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "bytedance/deer-flow",
+   "url": "https://github.com/bytedance/deer-flow",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+   "heat": 0.749,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 401.0,
+    "stars": 87466.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "34569096b2fb",
+   "score": 6.82,
+   "title_zh": "",
+   "summary_zh": "开源长周期 SuperAgent 框架，通过沙箱、记忆、工具等组件处理从分钟到小时的任务。",
+   "tags": [
+    "开源工具",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "infiniflow/ragflow",
+   "url": "https://github.com/infiniflow/ragflow",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+   "heat": 0.704,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 280.0,
+    "stars": 96667.0
+   },
+   "extra": {
+    "language": "Go",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "9198f1811de0",
+   "score": 6.73,
+   "title_zh": "",
+   "summary_zh": "RAGFlow 是一个原生数据库，作为检索增强生成引擎演变为上下文基础设施。",
+   "tags": [
+    "开源工具",
+    "RAG"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "andrew-babo/gflow4ai",
+   "url": "https://github.com/andrew-babo/gflow4ai",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+   "heat": 1.0,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 2067.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "age_days": 1,
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "2101c306a657",
+   "score": 6.6,
+   "title_zh": "",
+   "summary_zh": "Windows 端免费开源工作室，支持 Claude、ChatGPT 等代理调用 Google Flow 账户生成图像和视频。",
+   "tags": [
+    "开源工具",
+    "AI 代理"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "zalify/offdesk",
+   "url": "https://github.com/zalify/offdesk",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and Antigravity.",
+   "heat": 0.569,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 94.0,
+    "stars": 622.0
+   },
+   "extra": {
+    "language": "Rust",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "fd9b78c04136",
+   "score": 6.46,
+   "title_zh": "",
+   "summary_zh": "在本地电脑运行 AI 智能体团队，支持 Claude Code、Codex 和 Antigravity。",
+   "tags": [
+    "开源工具",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "TelegramMessenger/TinyASR",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "Hugging Face 热门模型",
+   "published": "",
+   "summary": "语音识别模型，许可证 apache-2.0",
+   "heat": 0.919,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 1938.0,
+    "downloads": 0.0
+   },
+   "extra": {
+    "links": [
+     [
+      "国内镜像",
+      "https://hf-mirror.com/TelegramMessenger/TinyASR"
+     ]
+    ],
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "0d89c9756221",
+   "score": 6.44,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [
+    "开源工具",
+    "语音识别"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+   "url": "https://arxiv.org/abs/2612.44721",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-28T12:01:03Z",
+   "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and paralinguistics. LLaDA3.0-Live scores 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark (600~ms interruption and 990~ms resumption latencies) and 53 on Full-Duplex-Bench v3, while surpassing GPT-Realtime-2 in streaming speech synthesis quality.",
+   "heat": 0.729,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 63.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/inclusionAI/LLaDA3.0-Live"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "890781368bad",
+   "score": 7.09,
+   "title_zh": "LLaDA3.0-Live：实时全双工语音交互模型",
+   "summary_zh": "该论文提出LLaDA3.0-Live模型，旨在实现实时全双工语音交互。它通过流式音频编码器、语言模型和音频解码器，统一感知、生成和委托流程，以处理对话中的停顿和打断。实验显示其在对话动态基准上得分94.3，并优于GPT-Realtime-2。",
+   "tags": [
+    "语音",
+    "实时交互",
+    "全双工"
+   ],
+   "also_in": [
+    "Hugging Face 热门论文"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+   "url": "https://arxiv.org/abs/2612.38306",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-23T04:36:09Z",
+   "summary": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and present WorldRUA, which rehearses every program in this model and runs on the robot only the steps that the rehearsal certifies as safe. Growing the model raises three questions. How much to model: only enough to decide the next step, a criterion we call plan sufficiency, which yields a foveated model, coarse everywhere and precise where the next contact depends on it. When to look: only when a step cannot be certified; the model then names what is in doubt, and the agent actively moves a camera to find out. What to keep: the model itself, which is persistent and stays with the scene, so later tasks start from what is already known. On RoboTwin 2.0, WorldRUA succeeds in 90.6% of episodes, against 85.0% for the strongest robot-use agent with the same agent model, and takes 37% less time per episode. The gain holds with a weaker open-weights agent model, with which WorldRUA takes 58% fewer environment steps than the same baseline on LIBERO-PRO. Relative to the stronger model, the weaker…",
+   "heat": 0.607,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 31.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/WURO-AI/WorldRUA"
+     ]
+    ],
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "cd190fd3938e",
+   "score": 7.05,
+   "title_zh": "WorldRUA：内置世界模型的零样本机器人操作智能体",
+   "summary_zh": "",
+   "tags": [
+    "智能体",
+    "机器人",
+    "世界模型"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+   "url": "https://arxiv.org/abs/2612.45239",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-28T17:47:35Z",
+   "summary": "Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech, vision, and planning models fragments shared context and compounds noisy transcription errors, whereas running every layer on every frame is too slow and grows key-value (KV) caches linearly. Unifying continuous monitoring, native speech interruption, and bounded memory inside one model causes three failures: unstable speech training from mismatched modality scales, incomplete KV caches when early exit skips upper layers, and falsely claiming unspoken words were said. We introduce OmniRUA, a unified hybrid vision-language model combining a vocabulary-anchored speech bridge with token-gated adapters that preserve non-audio outputs, mid-depth early exit with asynchronous KV backfill, and O(1) tiered memory with interruption rollback. Across 12 unseen bilingual audio tests, OmniRUA-27B beats external ASR pipelines by +13.7 to +27.5 points on noisy 10 dB English commands with 100% Xiangqi recall and zero false stops. Asynchronous backfill speeds up 8K-token foreground prefill by 3.8-5.8x on B200, while single-GPU OmniRUA-9B monitors at 27-35 Hz on one RTX 5090, issues an arm-halt command in 57-85 ms, and reaches 86.7%-100.0% success (167/180 trials) across six live 1.0x tabletop tasks.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "167fe2fd2f6c",
+   "score": 6.27,
+   "title_zh": "OmniRUA：统一实时全双工机器人操作智能体模型",
+   "summary_zh": "论文提出OmniRUA，旨在解决多模态基础模型在实时全双工交互中的盲听盲说问题。该模型通过统一连续监控、原生语音中断和有界内存，在12项双语音频测试中，在10 dB噪声下命令准确率比外部ASR高13.7至27.5点。",
+   "tags": [
+    "智能体",
+    "多模态",
+    "实时交互"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+   "url": "https://arxiv.org/abs/2612.45079",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-12-28T16:05:45Z",
+   "summary": "In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the target, which has already read the whole input, can read for the drafter with one group of its attention heads: from 4K to 1M tokens, this group attends mostly to the sentence that holds the answer while the target writes it. From this finding, we build LEND (learn near, borrow far), in which draft layers attend to the latest tokens and borrow the far context through frozen copies of these heads, which read the target's KV cache. LEND leaves the training of parallel drafters such as DFlash and DSpark unchanged: trained only with inputs of up to 4K tokens, they handle up to 1M tokens, over 200 times longer, with this one group as their only reader and a KV cache of fixed size. With Qwen3.5-4B, LendSpark (DSpark on LEND) averages 4.91 tokens accepted per step over 20 long-input sets from 32K to 1M tokens, against 1.87 for DSpark and 3.73 with long-context training; at about 1M, it still gets 3.97-4.31, against 1.18-1.62 for DSpark. In SGLang, it decodes 3.1-3.4x as fast as the target alone from 32K to 1M. Our code is available at https://github.com/TUDa-HWAI/LEND.",
+   "heat": 0.341,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 6.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/TUDa-HWAI/LEND"
+     ]
+    ],
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "bb6d42bf02a6",
+   "score": 5.74,
+   "title_zh": "LEND：仅需单一读者的超长上下文推测解码",
+   "summary_zh": "",
+   "tags": [
+    "长上下文",
+    "推理加速",
+    "推测解码"
+   ],
+   "also_in": [
+    "arXiv · 高效推理"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+   "url": "https://arxiv.org/abs/2612.34357",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-21T00:00:00Z",
+   "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learning-rate schedule. Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces implicit step decay with an explicit schedule. ASM keeps Muon's orthogonalized update direction and sets each update's length to a prescribed fraction of the current weight norm, so that every weight matrix follows the same angular-step schedule. Crucially, ASM is a drop-in modification of Muon that adds only norm computations, requiring no additional orthogonalization or gradient evaluations. Experiments on language modeling and image classification show that ASM consistently improves over Muon and recent Muon variants with limited overhead.",
+   "heat": 0.72,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 60.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/AMAP-ML/ASM"
+     ]
+    ],
+    "llm_score": 5.0,
+    "llm_done": true
+   },
+   "id": "f427f3c85bfa",
+   "score": 5.2,
+   "title_zh": "Angle-Scheduled Muon：用显式调度替代隐式步长衰减",
+   "summary_zh": "论文发现Muon优化器在训练中存在隐式步长衰减问题，即权重范数增长导致更新角度衰减。为此提出Angle-Scheduled Muon，通过显式调度更新长度，使权重矩阵遵循相同的角步长计划。在语言建模和图像分类任务中，该方法在有限开销下持续优于Muon及其变体。",
+   "tags": [
+    "优化器",
+    "深度学习",
+    "训练加速"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-30",
+  "start": "2026-12-30",
+  "end": "2026-12-30",
+  "title": "vLLM-Omni 发布 Cloud TPU 后端",
+  "generated_at": "2026-12-30T00:36:40Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
+  "club_period": {
+   "start": "2026-12-29",
+   "end": "2026-12-29"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 2 个 PR、提交 2 次",
+    "when": "12月29日",
+    "date": "2026-12-29",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 3 个有人参与开发，共新增 PR 3 个、合并 2 个，提交 2 次，新增代码 4991 行、删除 202 行，3 位贡献者参与，其中 2 位是第一次贡献。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "hustsync.rs 合并 2 个 PR",
+    "when": "12月29日",
+    "date": "2026-12-29",
+    "body": "HUST OS Infra SIG的 hustsync.rs 仓库合并 2 个、提交 2 次、新增代码 4991 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/hustsync.rs",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 新增 2 个 PR",
+    "when": "12月29日",
+    "date": "2026-12-29",
+    "body": "HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 2 个，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "蚂蚁开源 LLaDA3.0-Live 全双工语音模型",
+    "when": "12月29日",
+    "date": "2026-12-29",
+    "body": "蚂蚁开源中英双语全双工语音模型 LLaDA3.0-Live，支持边听边说。",
+    "url": "https://zhidx.com/p/624896.html",
+    "via": "智东西",
+    "id": "21781732c205",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "vLLM-Omni 发布 Cloud TPU 后端",
+    "when": "12月30日",
+    "date": "2026-12-30",
+    "body": "vLLM-Omni 支持 Cloud TPU v7x 后端，可服务 FLUX、Qwen-Image 等模型。",
+    "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+    "via": "vLLM 博客",
+    "id": "c66b46189a5f",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "google/langextract：从非结构化文本提取结构化信息",
+    "when": "12月30日消息",
+    "date": "2026-12-30",
+    "body": "google/langextract 是一个 Python 库，使用大语言模型从非结构化文本中提取结构化信息，并带有精确来源和交互式可视化。",
+    "url": "https://github.com/google/langextract",
+    "via": "GitHub Trending",
+    "id": "05726461df48",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "bytedance/deer-flow",
+    "when": "12月30日消息",
+    "date": "2026-12-30",
+    "body": "bytedance/deer-flow 是一个开源长周期 SuperAgent 框架，通过沙箱、记忆、工具等组件处理从分钟到小时的任务。",
+    "url": "https://github.com/bytedance/deer-flow",
+    "via": "GitHub Trending",
+    "id": "34569096b2fb",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "infiniflow/ragflow：原生数据库 RAG 引擎",
+    "when": "12月30日消息",
+    "date": "2026-12-30",
+    "body": "infiniflow/ragflow 是一个 agent-native 数据库，作为检索增强生成引擎演变为上下文基础设施。",
+    "url": "https://github.com/infiniflow/ragflow",
+    "via": "GitHub Trending",
+    "id": "9198f1811de0",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "andrew-babo/gflow4ai",
+    "when": "12月30日消息",
+    "date": "2026-12-30",
+    "body": "andrew-babo/gflow4ai 是一个免费开源的 Windows 端工作室，支持 Claude、ChatGPT 等代理调用 Google Flow 账户生成图像和视频。",
+    "url": "https://github.com/andrew-babo/gflow4ai",
+    "via": "GitHub 新项目",
+    "id": "2101c306a657",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "OmniRUA：统一实时全双工机器人操作智能体模型",
+    "when": "12月29日",
+    "date": "2026-12-29",
+    "body": "OmniRUA通过统一连续监控、原生语音中断和有界内存，解决了多模态基础模型在实时交互中的盲听盲说问题。",
+    "url": "https://arxiv.org/abs/2612.45239",
+    "via": "arXiv · 语音",
+    "id": "167fe2fd2f6c",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "LEND：仅需单一读者的超长上下文推测解码",
+    "when": "12月29日",
+    "date": "2026-12-29",
+    "body": "LEND提出一种推测解码方法，利用目标模型的一组注意力头为起草层服务，从4K到1M tokens均能保持高效性能。",
+    "url": "https://arxiv.org/abs/2612.45079",
+    "via": "arXiv · 长上下文与检索",
+    "id": "bb6d42bf02a6",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Langlands 程序证明：AI 辅助证明数学大统一理论",
+    "when": "12月30日",
+    "date": "2026-12-30",
+    "body": "匿名作者在 GitHub 上发布了一个涉及 1800 万行代码的 Langlands 程序证明。",
+    "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+    "via": "The Decoder",
+    "id": "b496e4c838c2",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "WorldRUA：内置世界模型的零样本机器人操作智能体",
+    "when": "12月30日消息",
+    "date": "2026-12-30",
+    "body": "WorldRUA 是一个零样本机器人操作智能体，通过在内置世界模型中排练程序，无需机器人数据即可操作机器人。",
+    "url": "https://arxiv.org/abs/2612.38306",
+    "via": "arXiv · 智能体",
+    "id": "cd190fd3938e",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "ACL 2027 论文截稿",
+    "when": "1月5日",
+    "date": "2027-01-05",
+    "body": "Annual Meeting of the Association for Computational Linguistics（ACL 2027，CCF-A 类，人工智能）ARR Submission的论文提交截止时间为北京时间1月5日 19:59。会议将于 August 20-22, 2027 在 Kyoto, Japan 举行。",
+    "url": "https://2027.aclweb.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICME 2027 论文截稿",
+    "when": "1月11日",
+    "date": "2027-01-11",
+    "body": "The IEEE International Conference on Multimedia & Expo（ICME 2027，CCF-B 类，图形学与多媒体）论文提交截止时间为北京时间1月11日 19:59。会议将于 July 13-17, 2027 在 Xiamen, China 举行。",
+    "url": "https://2027.ieeeicme.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "IJCAI 2027 论文截稿",
+    "when": "1月12日",
+    "date": "2027-01-12",
+    "body": "International Joint Conference on Artificial Intelligence（IJCAI 2027，CCF-B 类，人工智能）Separate satellite event: August 15-17,…的论文提交截止时间为北京时间1月12日 19:59，摘要截止时间为1月5日 19:59。会议将于 August 7-13, 2027 在 Kyoto, Japan 举行。",
+    "url": "https://2027.ijcai.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "eca08f1f21c1": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "8560bb7bb9f9": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "d1369d6ffca7": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "c2aa18d722c6": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "ccba761a2ad2": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Google AI 2026 年 60 大发布",
+    "body": "Google AI 展示了 2026 年的月度发布时间线，包含 Gemini 4 等产品。"
+   },
+   "b496e4c838c2": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Langlands 程序证明：AI 辅助证明数学大统一理论",
+    "body": "匿名作者在 GitHub 上发布了一个涉及 1800 万行代码的 Langlands 程序证明。"
+   },
+   "21781732c205": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "蚂蚁开源 LLaDA3.0-Live 全双工语音模型",
+    "body": "蚂蚁开源中英双语全双工语音模型 LLaDA3.0-Live，支持边听边说。"
+   },
+   "fef09c14d36e": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": "黑客利用员工凭证漏洞窃取了部分模型代码，未发现数据泄露。"
+   },
+   "26ca0d8ab243": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "谷歌两款 Gemini 4 模型部分代码失窃，FBI 已介入调查",
+    "body": "黑客攻入云端测试环境窃取代码，FBI 正参与调查。"
+   },
+   "a438843104b9": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "openPangu 把「国芯训国模」秘籍全开源了",
+    "body": "华为副总裁张熙伟表示明年国内大模型参数将从万亿级迈向10万亿级。"
+   },
+   "c66b46189a5f": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "vLLM-Omni 发布 Cloud TPU 后端",
+    "body": "vLLM-Omni 支持 Cloud TPU v7x 后端，可服务 FLUX、Qwen-Image 等模型。"
+   },
+   "05726461df48": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "google/langextract：从非结构化文本提取结构化信息",
+    "body": "google/langextract 是一个 Python 库，使用大语言模型从非结构化文本中提取结构化信息，并带有精确来源和交互式可视化。"
+   },
+   "a0da7c8e7cbc": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "蚂蚁开源全双工语音模型 LLaDA3.0-Live",
+    "body": "蚂蚁集团开源发布中英双语全双工语音模型 LLaDA3.0-Live。"
+   },
+   "34569096b2fb": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "bytedance/deer-flow 是一个开源长周期 SuperAgent 框架，通过沙箱、记忆、工具等组件处理从分钟到小时的任务。"
+   },
+   "9198f1811de0": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "infiniflow/ragflow：原生数据库 RAG 引擎",
+    "body": "infiniflow/ragflow 是一个 agent-native 数据库，作为检索增强生成引擎演变为上下文基础设施。"
+   },
+   "2101c306a657": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": "andrew-babo/gflow4ai 是一个免费开源的 Windows 端工作室，支持 Claude、ChatGPT 等代理调用 Google Flow 账户生成图像和视频。"
+   },
+   "fd9b78c04136": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "zalify/offdesk：本地运行 AI 智能体团队",
+    "body": "zalify/offdesk 是一个自托管工具，允许在本地电脑运行 AI 智能体团队，支持 Claude Code、Codex 和 Antigravity。"
+   },
+   "0d89c9756221": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "TelegramMessenger/TinyASR：语音识别模型",
+    "body": "TelegramMessenger/TinyASR 是一个语音识别模型，许可证为 apache-2.0。"
+   },
+   "890781368bad": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "LLaDA3.0-Live：实时全双工语音交互模型",
+    "body": "LLaDA3.0-Live 是一个开源全双工语音模型，通过流式音频编码器、语言模型和音频解码器实现实时交互，在对话动态基准上得分94.3。"
+   },
+   "cd190fd3938e": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "WorldRUA：内置世界模型的零样本机器人操作智能体",
+    "body": "WorldRUA 是一个零样本机器人操作智能体，通过在内置世界模型中排练程序，无需机器人数据即可操作机器人。"
+   },
+   "167fe2fd2f6c": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "OmniRUA：统一实时全双工机器人操作智能体模型",
+    "body": "OmniRUA通过统一连续监控、原生语音中断和有界内存，解决了多模态基础模型在实时交互中的盲听盲说问题。"
+   },
+   "bb6d42bf02a6": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "LEND：仅需单一读者的超长上下文推测解码",
+    "body": "LEND提出一种推测解码方法，利用目标模型的一组注意力头为起草层服务，从4K到1M tokens均能保持高效性能。"
+   },
+   "f427f3c85bfa": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Angle-Scheduled Muon：用显式调度替代隐式步长衰减",
+    "body": "Angle-Scheduled Muon通过显式调度更新长度，解决了Muon优化器在训练中存在的隐式步长衰减问题。"
+   }
+  }
+ }
+}

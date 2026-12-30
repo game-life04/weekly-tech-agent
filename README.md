@@ -12,55 +12,55 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.29（周二）
+## 每日快讯 · 12.30（周三）
 
 > 今日 AI 与开源要闻 **13** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-29-kuaixun.md) · [公众号排版版](daily/2026/2026-12-29-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-29.md) · [往期日报](daily/README.md)
+> [单独打开](daily/2026/2026-12-30-kuaixun.md) · [公众号排版版](daily/2026/2026-12-30-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-30.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月29日 周二
+【每日科技快讯】12月30日 周三
 今日 AI 与开源要闻 13 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 6 个 PR、提交 8 次
-2. OpenAtomClub 合并 5 个 PR
+1. 开放原子开源俱乐部合并 2 个 PR、提交 2 次
+2. hustsync.rs 合并 2 个 PR
+3. OpenAtomClub 新增 2 个 PR
 
 【国内动态】
-3. TensorWorld发布通用物理基础模型TensorAxiom
-→ TensorWorld发布通用物理基础模型TensorAxiom，在12项工程设计任务中实现20分钟内自动闭环优化，仿真速度最高达传统求解器1000倍。
-4. openJiuwen JiuwenRouter拿下模型路由双榜第一
-→ openJiuwen的JiuwenRouter系列在性能与成本评测中排名第一，成本节省率最高达66.5%。
+4. 蚂蚁开源 LLaDA3.0-Live 全双工语音模型
+→ 蚂蚁开源中英双语全双工语音模型 LLaDA3.0-Live，支持边听边说。
 
 【开源项目】
-5. Three.js 黏土定格动画工具
-→ Three.js 黏土定格动画工具，绘制内容后可生成动画。
-6. vLLM-Omni支持开源最大MoE扩散模型MAGI-2
-→ vLLM-Omni支持开源最大MoE扩散模型MAGI-2，并测量了专家精度、稀疏注意力等对内存和生成时间的影响。
-7. anthropics/claude-code-action
-→ Anthropic 官方 GitHub 仓库。
-8. lusor-ai/lusor
-→ lusor-ai/lusor 项目，在云端大规模部署真实的 iPhone 和 Android 设备。
-9. sergebulaev/linkedin-skills
-→ sergebulaev/linkedin-skills 项目，Claude 技能，用于撰写帖子、评论和发布计划。
+5. vLLM-Omni 发布 Cloud TPU 后端
+→ vLLM-Omni 支持 Cloud TPU v7x 后端，可服务 FLUX、Qwen-Image 等模型。
+6. google/langextract：从非结构化文本提取结构化信息
+→ google/langextract 是一个 Python 库，使用大语言模型从非结构化文本中提取结构化信息，并带有精确来源和交互式可视化。
+7. bytedance/deer-flow
+→ bytedance/deer-flow 是一个开源长周期 SuperAgent 框架，通过沙箱、记忆、工具等组件处理从分钟到小时的任务。
+8. infiniflow/ragflow：原生数据库 RAG 引擎
+→ infiniflow/ragflow 是一个 agent-native 数据库，作为检索增强生成引擎演变为上下文基础设施。
+9. andrew-babo/gflow4ai
+→ andrew-babo/gflow4ai 是一个免费开源的 Windows 端工作室，支持 Claude、ChatGPT 等代理调用 Google Flow 账户生成图像和视频。
 
 【学术前沿】
-10. Agent-Venus 提升高效智能体能力与安全
-→ Agent-Venus 提出内在安全的混合专家架构，通过递归自我改进提升智能体性能。
-11. RSI-Galaxy 通用智能体进化框架
-→ RSI-Galaxy 提出递归自我改进框架，通过插件式固定主循环提升智能体表现。
-12. med-e1 构建医疗智能体行动基础设施
-→ med-e1 提出插件库和进化引擎，通过递归自我改进提升医疗智能体性能。
-13. Chronicle 提出实时双脑语音智能体统一框架
-→ Chronicle 提出了一个集数据合成、后训练和评估于一体的框架，通过在线强化学习提升语音交互表现。
+10. OmniRUA：统一实时全双工机器人操作智能体模型
+→ OmniRUA通过统一连续监控、原生语音中断和有界内存，解决了多模态基础模型在实时交互中的盲听盲说问题。
+11. LEND：仅需单一读者的超长上下文推测解码
+→ LEND提出一种推测解码方法，利用目标模型的一组注意力头为起草层服务，从4K到1M tokens均能保持高效性能。
+12. Langlands 程序证明：AI 辅助证明数学大统一理论
+→ 匿名作者在 GitHub 上发布了一个涉及 1800 万行代码的 Langlands 程序证明。
+13. WorldRUA：内置世界模型的零样本机器人操作智能体
+→ WorldRUA 是一个零样本机器人操作智能体，通过在内置世界模型中排练程序，无需机器人数据即可操作机器人。
 
 【活动预告】
 · 1月5日 ACL 2027 论文截稿
 · 1月11日 ICME 2027 论文截稿
+· 1月12日 IJCAI 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-29-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-30-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -70,37 +70,37 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 6 个 PR、提交 8 次**<br>12月28日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 1 个有人参与开发，共新增 PR 7 个、合并 6 个，提交 8 次，新增代码 622 行、删除 677 行，4 位贡献者参与，其中 2 位是第一次贡献。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 2 个 PR、提交 2 次**<br>12月29日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 127 个仓库中有 3 个有人参与开发，共新增 PR 3 个、合并 2 个，提交 2 次，新增代码 4991 行、删除 202 行，3 位贡献者参与，其中 2 位是第一次贡献。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**OpenAtomClub 合并 5 个 PR**<br>12月28日，HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 5 个、合并 5 个、提交 8 次、新增代码 622 行，4 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
+**hustsync.rs 合并 2 个 PR**<br>12月29日，HUST OS Infra SIG的 hustsync.rs 仓库合并 2 个、提交 2 次、新增代码 4991 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/hustsync.rs)）</sub>
+
+**OpenAtomClub 新增 2 个 PR**<br>12月29日，HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 2 个，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
 
 #### 国内动态
 
-**TensorWorld发布通用物理基础模型TensorAxiom**<br>12月28日，TensorWorld发布通用物理基础模型TensorAxiom，在12项工程设计任务中实现20分钟内自动闭环优化，仿真速度最高达传统求解器1000倍。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/519952.html)）</sub>
-
-**openJiuwen JiuwenRouter拿下模型路由双榜第一**<br>12月28日，openJiuwen的JiuwenRouter系列在性能与成本评测中排名第一，成本节省率最高达66.5%。<br><sub>（来源：[量子位](https://www.qbitai.com/2026/12/519915.html)）</sub>
+**蚂蚁开源 LLaDA3.0-Live 全双工语音模型**<br>12月29日，蚂蚁开源中英双语全双工语音模型 LLaDA3.0-Live，支持边听边说。<br><sub>（来源：[智东西](https://zhidx.com/p/624896.html)）</sub>
 
 #### 开源项目
 
-**Three.js 黏土定格动画工具**<br>12月29日，Three.js 黏土定格动画工具，绘制内容后可生成动画。<br><sub>（来源：[Hacker News](https://github.com/fournarin/claymation)）</sub>
+**vLLM-Omni 发布 Cloud TPU 后端**<br>12月30日，vLLM-Omni 支持 Cloud TPU v7x 后端，可服务 FLUX、Qwen-Image 等模型。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu)）</sub>
 
-**vLLM-Omni支持开源最大MoE扩散模型MAGI-2**<br>12月29日，vLLM-Omni支持开源最大MoE扩散模型MAGI-2，并测量了专家精度、稀疏注意力等对内存和生成时间的影响。<br><sub>（来源：[vLLM 博客](https://vllm.ai/blog/2026-12-29-magi2-day0)）</sub>
+**google/langextract：从非结构化文本提取结构化信息**<br>12月30日消息，google/langextract 是一个 Python 库，使用大语言模型从非结构化文本中提取结构化信息，并带有精确来源和交互式可视化。<br><sub>（来源：[GitHub Trending](https://github.com/google/langextract)）</sub>
 
-**anthropics/claude-code-action**<br>12月29日消息，Anthropic 官方 GitHub 仓库。<br><sub>（来源：[GitHub Trending](https://github.com/anthropics/claude-code-action)）</sub>
+**bytedance/deer-flow**<br>12月30日消息，bytedance/deer-flow 是一个开源长周期 SuperAgent 框架，通过沙箱、记忆、工具等组件处理从分钟到小时的任务。<br><sub>（来源：[GitHub Trending](https://github.com/bytedance/deer-flow)）</sub>
 
-**lusor-ai/lusor**<br>12月29日消息，lusor-ai/lusor 项目，在云端大规模部署真实的 iPhone 和 Android 设备。<br><sub>（来源：[GitHub Trending](https://github.com/lusor-ai/lusor)）</sub>
+**infiniflow/ragflow：原生数据库 RAG 引擎**<br>12月30日消息，infiniflow/ragflow 是一个 agent-native 数据库，作为检索增强生成引擎演变为上下文基础设施。<br><sub>（来源：[GitHub Trending](https://github.com/infiniflow/ragflow)）</sub>
 
-**sergebulaev/linkedin-skills**<br>12月29日消息，sergebulaev/linkedin-skills 项目，Claude 技能，用于撰写帖子、评论和发布计划。<br><sub>（来源：[GitHub Trending](https://github.com/sergebulaev/linkedin-skills)）</sub>
+**andrew-babo/gflow4ai**<br>12月30日消息，andrew-babo/gflow4ai 是一个免费开源的 Windows 端工作室，支持 Claude、ChatGPT 等代理调用 Google Flow 账户生成图像和视频。<br><sub>（来源：[GitHub 新项目](https://github.com/andrew-babo/gflow4ai)）</sub>
 
 #### 学术前沿
 
-**Agent-Venus 提升高效智能体能力与安全**<br>12月29日消息，Agent-Venus 提出内在安全的混合专家架构，通过递归自我改进提升智能体性能。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.39625)）</sub>
+**OmniRUA：统一实时全双工机器人操作智能体模型**<br>12月29日，OmniRUA通过统一连续监控、原生语音中断和有界内存，解决了多模态基础模型在实时交互中的盲听盲说问题。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.45239)）</sub>
 
-**RSI-Galaxy 通用智能体进化框架**<br>12月29日消息，RSI-Galaxy 提出递归自我改进框架，通过插件式固定主循环提升智能体表现。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.41368)）</sub>
+**LEND：仅需单一读者的超长上下文推测解码**<br>12月29日，LEND提出一种推测解码方法，利用目标模型的一组注意力头为起草层服务，从4K到1M tokens均能保持高效性能。<br><sub>（来源：[arXiv · 长上下文与检索](https://arxiv.org/abs/2612.45079)）</sub>
 
-**med-e1 构建医疗智能体行动基础设施**<br>12月29日消息，med-e1 提出插件库和进化引擎，通过递归自我改进提升医疗智能体性能。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.35112)）</sub>
+**Langlands 程序证明：AI 辅助证明数学大统一理论**<br>12月30日，匿名作者在 GitHub 上发布了一个涉及 1800 万行代码的 Langlands 程序证明。<br><sub>（来源：[The Decoder](https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/)）</sub>
 
-**Chronicle 提出实时双脑语音智能体统一框架**<br>12月29日消息，Chronicle 提出了一个集数据合成、后训练和评估于一体的框架，通过在线强化学习提升语音交互表现。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.41890)）</sub>
+**WorldRUA：内置世界模型的零样本机器人操作智能体**<br>12月30日消息，WorldRUA 是一个零样本机器人操作智能体，通过在内置世界模型中排练程序，无需机器人数据即可操作机器人。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.38306)）</sub>
 
 ### 活动预告
 
@@ -108,7 +108,9 @@
 
 **ICME 2027 论文截稿**<br>1月11日，The IEEE International Conference on Multimedia &amp; Expo（ICME 2027，CCF-B 类，图形学与多媒体）论文提交截止时间为北京时间1月11日 19:59。会议将于 July 13-17, 2027 在 Xiamen, China 举行。<br><sub>（来源：[会议官网](https://2027.ieeeicme.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月28日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-29 12:02（北京时间）自动生成。</sub>
+**IJCAI 2027 论文截稿**<br>1月12日，International Joint Conference on Artificial Intelligence（IJCAI 2027，CCF-B 类，人工智能）Separate satellite event: August 15-17,…的论文提交截止时间为北京时间1月12日 19:59，摘要截止时间为1月5日 19:59。会议将于 August 7-13, 2027 在 Kyoto, Japan 举行。<br><sub>（来源：[会议官网](https://2027.ijcai.org/)）</sub>
+
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月29日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-30 08:36（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 11 期 · 12.21–12.27
 

@@ -1,0 +1,41 @@
+【每日科技快讯】12月30日 周三
+今日 AI 与开源要闻 13 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 2 个 PR、提交 2 次
+2. hustsync.rs 合并 2 个 PR
+3. OpenAtomClub 新增 2 个 PR
+
+【国内动态】
+4. 蚂蚁开源 LLaDA3.0-Live 全双工语音模型
+→ 蚂蚁开源中英双语全双工语音模型 LLaDA3.0-Live，支持边听边说。
+
+【开源项目】
+5. vLLM-Omni 发布 Cloud TPU 后端
+→ vLLM-Omni 支持 Cloud TPU v7x 后端，可服务 FLUX、Qwen-Image 等模型。
+6. google/langextract：从非结构化文本提取结构化信息
+→ google/langextract 是一个 Python 库，使用大语言模型从非结构化文本中提取结构化信息，并带有精确来源和交互式可视化。
+7. bytedance/deer-flow
+→ bytedance/deer-flow 是一个开源长周期 SuperAgent 框架，通过沙箱、记忆、工具等组件处理从分钟到小时的任务。
+8. infiniflow/ragflow：原生数据库 RAG 引擎
+→ infiniflow/ragflow 是一个 agent-native 数据库，作为检索增强生成引擎演变为上下文基础设施。
+9. andrew-babo/gflow4ai
+→ andrew-babo/gflow4ai 是一个免费开源的 Windows 端工作室，支持 Claude、ChatGPT 等代理调用 Google Flow 账户生成图像和视频。
+
+【学术前沿】
+10. OmniRUA：统一实时全双工机器人操作智能体模型
+→ OmniRUA通过统一连续监控、原生语音中断和有界内存，解决了多模态基础模型在实时交互中的盲听盲说问题。
+11. LEND：仅需单一读者的超长上下文推测解码
+→ LEND提出一种推测解码方法，利用目标模型的一组注意力头为起草层服务，从4K到1M tokens均能保持高效性能。
+12. Langlands 程序证明：AI 辅助证明数学大统一理论
+→ 匿名作者在 GitHub 上发布了一个涉及 1800 万行代码的 Langlands 程序证明。
+13. WorldRUA：内置世界模型的零样本机器人操作智能体
+→ WorldRUA 是一个零样本机器人操作智能体，通过在内置世界模型中排练程序，无需机器人数据即可操作机器人。
+
+【活动预告】
+· 1月5日 ACL 2027 论文截稿
+· 1月11日 ICME 2027 论文截稿
+· 1月12日 IJCAI 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-30-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。
