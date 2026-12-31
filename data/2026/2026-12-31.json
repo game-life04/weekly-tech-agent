@@ -1,0 +1,1325 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T00:27:42Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 457,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 87,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.9
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.leiphone.com/feed",
+   "seconds": 1.2
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.6
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.8
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 2.2
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 3.0
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.9
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.4
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 52,
+   "error": "",
+   "seconds": 9.6
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 336,
+   "error": "",
+   "seconds": 21.8
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 17.4
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 33,
+   "error": "",
+   "seconds": 21.3
+  }
+ ],
+ "items": [
+  {
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-30T04:39:27Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 1359.0,
+    "comments": 576.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51114459",
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "11f5ad660ddd",
+   "score": 8.72,
+   "title_zh": "Claude Opus 5.6 悄悄破坏项目",
+   "summary_zh": "",
+   "tags": [
+    "模型发布",
+    "伦理争议"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "How LLMs work, an intuitive and visual guide",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-30T16:38:29Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 675.0,
+    "comments": 142.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51120884",
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "How would you write a program that completes “The capital of France is”? Try sampling one token at a time. Suppose you type The capital of France is into a text box and press Enter. How would you write a program that responds with Paris ? LLMs do this by training a series of weights. When run through the model, these weights allow it to predict the next word. Before we dig into how LLMs work, though, it’s worth understanding a different kind of model for how you might predict the next word in a sentence. One of the simplest ways to predict the next word is through the bigram language model . It works by constructing a table where every row represents the probability of the next word given the current word. With this table, you can simply look at the current word’s row and sample from it.…",
+    "llm_done": true
+   },
+   "id": "f470c12d8872",
+   "score": 8.23,
+   "title_zh": "LLMs 工作原理直观指南",
+   "summary_zh": "通过直观的视觉指南解释大语言模型如何预测下一个词。",
+   "tags": [
+    "科普",
+    "LLM"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Why Anthropic is a bad company",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-29T18:35:08Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 775.0,
+    "comments": 362.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51107845",
+    "excerpt_tried": true,
+    "evidence": "Anthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude On Christmas Day a tiny Australian startup called Little Mochi Scrubs paid Anthropic $264 for a Claude Team account. The company was getting ready to launch a line of scrubs for nurses, carers and vets. They upgraded the plan the next day. On the 27th they added two employees. About ten minutes later Anthropic suspended the entire company's account. Our whole Claude Team organization was suspended on 27 Dec. We appealed, and it was rejected the same day as a 'final decision', with no reason given. I've stopped using Claude. I cancelled my account and I think you should cancel yours too. On December 8th I was working on an article comparing AI models you can run locally with the big hosted models. Opus re…",
+    "llm_done": true
+   },
+   "id": "af1e30245145",
+   "score": 8.1,
+   "title_zh": "Anthropic 是一家糟糕的公司",
+   "summary_zh": "Anthropic 在圣诞节后因小公司升级账户而暂停其服务。",
+   "tags": [
+    "公司动态",
+    "Anthropic"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-29T15:45:09Z",
+   "summary": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 595.0,
+    "comments": 158.0,
+    "stars": 408.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51105330",
+    "language": "Python",
+    "age_days": 6,
+    "llm_done": true
+   },
+   "id": "3ced92e3f285",
+   "score": 8.05,
+   "title_zh": "Marlin-4B 模型",
+   "summary_zh": "Marlin-4B 模型在 115T/s 下击败 Mistral 24B 和 Gemma 12B。",
+   "tags": [
+    "模型发布",
+    "开源"
+   ],
+   "also_in": [
+    "GitHub 新项目"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "The latest AI news we announced in December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "source": "rss",
+   "section": "news",
+   "via": "Google AI",
+   "published": "2026-12-29T15:00:00Z",
+   "summary": "Here are Google’s latest AI updates from December 2026",
+   "heat": 0.75,
+   "weight": 0.75,
+   "metrics": {},
+   "extra": {
+    "excerpt_tried": true,
+    "evidence": "Read Google's December 2026 AI news, featuring the efficient Gemini Helium model and Gemini Titanium cyber defense. See what's new. Here’s a recap of some of our biggest updates from December, including Gemini Helium, Gemini Titanium, and Nano Banana 3. Your browser does not support the audio element. For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI news. Here’s a look back at some of our AI announcements from December. This month, we shipped a w…"
+   },
+   "id": "2e0a7eb13acb",
+   "score": 7.23,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Datasette video advent calendar retrospective",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "source": "rss",
+   "section": "news",
+   "via": "Simon Willison",
+   "published": "2026-12-29T20:24:35Z",
+   "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript ses…",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {},
+   "id": "f96c321f730c",
+   "score": 6.93,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "2026 Interconnects year in review",
+   "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+   "source": "rss",
+   "section": "news",
+   "via": "Interconnects",
+   "published": "2026-12-29T21:40:05Z",
+   "summary": "Four years writing every week about AI.",
+   "heat": 0.65,
+   "weight": 0.65,
+   "metrics": {},
+   "extra": {
+    "excerpt_tried": true,
+    "evidence": "Four years writing every week about AI. This was an unexpected transition year for me. I left Ai2 , where I felt we were going from strength to strength in building great Olmo models, to my new path at Trillium Labs . This took much longer than I expected. I’ve learned many lessons on how long it takes, and how much hard work it takes, to get momentum on new impactful things. In this time, from when I knew I was bound to leave Ai2 and start something new (around March of this year), until when we launched Trillium in October was almost 7 months! In many ways, it could be told as a story of stagnation, taking a while to find a new path to impact. For example, on Interconnects, I wrote 73 posts this year (down from 80 last year) and earned 3.8 million page views (only up 300K from last year…"
+   },
+   "id": "7577c2f3ede2",
+   "score": 6.56,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "突发！Gemini 4代码圣诞被盗，谷歌拉响最高警报",
+   "url": "https://aiera.com.cn/2026/12/31/other/admin/130550/%e7%aa%81%e5%8f%91%ef%bc%81gemini-4%e4%bb%a3%e7%a0%81%e5%9c%a3%e8%af%9e%e8%a2%ab%e7%9b%97%ef%bc%8c%e8%b0%b7%e6%ad%8c%e6%8b%89%e5%93%8d%e6%9c%80%e9%ab%98%e8%ad%a6%e6%8a%a5/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-31T00:05:44Z",
+   "summary": "北京时间12月29日晚22:00，谷歌摆出了两副面孔：对普通用户，官博风轻云淡地说「产品与业务继续照常运行」仿佛没啥事，转头却向美国证监会拉响公司史上头一回最高级别安全事故警报…",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {},
+   "id": "f7943ddd4d6f",
+   "score": 6.39,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "突发，谷歌承认两款Gemini最强模型代码被盗！AI格局恐遭黑客颠覆",
+   "url": "https://aiera.com.cn/2026/12/31/other/admin/130539/%e7%aa%81%e5%8f%91%ef%bc%8c%e8%b0%b7%e6%ad%8c%e6%89%bf%e8%ae%a4%e4%b8%a4%e6%ac%begemini%e6%9c%80%e5%bc%ba%e6%a8%a1%e5%9e%8b%e4%bb%a3%e7%a0%81%e8%a2%ab%e7%9b%97%ef%bc%81ai%e6%a0%bc%e5%b1%80%e6%81%90/",
+   "source": "rss",
+   "section": "news",
+   "via": "新智元",
+   "published": "2026-12-31T00:05:24Z",
+   "summary": "就在今天，谷歌紧急发公告承认，自家两款大模型Gemini 4 Carbon和Gemini 4 Hydrogen，竟被人黑进系统直接拷走了代码副本。",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {},
+   "id": "95d3d12a9bdb",
+   "score": 6.39,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+   "source": "rss",
+   "section": "news",
+   "via": "Latent Space",
+   "published": "2026-12-30T22:45:31Z",
+   "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {},
+   "id": "24527f6383d8",
+   "score": 6.35,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+   "heat": 0.913,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 1489.0,
+    "stars": 8770.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "7d66dc43dc34",
+   "score": 7.15,
+   "title_zh": "",
+   "summary_zh": "在本地 GPU 上渲染视频、3D 和游戏的 TypeScript 引擎。",
+   "tags": [
+    "开源工具",
+    "渲染引擎"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "xorbitsai/inference v5.2.0",
+   "url": "https://github.com/xorbitsai/inference/releases/tag/v5.2.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-30T16:06:38Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "# What's new in 5.2.0 (2026-12-30) ## Highlights - **Preserve KV caches across upgrades and replica changes.** Supported Xavier deployments retain reusable prefix KV across vLLM, SGLang, and TensorRT-LLM replica changes, allowing surviving and newly added replicas to reuse cached prefixes. Compatible vLLM and SGLang in-place upgrades also reuse GPU KV caches. ([#6875](https://github.com/xorbitsai/inference/pull/6875), [#6882](https://github.com/xorbitsai/inference/pull/6882), [#6892](https://github.com/xorbitsai/inference/pull/6892), [#6641](https://github.com/xorbitsai/inference/pull/6641), [#6861](https://github.com/xorbitsai/inference/pull/6861)) - **Native full-duplex voice interaction.** Serve MiniCPM-o 4.5 and AmphionLive 1.0 through realtime sessions that listen while generating speech. WebSocket and Python APIs and a Web UI voice-chat interface are included; supported input modalities and interruption controls vary by engine. ([#6820](https://github.com/xorbitsai/inference/pull/6820)) - **Fairer scheduling for mixed prompt lengths.** Extend prefill admission to SGLang, TensorRT-LLM, and MLX. vLLM estimates prefill work from actual cache residency and can route eligible chats around extra-large prefills or reselect their replica before engine submission. ([#6765](https://github.com/xorbitsai/inference/pull/6765), [#6717](https://github.com/xorbitsai/inference/pull/6717), [#6929](https://github.com/xorbitsai/inference/pull/6929)) - **Warm recovery with retained GPU wei…",
+    "level": "minor"
+   },
+   "id": "4a6a79bff190",
+   "score": 7.12,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃",
+   "url": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
+   "source": "rss",
+   "section": "opensource",
+   "via": "开源中国",
+   "published": "2026-12-30T11:22:10Z",
+   "summary": "谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵。攻击者利用一处涉及员工身份凭证的漏洞，取得两款模型的代码副本：Gemini 4 Hydrogen 与 Gemini 4 Carbon。 公告由 Google 安全工程副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 署名。同日，母公司 Alph...",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0
+   },
+   "id": "fcbc47cb4811",
+   "score": 6.9,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "QwenLM/qwen-code v0.35.0",
+   "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-30T05:02:05Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## Highlights - Adds Runtime resources to Local service status, letting users search, sort, and release idle runtimes individually, by workspace, or across matching pages. ([#22923](https://github.com/QwenLM/qwen-code/pull/22923)) - Managed Agent sessions now offer Send now and Send all now for queued messages, interrupting the in-flight model stream to deliver them mid-turn. ([#22951](https://github.com/QwenLM/qwen-code/pull/22951)) - Web Shell now shows centered chat dividers for context compaction, model switches, and Thinking Effort changes, with before-and-after values and pending states. ([#22912](https://github.com/QwenLM/qwen-code/pull/22912)) - Adds a read-only, bounded daemon log tail viewer to the Web Shell Daemon Status Diagnostics view, backed by a dedicated endpoint and TypeScript SDK client support. ([#21206](https://github.com/QwenLM/qwen-code/pull/21206)) - Adds daemon-first multi-session Swarm orchestration and a live Web Shell Swarm panel, gated behind the default-off experimental.swarm setting that applies without a daemon restart. ([#22615](https://github.com/QwenLM/qwen-code/pull/22615)) - Adds controlled, auditable, and reversible workspace install and rollback for learned SKILL.md drafts, with server-rendered content and safety blocking. ([#23102](https://github.com/QwenLM/qwen-code/pull/23102)) ## Breaking Changes No known breaking changes. ## Complete Change List ### Features - Adds an operation: capabilities option to the Git read endpoint so clien…",
+    "level": "minor"
+   },
+   "id": "7733fe3bf7cd",
+   "score": 6.86,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "SandAI-org/MAGI-2",
+   "url": "https://github.com/SandAI-org/MAGI-2",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+   "heat": 0.813,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 761.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 2,
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "ab753c60a492",
+   "score": 6.83,
+   "title_zh": "",
+   "summary_zh": "MAGI-2 的开源权重音频视频生成模型推理代码。",
+   "tags": [
+    "开源工具",
+    "音频视频"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "l0ng-ai/openidea",
+   "url": "https://github.com/l0ng-ai/openidea",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
+   "heat": 0.7,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 270.0,
+    "stars": 18132.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "817197343beb",
+   "score": 6.72,
+   "title_zh": "",
+   "summary_zh": "支持并行运行多个编码智能体的开源 IDE。",
+   "tags": [
+    "开源工具",
+    "IDE"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+   "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+   "source": "rss",
+   "section": "opensource",
+   "via": "LangChain 博客",
+   "published": "2026-12-30T18:09:04Z",
+   "summary": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend.",
+   "heat": 0.6,
+   "weight": 0.6,
+   "metrics": {},
+   "extra": {},
+   "id": "60aab69d6879",
+   "score": 6.63,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "DeadInternetStudios/wet-pixels",
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "heat": 1.0,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 1867.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 1,
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "c239367fc117",
+   "score": 6.6,
+   "title_zh": "",
+   "summary_zh": "带有动态光照的像素艺术 AI 工具包。",
+   "tags": [
+    "开源工具",
+    "像素艺术"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+   "url": "https://arxiv.org/abs/2612.45409",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-28T00:00:00Z",
+   "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar's timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 backbone to causal autoregressive generation through two stages of teacher forcing, first on general videos and then on avatar videos with time-aligned annotations for speech, actions, and edits. We use causal ODE distillation for few-step generation and apply windowed distribution matching distillation over long rollouts to reduce error accumulation and narrow the gap between training and inference. Experiments on minute-long interactive scenarios demonstrate competitive visual quality, audiovisual synchronization, and instruction following. With parallel execution and low-precision inference, YiMu v1 streams 768p video at 24 fps with a TTFT of 900 ms. We plan to extend the YiMu family to…",
+   "heat": 0.786,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 88.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/YiMu-VidGen/YiMu"
+     ]
+    ],
+    "llm_score": 7.0
+   },
+   "id": "3ce61dbc3aac",
+   "score": 6.77,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "When Agents Can Rewrite Model Weights",
+   "url": "https://arxiv.org/abs/2612.44245",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-28T04:45:56Z",
+   "summary": "Recent gains on maths benchmarks suggest that agents might improve a model's reasoning by editing its weights without gradients. Yet in our re-evaluation of a published edit on MATH-500, the original model nearly matches the edited model when we retry truncated responses with thinking disabled. To test how far weight-space programming(WSP) extends beyond fixing generation errors, we compare four agents across 48 matched editing sessions on Qwen3.5 checkpoints. First, we find that agents can exert substantial control over existing behaviour, with limited evidence of new reasoning skills. They can enforce rules without reminders, resist unseen attacks, improve decision accuracy and repair training failures. Second, the extent of this control depends strongly on the editor. On the same target checkpoints, all four main scores rise from GPT-5.6 to GPT-6 and again to GPT-6.3. Targeted repair can also preserve gains that rollback would erase. In a separate experiment, editing a single output row curbs repetition while retaining 96.6% of newly correct answers. These findings motivate a third way to steer training alongside data and algorithm design: Between gradient updates, agents can jointly diagnose faults, repair the current checkpoint and verify that recent gains persist.",
+   "heat": 0.783,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 86.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/Xxxxxsun/weight-space-programming"
+     ]
+    ],
+    "llm_score": 6.0
+   },
+   "id": "55497710ae54",
+   "score": 6.43,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [
+    "Hugging Face 热门论文"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+   "url": "https://arxiv.org/abs/2612.43893",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-24T18:58:36Z",
+   "summary": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models. Among open models of a similar class, it scores highest on 10 of 12 Korean and 6 of 10 tool-use benchmarks. We believe an agent on services that people share must keep to the line its operator sets. Our companion benchmark shows that a policy in the prompt is not enough for any of ten models, so we build this control into the running system and its harness: with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%. Our harness lets it head a team of workers for industry needs, from long-video summarization to multi-drone search. A compact edge model, HyperCLOVA X OMNI Edge, has the best average among small open models on spatial and embodied perception, and its variant HyperCLOVA X OMNI Edge Decisions returns a decision without writing text, several times faster. We report what scores do not show: (1) using in-context examples has to be trai…",
+   "heat": 0.613,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 32.0
+   },
+   "extra": {
+    "llm_score": 6.0
+   },
+   "id": "017050649031",
+   "score": 5.88,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+   "url": "https://arxiv.org/abs/2612.39353",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-23T00:00:00Z",
+   "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized boundary guarantees safe execution and reliable evaluation across diverse tasks. We validate Multivac-RSI across multimodal channels (text, image, video, and audio) and heterogeneous devices (CPUs, GPUs, KVM desktops, containers, and 3D simulators). Experiments spanning scientific discovery, computer use, embodied manipulation, and network optimization demonstrate both live self-adjustment of evolutionary algorithms and seamless integration of diverse scenarios.",
+   "heat": 0.689,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 50.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/biuboomc/Multivac-RSI"
+     ]
+    ]
+   },
+   "id": "a95f1d2bce40",
+   "score": 5.37,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+   "url": "https://arxiv.org/abs/2612.47006",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-12-29T17:33:15Z",
+   "summary": "Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates. A safe current outcome can coexist with memory that retains source-related risk. We call this retained state memory residue. The MemResidue Test follows three tasks in Answer and Execution tracks, hides the original source after the first task, and pairs branches that retain or remove a generated memory carrier before retrieval. With the original scoring configuration (18 models, 191 cases), Formation averages 65.1% in Answer and 32.6% in Execution. Retaining the carrier increases Gen2 residue by 12.2 and 5.8 percentage points, respectively; behavioral effects are larger in Answer and smaller and more heterogeneous in Execution. Human reconstruction, lineage controls, and carrier-dose tests provide complementary measurement validation. SafePrompt reduces Gen2 residue, while memory screening also changes later exposure. Evaluations integrating the structured-memory system A-MEM, the memory defense A-MemGuard, and the content-updating memory system Mem0 show positive average propagation contrasts across the tested configurations, extending the diagnostic to practical memory-management and defense mechanisms. These diagnostics measure source-related written state separately from behavior; they do not isolate risky spans or establish future harm.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {},
+   "id": "a8802ec1c5c3",
+   "score": 5.18,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2026-12-31",
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "title": "LLMs 工作原理直观指南",
+  "generated_at": "2026-12-31T00:27:42Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 23,
+  "club_period": {
+   "start": "2026-12-30",
+   "end": "2026-12-30"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 7 个 PR、提交 12 次",
+    "when": "12月30日",
+    "date": "2026-12-30",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 128 个仓库中有 4 个有人参与开发，共新增 PR 5 个、合并 7 个，提交 12 次，新增代码 3932 行、删除 219 行，4 位贡献者参与，其中 1 位是第一次贡献。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "OpenAtomClub 合并 3 个 PR",
+    "when": "12月30日",
+    "date": "2026-12-30",
+    "body": "HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 1 个、合并 3 个、提交 4 次、新增代码 3 行，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/OpenAtomClub",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "新仓库 claude-pr-detector 合并 2 个 PR",
+    "when": "12月30日",
+    "date": "2026-12-30",
+    "body": "Agent SIG的 claude-pr-detector 仓库于12月30日新建（Advisory GitHub Action for Claude Code and Anthropic model disclosures and style signals in pull re…），当天新增 PR 2 个、合并 2 个、提交 7 次、新增代码 2487 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/claude-pr-detector",
+    "via": "GitHub"
+   },
+   {
+    "cat": "domestic",
+    "headline": "突发！Gemini 4代码圣诞被盗，谷歌拉响最高警报",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "北京时间12月29日晚22:00，谷歌摆出了两副面孔：对普通用户，官博风轻云淡地说「产品与业务继续照常运行」仿佛没啥事，转头却向美国证监会拉响公司史上头一回最高级别安全事故警报…",
+    "url": "https://aiera.com.cn/2026/12/31/other/admin/130550/%e7%aa%81%e5%8f%91%ef%bc%81gemini-4%e4%bb%a3%e7%a0%81%e5%9c%a3%e8%af%9e%e8%a2%ab%e7%9b%97%ef%bc%8c%e8%b0%b7%e6%ad%8c%e6%8b%89%e5%93%8d%e6%9c%80%e9%ab%98%e8%ad%a6%e6%8a%a5/",
+    "via": "新智元",
+    "id": "f7943ddd4d6f",
+    "ai": false
+   },
+   {
+    "cat": "domestic",
+    "headline": "突发，谷歌承认两款Gemini最强模型代码被盗！AI格局恐遭黑客颠覆",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "就在今天，谷歌紧急发公告承认，自家两款大模型Gemini 4 Carbon和Gemini 4 Hydrogen，竟被人黑进系统直接拷走了代码副本。",
+    "url": "https://aiera.com.cn/2026/12/31/other/admin/130539/%e7%aa%81%e5%8f%91%ef%bc%8c%e8%b0%b7%e6%ad%8c%e6%89%bf%e8%ae%a4%e4%b8%a4%e6%ac%begemini%e6%9c%80%e5%bc%ba%e6%a8%a1%e5%9e%8b%e4%bb%a3%e7%a0%81%e8%a2%ab%e7%9b%97%ef%bc%81ai%e6%a0%bc%e5%b1%80%e6%81%90/",
+    "via": "新智元",
+    "id": "95d3d12a9bdb",
+    "ai": false
+   },
+   {
+    "cat": "overseas",
+    "headline": "Marlin-4B 模型",
+    "when": "12月29日",
+    "date": "2026-12-29",
+    "body": "Marlin-4B 模型在 115T/s 下击败 Mistral 24B 和 Gemma 12B。",
+    "url": "https://github.com/simeronAI/marlin",
+    "via": "Hacker News",
+    "id": "3ced92e3f285",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "The latest AI news we announced in December 2026",
+    "when": "12月29日",
+    "date": "2026-12-29",
+    "body": "Here are Google’s latest AI updates from December 2026。",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "via": "Google AI",
+    "id": "2e0a7eb13acb",
+    "ai": false
+   },
+   {
+    "cat": "overseas",
+    "headline": "Anthropic 是一家糟糕的公司",
+    "when": "12月30日",
+    "date": "2026-12-30",
+    "body": "Anthropic 在圣诞节后因小公司升级账户而暂停其服务。",
+    "url": "https://osano.ai/words/anthropic-is-evil",
+    "via": "Hacker News",
+    "id": "af1e30245145",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "Datasette video advent calendar retrospective",
+    "when": "12月30日",
+    "date": "2026-12-30",
+    "body": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Dataset…",
+    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "via": "Simon Willison",
+    "id": "f96c321f730c",
+    "ai": false
+   },
+   {
+    "cat": "overseas",
+    "headline": "2026 Interconnects year in review",
+    "when": "12月30日",
+    "date": "2026-12-30",
+    "body": "Four years writing every week about AI.",
+    "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+    "via": "Interconnects",
+    "id": "7577c2f3ede2",
+    "ai": false
+   },
+   {
+    "cat": "overseas",
+    "headline": "LLMs 工作原理直观指南",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "通过直观的视觉指南解释大语言模型如何预测下一个词。",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "via": "Hacker News",
+    "id": "f470c12d8872",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃",
+    "when": "12月30日",
+    "date": "2026-12-30",
+    "body": "谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵。攻击者利用一处涉及员工身份凭证的漏洞，取得两款模型的代码副本：Gemini 4 Hydrogen 与 Gemini 4 C…",
+    "url": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
+    "via": "开源中国",
+    "id": "fcbc47cb4811",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "QwenLM/qwen-code v0.35.0",
+    "when": "12月30日",
+    "date": "2026-12-30",
+    "body": "次版本更新。",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+    "via": "GitHub 版本发布",
+    "id": "7733fe3bf7cd",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "shinyobjectz/raea",
+    "when": "12月31日消息",
+    "date": "2026-12-31",
+    "body": "在本地 GPU 上渲染视频、3D 和游戏的 TypeScript 引擎。",
+    "url": "https://github.com/shinyobjectz/raea",
+    "via": "GitHub Trending",
+    "id": "7d66dc43dc34",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "xorbitsai/inference v5.2.0",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "次版本更新。",
+    "url": "https://github.com/xorbitsai/inference/releases/tag/v5.2.0",
+    "via": "GitHub 版本发布",
+    "id": "4a6a79bff190",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "SandAI-org/MAGI-2",
+    "when": "12月31日消息",
+    "date": "2026-12-31",
+    "body": "MAGI-2 的开源权重音频视频生成模型推理代码。",
+    "url": "https://github.com/SandAI-org/MAGI-2",
+    "via": "GitHub 新项目",
+    "id": "ab753c60a492",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+    "when": "12月31日消息",
+    "date": "2026-12-31",
+    "body": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coh…",
+    "url": "https://arxiv.org/abs/2612.45409",
+    "via": "Hugging Face 热门论文",
+    "id": "3ce61dbc3aac",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "When Agents Can Rewrite Model Weights",
+    "when": "12月31日消息",
+    "date": "2026-12-31",
+    "body": "Recent gains on maths benchmarks suggest that agents might improve a model's reasoning by editing its weights without g…",
+    "url": "https://arxiv.org/abs/2612.44245",
+    "via": "arXiv · 智能体",
+    "id": "55497710ae54",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Ser…",
+    "when": "12月31日消息",
+    "date": "2026-12-31",
+    "body": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, image…",
+    "url": "https://arxiv.org/abs/2612.43893",
+    "via": "arXiv · 智能体",
+    "id": "017050649031",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop a…",
+    "when": "12月31日消息",
+    "date": "2026-12-31",
+    "body": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward d…",
+    "url": "https://arxiv.org/abs/2612.39353",
+    "via": "Hugging Face 热门论文",
+    "id": "a95f1d2bce40",
+    "ai": false
+   },
+   {
+    "cat": "events",
+    "headline": "ACL 2027 论文截稿",
+    "when": "1月5日",
+    "date": "2027-01-05",
+    "body": "Annual Meeting of the Association for Computational Linguistics（ACL 2027，CCF-A 类，人工智能）ARR Submission的论文提交截止时间为北京时间1月5日 19:59。会议将于 August 20-22, 2027 在 Kyoto, Japan 举行。",
+    "url": "https://2027.aclweb.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICME 2027 论文截稿",
+    "when": "1月11日",
+    "date": "2027-01-11",
+    "body": "The IEEE International Conference on Multimedia & Expo（ICME 2027，CCF-B 类，图形学与多媒体）论文提交截止时间为北京时间1月11日 19:59。会议将于 July 13-17, 2027 在 Xiamen, China 举行。",
+    "url": "https://2027.ieeeicme.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "IJCAI 2027 论文截稿",
+    "when": "1月12日",
+    "date": "2027-01-12",
+    "body": "International Joint Conference on Artificial Intelligence（IJCAI 2027，CCF-B 类，人工智能）Separate satellite event: August 15-17,…的论文提交截止时间为北京时间1月12日 19:59，摘要截止时间为1月5日 19:59。会议将于 August 7-13, 2027 在 Kyoto, Japan 举行。",
+    "url": "https://2027.ijcai.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {}
+ }
+}
