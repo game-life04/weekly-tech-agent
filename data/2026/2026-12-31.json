@@ -1046,13 +1046,13 @@
   "start": "2026-12-31",
   "end": "2026-12-31",
   "title": "LLMs 工作原理直观指南",
-  "generated_at": "2026-12-31T02:01:41Z",
+  "generated_at": "2026-12-31T07:59:15Z",
   "models": [
    "glm-4.7-flash"
   ],
   "prompt": "4f7b2f10",
-  "tries": 2,
-  "pending": 6,
+  "tries": 3,
+  "pending": 0,
   "club_period": {
    "start": "2026-12-30",
    "end": "2026-12-30"
@@ -1117,37 +1117,15 @@
     "ai": true
    },
    {
-    "cat": "overseas",
-    "headline": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
-    "when": "12月31日",
-    "date": "2026-12-31",
-    "body": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, an…",
-    "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
-    "via": "Latent Space",
-    "id": "24527f6383d8",
-    "ai": false
-   },
-   {
     "cat": "opensource",
-    "headline": "谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃",
+    "headline": "Qwen Code 发布 0.35.0 版本",
     "when": "12月30日",
     "date": "2026-12-30",
-    "body": "谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵。攻击者利用一处涉及员工身份凭证的漏洞，取得两款模型的代码副本：Gemini 4 Hydrogen 与 Gemini 4 C…",
-    "url": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
-    "via": "开源中国",
-    "id": "fcbc47cb4811",
-    "ai": false
-   },
-   {
-    "cat": "opensource",
-    "headline": "QwenLM/qwen-code v0.35.0",
-    "when": "12月30日",
-    "date": "2026-12-30",
-    "body": "次版本更新。",
+    "body": "新版本增加了本地服务状态中的运行时资源，支持按工作区或跨页面搜索、排序和释放空闲运行时。",
     "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
     "via": "GitHub 版本发布",
     "id": "7733fe3bf7cd",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
@@ -1162,14 +1140,14 @@
    },
    {
     "cat": "opensource",
-    "headline": "xorbitsai/inference v5.2.0",
+    "headline": "Xorbits Inference 发布 5.2.0 版本",
     "when": "12月31日",
     "date": "2026-12-31",
-    "body": "次版本更新。",
+    "body": "新版本支持在升级和副本变更时保留KV缓存，允许Xavier部署在vLLM、SGLang和TensorRT-LLM之间复用前缀缓存。",
     "url": "https://github.com/xorbitsai/inference/releases/tag/v5.2.0",
     "via": "GitHub 版本发布",
     "id": "4a6a79bff190",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
@@ -1180,6 +1158,17 @@
     "url": "https://github.com/SandAI-org/MAGI-2",
     "via": "GitHub 新项目",
     "id": "ab753c60a492",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "openidea：支持并行运行多个编码智能体的IDE",
+    "when": "12月31日消息",
+    "date": "2026-12-31",
+    "body": "openidea 是一个支持并行运行多个编码智能体的开源IDE。",
+    "url": "https://github.com/l0ng-ai/openidea",
+    "via": "GitHub Trending",
+    "id": "817197343beb",
     "ai": true
    },
    {
@@ -1309,11 +1298,35 @@
     "headline": "谷歌承认Gemini 4代码被盗",
     "body": "谷歌确认两款大模型Gemini 4 Carbon和Gemini 4 Hydrogen的代码副本被黑客窃取。"
    },
+   "24527f6383d8": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "AI智能体如何变革医疗",
+    "body": "文章讨论了AI智能体接管医疗计费以及保险公司反击的情况。"
+   },
    "7d66dc43dc34": {
     "v": "4f7b2f10",
     "cat": "opensource",
     "headline": "rea：用智能体做逆向工程",
     "body": "rea 是一个用智能体做逆向工程的工具。"
+   },
+   "4a6a79bff190": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Xorbits Inference 发布 5.2.0 版本",
+    "body": "新版本支持在升级和副本变更时保留KV缓存，允许Xavier部署在vLLM、SGLang和TensorRT-LLM之间复用前缀缓存。"
+   },
+   "fcbc47cb4811": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "谷歌云端测试环境被入侵",
+    "body": "文章报道了谷歌云端测试环境被入侵及Gemini模型代码被盗的事件。"
+   },
+   "7733fe3bf7cd": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Qwen Code 发布 0.35.0 版本",
+    "body": "新版本增加了本地服务状态中的运行时资源，支持按工作区或跨页面搜索、排序和释放空闲运行时。"
    },
    "ab753c60a492": {
     "v": "4f7b2f10",
@@ -1326,6 +1339,12 @@
     "cat": "opensource",
     "headline": "openidea：支持并行运行多个编码智能体的IDE",
     "body": "openidea 是一个支持并行运行多个编码智能体的开源IDE。"
+   },
+   "60aab69d6879": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "工程领导者应问的五个问题",
+    "body": "文章提出了工程领导者应询问的五个问题，以驱动AI代理的投资回报率。"
    },
    "c239367fc117": {
     "v": "4f7b2f10",
@@ -1356,6 +1375,12 @@
     "cat": "papers",
     "headline": "Multivac-RSI：通用递归自我改进平台",
     "body": "Multivac-RSI 是一个用于通用递归自我改进的平台。"
+   },
+   "a8802ec1c5c3": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "MemResidue 测试记忆残留风险传播",
+    "body": "MemResidue 测试评估智能体记忆中的风险传播，发现保留记忆载体会增加执行任务时的风险。"
    }
   }
  }

@@ -1,5 +1,5 @@
 【每日科技快讯】12月31日 周四
-今日 AI 与开源要闻 14 条，3 分钟速读
+今日 AI 与开源要闻 13 条，3 分钟速读
 
 【俱乐部动态】
 1. 开放原子开源俱乐部合并 7 个 PR、提交 12 次
@@ -9,29 +9,27 @@
 【海外动态】
 4. 谷歌发布Gemini Helium与Titanium模型
 → 谷歌在2026年12月宣布了Gemini Helium和Titanium模型，分别用于高效计算和网络安全防御。
-5. How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure
-→ Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, an…
 
 【开源项目】
-6. 谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃
-→ 谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵。攻击者利用一处涉及员工身份凭证的漏洞，取得两款模型的代码副本：Gemini 4 Hydrogen 与 Gemini 4 C…
-7. QwenLM/qwen-code v0.35.0
-→ 次版本更新。
-8. rea：用智能体做逆向工程
+5. Qwen Code 发布 0.35.0 版本
+→ 新版本增加了本地服务状态中的运行时资源，支持按工作区或跨页面搜索、排序和释放空闲运行时。
+6. rea：用智能体做逆向工程
 → rea 是一个用智能体做逆向工程的工具。
-9. xorbitsai/inference v5.2.0
-→ 次版本更新。
-10. MAGI-2：音频视频生成模型推理代码
+7. Xorbits Inference 发布 5.2.0 版本
+→ 新版本支持在升级和副本变更时保留KV缓存，允许Xavier部署在vLLM、SGLang和TensorRT-LLM之间复用前缀缓存。
+8. MAGI-2：音频视频生成模型推理代码
 → MAGI-2 是一个开源权重音频视频生成模型，支持文本到视频、图像到视频和参考到视频生成。
+9. openidea：支持并行运行多个编码智能体的IDE
+→ openidea 是一个支持并行运行多个编码智能体的开源IDE。
 
 【学术前沿】
-11. Marlin-4B 模型
+10. Marlin-4B 模型
 → Marlin-4B 模型在 115T/s 下击败 Mistral 24B 和 Gemma 12B。
-12. LLMs 工作原理直观指南
+11. LLMs 工作原理直观指南
 → 通过直观的视觉指南解释大语言模型如何预测下一个词。
-13. YiMu：实时控制虚拟形象
+12. YiMu：实时控制虚拟形象
 → YiMu 是一个实时音频视频虚拟形象生成模型系列。
-14. 智能体重写模型权重
+13. 智能体重写模型权重
 → 研究探讨了智能体通过编辑模型权重来提升推理能力的方法。
 
 【活动预告】
