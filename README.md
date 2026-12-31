@@ -14,7 +14,7 @@
 
 ## 每日快讯 · 12.31（周四）
 
-> 今日 AI 与开源要闻 **20** 条，3 分钟速读。<br>
+> 今日 AI 与开源要闻 **14** 条，3 分钟速读。<br>
 > [单独打开](daily/2026/2026-12-31-kuaixun.md) · [公众号排版版](daily/2026/2026-12-31-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-31.md) · [往期日报](daily/README.md)
 
 <details>
@@ -22,54 +22,40 @@
 
 ```text
 【每日科技快讯】12月31日 周四
-今日 AI 与开源要闻 20 条，3 分钟速读
+今日 AI 与开源要闻 14 条，3 分钟速读
 
 【俱乐部动态】
 1. 开放原子开源俱乐部合并 7 个 PR、提交 12 次
 2. OpenAtomClub 合并 3 个 PR
 3. 新仓库 claude-pr-detector 合并 2 个 PR
 
-【国内动态】
-4. 突发！Gemini 4代码圣诞被盗，谷歌拉响最高警报
-→ 北京时间12月29日晚22:00，谷歌摆出了两副面孔：对普通用户，官博风轻云淡地说「产品与业务继续照常运行」仿佛没啥事，转头却向美国证监会拉响公司史上头一回最高级别安全事故警报…
-5. 突发，谷歌承认两款Gemini最强模型代码被盗！AI格局恐遭黑客颠覆
-→ 就在今天，谷歌紧急发公告承认，自家两款大模型Gemini 4 Carbon和Gemini 4 Hydrogen，竟被人黑进系统直接拷走了代码副本。
-
 【海外动态】
-6. Marlin-4B 模型
-→ Marlin-4B 模型在 115T/s 下击败 Mistral 24B 和 Gemma 12B。
-7. The latest AI news we announced in December 2026
-→ Here are Google’s latest AI updates from December 2026。
-8. Anthropic 是一家糟糕的公司
-→ Anthropic 在圣诞节后因小公司升级账户而暂停其服务。
-9. Datasette video advent calendar retrospective
-→ From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Dataset…
-10. 2026 Interconnects year in review
-→ Four years writing every week about AI.
-11. LLMs 工作原理直观指南
-→ 通过直观的视觉指南解释大语言模型如何预测下一个词。
+4. 谷歌发布Gemini Helium与Titanium模型
+→ 谷歌在2026年12月宣布了Gemini Helium和Titanium模型，分别用于高效计算和网络安全防御。
+5. How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure
+→ Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, an…
 
 【开源项目】
-12. 谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃
+6. 谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃
 → 谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵。攻击者利用一处涉及员工身份凭证的漏洞，取得两款模型的代码副本：Gemini 4 Hydrogen 与 Gemini 4 C…
-13. QwenLM/qwen-code v0.35.0
+7. QwenLM/qwen-code v0.35.0
 → 次版本更新。
-14. shinyobjectz/raea
-→ 在本地 GPU 上渲染视频、3D 和游戏的 TypeScript 引擎。
-15. xorbitsai/inference v5.2.0
+8. rea：用智能体做逆向工程
+→ rea 是一个用智能体做逆向工程的工具。
+9. xorbitsai/inference v5.2.0
 → 次版本更新。
-16. SandAI-org/MAGI-2
-→ MAGI-2 的开源权重音频视频生成模型推理代码。
+10. MAGI-2：音频视频生成模型推理代码
+→ MAGI-2 是一个开源权重音频视频生成模型，支持文本到视频、图像到视频和参考到视频生成。
 
 【学术前沿】
-17. YiMu: Direct Your Avatar in Real Time with Versatile Control
-→ Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coh…
-18. When Agents Can Rewrite Model Weights
-→ Recent gains on maths benchmarks suggest that agents might improve a model's reasoning by editing its weights without g…
-19. HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Ser…
-→ We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, image…
-20. Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop a…
-→ We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward d…
+11. Marlin-4B 模型
+→ Marlin-4B 模型在 115T/s 下击败 Mistral 24B 和 Gemma 12B。
+12. LLMs 工作原理直观指南
+→ 通过直观的视觉指南解释大语言模型如何预测下一个词。
+13. YiMu：实时控制虚拟形象
+→ YiMu 是一个实时音频视频虚拟形象生成模型系列。
+14. 智能体重写模型权重
+→ 研究探讨了智能体通过编辑模型权重来提升推理能力的方法。
 
 【活动预告】
 · 1月5日 ACL 2027 论文截稿
@@ -92,25 +78,11 @@
 
 **新仓库 claude-pr-detector 合并 2 个 PR**<br>12月30日，Agent SIG的 claude-pr-detector 仓库于12月30日新建（Advisory GitHub Action for Claude Code and Anthropic model disclosures and style signals in pull re…），当天新增 PR 2 个、合并 2 个、提交 7 次、新增代码 2487 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/claude-pr-detector)）</sub>
 
-#### 国内动态
-
-**突发！Gemini 4代码圣诞被盗，谷歌拉响最高警报**<br>12月31日，北京时间12月29日晚22:00，谷歌摆出了两副面孔：对普通用户，官博风轻云淡地说「产品与业务继续照常运行」仿佛没啥事，转头却向美国证监会拉响公司史上头一回最高级别安全事故警报…<br><sub>（来源：[新智元](https://aiera.com.cn/2026/12/31/other/admin/130550/%e7%aa%81%e5%8f%91%ef%bc%81gemini-4%e4%bb%a3%e7%a0%81%e5%9c%a3%e8%af%9e%e8%a2%ab%e7%9b%97%ef%bc%8c%e8%b0%b7%e6%ad%8c%e6%8b%89%e5%93%8d%e6%9c%80%e9%ab%98%e8%ad%a6%e6%8a%a5/)）</sub>
-
-**突发，谷歌承认两款Gemini最强模型代码被盗！AI格局恐遭黑客颠覆**<br>12月31日，就在今天，谷歌紧急发公告承认，自家两款大模型Gemini 4 Carbon和Gemini 4 Hydrogen，竟被人黑进系统直接拷走了代码副本。<br><sub>（来源：[新智元](https://aiera.com.cn/2026/12/31/other/admin/130539/%e7%aa%81%e5%8f%91%ef%bc%8c%e8%b0%b7%e6%ad%8c%e6%89%bf%e8%ae%a4%e4%b8%a4%e6%ac%begemini%e6%9c%80%e5%bc%ba%e6%a8%a1%e5%9e%8b%e4%bb%a3%e7%a0%81%e8%a2%ab%e7%9b%97%ef%bc%81ai%e6%a0%bc%e5%b1%80%e6%81%90/)）</sub>
-
 #### 海外动态
 
-**Marlin-4B 模型**<br>12月29日，Marlin-4B 模型在 115T/s 下击败 Mistral 24B 和 Gemma 12B。<br><sub>（来源：[Hacker News](https://github.com/simeronAI/marlin)）</sub>
+**谷歌发布Gemini Helium与Titanium模型**<br>12月29日，谷歌在2026年12月宣布了Gemini Helium和Titanium模型，分别用于高效计算和网络安全防御。<br><sub>（来源：[Google AI](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)）</sub>
 
-**The latest AI news we announced in December 2026**<br>12月29日，Here are Google’s latest AI updates from December 2026。<br><sub>（来源：[Google AI](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)）</sub>
-
-**Anthropic 是一家糟糕的公司**<br>12月30日，Anthropic 在圣诞节后因小公司升级账户而暂停其服务。<br><sub>（来源：[Hacker News](https://osano.ai/words/anthropic-is-evil)）</sub>
-
-**Datasette video advent calendar retrospective**<br>12月30日，From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Dataset…<br><sub>（来源：[Simon Willison](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/)）</sub>
-
-**2026 Interconnects year in review**<br>12月30日，Four years writing every week about AI.<br><sub>（来源：[Interconnects](https://www.interconnects.ai/p/2026-interconnects-year-in-review)）</sub>
-
-**LLMs 工作原理直观指南**<br>12月31日，通过直观的视觉指南解释大语言模型如何预测下一个词。<br><sub>（来源：[Hacker News](https://www.jonathanlhuang.com/llms/)）</sub>
+**How AI Agents are Transforming Healthcare \| Dhruv Parthasarathy, Commure**<br>12月31日，Why General Catalyst bought a <span>$</span>515M hospital system as a test bed, how AI agents are taking over healthcare billing, an…<br><sub>（来源：[Latent Space](https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/)）</sub>
 
 #### 开源项目
 
@@ -118,21 +90,21 @@
 
 **QwenLM/qwen-code v0.35.0**<br>12月30日，次版本更新。<br><sub>（来源：[GitHub 版本发布](https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0)）</sub>
 
-**shinyobjectz/raea**<br>12月31日消息，在本地 GPU 上渲染视频、3D 和游戏的 TypeScript 引擎。<br><sub>（来源：[GitHub Trending](https://github.com/shinyobjectz/raea)）</sub>
+**rea：用智能体做逆向工程**<br>12月31日消息，rea 是一个用智能体做逆向工程的工具。<br><sub>（来源：[GitHub Trending](https://github.com/shinyobjectz/raea)）</sub>
 
 **xorbitsai/inference v5.2.0**<br>12月31日，次版本更新。<br><sub>（来源：[GitHub 版本发布](https://github.com/xorbitsai/inference/releases/tag/v5.2.0)）</sub>
 
-**SandAI-org/MAGI-2**<br>12月31日消息，MAGI-2 的开源权重音频视频生成模型推理代码。<br><sub>（来源：[GitHub 新项目](https://github.com/SandAI-org/MAGI-2)）</sub>
+**MAGI-2：音频视频生成模型推理代码**<br>12月31日消息，MAGI-2 是一个开源权重音频视频生成模型，支持文本到视频、图像到视频和参考到视频生成。<br><sub>（来源：[GitHub 新项目](https://github.com/SandAI-org/MAGI-2)）</sub>
 
 #### 学术前沿
 
-**YiMu: Direct Your Avatar in Real Time with Versatile Control**<br>12月31日消息，Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coh…<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.45409)）</sub>
+**Marlin-4B 模型**<br>12月29日，Marlin-4B 模型在 115T/s 下击败 Mistral 24B 和 Gemma 12B。<br><sub>（来源：[Hacker News](https://github.com/simeronAI/marlin)）</sub>
 
-**When Agents Can Rewrite Model Weights**<br>12月31日消息，Recent gains on maths benchmarks suggest that agents might improve a model's reasoning by editing its weights without g…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.44245)）</sub>
+**LLMs 工作原理直观指南**<br>12月31日，通过直观的视觉指南解释大语言模型如何预测下一个词。<br><sub>（来源：[Hacker News](https://www.jonathanlhuang.com/llms/)）</sub>
 
-**HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Ser…**<br>12月31日消息，We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, image…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.43893)）</sub>
+**YiMu：实时控制虚拟形象**<br>12月31日消息，YiMu 是一个实时音频视频虚拟形象生成模型系列。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.45409)）</sub>
 
-**Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop a…**<br>12月31日消息，We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward d…<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.39353)）</sub>
+**智能体重写模型权重**<br>12月31日消息，研究探讨了智能体通过编辑模型权重来提升推理能力的方法。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.44245)）</sub>
 
 ### 活动预告
 
@@ -142,7 +114,7 @@
 
 **IJCAI 2027 论文截稿**<br>1月12日，International Joint Conference on Artificial Intelligence（IJCAI 2027，CCF-B 类，人工智能）Separate satellite event: August 15-17,…的论文提交截止时间为北京时间1月12日 19:59，摘要截止时间为1月5日 19:59。会议将于 August 7-13, 2027 在 Kyoto, Japan 举行。<br><sub>（来源：[会议官网](https://2027.ijcai.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月30日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-31 08:27（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月30日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-31 10:01（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 11 期 · 12.21–12.27
 

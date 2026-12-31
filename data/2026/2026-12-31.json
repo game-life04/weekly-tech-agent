@@ -1046,13 +1046,13 @@
   "start": "2026-12-31",
   "end": "2026-12-31",
   "title": "LLMs 工作原理直观指南",
-  "generated_at": "2026-12-31T00:27:42Z",
+  "generated_at": "2026-12-31T02:01:41Z",
   "models": [
    "glm-4.7-flash"
   ],
   "prompt": "4f7b2f10",
-  "tries": 1,
-  "pending": 23,
+  "tries": 2,
+  "pending": 6,
   "club_period": {
    "start": "2026-12-30",
    "end": "2026-12-30"
@@ -1106,92 +1106,26 @@
     "via": "GitHub"
    },
    {
-    "cat": "domestic",
-    "headline": "突发！Gemini 4代码圣诞被盗，谷歌拉响最高警报",
-    "when": "12月31日",
-    "date": "2026-12-31",
-    "body": "北京时间12月29日晚22:00，谷歌摆出了两副面孔：对普通用户，官博风轻云淡地说「产品与业务继续照常运行」仿佛没啥事，转头却向美国证监会拉响公司史上头一回最高级别安全事故警报…",
-    "url": "https://aiera.com.cn/2026/12/31/other/admin/130550/%e7%aa%81%e5%8f%91%ef%bc%81gemini-4%e4%bb%a3%e7%a0%81%e5%9c%a3%e8%af%9e%e8%a2%ab%e7%9b%97%ef%bc%8c%e8%b0%b7%e6%ad%8c%e6%8b%89%e5%93%8d%e6%9c%80%e9%ab%98%e8%ad%a6%e6%8a%a5/",
-    "via": "新智元",
-    "id": "f7943ddd4d6f",
-    "ai": false
-   },
-   {
-    "cat": "domestic",
-    "headline": "突发，谷歌承认两款Gemini最强模型代码被盗！AI格局恐遭黑客颠覆",
-    "when": "12月31日",
-    "date": "2026-12-31",
-    "body": "就在今天，谷歌紧急发公告承认，自家两款大模型Gemini 4 Carbon和Gemini 4 Hydrogen，竟被人黑进系统直接拷走了代码副本。",
-    "url": "https://aiera.com.cn/2026/12/31/other/admin/130539/%e7%aa%81%e5%8f%91%ef%bc%8c%e8%b0%b7%e6%ad%8c%e6%89%bf%e8%ae%a4%e4%b8%a4%e6%ac%begemini%e6%9c%80%e5%bc%ba%e6%a8%a1%e5%9e%8b%e4%bb%a3%e7%a0%81%e8%a2%ab%e7%9b%97%ef%bc%81ai%e6%a0%bc%e5%b1%80%e6%81%90/",
-    "via": "新智元",
-    "id": "95d3d12a9bdb",
-    "ai": false
-   },
-   {
     "cat": "overseas",
-    "headline": "Marlin-4B 模型",
+    "headline": "谷歌发布Gemini Helium与Titanium模型",
     "when": "12月29日",
     "date": "2026-12-29",
-    "body": "Marlin-4B 模型在 115T/s 下击败 Mistral 24B 和 Gemma 12B。",
-    "url": "https://github.com/simeronAI/marlin",
-    "via": "Hacker News",
-    "id": "3ced92e3f285",
-    "ai": true
-   },
-   {
-    "cat": "overseas",
-    "headline": "The latest AI news we announced in December 2026",
-    "when": "12月29日",
-    "date": "2026-12-29",
-    "body": "Here are Google’s latest AI updates from December 2026。",
+    "body": "谷歌在2026年12月宣布了Gemini Helium和Titanium模型，分别用于高效计算和网络安全防御。",
     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
     "via": "Google AI",
     "id": "2e0a7eb13acb",
-    "ai": false
-   },
-   {
-    "cat": "overseas",
-    "headline": "Anthropic 是一家糟糕的公司",
-    "when": "12月30日",
-    "date": "2026-12-30",
-    "body": "Anthropic 在圣诞节后因小公司升级账户而暂停其服务。",
-    "url": "https://osano.ai/words/anthropic-is-evil",
-    "via": "Hacker News",
-    "id": "af1e30245145",
     "ai": true
    },
    {
     "cat": "overseas",
-    "headline": "Datasette video advent calendar retrospective",
-    "when": "12月30日",
-    "date": "2026-12-30",
-    "body": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Dataset…",
-    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-    "via": "Simon Willison",
-    "id": "f96c321f730c",
-    "ai": false
-   },
-   {
-    "cat": "overseas",
-    "headline": "2026 Interconnects year in review",
-    "when": "12月30日",
-    "date": "2026-12-30",
-    "body": "Four years writing every week about AI.",
-    "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
-    "via": "Interconnects",
-    "id": "7577c2f3ede2",
-    "ai": false
-   },
-   {
-    "cat": "overseas",
-    "headline": "LLMs 工作原理直观指南",
+    "headline": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
     "when": "12月31日",
     "date": "2026-12-31",
-    "body": "通过直观的视觉指南解释大语言模型如何预测下一个词。",
-    "url": "https://www.jonathanlhuang.com/llms/",
-    "via": "Hacker News",
-    "id": "f470c12d8872",
-    "ai": true
+    "body": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, an…",
+    "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+    "via": "Latent Space",
+    "id": "24527f6383d8",
+    "ai": false
    },
    {
     "cat": "opensource",
@@ -1217,10 +1151,10 @@
    },
    {
     "cat": "opensource",
-    "headline": "shinyobjectz/raea",
+    "headline": "rea：用智能体做逆向工程",
     "when": "12月31日消息",
     "date": "2026-12-31",
-    "body": "在本地 GPU 上渲染视频、3D 和游戏的 TypeScript 引擎。",
+    "body": "rea 是一个用智能体做逆向工程的工具。",
     "url": "https://github.com/shinyobjectz/raea",
     "via": "GitHub Trending",
     "id": "7d66dc43dc34",
@@ -1239,10 +1173,10 @@
    },
    {
     "cat": "opensource",
-    "headline": "SandAI-org/MAGI-2",
+    "headline": "MAGI-2：音频视频生成模型推理代码",
     "when": "12月31日消息",
     "date": "2026-12-31",
-    "body": "MAGI-2 的开源权重音频视频生成模型推理代码。",
+    "body": "MAGI-2 是一个开源权重音频视频生成模型，支持文本到视频、图像到视频和参考到视频生成。",
     "url": "https://github.com/SandAI-org/MAGI-2",
     "via": "GitHub 新项目",
     "id": "ab753c60a492",
@@ -1250,47 +1184,47 @@
    },
    {
     "cat": "papers",
-    "headline": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+    "headline": "Marlin-4B 模型",
+    "when": "12月29日",
+    "date": "2026-12-29",
+    "body": "Marlin-4B 模型在 115T/s 下击败 Mistral 24B 和 Gemma 12B。",
+    "url": "https://github.com/simeronAI/marlin",
+    "via": "Hacker News",
+    "id": "3ced92e3f285",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "LLMs 工作原理直观指南",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "通过直观的视觉指南解释大语言模型如何预测下一个词。",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "via": "Hacker News",
+    "id": "f470c12d8872",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "YiMu：实时控制虚拟形象",
     "when": "12月31日消息",
     "date": "2026-12-31",
-    "body": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coh…",
+    "body": "YiMu 是一个实时音频视频虚拟形象生成模型系列。",
     "url": "https://arxiv.org/abs/2612.45409",
     "via": "Hugging Face 热门论文",
     "id": "3ce61dbc3aac",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "When Agents Can Rewrite Model Weights",
+    "headline": "智能体重写模型权重",
     "when": "12月31日消息",
     "date": "2026-12-31",
-    "body": "Recent gains on maths benchmarks suggest that agents might improve a model's reasoning by editing its weights without g…",
+    "body": "研究探讨了智能体通过编辑模型权重来提升推理能力的方法。",
     "url": "https://arxiv.org/abs/2612.44245",
     "via": "arXiv · 智能体",
     "id": "55497710ae54",
-    "ai": false
-   },
-   {
-    "cat": "papers",
-    "headline": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Ser…",
-    "when": "12月31日消息",
-    "date": "2026-12-31",
-    "body": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, image…",
-    "url": "https://arxiv.org/abs/2612.43893",
-    "via": "arXiv · 智能体",
-    "id": "017050649031",
-    "ai": false
-   },
-   {
-    "cat": "papers",
-    "headline": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop a…",
-    "when": "12月31日消息",
-    "date": "2026-12-31",
-    "body": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward d…",
-    "url": "https://arxiv.org/abs/2612.39353",
-    "via": "Hugging Face 热门论文",
-    "id": "a95f1d2bce40",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "events",
@@ -1320,6 +1254,109 @@
     "via": "会议官网"
    }
   ],
-  "written": {}
+  "written": {
+   "11f5ad660ddd": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "f470c12d8872": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "af1e30245145": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "3ced92e3f285": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "",
+    "body": ""
+   },
+   "2e0a7eb13acb": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "谷歌发布Gemini Helium与Titanium模型",
+    "body": "谷歌在2026年12月宣布了Gemini Helium和Titanium模型，分别用于高效计算和网络安全防御。"
+   },
+   "f96c321f730c": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Datasette视频日历回顾",
+    "body": "作者回顾了2026年12月发布的Datasette工具生态视频日历项目。"
+   },
+   "7577c2f3ede2": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "Interconnects年度回顾",
+    "body": "作者回顾了在Interconnects网站撰写AI新闻的四年历程及个人职业变动。"
+   },
+   "f7943ddd4d6f": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "谷歌Gemini 4代码被盗",
+    "body": "谷歌承认两款Gemini最强模型代码被盗，并向美国证监会拉响最高级别安全事故警报。"
+   },
+   "95d3d12a9bdb": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "谷歌承认Gemini 4代码被盗",
+    "body": "谷歌确认两款大模型Gemini 4 Carbon和Gemini 4 Hydrogen的代码副本被黑客窃取。"
+   },
+   "7d66dc43dc34": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "rea：用智能体做逆向工程",
+    "body": "rea 是一个用智能体做逆向工程的工具。"
+   },
+   "ab753c60a492": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "MAGI-2：音频视频生成模型推理代码",
+    "body": "MAGI-2 是一个开源权重音频视频生成模型，支持文本到视频、图像到视频和参考到视频生成。"
+   },
+   "817197343beb": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "openidea：支持并行运行多个编码智能体的IDE",
+    "body": "openidea 是一个支持并行运行多个编码智能体的开源IDE。"
+   },
+   "c239367fc117": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "wet-pixels：带有动态光照的像素艺术AI工具包",
+    "body": "wet-pixels 是一个带有动态光照的像素艺术AI工具包。"
+   },
+   "3ce61dbc3aac": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "YiMu：实时控制虚拟形象",
+    "body": "YiMu 是一个实时音频视频虚拟形象生成模型系列。"
+   },
+   "55497710ae54": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "智能体重写模型权重",
+    "body": "研究探讨了智能体通过编辑模型权重来提升推理能力的方法。"
+   },
+   "017050649031": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "HyperCLOVA X OMNI：多模态智能体模型",
+    "body": "HyperCLOVA X OMNI 是一个用于现实世界服务的多模态智能体模型。"
+   },
+   "a95f1d2bce40": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Multivac-RSI：通用递归自我改进平台",
+    "body": "Multivac-RSI 是一个用于通用递归自我改进的平台。"
+   }
+  }
  }
 }
