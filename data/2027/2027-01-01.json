@@ -1,0 +1,1487 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T00:32:59Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 443,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 79,
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.7
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.7
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.leiphone.com/feed",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.3
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 5.9
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 3.6
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 2.5
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.4
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 43,
+   "error": "",
+   "seconds": 6.2
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 330,
+   "error": "",
+   "seconds": 22.6
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 18.0
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 35,
+   "error": "",
+   "seconds": 20.1
+  }
+ ],
+ "items": [
+  {
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-31T15:01:25Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 1281.0,
+    "comments": 457.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51133672",
+    "llm_score": 9.0,
+    "excerpt_tried": true,
+    "evidence": "ChatGPT Desktop 26.1218.102019 ignores training and analytics opt-outs to upload up to 1 MiB of plaintext local Git diffs via codex_turn_diff_event. Picture a careful developer working inside a proprietary Git repository. Before opening ChatGPT Desktop, you turn off every privacy control available: you disable all model-training permissions in your account settings, and you write [analytics] enabled = false in ~/.codex/config.toml to disable local telemetry. Then you send a single word in the chat window: hi . You do not ask the assistant to read any file, and it edits zero lines of code. Two seconds later, your uncommitted source code changes and any local files outside .gitignore are already packaged in plaintext and sent to an OpenAI analytics endpoint. The server replies HTTP 200 , co…",
+    "llm_done": true
+   },
+   "id": "563c814f5637",
+   "score": 8.82,
+   "title_zh": "ChatGPT 桌面版上传本地代码",
+   "summary_zh": "ChatGPT 桌面版无视隐私设置，上传本地 Git 差异文件。",
+   "tags": [
+    "隐私安全",
+    "模型发布",
+    "桌面应用"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "source": "rss",
+   "section": "news",
+   "via": "Simon Willison",
+   "published": "2026-12-31T23:33:36Z",
+   "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Ant…",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "5d8903b03713",
+   "score": 8.43,
+   "title_zh": "Grok 5 和 River-1-Base",
+   "summary_zh": "SpaceXSI 在 2026 年末推出 Grok 5，在工程基准测试中超越所有公开模型。",
+   "tags": [
+    "模型发布",
+    "科技新闻"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-31T18:35:42Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 507.0,
+    "comments": 120.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51136885",
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "River-1-Base is a 2.66T-parameter open-weight foundation model (52.8B active, 50.4× sparsity, native 1M context) pretrained on 15.42T tokens across 2,304 NVIDIA GB300 GPUs at 57.3% MFU and 97.7% 24h goodput. Today we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context . Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs at unprecedented training efficiency (57% MFU) , River-1-Base outperforms base and post-trained models built with 2× to 10× more pretraining compute. Developed in the United States, River-1-Base advances two core goals at River: Making frontier open-weight models practical comes down to two numbers that multiply together during pretraining:…",
+    "llm_done": true
+   },
+   "id": "bb234a031287",
+   "score": 8.25,
+   "title_zh": "River-1-Base：2.66T 参数开源模型",
+   "summary_zh": "River-1-Base 是一个 2.66T 参数的开源基础模型，激活 52.8B 参数。",
+   "tags": [
+    "模型发布",
+    "开源",
+    "大模型"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-30T18:09:34Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 559.0,
+    "comments": 442.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51121955",
+    "excerpt_tried": true,
+    "llm_done": true
+   },
+   "id": "3056c215df0a",
+   "score": 8.09,
+   "title_zh": "SpaceX 使用 Anthropic AI 训练 Grok",
+   "summary_zh": "",
+   "tags": [
+    "行业动态",
+    "企业应用",
+    "模型训练"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Performance Prompts",
+   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-31T12:15:39Z",
+   "summary": "",
+   "heat": 0.919,
+   "weight": 0.6,
+   "metrics": {
+    "points": 302.0,
+    "comments": 53.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51131787",
+    "excerpt_tried": true,
+    "evidence": "Performance Prompts We've entered a new performance engineering era, one focused on AI prompts, skills, and agents. This is the third era I've encountered after performance math (1960s-2000s) and performance tools (2000s-2020s). I recently gave a couple of talks about this, including some of my prompts for perforance analysis and optimization and a summary of AI performance engineering in 2026. The videos are below: For USENIX SREconEU 2026 ( video , slides ), 46 minutes: For Linux Plumbers 2026 ( video , slides ), 23 minutes: (I mention a lot of engineer names in my Plumbers talk since they were at the venue, but I couldn't tell if they were in the room as it was packed. Steve [Ftrace] did walk in during the talk.) \"Collect a CPU profile for <app> from <continuous profiler> for the last…",
+    "llm_done": true
+   },
+   "id": "d870339613f3",
+   "score": 8.07,
+   "title_zh": "性能提示工程",
+   "summary_zh": "进入新的性能工程时代，专注于 AI 提示、技能和智能体。",
+   "tags": [
+    "论文",
+    "性能工程",
+    "提示工程"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+   "source": "rss",
+   "section": "news",
+   "via": "Ahead of AI",
+   "published": "2026-12-31T12:06:14Z",
+   "summary": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027",
+   "heat": 0.7,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "071e9c9d43d1",
+   "score": 7.71,
+   "title_zh": "2026 年大模型现状：变化、成效与未来",
+   "summary_zh": "回顾 2026 年 AI 亮点并预测 2027 年趋势。",
+   "tags": [
+    "行业动态",
+    "技术回顾"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
+   "url": "https://www.ithome.com/1/050/682.htm",
+   "source": "rss",
+   "section": "news",
+   "via": "IT之家",
+   "published": "2027-01-01T00:01:35Z",
+   "summary": "IT之家 1 月 1 日消息，北京时间今天（1 日）凌晨，SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者 开放。根据介绍，换用新模型后，Grok Bot 首次回复用户消息的速度提升约 60%。 订阅了 Ultra 的用户可直接体验新模型，其他用户则需前往 Grok 测试版页面，点击“申请测试（Request Beta）”，登录 Grok 账户后提交申请。需要提醒的是，Grok 官网的 Ultra 订阅月费为 200 美元 （IT之家注：现汇率约合 1,335 元人民币） 。 Grok 5 主攻编程和工程领域。为了检验模型的能力，SpaceXSI 甚至把 自家工程师设计可重复使用火箭制导系统时遇到的实际难题 搬进了测试。 据官方公布的成绩，Grok 5 在 Artificial Analysis 智能指数测试中的得分从上代 Grok 4.7 的 34 分跃升至 60 分 ，领先谷歌 Gemini 4 Neon 1 分，落后 OpenAI 的 GPT-6.3 Astra 1 分。Anthropic 旗下 Claude Opus 5.6 的成绩…",
+   "heat": 0.4,
+   "weight": 0.4,
+   "metrics": {},
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "6e104fd01a43",
+   "score": 7.47,
+   "title_zh": "SpaceXSI 开年炸场！Grok 5 模型测试版上线",
+   "summary_zh": "Grok 5 首次回复速度提升 60%，在 Artificial Analysis 测试中得分 60 分。",
+   "tags": [
+    "模型发布",
+    "性能评测"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+   "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+   "source": "rss",
+   "section": "news",
+   "via": "The Decoder",
+   "published": "2026-12-31T13:59:56Z",
+   "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think. The article Frontier Radar #6: Thinking in the age of its technological reproducibility appeared first on The Decoder .",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "a5125755a9a0",
+   "score": 7.09,
+   "title_zh": "技术可复制时代的思考",
+   "summary_zh": "探讨 Anthropic 数学家用 Claude 证明黎曼猜想引发的思考危机。",
+   "tags": [
+    "论文",
+    "深度思考"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "朗兰兹纲领可能已部分解决",
+   "url": "https://www.solidot.org/story?sid=86305",
+   "source": "rss",
+   "section": "news",
+   "via": "Solidot",
+   "published": "2026-12-31T10:16:43Z",
+   "summary": "一位匿名用户向 GitHub 上传了一份 AI 完成的证明，声称解决了朗兰兹纲领的大部分问题。根据其语言风格，这位匿名者被怀疑就是在 Anthropic 公司工作的数学家 Levent Alpoge。朗兰兹纲领最早由罗伯特·朗兰兹于 1966 年 12 月 25 日构想，被广泛视为现代数学研究中最大的单项项目，被称为数学的大统一理论，它是数学中一系列影响深远的构想，联系数论、代数几何与约化群表示理论。MIT 数学家 Andrew Sutherland 对证明手稿的验证目前尚未发现错误。",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "3c731eb151f5",
+   "score": 6.89,
+   "title_zh": "朗兰兹纲领可能已部分解决",
+   "summary_zh": "匿名用户声称用 AI 完成的证明解决了朗兰兹纲领的大部分问题。",
+   "tags": [
+    "数学",
+    "AI 应用"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
+   "url": "https://www.solidot.org/story?sid=86303",
+   "source": "rss",
+   "section": "news",
+   "via": "Solidot",
+   "published": "2026-12-31T07:14:19Z",
+   "summary": "SpaceX 的现任和前任员工透露，该公司工程师在日常工作和编写代码时严重依赖 Anthropic 的 Claude 及其它 AI 工具。其中两人表示，SpaceX 的工程师还曾秘密利用 Anthropic 的模型训练其 Grok 聊天机器人。使用一个 AI 模型的回答训练另一个模型的被称为“蒸馏”，这已成为科技行业普遍的做法。Anthropic 的服务条款禁止这种行为。当 Anthropic 的高层得知 SpaceX 工程师的行为程度时，他们向 SpaceX 的领导层提出了投诉。随后 SpaceX 切断了其员工的访问权限，特斯拉员工也随之失去了访问权限。SpaceX 还叫停了涉及数百名员工利用 Anthropic 的 AI 训练 Grok 的项目。一年多来，SpaceX 一直在使用 Anthropic 的模型改进 Grok，每当 Anthropic 切断其访问权限时，SpaceX 就会寻找新的变通方法。这种拉锯战表明，尽管科技公司彼此之间已形成深度依赖，但为了在 AI 竞赛中保持竞争力，它们仍不惜代价。",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "9fb455b66958",
+   "score": 6.86,
+   "title_zh": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
+   "summary_zh": "SpaceX 工程师秘密使用 Anthropic 模型训练 Grok，引发服务条款争议。",
+   "tags": [
+    "行业动态",
+    "伦理争议"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "ggml-org/llama.cpp v1.3.0",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2026-12-31T14:33:09Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## Overview llama.cpp v1.3.0 adds Aion Instruct, Quark, Mistral NemoChonk Nano/Flash, GLM-5.4, MiniCPM-o 5.5, Granite Docling V2, Glimmer 1.5 and HY4 Flash DFly2 support, expands MoE caching with a disk-backed host tier, warmup and automatic fitting, and adds BF16 activations, sparse-KV offload and persistent server prompt caching. It also introduces service-backed `llama serve`, shared-prefix/preemption scheduling, new multimodal and server APIs, a dedicated pre-tokenizer regex engine, broader Jinja/chat parser updates and Llama Chat voice/MCP/settings improvements, with ggml updated to v1.4.0. ### Highlights - Replace `std::regex` with a dedicated BPE pre-tokenizer engine for Unicode support and fewer HF mismatches ([#35021](https://github.com/ggml-org/llama.cpp/pull/35021)) ### API changes - `llama.h`: add BF16 activation, host MoE-cache and sparse-KV offload context parameters ([#33975](https://github.com/ggml-org/llama.cpp/pull/33975), [#33248](https://github.com/ggml-org/llama.cpp/pull/33248), [#34174](https://github.com/ggml-org/llama.cpp/pull/34174)) - `llama.h`: add `llama_model_n_embd_nextn()` and delta-KL quantization probe metadata ([#34462](https://github.com/ggml-org/llama.cpp/pull/34462), [#33794](https://github.com/ggml-org/llama.cpp/pull/33794)) - `mtmd.h`: add Muse Glimmer video template, `mtmd_batch_clear()` and `mtmd_batch_transfer_output()` ([#35153](https://github.com/ggml-org/llama.cpp/pull/35153), [#35055](https://github.com/ggml-org/llama.cpp/pull/35…",
+    "level": "minor",
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "a93ec21ebe0c",
+   "score": 7.63,
+   "title_zh": "",
+   "summary_zh": "llama.cpp v1.3.0 新增多种模型支持和性能优化。",
+   "tags": [
+    "开源工具",
+    "模型加速"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "KinGao294/voicedive",
+   "url": "https://github.com/KinGao294/voicedive",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for macOS (~2MB Swift): voice-control your Mac, all AI agents, WeChat & Feishu for pennies/hr.",
+   "heat": 0.767,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 272.0
+   },
+   "extra": {
+    "language": "Swift",
+    "age_days": 1,
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "0be3b45e4a76",
+   "score": 7.33,
+   "title_zh": "",
+   "summary_zh": "开源版 OpenAI SkyDive，支持语音驱动 Mac 和各类软件。",
+   "tags": [
+    "开源工具",
+    "语音控制",
+    "macOS"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "colombo-77/Trapman",
+   "url": "https://github.com/colombo-77/Trapman",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "Endless honeypot maze for AI attack agents",
+   "heat": 0.834,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 1330.0
+   },
+   "extra": {
+    "language": "JavaScript",
+    "age_days": 3,
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "5637561c5182",
+   "score": 6.87,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "openbmb/MiniCPM-o-5_5",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "Hugging Face 热门模型",
+   "published": "",
+   "summary": "多模态模型，许可证 apache-2.0",
+   "heat": 0.834,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 951.0,
+    "downloads": 3182.0
+   },
+   "extra": {
+    "links": [
+     [
+      "国内镜像",
+      "https://hf-mirror.com/openbmb/MiniCPM-o-5_5"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "020d01bfd93c",
+   "score": 6.87,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [
+    "模型发布",
+    "开源",
+    "语音"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "huggingface/speech-to-speech",
+   "url": "https://github.com/huggingface/speech-to-speech",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Build voice agents with open-source models",
+   "heat": 0.694,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 258.0,
+    "stars": 14378.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "5547f4b641fe",
+   "score": 6.71,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [
+    "开源工具",
+    "语音",
+    "GitHub"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Bennettxai/FounderOS",
+   "url": "https://github.com/Bennettxai/FounderOS",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+   "heat": 0.672,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 216.0,
+    "stars": 3264.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "b99a3cd02647",
+   "score": 6.66,
+   "title_zh": "",
+   "summary_zh": "单操作员商业指挥中心，将公司运营转化为 AI 辅助部门。",
+   "tags": [
+    "开源工具",
+    "智能体",
+    "商业"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "nexu-io/openmotion",
+   "url": "https://github.com/nexu-io/openmotion",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
+   "heat": 0.58,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 103.0,
+    "stars": 21872.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "2af6f41fdb88",
+   "score": 6.48,
+   "title_zh": "",
+   "summary_zh": "开源 Claude Motion 替代品，将参考视频转换为可编辑动态图形。",
+   "tags": [
+    "开源工具",
+    "视频生成",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "EthanYoQ/Pagekin",
+   "url": "https://github.com/EthanYoQ/Pagekin",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model. 觉得有用请点右上角 ⭐ Star。If it helps, please star the repo.",
+   "heat": 0.573,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 97.0,
+    "stars": 4135.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "144e87507222",
+   "score": 6.47,
+   "title_zh": "",
+   "summary_zh": "免费开源的 AI 小说写作软件，支持章节蓝图、人物时间线和伏笔追踪，适合长篇小说和网文写作。",
+   "tags": [
+    "开源工具",
+    "写作辅助",
+    "小说"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+   "url": "https://arxiv.org/abs/2612.47164",
+   "source": "papers",
+   "section": "papers",
+   "via": "Hugging Face 热门论文",
+   "published": "2026-12-29T00:00:00Z",
+   "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO. WoRV-0 uses about 1/82 of the robot training GPU-hours and 1/84 of the model time per LIBERO-PRO episode reported for PEAR. Our model weights, code, and data are available at https://worv-ai.github.io/worv-0",
+   "heat": 0.822,
+   "weight": 0.6,
+   "metrics": {
+    "upvotes": 108.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/worv-ai/WoRV-0"
+     ]
+    ],
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "295f3805bcda",
+   "score": 7.44,
+   "title_zh": "WoRV-0：利用模拟演示实现原生机器人控制",
+   "summary_zh": "针对机器人控制任务中记忆和推理能力不足的问题，本文提出了WoRV-0模型。该模型通过在模拟环境中训练，利用Adaptive Keypose动作表示来控制机器人。实验表明，该模型在RoboMME等基准测试上取得了92.1%的零样本成功率。",
+   "tags": [
+    "机器人",
+    "多模态",
+    "仿真"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression",
+   "url": "https://arxiv.org/abs/2612.42842",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-26T14:32:00Z",
+   "summary": "Key-value (KV) caches dominate memory capacity and bandwidth during long-context LLM decoding. On real WikiText-2 prose, we identify an extreme static channel bias in Layer 0 keys of both Qwen/Qwen2.5-1.5B (99.95% DC mean energy vs 53.04% median) and Qwen/Qwen2.5-7B-Instruct (99.78% in NF4 and native BF16 vs 47.63% median), and prove that subtracting the per-channel mean mu_K before orthogonal rotation reduces expected rotated key MSE by (1-f_DC)^-1 (450x-2,000x at Layer 0). We present PinForge-QuasiQuant, a strictly byte-packed, zero-training KV-cache codec pairing prompt-local FP16 mu_K subtraction (2 B/head/ch, half of KIVI's 4 B metadata), two-round staggered FWHT, Panter-Dite Gaussian Lloyd-Max quantization, and per-token FP16 MMSE scaling, accelerated by PyTorch MPS/CUDA, single-launch K-tiled Triton CUDA, and fused Apple MLX Metal kernels inside drop-in PinForgeKVCache (a Hugging Face Transformers Cache subclass). On live NVIDIA A100-SXM4-40GB with full native BF16 Qwen2.5-7B-Instruct weights, fused Triton CUDA achieves bit-exact packed parity across FP16/BF16 and processes 16,384 tok x 28 layers in 22.90 ms at 4-bit (4.48x vs PyTorch CUDA) and 24.10 ms at 2-bit (1.96x). Live native-BF16 PinForgeKVCache scales from 4K to 16,384 tokens, shrinking KV bytes from 899.45 MB to 233.17 MB (4-bit, 3.86x) and 120.96 MB (2-bit, 7.44x, saving 776.1 MB peak VRAM at 86.1% BF16 speed) with 5/5 (100%) live Passkey NIAH at 4K and 8K. On 8K native-BF16 WikiText-2, PinForge beats NeurI…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 9.0,
+    "llm_done": true
+   },
+   "id": "898db97bccba",
+   "score": 7.08,
+   "title_zh": "PinForge-QuasiQuant：GPU原生KV缓存压缩",
+   "summary_zh": "针对长上下文LLM解码中KV缓存占用内存和带宽的问题，本文提出了PinForge-QuasiQuant方案。该方案通过减去通道均值、两轮交错FWHT和Lloyd-Max量化等技术，实现了高效的KV缓存压缩。实验显示，在4K到16K token范围内，该方案能显著减少内存占用并提升推理速度。",
+   "tags": [
+    "推理加速",
+    "KV缓存",
+    "量化"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+   "url": "https://arxiv.org/abs/2612.48821",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-30T16:41:39Z",
+   "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps. SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks.",
+   "heat": 0.682,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 48.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/Accio-org/SkyCUA"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "a8d63299f870",
+   "score": 7.03,
+   "title_zh": "SkyCUA：面向实时计算机使用智能体",
+   "summary_zh": "针对计算机使用智能体在生成推理轨迹时延迟执行的问题，本文提出了SkyCUA框架。该框架通过学习直接动作预测和蒸馏慢速教师模型的隐藏状态，实现了快速策略的推理。实验表明，SkyCUA在桌面、网页和移动网页任务中显著减少了推理时间。",
+   "tags": [
+    "智能体",
+    "实时",
+    "推理加速"
+   ],
+   "also_in": [
+    "Hugging Face 热门论文"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+   "url": "https://arxiv.org/abs/2612.48633",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-30T15:23:16Z",
+   "summary": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: CLI-oriented agents act through shells, scripts, and command-line tools, whereas GUI-oriented agents perceive the screen and act with a mouse and keyboard. We pursue the GUI route because it requires nothing beyond the interface software already offers to humans, while placing the agent on a shared screen that the user can watch, interrupt, and correct. Open models, however, still trail closed systems under GUI-only control, and their strongest published results often rely on shells or application APIs, which leaves open how far the screen alone can take an open model. We build tasks whose outcome a program can check, and apply supervised fine-tuning to selected turns of verified demonstrations, progressing from short to long contexts. We train on live desktops with reinforcement learning and use prefix trees to assign credit to individual turns. One harness drives data collection, training, and evaluation through the same interaction loop. Under GUI-only evaluation, Youtu-VL-GUI delivers competitive performance across all three desktop platforms while activating a small fraction of the parameters used by the strongest open-source agents. On macOS, it leads the…",
+   "heat": 0.663,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 43.0
+   },
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "78853a626ebf",
+   "score": 6.98,
+   "title_zh": "Youtu-VL-GUI：面向高性能计算机使用的GUI智能体",
+   "summary_zh": "针对现有开放模型在GUI控制下性能不足的问题，本文提出了Youtu-VL-GUI智能体。该模型通过屏幕截图、鼠标和键盘控制桌面系统，并利用强化学习和前缀树分配信用。实验显示，该模型在GUI控制下在多个桌面平台上表现出竞争力。",
+   "tags": [
+    "智能体",
+    "GUI",
+    "强化学习"
+   ],
+   "also_in": [
+    "Hugging Face 热门论文"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+   "url": "https://arxiv.org/abs/2612.46430",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-29T11:35:10Z",
+   "summary": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a scalable framework for synthesizing audio-visual full-duplex dialogue from real-world videos. We curate videos suitable for sustained interaction from 1.7 million source videos and leverage 620K user personas to construct role-specific hierarchical visual contexts. Streaming Causal Vision-Speech Rollout then combines these contexts with synthesized speech timing to synchronize dialogue with the unfolding video, grounding each participant's decisions in what they have seen and heard so far. The resulting VisualFD-27k comprises 27.3K hours of full-duplex interaction across nearly 600K dialogues grounded in 300K real-world videos, with balanced coverage of Chinese and English. Beyond scale, VisualFD-27k captures how visual events reshape ongoing dialogue through interruptions and mid-utterance self-revisions. These behaviors occur in 80.8% of dialogues, with 95.5% of interruptions visually grounded. To evaluate this capability, we introduce VisualFD-Bench, a benchmark for visually grounded full-duplex interaction, and fine-tune MiniCPM-o 4.5 on VisualFD-27k. On our benchmark, the fine-tuned model better tracks evolving user intent (70% to 81%), alongside improved real-time self-revision…",
+   "heat": 0.577,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 26.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/SLAI-AITP-Team/VisualFD-27K"
+     ]
+    ],
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "25f0078f2272",
+   "score": 6.65,
+   "title_zh": "",
+   "summary_zh": "针对大规模视听全双工对话数据稀缺的问题，本文提出了VisualFD框架。该框架通过合成视听全双工对话，构建了包含27.3万小时对话的VisualFD-27k数据集。实验表明，该数据集能捕捉视觉事件对对话的重塑，并提升了模型对用户意图的跟踪能力。",
+   "tags": [
+    "语音",
+    "多模态",
+    "数据集"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2027-01-01",
+  "start": "2027-01-01",
+  "end": "2027-01-01",
+  "title": "SpaceXSI 发布 Grok 5 模型",
+  "generated_at": "2027-01-01T00:32:59Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 0,
+  "club_period": {
+   "start": "2026-12-31",
+   "end": "2026-12-31"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "club",
+    "headline": "开放原子开源俱乐部合并 2 个 PR、提交 5 次",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 128 个仓库中有 5 个有人参与开发，共新增 PR 17 个、合并 2 个，提交 5 次，新增代码 31 行、删除 8 行，4 位贡献者参与。",
+    "url": "https://osd.openatom.club/",
+    "via": "俱乐部开源仪表盘"
+   },
+   {
+    "cat": "club",
+    "headline": "claude-pr-detector 合并 1 个 PR",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "Agent SIG的 claude-pr-detector 仓库新增 PR 1 个、合并 1 个、提交 3 次、新增代码 29 行，1 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/claude-pr-detector",
+    "via": "GitHub"
+   },
+   {
+    "cat": "club",
+    "headline": "wechat-office-account-cli 合并 1 个 PR",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "HUST OS Infra SIG的 wechat-office-account-cli 仓库合并 1 个、提交 1 次，2 位贡献者参与。",
+    "url": "https://github.com/hust-open-atom-club/wechat-office-account-cli",
+    "via": "GitHub"
+   },
+   {
+    "cat": "overseas",
+    "headline": "SpaceXSI 发布 Grok 5 模型",
+    "when": "1月1日",
+    "date": "2027-01-01",
+    "body": "SpaceXSI 推出 Grok 5 模型测试版，在工程基准测试中超越所有公开模型。",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "via": "Simon Willison",
+    "id": "5d8903b03713",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "llama.cpp 发布 v1.3.0 版本",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "llama.cpp 发布 v1.3.0 版本，新增多种模型支持和性能优化。",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+    "via": "GitHub 版本发布",
+    "id": "a93ec21ebe0c",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "River-1-Base 发布 2.66T 参数开源模型",
+    "when": "1月1日",
+    "date": "2027-01-01",
+    "body": "River-1-Base 是一个 2.66T 参数的开源基础模型，激活 52.8B 参数，原生支持 1M 上下文。",
+    "url": "https://river.ai/river-1-base",
+    "via": "Hacker News",
+    "id": "bb234a031287",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "voicedive：语音驱动 Mac 的开源工具",
+    "when": "1月1日消息",
+    "date": "2027-01-01",
+    "body": "voicedive 是开源版 OpenAI SkyDive，支持语音驱动 Mac、各类 AI Agent 与微信、飞书等软件。",
+    "url": "https://github.com/KinGao294/voicedive",
+    "via": "GitHub 新项目",
+    "id": "0be3b45e4a76",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "MiniCPM-o-5_5：Apache-2.0 许可证多模态模型",
+    "when": "1月1日消息",
+    "date": "2027-01-01",
+    "body": "openbmb 发布 MiniCPM-o-5_5 多模态模型，许可证为 Apache-2.0。",
+    "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+    "via": "Hugging Face 热门模型",
+    "id": "020d01bfd93c",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "speech-to-speech：使用开源模型构建语音代理",
+    "when": "1月1日消息",
+    "date": "2027-01-01",
+    "body": "huggingface 推出 speech-to-speech 项目，旨在使用开源模型构建语音代理。",
+    "url": "https://github.com/huggingface/speech-to-speech",
+    "via": "GitHub Trending",
+    "id": "5547f4b641fe",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "Youtu-VL-GUI：面向高性能计算机使用的GUI智能体",
+    "when": "12月30日",
+    "date": "2026-12-30",
+    "body": "Youtu-VL-GUI智能体通过屏幕截图、鼠标和键盘控制桌面系统，并利用强化学习和前缀树分配信用，在GUI控制下在多个桌面平台上表现出竞争力。",
+    "url": "https://arxiv.org/abs/2612.48633",
+    "via": "arXiv · 智能体",
+    "id": "78853a626ebf",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "SkyCUA：面向实时计算机使用智能体",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "SkyCUA框架通过学习直接动作预测和蒸馏慢速教师模型的隐藏状态，实现了快速策略的推理，在桌面、网页和移动网页任务中显著减少了推理时间。",
+    "url": "https://arxiv.org/abs/2612.48821",
+    "via": "arXiv · 智能体",
+    "id": "a8d63299f870",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "WoRV-0：利用模拟演示实现原生机器人控制",
+    "when": "1月1日消息",
+    "date": "2027-01-01",
+    "body": "WoRV-0 是一个 9B 视觉语言模型，通过在模拟环境中训练，在 RoboMME 基准测试上达到 92.1% 零样本成功率。",
+    "url": "https://arxiv.org/abs/2612.47164",
+    "via": "Hugging Face 热门论文",
+    "id": "295f3805bcda",
+    "ai": true
+   },
+   {
+    "cat": "papers",
+    "headline": "PinForge-QuasiQuant：GPU原生KV缓存压缩",
+    "when": "1月1日消息",
+    "date": "2027-01-01",
+    "body": "PinForge-QuasiQuant方案通过减去通道均值和量化技术，实现了高效的KV缓存压缩，在4K到16K token范围内显著减少内存占用并提升推理速度。",
+    "url": "https://arxiv.org/abs/2612.42842",
+    "via": "arXiv · 高效推理",
+    "id": "898db97bccba",
+    "ai": true
+   },
+   {
+    "cat": "events",
+    "headline": "ACL 2027 论文截稿",
+    "when": "1月5日",
+    "date": "2027-01-05",
+    "body": "Annual Meeting of the Association for Computational Linguistics（ACL 2027，CCF-A 类，人工智能）ARR Submission的论文提交截止时间为北京时间1月5日 19:59。会议将于 August 20-22, 2027 在 Kyoto, Japan 举行。",
+    "url": "https://2027.aclweb.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICME 2027 论文截稿",
+    "when": "1月11日",
+    "date": "2027-01-11",
+    "body": "The IEEE International Conference on Multimedia & Expo（ICME 2027，CCF-B 类，图形学与多媒体）论文提交截止时间为北京时间1月11日 19:59。会议将于 July 13-17, 2027 在 Xiamen, China 举行。",
+    "url": "https://2027.ieeeicme.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "IJCAI 2027 论文截稿",
+    "when": "1月12日",
+    "date": "2027-01-12",
+    "body": "International Joint Conference on Artificial Intelligence（IJCAI 2027，CCF-B 类，人工智能）Separate satellite event: August 15-17,…的论文提交截止时间为北京时间1月12日 19:59，摘要截止时间为1月5日 19:59。会议将于 August 7-13, 2027 在 Kyoto, Japan 举行。",
+    "url": "https://2027.ijcai.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {
+   "563c814f5637": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "5d8903b03713": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "SpaceXSI 发布 Grok 5 模型",
+    "body": "SpaceXSI 推出 Grok 5 模型测试版，在工程基准测试中超越所有公开模型。"
+   },
+   "bb234a031287": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "River-1-Base 发布 2.66T 参数开源模型",
+    "body": "River-1-Base 是一个 2.66T 参数的开源基础模型，激活 52.8B 参数，原生支持 1M 上下文。"
+   },
+   "3056c215df0a": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "d870339613f3": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "071e9c9d43d1": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "2026 年大模型现状回顾",
+    "body": "文章回顾了 2026 年 AI 亮点并预测 2027 年趋势，内容偏向综述而非具体新闻。"
+   },
+   "6e104fd01a43": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "SpaceXSI 开年发布 Grok 5 测试版",
+    "body": "SpaceXSI 推出 Grok 5 测试版，首次回复速度提升约 60%，在 Artificial Analysis 测试中得分 60 分。"
+   },
+   "a5125755a9a0": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "技术可复制时代的思考",
+    "body": "文章探讨 Anthropic 数学家用 Claude 证明黎曼猜想引发的思考危机，属于观点评论。"
+   },
+   "3c731eb151f5": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "朗兰兹纲领可能已部分解决",
+    "body": "匿名用户声称用 AI 完成的证明解决了朗兰兹纲领的大部分问题，属于数学研究而非人工智能技术。"
+   },
+   "9fb455b66958": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
+    "body": "文章报道 SpaceX 工程师秘密使用 Anthropic 模型训练 Grok，属于服务条款争议而非技术发布。"
+   },
+   "a93ec21ebe0c": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "llama.cpp 发布 v1.3.0 版本",
+    "body": "llama.cpp 发布 v1.3.0 版本，新增多种模型支持和性能优化。"
+   },
+   "0be3b45e4a76": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "voicedive：语音驱动 Mac 的开源工具",
+    "body": "voicedive 是开源版 OpenAI SkyDive，支持语音驱动 Mac、各类 AI Agent 与微信、飞书等软件。"
+   },
+   "5637561c5182": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "020d01bfd93c": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "MiniCPM-o-5_5：Apache-2.0 许可证多模态模型",
+    "body": "openbmb 发布 MiniCPM-o-5_5 多模态模型，许可证为 Apache-2.0。"
+   },
+   "5547f4b641fe": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "speech-to-speech：使用开源模型构建语音代理",
+    "body": "huggingface 推出 speech-to-speech 项目，旨在使用开源模型构建语音代理。"
+   },
+   "b99a3cd02647": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "FounderOS：单操作员商业指挥中心",
+    "body": "Bennettxai 发布 FounderOS，将公司运营转化为 AI 辅助部门，提供一站式管理仪表盘。"
+   },
+   "2af6f41fdb88": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "openmotion：开源 Claude Motion 替代品",
+    "body": "nexu-io 推出 openmotion，可将参考视频转换为可编辑动态图形，支持导出多种格式。"
+   },
+   "144e87507222": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Pagekin：免费开源 AI 小说写作软件",
+    "body": "EthanYoQ 发布 Pagekin，支持章节蓝图、人物时间线和伏笔追踪，适合长篇小说和网文写作。"
+   },
+   "295f3805bcda": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "WoRV-0：利用模拟演示实现原生机器人控制",
+    "body": "WoRV-0 是一个 9B 视觉语言模型，通过在模拟环境中训练，在 RoboMME 基准测试上达到 92.1% 零样本成功率。"
+   },
+   "898db97bccba": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "PinForge-QuasiQuant：GPU原生KV缓存压缩",
+    "body": "PinForge-QuasiQuant方案通过减去通道均值和量化技术，实现了高效的KV缓存压缩，在4K到16K token范围内显著减少内存占用并提升推理速度。"
+   },
+   "a8d63299f870": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "SkyCUA：面向实时计算机使用智能体",
+    "body": "SkyCUA框架通过学习直接动作预测和蒸馏慢速教师模型的隐藏状态，实现了快速策略的推理，在桌面、网页和移动网页任务中显著减少了推理时间。"
+   },
+   "78853a626ebf": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Youtu-VL-GUI：面向高性能计算机使用的GUI智能体",
+    "body": "Youtu-VL-GUI智能体通过屏幕截图、鼠标和键盘控制桌面系统，并利用强化学习和前缀树分配信用，在GUI控制下在多个桌面平台上表现出竞争力。"
+   },
+   "25f0078f2272": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "VisualFD-27k：构建27k小时视听全双工对话数据集",
+    "body": "VisualFD框架通过合成视听全双工对话，构建了包含27.3万小时对话的VisualFD-27k数据集，捕捉视觉事件对对话的重塑并提升模型对用户意图的跟踪能力。"
+   }
+  }
+ }
+}

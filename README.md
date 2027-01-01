@@ -12,55 +12,55 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 12.31（周四）
+## 每日快讯 · 01.01（周五）
 
 > 今日 AI 与开源要闻 **13** 条，3 分钟速读。<br>
-> [单独打开](daily/2026/2026-12-31-kuaixun.md) · [公众号排版版](daily/2026/2026-12-31-kuaixun.html) · [完整日报（含热度和原题）](daily/2026/2026-12-31.md) · [往期日报](daily/README.md)
+> [单独打开](daily/2027/2027-01-01-kuaixun.md) · [公众号排版版](daily/2027/2027-01-01-kuaixun.html) · [完整日报（含热度和原题）](daily/2027/2027-01-01.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】12月31日 周四
+【每日科技快讯】1月1日 周五
 今日 AI 与开源要闻 13 条，3 分钟速读
 
 【俱乐部动态】
-1. 开放原子开源俱乐部合并 7 个 PR、提交 12 次
-2. OpenAtomClub 合并 3 个 PR
-3. 新仓库 claude-pr-detector 合并 2 个 PR
+1. 开放原子开源俱乐部合并 2 个 PR、提交 5 次
+2. claude-pr-detector 合并 1 个 PR
+3. wechat-office-account-cli 合并 1 个 PR
 
 【海外动态】
-4. 谷歌发布Gemini Helium与Titanium模型
-→ 谷歌在2026年12月宣布了Gemini Helium和Titanium模型，分别用于高效计算和网络安全防御。
+4. SpaceXSI 发布 Grok 5 模型
+→ SpaceXSI 推出 Grok 5 模型测试版，在工程基准测试中超越所有公开模型。
 
 【开源项目】
-5. Qwen Code 发布 0.35.0 版本
-→ 新版本增加了本地服务状态中的运行时资源，支持按工作区或跨页面搜索、排序和释放空闲运行时。
-6. rea：用智能体做逆向工程
-→ rea 是一个用智能体做逆向工程的工具。
-7. Xorbits Inference 发布 5.2.0 版本
-→ 新版本支持在升级和副本变更时保留KV缓存，允许Xavier部署在vLLM、SGLang和TensorRT-LLM之间复用前缀缓存。
-8. MAGI-2：音频视频生成模型推理代码
-→ MAGI-2 是一个开源权重音频视频生成模型，支持文本到视频、图像到视频和参考到视频生成。
-9. openidea：支持并行运行多个编码智能体的IDE
-→ openidea 是一个支持并行运行多个编码智能体的开源IDE。
+5. llama.cpp 发布 v1.3.0 版本
+→ llama.cpp 发布 v1.3.0 版本，新增多种模型支持和性能优化。
+6. River-1-Base 发布 2.66T 参数开源模型
+→ River-1-Base 是一个 2.66T 参数的开源基础模型，激活 52.8B 参数，原生支持 1M 上下文。
+7. voicedive：语音驱动 Mac 的开源工具
+→ voicedive 是开源版 OpenAI SkyDive，支持语音驱动 Mac、各类 AI Agent 与微信、飞书等软件。
+8. MiniCPM-o-5_5：Apache-2.0 许可证多模态模型
+→ openbmb 发布 MiniCPM-o-5_5 多模态模型，许可证为 Apache-2.0。
+9. speech-to-speech：使用开源模型构建语音代理
+→ huggingface 推出 speech-to-speech 项目，旨在使用开源模型构建语音代理。
 
 【学术前沿】
-10. Marlin-4B 模型
-→ Marlin-4B 模型在 115T/s 下击败 Mistral 24B 和 Gemma 12B。
-11. LLMs 工作原理直观指南
-→ 通过直观的视觉指南解释大语言模型如何预测下一个词。
-12. YiMu：实时控制虚拟形象
-→ YiMu 是一个实时音频视频虚拟形象生成模型系列。
-13. 智能体重写模型权重
-→ 研究探讨了智能体通过编辑模型权重来提升推理能力的方法。
+10. Youtu-VL-GUI：面向高性能计算机使用的GUI智能体
+→ Youtu-VL-GUI智能体通过屏幕截图、鼠标和键盘控制桌面系统，并利用强化学习和前缀树分配信用，在GUI控制下在多个桌面平台上表现出竞争力。
+11. SkyCUA：面向实时计算机使用智能体
+→ SkyCUA框架通过学习直接动作预测和蒸馏慢速教师模型的隐藏状态，实现了快速策略的推理，在桌面、网页和移动网页任务中显著减少了推理时间。
+12. WoRV-0：利用模拟演示实现原生机器人控制
+→ WoRV-0 是一个 9B 视觉语言模型，通过在模拟环境中训练，在 RoboMME 基准测试上达到 92.1% 零样本成功率。
+13. PinForge-QuasiQuant：GPU原生KV缓存压缩
+→ PinForge-QuasiQuant方案通过减去通道均值和量化技术，实现了高效的KV缓存压缩，在4K到16K token范围内显著减少内存占用并提升推理速度。
 
 【活动预告】
 · 1月5日 ACL 2027 论文截稿
 · 1月11日 ICME 2027 论文截稿
 · 1月12日 IJCAI 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2026/2026-12-31-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2027/2027-01-01-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -70,37 +70,37 @@
 
 #### 俱乐部动态
 
-**开放原子开源俱乐部合并 7 个 PR、提交 12 次**<br>12月30日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 128 个仓库中有 4 个有人参与开发，共新增 PR 5 个、合并 7 个，提交 12 次，新增代码 3932 行、删除 219 行，4 位贡献者参与，其中 1 位是第一次贡献。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**开放原子开源俱乐部合并 2 个 PR、提交 5 次**<br>12月31日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 128 个仓库中有 5 个有人参与开发，共新增 PR 17 个、合并 2 个，提交 5 次，新增代码 31 行、删除 8 行，4 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
 
-**OpenAtomClub 合并 3 个 PR**<br>12月30日，HUST OS Infra SIG的 OpenAtomClub 仓库新增 PR 1 个、合并 3 个、提交 4 次、新增代码 3 行，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/OpenAtomClub)）</sub>
+**claude-pr-detector 合并 1 个 PR**<br>12月31日，Agent SIG的 claude-pr-detector 仓库新增 PR 1 个、合并 1 个、提交 3 次、新增代码 29 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/claude-pr-detector)）</sub>
 
-**新仓库 claude-pr-detector 合并 2 个 PR**<br>12月30日，Agent SIG的 claude-pr-detector 仓库于12月30日新建（Advisory GitHub Action for Claude Code and Anthropic model disclosures and style signals in pull re…），当天新增 PR 2 个、合并 2 个、提交 7 次、新增代码 2487 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/claude-pr-detector)）</sub>
+**wechat-office-account-cli 合并 1 个 PR**<br>12月31日，HUST OS Infra SIG的 wechat-office-account-cli 仓库合并 1 个、提交 1 次，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/wechat-office-account-cli)）</sub>
 
 #### 海外动态
 
-**谷歌发布Gemini Helium与Titanium模型**<br>12月29日，谷歌在2026年12月宣布了Gemini Helium和Titanium模型，分别用于高效计算和网络安全防御。<br><sub>（来源：[Google AI](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)）</sub>
+**SpaceXSI 发布 Grok 5 模型**<br>1月1日，SpaceXSI 推出 Grok 5 模型测试版，在工程基准测试中超越所有公开模型。<br><sub>（来源：[Simon Willison](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)）</sub>
 
 #### 开源项目
 
-**Qwen Code 发布 0.35.0 版本**<br>12月30日，新版本增加了本地服务状态中的运行时资源，支持按工作区或跨页面搜索、排序和释放空闲运行时。<br><sub>（来源：[GitHub 版本发布](https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0)）</sub>
+**llama.cpp 发布 v1.3.0 版本**<br>12月31日，llama.cpp 发布 v1.3.0 版本，新增多种模型支持和性能优化。<br><sub>（来源：[GitHub 版本发布](https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0)）</sub>
 
-**rea：用智能体做逆向工程**<br>12月31日消息，rea 是一个用智能体做逆向工程的工具。<br><sub>（来源：[GitHub Trending](https://github.com/shinyobjectz/raea)）</sub>
+**River-1-Base 发布 2.66T 参数开源模型**<br>1月1日，River-1-Base 是一个 2.66T 参数的开源基础模型，激活 52.8B 参数，原生支持 1M 上下文。<br><sub>（来源：[Hacker News](https://river.ai/river-1-base)）</sub>
 
-**Xorbits Inference 发布 5.2.0 版本**<br>12月31日，新版本支持在升级和副本变更时保留KV缓存，允许Xavier部署在vLLM、SGLang和TensorRT-LLM之间复用前缀缓存。<br><sub>（来源：[GitHub 版本发布](https://github.com/xorbitsai/inference/releases/tag/v5.2.0)）</sub>
+**voicedive：语音驱动 Mac 的开源工具**<br>1月1日消息，voicedive 是开源版 OpenAI SkyDive，支持语音驱动 Mac、各类 AI Agent 与微信、飞书等软件。<br><sub>（来源：[GitHub 新项目](https://github.com/KinGao294/voicedive)）</sub>
 
-**MAGI-2：音频视频生成模型推理代码**<br>12月31日消息，MAGI-2 是一个开源权重音频视频生成模型，支持文本到视频、图像到视频和参考到视频生成。<br><sub>（来源：[GitHub 新项目](https://github.com/SandAI-org/MAGI-2)）</sub>
+**MiniCPM-o-5\_5：Apache-2.0 许可证多模态模型**<br>1月1日消息，openbmb 发布 MiniCPM-o-5\_5 多模态模型，许可证为 Apache-2.0。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/openbmb/MiniCPM-o-5_5)）</sub>
 
-**openidea：支持并行运行多个编码智能体的IDE**<br>12月31日消息，openidea 是一个支持并行运行多个编码智能体的开源IDE。<br><sub>（来源：[GitHub Trending](https://github.com/l0ng-ai/openidea)）</sub>
+**speech-to-speech：使用开源模型构建语音代理**<br>1月1日消息，huggingface 推出 speech-to-speech 项目，旨在使用开源模型构建语音代理。<br><sub>（来源：[GitHub Trending](https://github.com/huggingface/speech-to-speech)）</sub>
 
 #### 学术前沿
 
-**Marlin-4B 模型**<br>12月29日，Marlin-4B 模型在 115T/s 下击败 Mistral 24B 和 Gemma 12B。<br><sub>（来源：[Hacker News](https://github.com/simeronAI/marlin)）</sub>
+**Youtu-VL-GUI：面向高性能计算机使用的GUI智能体**<br>12月30日，Youtu-VL-GUI智能体通过屏幕截图、鼠标和键盘控制桌面系统，并利用强化学习和前缀树分配信用，在GUI控制下在多个桌面平台上表现出竞争力。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.48633)）</sub>
 
-**LLMs 工作原理直观指南**<br>12月31日，通过直观的视觉指南解释大语言模型如何预测下一个词。<br><sub>（来源：[Hacker News](https://www.jonathanlhuang.com/llms/)）</sub>
+**SkyCUA：面向实时计算机使用智能体**<br>12月31日，SkyCUA框架通过学习直接动作预测和蒸馏慢速教师模型的隐藏状态，实现了快速策略的推理，在桌面、网页和移动网页任务中显著减少了推理时间。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.48821)）</sub>
 
-**YiMu：实时控制虚拟形象**<br>12月31日消息，YiMu 是一个实时音频视频虚拟形象生成模型系列。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.45409)）</sub>
+**WoRV-0：利用模拟演示实现原生机器人控制**<br>1月1日消息，WoRV-0 是一个 9B 视觉语言模型，通过在模拟环境中训练，在 RoboMME 基准测试上达到 92.1% 零样本成功率。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.47164)）</sub>
 
-**智能体重写模型权重**<br>12月31日消息，研究探讨了智能体通过编辑模型权重来提升推理能力的方法。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.44245)）</sub>
+**PinForge-QuasiQuant：GPU原生KV缓存压缩**<br>1月1日消息，PinForge-QuasiQuant方案通过减去通道均值和量化技术，实现了高效的KV缓存压缩，在4K到16K token范围内显著减少内存占用并提升推理速度。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.42842)）</sub>
 
 ### 活动预告
 
@@ -110,7 +110,7 @@
 
 **IJCAI 2027 论文截稿**<br>1月12日，International Joint Conference on Artificial Intelligence（IJCAI 2027，CCF-B 类，人工智能）Separate satellite event: August 15-17,…的论文提交截止时间为北京时间1月12日 19:59，摘要截止时间为1月5日 19:59。会议将于 August 7-13, 2027 在 Kyoto, Japan 举行。<br><sub>（来源：[会议官网](https://2027.ijcai.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月30日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2026-12-31 15:59（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月31日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2027-01-01 08:32（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 11 期 · 12.21–12.27
 

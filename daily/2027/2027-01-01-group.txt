@@ -1,0 +1,41 @@
+【每日科技快讯】1月1日 周五
+今日 AI 与开源要闻 13 条，3 分钟速读
+
+【俱乐部动态】
+1. 开放原子开源俱乐部合并 2 个 PR、提交 5 次
+2. claude-pr-detector 合并 1 个 PR
+3. wechat-office-account-cli 合并 1 个 PR
+
+【海外动态】
+4. SpaceXSI 发布 Grok 5 模型
+→ SpaceXSI 推出 Grok 5 模型测试版，在工程基准测试中超越所有公开模型。
+
+【开源项目】
+5. llama.cpp 发布 v1.3.0 版本
+→ llama.cpp 发布 v1.3.0 版本，新增多种模型支持和性能优化。
+6. River-1-Base 发布 2.66T 参数开源模型
+→ River-1-Base 是一个 2.66T 参数的开源基础模型，激活 52.8B 参数，原生支持 1M 上下文。
+7. voicedive：语音驱动 Mac 的开源工具
+→ voicedive 是开源版 OpenAI SkyDive，支持语音驱动 Mac、各类 AI Agent 与微信、飞书等软件。
+8. MiniCPM-o-5_5：Apache-2.0 许可证多模态模型
+→ openbmb 发布 MiniCPM-o-5_5 多模态模型，许可证为 Apache-2.0。
+9. speech-to-speech：使用开源模型构建语音代理
+→ huggingface 推出 speech-to-speech 项目，旨在使用开源模型构建语音代理。
+
+【学术前沿】
+10. Youtu-VL-GUI：面向高性能计算机使用的GUI智能体
+→ Youtu-VL-GUI智能体通过屏幕截图、鼠标和键盘控制桌面系统，并利用强化学习和前缀树分配信用，在GUI控制下在多个桌面平台上表现出竞争力。
+11. SkyCUA：面向实时计算机使用智能体
+→ SkyCUA框架通过学习直接动作预测和蒸馏慢速教师模型的隐藏状态，实现了快速策略的推理，在桌面、网页和移动网页任务中显著减少了推理时间。
+12. WoRV-0：利用模拟演示实现原生机器人控制
+→ WoRV-0 是一个 9B 视觉语言模型，通过在模拟环境中训练，在 RoboMME 基准测试上达到 92.1% 零样本成功率。
+13. PinForge-QuasiQuant：GPU原生KV缓存压缩
+→ PinForge-QuasiQuant方案通过减去通道均值和量化技术，实现了高效的KV缓存压缩，在4K到16K token范围内显著减少内存占用并提升推理速度。
+
+【活动预告】
+· 1月5日 ACL 2027 论文截稿
+· 1月11日 ICME 2027 论文截稿
+· 1月12日 IJCAI 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2027/2027-01-01-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。
