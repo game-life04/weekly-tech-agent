@@ -458,13 +458,17 @@
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=51137210",
     "needs_review": true,
-    "llm_score": 9.0
+    "llm_score": 9.0,
+    "llm_done": true
    },
    "id": "2c2dcc41d8c3",
    "score": 8.44,
-   "title_zh": "",
+   "title_zh": "Optimus Gen 3 踢足球",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "机器人",
+    "视频"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -485,13 +489,18 @@
    "extra": {
     "discussion": "https://news.ycombinator.com/item?id=51138528",
     "excerpt_tried": true,
-    "evidence": "Our new frontier model for coding and knowledge work. We’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work. On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Benchmarks like Artificial Analysis place Grok 5 as one of the strongest models. Grok 5 is built for hard problems in engineering, math, and science, including chip design, flight software, and vehicle simulation to open research questions. It’s helpful without compromising on safety, holding firm against serious harm without refusing legitimate work in cybersecurity, machine learning, and game development. During the beta, API pricing is 50% off and we have substantially higher usage limits. If you are willing to share feedback and help…"
+    "evidence": "Our new frontier model for coding and knowledge work. We’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work. On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Benchmarks like Artificial Analysis place Grok 5 as one of the strongest models. Grok 5 is built for hard problems in engineering, math, and science, including chip design, flight software, and vehicle simulation to open research questions. It’s helpful without compromising on safety, holding firm against serious harm without refusing legitimate work in cybersecurity, machine learning, and game development. During the beta, API pricing is 50% off and we have substantially higher usage limits. If you are willing to share feedback and help…",
+    "llm_done": true
    },
    "id": "c00eb5695dcd",
    "score": 8.14,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "Grok 5 是一款面向编码和知识工作的前沿模型，在 SpaceX 和 Tesla 工程基准测试中表现优异。",
+   "tags": [
+    "模型发布",
+    "编程",
+    "评测"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -513,13 +522,17 @@
     "discussion": "https://news.ycombinator.com/item?id=51143884",
     "llm_score": 8.0,
     "excerpt_tried": true,
-    "evidence": "I was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled. I came across the November independent Codex audit, which identified a Git diff analytics event, and wanted to verif... I reproduced the behavior on a fresh, isolated installation. Codex sent raw diff content from files that were already modified or untracked before the task. This also happened after I disabled analytics locally and turned off Improve the model for everyone in my ChatGPT account. In two separate turns, the model request itself reported that the native analytics client was disabled, while the separate diff analytics request still went through and received HTTP 200. I also compared the relevant production functions against the macOS release of the same ve…"
+    "evidence": "I was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled. I came across the November independent Codex audit, which identified a Git diff analytics event, and wanted to verif... I reproduced the behavior on a fresh, isolated installation. Codex sent raw diff content from files that were already modified or untracked before the task. This also happened after I disabled analytics locally and turned off Improve the model for everyone in my ChatGPT account. In two separate turns, the model request itself reported that the native analytics client was disabled, while the separate diff analytics request still went through and received HTTP 200. I also compared the relevant production functions against the macOS release of the same ve…",
+    "llm_done": true
    },
    "id": "90c04d7644a2",
    "score": 8.14,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "Codex Desktop 发送原始 Git 差异",
+   "summary_zh": "Codex Desktop 在禁用分析的情况下仍会发送原始 Git 差异内容。",
+   "tags": [
+    "安全",
+    "工具"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -538,13 +551,17 @@
     "comments": 83.0
    },
    "extra": {
-    "discussion": "https://news.ycombinator.com/item?id=51149357"
+    "discussion": "https://news.ycombinator.com/item?id=51149357",
+    "llm_done": true
    },
    "id": "8d2690b28597",
    "score": 8.1,
-   "title_zh": "",
+   "title_zh": "SpaceX 拥有 Grok 的所有输入",
    "summary_zh": "",
-   "tags": [],
+   "tags": [
+    "行业动态",
+    "SpaceX"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -728,13 +745,17 @@
    },
    "extra": {
     "language": "Python",
-    "llm_score": 9.0
+    "llm_score": 9.0,
+    "llm_done": true
    },
    "id": "ab282fb12e1b",
    "score": 7.5,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "DSPy 是一个用于编程而非提示语言模型的框架。",
+   "tags": [
+    "框架",
+    "编程"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -754,13 +775,17 @@
    "extra": {
     "language": "",
     "age_days": 3,
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "6096a1d90544",
    "score": 6.99,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "Bleed 是一个浏览器中的设计工具，支持布局、照片编辑、实时着色器和代码。",
+   "tags": [
+    "工具",
+    "设计"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -807,13 +832,17 @@
    },
    "extra": {
     "language": "TypeScript",
-    "llm_score": 8.0
+    "llm_score": 8.0,
+    "llm_done": true
    },
    "id": "13b41c3b6fa0",
    "score": 6.89,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "Cherry Studio 是一个开源的 AI 工作区，支持多模型聊天和工作流自动化。",
+   "tags": [
+    "工具",
+    "工作区"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -833,13 +862,17 @@
    "extra": {
     "language": "Python",
     "age_days": 1,
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "e852b9167bb0",
    "score": 6.82,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "Awesome Free AI APIs 收录了 3,992+ 个经过验证的免费 AI API。",
+   "tags": [
+    "API",
+    "列表"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -859,13 +892,17 @@
    },
    "extra": {
     "language": "Python",
-    "llm_score": 8.0
+    "llm_score": 8.0,
+    "llm_done": true
    },
    "id": "bf177de4078f",
    "score": 6.8,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "CowAgent 是一个开源的个人 AI 助手和智能体框架。",
+   "tags": [
+    "智能体",
+    "助手"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -885,13 +922,17 @@
    },
    "extra": {
     "language": "Go",
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "3d39d825cf27",
    "score": 6.75,
    "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "summary_zh": "Hatchet 是一个用于后台任务、AI 智能体和持久化工作流的编排引擎。",
+   "tags": [
+    "编排",
+    "工具"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -949,13 +990,18 @@
       "https://github.com/NJUNLP/webProgramBench"
      ]
     ],
-    "llm_score": 8.0
+    "llm_score": 8.0,
+    "llm_done": true
    },
    "id": "d8548b0d25f3",
    "score": 7.0,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "webProgramBench：编码智能体能通过黑盒交互从头重构实时应用吗？",
+   "summary_zh": "现有基准测试难以评估智能体从零构建完整应用的能力。论文提出首个基于执行的基准 webProgramBench，要求智能体通过黑盒交互重构实时应用的行为。实验表明前沿大模型距离完全重构仍有差距。",
+   "tags": [
+    "智能体",
+    "代码生成",
+    "评测"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -979,13 +1025,18 @@
       "https://github.com/merrick-lei/reelvolve"
      ]
     ],
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "11224e5464ae",
    "score": 6.87,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "Reelvolve：递归自进化的代码视频智能体",
+   "summary_zh": "代码与视频模型协作面临指令遵循不足或过度的问题。论文提出 Reelvolve 框架，通过递归自进化机制让智能体在程序演化空间中根据实验证据调整控制粒度，从而提升场景构建与视频条件化能力。",
+   "tags": [
+    "智能体",
+    "视频生成",
+    "强化学习"
+   ],
    "also_in": [
     "Hugging Face 热门论文"
    ],
@@ -1005,13 +1056,18 @@
     "upvotes": 0.0
    },
    "extra": {
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "4ea53ff8eb93",
    "score": 6.21,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "FD-ToolBench：全双工语音智能体在实时工具调用与异步结果交付中的基准测试",
+   "summary_zh": "现有基准测试难以全面评估全双工语音智能体的实时决策能力。论文提出 FD-ToolBench 基准，包含 1,420 个实时对话场景，联合评估任务正确性与交互时机。实验揭示了不同架构智能体在两个阶段的能力差距。",
+   "tags": [
+    "智能体",
+    "语音",
+    "评测"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -1029,13 +1085,18 @@
     "upvotes": 0.0
    },
    "extra": {
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "de60f0be1b61",
    "score": 6.19,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "DLeap：通过条件上下文检索扩展并行推测解码",
+   "summary_zh": "推测解码面临并行性与因果依赖的权衡。论文提出 DLeap，通过将块并行草稿重述为候选召回与并行条件上下文检索，在保持强因果依赖的同时实现单次并行速度。实验表明其在密集和 MoE 目标上优于先前设计。",
+   "tags": [
+    "推理加速",
+    "高效推理",
+    "解码"
+   ],
    "also_in": [],
    "merged_ids": []
   },
@@ -1053,13 +1114,18 @@
     "upvotes": 0.0
    },
    "extra": {
-    "llm_score": 7.0
+    "llm_score": 7.0,
+    "llm_done": true
    },
    "id": "08865c1b7a83",
    "score": 6.13,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "长上下文下的遗忘时机学习",
+   "summary_zh": "基于衰减的位置编码会因近端偏好导致远端信息遗忘。论文提出 Query-Dependent Decay (QDecay) 控制器，允许每个查询在训练长度 16 倍时保持困惑度稳定，并在 32K 至 128K 上下文上显著提升召回率。",
+   "tags": [
+    "长上下文",
+    "检索",
+    "位置编码"
+   ],
    "also_in": [],
    "merged_ids": []
   }
@@ -1069,14 +1135,14 @@
   "day": "2027-01-02",
   "start": "2027-01-02",
   "end": "2027-01-02",
-  "title": "stanfordnlp/dspy",
-  "generated_at": "2027-01-02T00:41:56Z",
+  "title": "Grok 5",
+  "generated_at": "2027-01-02T02:15:55Z",
   "models": [
    "glm-4.7-flash"
   ],
-  "prompt": "",
-  "tries": 0,
-  "pending": 23,
+  "prompt": "4f7b2f10",
+  "tries": 1,
+  "pending": 1,
   "club_period": {
    "start": "2027-01-01",
    "end": "2027-01-01"
@@ -1104,17 +1170,6 @@
   "entries": [
    {
     "cat": "domestic",
-    "headline": "8192张昇腾芯片训的国产大模型，智能指数超DeepSeek",
-    "when": "12月31日",
-    "date": "2026-12-31",
-    "body": "中国电信开源 Xing4.1-Flash 模型，基于 8192 张昇腾 910C 芯片训练，智能指数领先部分模型。",
-    "url": "https://zhidx.com/p/625562.html",
-    "via": "智东西",
-    "id": "f49a78a12ca7",
-    "ai": true
-   },
-   {
-    "cat": "domestic",
     "headline": "Strands Evals 治理框架优化：提升成功率并减少 token 使用",
     "when": "1月1日",
     "date": "2027-01-01",
@@ -1125,36 +1180,14 @@
     "ai": true
    },
    {
-    "cat": "domestic",
-    "headline": "2026 年可能是程序员停止手写代码的第一年",
+    "cat": "overseas",
+    "headline": "Grok 5",
     "when": "1月1日",
     "date": "2027-01-01",
-    "body": "前沿大模型在编程方面表现优异，智能体可完成代码编写、测试和部署，程序员只需下达指令。",
-    "url": "https://www.solidot.org/story?sid=86317",
-    "via": "Solidot",
-    "id": "488dff830fa5",
-    "ai": true
-   },
-   {
-    "cat": "domestic",
-    "headline": "把AI训疯的研究，顶会ICLR给全满分",
-    "when": "1月1日",
-    "date": "2027-01-01",
-    "body": "岁月静好的数据也能训出“降临派”AI。",
-    "url": "https://www.qbitai.com/2027/01/520618.html",
-    "via": "量子位",
-    "id": "24044b4fdb4e",
-    "ai": true
-   },
-   {
-    "cat": "domestic",
-    "headline": "美国 River AI 发布 2.66 万亿参数开放权重模型",
-    "when": "1月1日",
-    "date": "2027-01-01",
-    "body": "River AI 发布 River-1-Base 模型，激活参数 528 亿，上下文窗口 1M-token。",
-    "url": "https://www.solidot.org/story?sid=86315",
-    "via": "Solidot",
-    "id": "a1a255f29c57",
+    "body": "Grok 5 是一款面向编码和知识工作的前沿模型，在 SpaceX 和 Tesla 工程基准测试中表现优异。",
+    "url": "https://spacexsi.com/news/grok-5",
+    "via": "Hacker News",
+    "id": "c00eb5695dcd",
     "ai": true
    },
    {
@@ -1181,91 +1214,91 @@
    },
    {
     "cat": "opensource",
-    "headline": "stanfordnlp/dspy",
+    "headline": "DSPy：编程语言模型框架",
     "when": "1月2日消息",
     "date": "2027-01-02",
-    "body": "DSPy: The framework for programming—not prompting—language models。",
+    "body": "DSPy是一个用于编程而非提示语言模型的框架，旨在优化大语言模型的调用方式。",
     "url": "https://github.com/stanfordnlp/dspy",
     "via": "GitHub Trending",
     "id": "ab282fb12e1b",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "anomalyco/bleed",
+    "headline": "Bleed：浏览器设计工具",
     "when": "1月2日消息",
     "date": "2027-01-02",
-    "body": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free…",
+    "body": "Bleed是一个浏览器中的设计工具，支持布局、照片编辑、实时着色器和代码，无需账号。",
     "url": "https://github.com/anomalyco/bleed",
     "via": "GitHub 新项目",
     "id": "6096a1d90544",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "CherryHQ/cherry-studio",
+    "headline": "Cherry Studio：开源AI工作区",
     "when": "1月2日消息",
     "date": "2027-01-02",
-    "body": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer u…",
+    "body": "Cherry Studio是一个开源的AI工作区，支持多模型聊天和工作流自动化，可构建AI智能体。",
     "url": "https://github.com/CherryHQ/cherry-studio",
     "via": "GitHub Trending",
     "id": "13b41c3b6fa0",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
-    "headline": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+    "headline": "Awesome Free AI APIs收录库",
     "when": "1月2日消息",
     "date": "2027-01-02",
-    "body": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9…",
+    "body": "Awesome Free AI APIs收录了3992+个经过验证的免费AI API，涵盖图像视频生成、解析和开发工具等。",
     "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
     "via": "GitHub 新项目",
     "id": "e852b9167bb0",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling an…",
+    "headline": "FD-ToolBench：全双工语音智能体基准测试",
     "when": "12月31日",
     "date": "2026-12-31",
-    "body": "Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversatio…",
+    "body": "FD-ToolBench基准包含1,420个实时对话场景，联合评估任务正确性与交互时机，揭示不同架构智能体的能力差距。",
     "url": "https://arxiv.org/abs/2612.50110",
     "via": "arXiv · 语音",
     "id": "4ea53ff8eb93",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval",
+    "headline": "DLeap：通过条件上下文检索扩展并行推测解码",
     "when": "12月31日",
     "date": "2026-12-31",
-    "body": "Speculative decoding faces a fundamental tension between drafting parallelism and inter-token causality. Autoregressive…",
+    "body": "DLeap通过将块并行草稿重述为候选召回与并行条件上下文检索，在保持强因果依赖的同时实现单次并行速度。",
     "url": "https://arxiv.org/abs/2612.49871",
     "via": "arXiv · 高效推理",
     "id": "de60f0be1b61",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch v…",
+    "headline": "webProgramBench基准测试",
     "when": "1月2日消息",
     "date": "2027-01-02",
-    "body": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repo…",
+    "body": "论文提出首个基于执行的基准webProgramBench，评估编码智能体通过黑盒交互重构实时应用的能力。",
     "url": "https://arxiv.org/abs/2612.44359",
     "via": "arXiv · 智能体",
     "id": "d8548b0d25f3",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "papers",
-    "headline": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+    "headline": "Reelvolve：递归自进化的代码视频智能体",
     "when": "1月2日消息",
     "date": "2027-01-02",
-    "body": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However,…",
+    "body": "Reelvolve框架通过递归自进化机制让智能体在程序演化空间中调整控制粒度，提升场景构建与视频条件化能力。",
     "url": "https://arxiv.org/abs/2612.45391",
     "via": "arXiv · 智能体",
     "id": "11224e5464ae",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "events",
@@ -1295,6 +1328,139 @@
     "via": "会议官网"
    }
   ],
-  "written": {}
+  "written": {
+   "2c2dcc41d8c3": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "c00eb5695dcd": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "",
+    "body": ""
+   },
+   "90c04d7644a2": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "8d2690b28597": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "fdbd44c0b0da": {
+    "v": "4f7b2f10",
+    "cat": "domestic",
+    "headline": "",
+    "body": ""
+   },
+   "488dff830fa5": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "2026年可能是程序员停止手写代码的第一年",
+    "body": "文章讨论了前沿大模型在编程方面的表现，预测2026年程序员可能只需下达指令，不再手写代码。"
+   },
+   "f49a78a12ca7": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "24044b4fdb4e": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "黑客可能已访问你的私人录音和对话",
+    "body": ""
+   },
+   "4ec0f3e5eba8": {
+    "v": "4f7b2f10",
+    "cat": "overseas",
+    "headline": "",
+    "body": ""
+   },
+   "a1a255f29c57": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "",
+    "body": ""
+   },
+   "ab282fb12e1b": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "DSPy：编程语言模型框架",
+    "body": "DSPy是一个用于编程而非提示语言模型的框架，旨在优化大语言模型的调用方式。"
+   },
+   "6096a1d90544": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Bleed：浏览器设计工具",
+    "body": "Bleed是一个浏览器中的设计工具，支持布局、照片编辑、实时着色器和代码，无需账号。"
+   },
+   "13b41c3b6fa0": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Cherry Studio：开源AI工作区",
+    "body": "Cherry Studio是一个开源的AI工作区，支持多模型聊天和工作流自动化，可构建AI智能体。"
+   },
+   "e852b9167bb0": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Awesome Free AI APIs收录库",
+    "body": "Awesome Free AI APIs收录了3992+个经过验证的免费AI API，涵盖图像视频生成、解析和开发工具等。"
+   },
+   "bf177de4078f": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "CowAgent：个人AI助手框架",
+    "body": "CowAgent是一个开源的个人AI助手和智能体框架，支持多模型、多通道，具备记忆和知识自进化能力。"
+   },
+   "3d39d825cf27": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "Hatchet：编排引擎",
+    "body": "Hatchet是一个用于后台任务、AI智能体和持久化工作流的编排引擎。"
+   },
+   "5d0462a341ac": {
+    "v": "4f7b2f10",
+    "cat": "skip",
+    "headline": "",
+    "body": ""
+   },
+   "d8548b0d25f3": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "webProgramBench基准测试",
+    "body": "论文提出首个基于执行的基准webProgramBench，评估编码智能体通过黑盒交互重构实时应用的能力。"
+   },
+   "11224e5464ae": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "Reelvolve：递归自进化的代码视频智能体",
+    "body": "Reelvolve框架通过递归自进化机制让智能体在程序演化空间中调整控制粒度，提升场景构建与视频条件化能力。"
+   },
+   "4ea53ff8eb93": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "FD-ToolBench：全双工语音智能体基准测试",
+    "body": "FD-ToolBench基准包含1,420个实时对话场景，联合评估任务正确性与交互时机，揭示不同架构智能体的能力差距。"
+   },
+   "de60f0be1b61": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "DLeap：通过条件上下文检索扩展并行推测解码",
+    "body": "DLeap通过将块并行草稿重述为候选召回与并行条件上下文检索，在保持强因果依赖的同时实现单次并行速度。"
+   },
+   "08865c1b7a83": {
+    "v": "4f7b2f10",
+    "cat": "papers",
+    "headline": "长上下文下的遗忘时机学习",
+    "body": "Query-Dependent Decay控制器允许每个查询在训练长度16倍时保持困惑度稳定，在长上下文上显著提升召回率。"
+   }
+  }
  }
 }

@@ -14,7 +14,7 @@
 
 ## 每日快讯 · 01.02（周六）
 
-> 今日 AI 与开源要闻 **15** 条，3 分钟速读。<br>
+> 今日 AI 与开源要闻 **12** 条，3 分钟速读。<br>
 > [单独打开](daily/2027/2027-01-02-kuaixun.md) · [公众号排版版](daily/2027/2027-01-02-kuaixun.html) · [完整日报（含热度和原题）](daily/2027/2027-01-02.md) · [往期日报](daily/README.md)
 
 <details>
@@ -22,45 +22,39 @@
 
 ```text
 【每日科技快讯】1月2日 周六
-今日 AI 与开源要闻 15 条，3 分钟速读
+今日 AI 与开源要闻 12 条，3 分钟速读
 
 【国内动态】
-1. 8192张昇腾芯片训的国产大模型，智能指数超DeepSeek
-→ 中国电信开源 Xing4.1-Flash 模型，基于 8192 张昇腾 910C 芯片训练，智能指数领先部分模型。
-2. Strands Evals 治理框架优化：提升成功率并减少 token 使用
+1. Strands Evals 治理框架优化：提升成功率并减少 token 使用
 → 亚马逊云科技发布治理框架优化功能，可在约束条件下自动调整参数，提升智能体性能。
-3. 2026 年可能是程序员停止手写代码的第一年
-→ 前沿大模型在编程方面表现优异，智能体可完成代码编写、测试和部署，程序员只需下达指令。
-4. 把AI训疯的研究，顶会ICLR给全满分
-→ 岁月静好的数据也能训出“降临派”AI。
-5. 美国 River AI 发布 2.66 万亿参数开放权重模型
-→ River AI 发布 River-1-Base 模型，激活参数 528 亿，上下文窗口 1M-token。
 
 【海外动态】
-6. 黑客可能已访问你的私人录音和对话
+2. Grok 5
+→ Grok 5 是一款面向编码和知识工作的前沿模型，在 SpaceX 和 Tesla 工程基准测试中表现优异。
+3. 黑客可能已访问你的私人录音和对话
 → Plaud AI 语音记录器发生数据泄露，黑客可能获取了用户的录音、转录和 AI 摘要。
 
 【开源项目】
-7. QwenLM/qwen-code v0.36.0
+4. QwenLM/qwen-code v0.36.0
 → 次版本更新。
-8. stanfordnlp/dspy
-→ DSPy: The framework for programming—not prompting—language models。
-9. anomalyco/bleed
-→ A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free…
-10. CherryHQ/cherry-studio
-→ Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer u…
-11. 7shdcd77cb-ship-it/awesome-free-ai-apis
-→ 3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9…
+5. DSPy：编程语言模型框架
+→ DSPy是一个用于编程而非提示语言模型的框架，旨在优化大语言模型的调用方式。
+6. Bleed：浏览器设计工具
+→ Bleed是一个浏览器中的设计工具，支持布局、照片编辑、实时着色器和代码，无需账号。
+7. Cherry Studio：开源AI工作区
+→ Cherry Studio是一个开源的AI工作区，支持多模型聊天和工作流自动化，可构建AI智能体。
+8. Awesome Free AI APIs收录库
+→ Awesome Free AI APIs收录了3992+个经过验证的免费AI API，涵盖图像视频生成、解析和开发工具等。
 
 【学术前沿】
-12. FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling an…
-→ Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversatio…
-13. DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval
-→ Speculative decoding faces a fundamental tension between drafting parallelism and inter-token causality. Autoregressive…
-14. webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch v…
-→ Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repo…
-15. Reelvolve: Recursively Self-Evolving Code-Video Agents
-→ Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However,…
+9. FD-ToolBench：全双工语音智能体基准测试
+→ FD-ToolBench基准包含1,420个实时对话场景，联合评估任务正确性与交互时机，揭示不同架构智能体的能力差距。
+10. DLeap：通过条件上下文检索扩展并行推测解码
+→ DLeap通过将块并行草稿重述为候选召回与并行条件上下文检索，在保持强因果依赖的同时实现单次并行速度。
+11. webProgramBench基准测试
+→ 论文提出首个基于执行的基准webProgramBench，评估编码智能体通过黑盒交互重构实时应用的能力。
+12. Reelvolve：递归自进化的代码视频智能体
+→ Reelvolve框架通过递归自进化机制让智能体在程序演化空间中调整控制粒度，提升场景构建与视频条件化能力。
 
 【活动预告】
 · 1月5日 ACL 2027 论文截稿
@@ -77,17 +71,11 @@
 
 #### 国内动态
 
-**8192张昇腾芯片训的国产大模型，智能指数超DeepSeek**<br>12月31日，中国电信开源 Xing4.1-Flash 模型，基于 8192 张昇腾 910C 芯片训练，智能指数领先部分模型。<br><sub>（来源：[智东西](https://zhidx.com/p/625562.html)）</sub>
-
 **Strands Evals 治理框架优化：提升成功率并减少 token 使用**<br>1月1日，亚马逊云科技发布治理框架优化功能，可在约束条件下自动调整参数，提升智能体性能。<br><sub>（来源：[InfoQ 中文](https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article)）</sub>
 
-**2026 年可能是程序员停止手写代码的第一年**<br>1月1日，前沿大模型在编程方面表现优异，智能体可完成代码编写、测试和部署，程序员只需下达指令。<br><sub>（来源：[Solidot](https://www.solidot.org/story?sid=86317)）</sub>
-
-**把AI训疯的研究，顶会ICLR给全满分**<br>1月1日，岁月静好的数据也能训出“降临派”AI。<br><sub>（来源：[量子位](https://www.qbitai.com/2027/01/520618.html)）</sub>
-
-**美国 River AI 发布 2.66 万亿参数开放权重模型**<br>1月1日，River AI 发布 River-1-Base 模型，激活参数 528 亿，上下文窗口 1M-token。<br><sub>（来源：[Solidot](https://www.solidot.org/story?sid=86315)）</sub>
-
 #### 海外动态
+
+**Grok 5**<br>1月1日，Grok 5 是一款面向编码和知识工作的前沿模型，在 SpaceX 和 Tesla 工程基准测试中表现优异。<br><sub>（来源：[Hacker News](https://spacexsi.com/news/grok-5)）</sub>
 
 **黑客可能已访问你的私人录音和对话**<br>1月2日，Plaud AI 语音记录器发生数据泄露，黑客可能获取了用户的录音、转录和 AI 摘要。<br><sub>（来源：[The Verge](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)）</sub>
 
@@ -95,23 +83,23 @@
 
 **QwenLM/qwen-code v0.36.0**<br>1月1日，次版本更新。<br><sub>（来源：[GitHub 版本发布](https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0)）</sub>
 
-**stanfordnlp/dspy**<br>1月2日消息，DSPy: The framework for programming—not prompting—language models。<br><sub>（来源：[GitHub Trending](https://github.com/stanfordnlp/dspy)）</sub>
+**DSPy：编程语言模型框架**<br>1月2日消息，DSPy是一个用于编程而非提示语言模型的框架，旨在优化大语言模型的调用方式。<br><sub>（来源：[GitHub Trending](https://github.com/stanfordnlp/dspy)）</sub>
 
-**anomalyco/bleed**<br>1月2日消息，A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free…<br><sub>（来源：[GitHub 新项目](https://github.com/anomalyco/bleed)）</sub>
+**Bleed：浏览器设计工具**<br>1月2日消息，Bleed是一个浏览器中的设计工具，支持布局、照片编辑、实时着色器和代码，无需账号。<br><sub>（来源：[GitHub 新项目](https://github.com/anomalyco/bleed)）</sub>
 
-**CherryHQ/cherry-studio**<br>1月2日消息，Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer u…<br><sub>（来源：[GitHub Trending](https://github.com/CherryHQ/cherry-studio)）</sub>
+**Cherry Studio：开源AI工作区**<br>1月2日消息，Cherry Studio是一个开源的AI工作区，支持多模型聊天和工作流自动化，可构建AI智能体。<br><sub>（来源：[GitHub Trending](https://github.com/CherryHQ/cherry-studio)）</sub>
 
-**7shdcd77cb-ship-it/awesome-free-ai-apis**<br>1月2日消息，3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools &amp; Grants across 9…<br><sub>（来源：[GitHub 新项目](https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis)）</sub>
+**Awesome Free AI APIs收录库**<br>1月2日消息，Awesome Free AI APIs收录了3992+个经过验证的免费AI API，涵盖图像视频生成、解析和开发工具等。<br><sub>（来源：[GitHub 新项目](https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis)）</sub>
 
 #### 学术前沿
 
-**FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling an…**<br>12月31日，Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversatio…<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.50110)）</sub>
+**FD-ToolBench：全双工语音智能体基准测试**<br>12月31日，FD-ToolBench基准包含1,420个实时对话场景，联合评估任务正确性与交互时机，揭示不同架构智能体的能力差距。<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.50110)）</sub>
 
-**DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval**<br>12月31日，Speculative decoding faces a fundamental tension between drafting parallelism and inter-token causality. Autoregressive…<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.49871)）</sub>
+**DLeap：通过条件上下文检索扩展并行推测解码**<br>12月31日，DLeap通过将块并行草稿重述为候选召回与并行条件上下文检索，在保持强因果依赖的同时实现单次并行速度。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.49871)）</sub>
 
-**webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch v…**<br>1月2日消息，Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repo…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.44359)）</sub>
+**webProgramBench基准测试**<br>1月2日消息，论文提出首个基于执行的基准webProgramBench，评估编码智能体通过黑盒交互重构实时应用的能力。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.44359)）</sub>
 
-**Reelvolve: Recursively Self-Evolving Code-Video Agents**<br>1月2日消息，Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However,…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.45391)）</sub>
+**Reelvolve：递归自进化的代码视频智能体**<br>1月2日消息，Reelvolve框架通过递归自进化机制让智能体在程序演化空间中调整控制粒度，提升场景构建与视频条件化能力。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.45391)）</sub>
 
 ### 活动预告
 
@@ -121,7 +109,7 @@
 
 **IJCAI 2027 论文截稿**<br>1月12日，International Joint Conference on Artificial Intelligence（IJCAI 2027，CCF-B 类，人工智能）Separate satellite event: August 15-17,…的论文提交截止时间为北京时间1月12日 19:59，摘要截止时间为1月5日 19:59。会议将于 August 7-13, 2027 在 Kyoto, Japan 举行。<br><sub>（来源：[会议官网](https://2027.ijcai.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2027-01-02 08:41（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2027-01-02 10:15（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 11 期 · 12.21–12.27
 
