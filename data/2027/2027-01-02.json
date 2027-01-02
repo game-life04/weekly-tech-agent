@@ -1,0 +1,1300 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T00:41:56Z",
+ "llm": {
+  "provider": "智谱",
+  "model": "glm-4.7-flash"
+ },
+ "candidates": 437,
+ "sources": [
+  {
+   "name": "hackernews",
+   "title": "Hacker News",
+   "group": "Hacker News",
+   "ok": true,
+   "count": 71,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:OpenAI",
+   "title": "OpenAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Anthropic",
+   "title": "Anthropic",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Anthropic 研究",
+   "title": "Anthropic 研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Meta AI",
+   "title": "Meta AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:xAI",
+   "title": "xAI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Google DeepMind",
+   "title": "Google DeepMind",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google AI",
+   "title": "Google AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Google Research",
+   "title": "Google Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "name": "rss:Mistral AI",
+   "title": "Mistral AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Hugging Face 博客",
+   "title": "Hugging Face 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Microsoft Research",
+   "title": "Microsoft Research",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Apple 机器学习研究",
+   "title": "Apple 机器学习研究",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:NVIDIA 博客",
+   "title": "NVIDIA 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:vLLM 博客",
+   "title": "vLLM 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ollama 博客",
+   "title": "Ollama 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:LangChain 博客",
+   "title": "LangChain 博客",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Simon Willison",
+   "title": "Simon Willison",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Lilian Weng",
+   "title": "Lilian Weng",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "rss:Ahead of AI",
+   "title": "Ahead of AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Interconnects",
+   "title": "Interconnects",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Import AI",
+   "title": "Import AI",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Latent Space",
+   "title": "Latent Space",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "name": "rss:MIT 科技评论",
+   "title": "MIT 科技评论",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:Ars Technica",
+   "title": "Ars Technica",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:The Decoder",
+   "title": "The Decoder",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "name": "rss:TechCrunch",
+   "title": "TechCrunch",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:The Verge",
+   "title": "The Verge",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "name": "rss:新智元",
+   "title": "新智元",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 2.9
+  },
+  {
+   "name": "rss:InfoQ 中文",
+   "title": "InfoQ 中文",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "seconds": 1.8
+  },
+  {
+   "name": "rss:雷峰网",
+   "title": "雷峰网",
+   "group": "RSS 订阅",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 403：https://www.leiphone.com/feed",
+   "seconds": 1.1
+  },
+  {
+   "name": "rss:智东西",
+   "title": "智东西",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 5.9
+  },
+  {
+   "name": "rss:IT之家",
+   "title": "IT之家",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "rss:36氪",
+   "title": "36氪",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 2.0
+  },
+  {
+   "name": "rss:爱范儿",
+   "title": "爱范儿",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:极客公园",
+   "title": "极客公园",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "seconds": 4.6
+  },
+  {
+   "name": "rss:少数派",
+   "title": "少数派",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 1.3
+  },
+  {
+   "name": "rss:Solidot",
+   "title": "Solidot",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 2,
+   "error": "",
+   "seconds": 1.5
+  },
+  {
+   "name": "rss:阮一峰周刊",
+   "title": "阮一峰周刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "name": "rss:开源中国",
+   "title": "开源中国",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 4.9
+  },
+  {
+   "name": "rss:HelloGitHub 月刊",
+   "title": "HelloGitHub 月刊",
+   "group": "RSS 订阅",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "name": "qbitai",
+   "title": "量子位",
+   "group": "量子位",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 2.2
+  },
+  {
+   "name": "github_trending",
+   "title": "GitHub Trending",
+   "group": "GitHub Trending",
+   "ok": true,
+   "count": 51,
+   "error": "",
+   "seconds": 9.6
+  },
+  {
+   "name": "github_new",
+   "title": "GitHub 新项目",
+   "group": "GitHub 新项目",
+   "ok": true,
+   "count": 337,
+   "error": "",
+   "seconds": 21.9
+  },
+  {
+   "name": "github_releases",
+   "title": "GitHub 版本发布",
+   "group": "GitHub 版本发布",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "seconds": 17.6
+  },
+  {
+   "name": "hot_models:huggingface",
+   "title": "Hugging Face 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "name": "hot_models:modelscope",
+   "title": "魔搭 ModelScope 热门模型",
+   "group": "热门模型",
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "seconds": 2.0
+  },
+  {
+   "name": "papers",
+   "title": "论文",
+   "group": "论文",
+   "ok": true,
+   "count": 35,
+   "error": "",
+   "seconds": 21.6
+  }
+ ],
+ "items": [
+  {
+   "title": "Optimus Gen 3 plays soccer [video]",
+   "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-31T19:00:02Z",
+   "summary": "",
+   "heat": 0.9,
+   "weight": 0.6,
+   "metrics": {
+    "points": 268.0,
+    "comments": 432.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51137210",
+    "needs_review": true,
+    "llm_score": 9.0
+   },
+   "id": "2c2dcc41d8c3",
+   "score": 8.44,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2026-12-31T20:43:39Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 1202.0,
+    "comments": 838.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51138528",
+    "excerpt_tried": true,
+    "evidence": "Our new frontier model for coding and knowledge work. We’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work. On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Benchmarks like Artificial Analysis place Grok 5 as one of the strongest models. Grok 5 is built for hard problems in engineering, math, and science, including chip design, flight software, and vehicle simulation to open research questions. It’s helpful without compromising on safety, holding firm against serious harm without refusing legitimate work in cybersecurity, machine learning, and game development. During the beta, API pricing is 50% off and we have substantially higher usage limits. If you are willing to share feedback and help…"
+   },
+   "id": "c00eb5695dcd",
+   "score": 8.14,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2027-01-01T07:21:10Z",
+   "summary": "",
+   "heat": 1.0,
+   "weight": 0.6,
+   "metrics": {
+    "points": 969.0,
+    "comments": 2.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51143884",
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "I was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled. I came across the November independent Codex audit, which identified a Git diff analytics event, and wanted to verif... I reproduced the behavior on a fresh, isolated installation. Codex sent raw diff content from files that were already modified or untracked before the task. This also happened after I disabled analytics locally and turned off Improve the model for everyone in my ChatGPT account. In two separate turns, the model request itself reported that the native analytics client was disabled, while the separate diff analytics request still went through and received HTTP 200. I also compared the relevant production functions against the macOS release of the same ve…"
+   },
+   "id": "90c04d7644a2",
+   "score": 8.14,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "SpaceX takes ownership of all inputs to Grok",
+   "url": "https://twitter.com/Senerman/status/2138786177440219534",
+   "source": "hackernews",
+   "section": "news",
+   "via": "Hacker News",
+   "published": "2027-01-01T17:37:41Z",
+   "summary": "",
+   "heat": 0.898,
+   "weight": 0.6,
+   "metrics": {
+    "points": 265.0,
+    "comments": 83.0
+   },
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=51149357"
+   },
+   "id": "8d2690b28597",
+   "score": 8.1,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+   "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+   "source": "rss",
+   "section": "news",
+   "via": "InfoQ 中文",
+   "published": "2027-01-01T03:00:00Z",
+   "summary": "",
+   "heat": 0.5,
+   "weight": 0.5,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "excerpt_tried": true,
+    "evidence": "亚马逊云科技发布了针对 Strands Evals 的治理框架优化功能，可以在约束条件下自动调整智能体治理框架的设置和提示，最大化目标指标。 亚马逊云科技在 Strands Evals 中推出治理框架优化功能，支持在 token 预算等约束下自动搜索智能体治理参数（如提示指令、摘要阈值）的最优组合，提升任务通过率与 token 效率。该功能已验证于 τ²-bench telecom 等多个基准，显著改善 Claude Haiku 5.5 智能体性能。 支持自动调优治理参数；在约束条件下联合优化通过率与 token 效率；无需手动穷举，降低调优工程成本。 亚马逊云科技 发布了针对 Strands Evals 的 治理框架优化功能 ，可以在约束条件下自动调整智能体治理框架的设置和提示，最大化目标指标。通过将该优化器应用于基线智能体，亚马逊云科技展示了其在 τ²-bench telecom 及其他基准测试中提升了通过率和 token 使用效率。 智能体治理框架拥有许多可以调节的参数，例如指令提示和上下文摘要阈值。开发者可以手动调整这些参数，但治理框架优化功能提供了一种自动化方法，能够找出参数值的最佳组合。用户必须定义一组实验任务，以便对智能体进行评估。他们还需定义优化目标和约束条件，例如，在给定 token 预算的条件下，最大化任务通过率。亚马逊云科技对基于 Claude Haiku 5.5 的智能体应用了框架优化技术，从而提升了其在多个基准测试中的性能，包括： τ²-bench telecom 、 τ³-bench banking 、 AppWorld 以及 Terminal-Bench 2.1 。该智能体在所有基准测试中的通过率均有所提升，而且在大多数情况下还同时降低了 token 使用量。据亚马逊云科技称： 大多数团队都是手动调整[治理框架]，但这很难做到位…… 团队很少…",
+    "llm_done": true
+   },
+   "id": "fdbd44c0b0da",
+   "score": 6.98,
+   "title_zh": "Strands Evals 治理框架优化：提升成功率并减少 token 使用",
+   "summary_zh": "亚马逊云科技发布治理框架优化功能，可在约束条件下自动调整参数，提升智能体性能。",
+   "tags": [
+    "模型发布",
+    "智能体",
+    "优化"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "2026 年可能是程序员停止手写代码的第一年",
+   "url": "https://www.solidot.org/story?sid=86317",
+   "source": "rss",
+   "section": "news",
+   "via": "Solidot",
+   "published": "2027-01-01T15:07:41Z",
+   "summary": "InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最具深远意义的一年。2026 年 1 月，前沿大模型在编程方面已相当出色，程序员只需要下达指令和监控输出结果。二月初，随着 Claude Opus 4.6 和 GPT-5.3-Codex 的发布，开发者只需要输入需求规格就能让智能体完成后续工作，智能体还能为其它智能体写提示词，根据规格写代码，进行测试以确保代码运行正常，能在几小时甚至几分钟内发现并修复 Bug，还能处理版本控制，管理持续集成/持续部署管线。写代码成为了最轻松的工作。软件项目的挑战或瓶颈会出现在哪里？是代码审核？但很快许多人开始让智能体负责代码审查。最终的瓶颈将归结于我们的想象力——即我们能构思出什么样的事情让智能体去完成。甚至 Linus Torvalds 也支持在内核使用 AI 生成代码。",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "488dff830fa5",
+   "score": 6.94,
+   "title_zh": "2026 年可能是程序员停止手写代码的第一年",
+   "summary_zh": "前沿大模型在编程方面表现优异，智能体可完成代码编写、测试和部署，程序员只需下达指令。",
+   "tags": [
+    "行业动态",
+    "编程",
+    "智能体"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "8192张昇腾芯片训的国产大模型，开源了！智能指数超DeepSeek",
+   "url": "https://zhidx.com/p/625562.html",
+   "source": "rss",
+   "section": "news",
+   "via": "智东西",
+   "published": "2026-12-31T08:31:09Z",
+   "summary": "智东西 作者 | 杨京丽 编辑 | 李水青 智东西12月31日消息，昨日，中国电信人工智能科技有限公司星辰AGI实验室开源星辰语义大模型 Xing4.1-Flash 。该模型全程基于 8192张 昇腾910C芯片 与 国产训练框架昇思MindSpore 训练，采用稀疏混合专家（MoE）架构，总参数量为 285B 、单次激活参数17B，原生支持1M（100万）Token上下文，主打 智能体编程与长程复杂Agent任务 。 此前11月23日，星辰AGI实验室开源Xing4.1-Preview，并于12月4日发布。Xing4.1-Preview基于昇腾910C与MindSpore跑通了模型全流程国产化训练。此次开源的Xing4.1-Flash重点优化了长上下文推理效率与复杂任务执行能力。 在第三方评测机构Artificial Analysis最新智能指数测试中，Xing4.1-Flash取得33分， 领先Muse Glimmer 1.5（xhigh）、DeepSeek-V4.1-Flash-1017（max）等模型 ，落后于DeepSeek-V4.1-Flash-1214（max）、Cla…",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 8.0,
+    "llm_done": true
+   },
+   "id": "f49a78a12ca7",
+   "score": 6.69,
+   "title_zh": "8192张昇腾芯片训的国产大模型，智能指数超DeepSeek",
+   "summary_zh": "中国电信开源 Xing4.1-Flash 模型，基于 8192 张昇腾 910C 芯片训练，智能指数领先部分模型。",
+   "tags": [
+    "模型发布",
+    "国产大模型",
+    "开源"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "把AI训疯的研究，顶会ICLR给全满分",
+   "url": "https://www.qbitai.com/2027/01/520618.html",
+   "source": "qbitai",
+   "section": "news",
+   "via": "量子位",
+   "published": "2027-01-01T08:24:00Z",
+   "summary": "岁月静好的数据也能训出“降临派”AI。",
+   "heat": 0.55,
+   "weight": 0.55,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "excerpt_tried": true,
+    "llm_done": true
+   },
+   "id": "24044b4fdb4e",
+   "score": 6.59,
+   "title_zh": "把AI训疯的研究，顶会ICLR给全满分",
+   "summary_zh": "",
+   "tags": [
+    "论文",
+    "AI训练"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "source": "rss",
+   "section": "news",
+   "via": "The Verge",
+   "published": "2027-01-01T21:08:31Z",
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "4ec0f3e5eba8",
+   "score": 6.4,
+   "title_zh": "黑客可能已访问你的私人录音和对话",
+   "summary_zh": "Plaud AI 语音记录器发生数据泄露，黑客可能获取了用户的录音、转录和 AI 摘要。",
+   "tags": [
+    "安全",
+    "数据泄露",
+    "语音"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型",
+   "url": "https://www.solidot.org/story?sid=86315",
+   "source": "rss",
+   "section": "news",
+   "via": "Solidot",
+   "published": "2027-01-01T14:27:20Z",
+   "summary": "美国 River AI 公司发布了 2.66 万亿参数的开放权重基础模型 River-1-Base。此前 2 万亿参数以上规模的开放权重模型主要来自中国 AI 公司，包括 Kimi-K3.1-Pro、Kimi-K3、Qwen3.8-2.4T-A95B，以及 MiniMax M4（权重尚未发布，计划是三天之后）。River AI 称，River-1-Base 的激活参数为 528 亿，上下文窗口 1M-token。该项目旨在实现两大目标：在美国本土打造全球最优秀的开放权重模型；构建能与前沿闭源模型相媲美的开放权重模型。",
+   "heat": 0.45,
+   "weight": 0.45,
+   "metrics": {},
+   "extra": {
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "a1a255f29c57",
+   "score": 6.33,
+   "title_zh": "美国 River AI 发布 2.66 万亿参数开放权重模型",
+   "summary_zh": "River AI 发布 River-1-Base 模型，激活参数 528 亿，上下文窗口 1M-token。",
+   "tags": [
+    "模型发布",
+    "开放权重",
+    "大模型"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "stanfordnlp/dspy",
+   "url": "https://github.com/stanfordnlp/dspy",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "DSPy: The framework for programming—not prompting—language models",
+   "heat": 0.491,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 50.0,
+    "stars": 40116.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 9.0
+   },
+   "id": "ab282fb12e1b",
+   "score": 7.5,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "anomalyco/bleed",
+   "url": "https://github.com/anomalyco/bleed",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+   "heat": 0.895,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 2092.0
+   },
+   "extra": {
+    "language": "",
+    "age_days": 3,
+    "llm_score": 7.0
+   },
+   "id": "6096a1d90544",
+   "score": 6.99,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "QwenLM/qwen-code v0.36.0",
+   "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+   "source": "github_releases",
+   "section": "opensource",
+   "via": "GitHub 版本发布",
+   "published": "2027-01-01T07:03:35Z",
+   "summary": "次版本更新",
+   "heat": 0.65,
+   "weight": 0.7,
+   "metrics": {},
+   "extra": {
+    "evidence": "## Highlights - Managed sessions show \"Waiting for workspace access\" with elapsed time when a tool retries a busy workspace mount, without creating a running tool row. ([#23352](https://github.com/QwenLM/qwen-code/pull/23352), [#23518](https://github.com/QwenLM/qwen-code/pull/23518)) - Web Shell's Reload runtime action now applies workspace settings such as permissions, approval mode, tools, providers, hooks, and skills to existing ACP sessions. ([#23309](https://github.com/QwenLM/qwen-code/pull/23309)) - Read-only shell commands now require approval when they use unrecognized options or read paths outside the workspace and product directories. ([#23195](https://github.com/QwenLM/qwen-code/pull/23195), [#23281](https://github.com/QwenLM/qwen-code/pull/23281)) - Managed sessions now support reasoning effort controls, letting users preview and switch reasoning strength or toggle thinking in the composer. ([#23490](https://github.com/QwenLM/qwen-code/pull/23490)) - Swarm diff and patch now reject trailing-slash and glob pathspecs, preventing directory paths from expanding peer subtrees and nested symlinks into the worktree. ([#23413](https://github.com/QwenLM/qwen-code/pull/23413)) - External Workers now enable background Shells and Monitors by default, with saved output, cancellation, and survival across server restarts. ([#23420](https://github.com/QwenLM/qwen-code/pull/23420), [#23474](https://github.com/QwenLM/qwen-code/pull/23474)) ## Breaking Changes No known breaking cha…",
+    "level": "minor",
+    "llm_score": 7.0,
+    "llm_done": true
+   },
+   "id": "2d1f26611b7f",
+   "score": 6.96,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [
+    "开源工具"
+   ],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "CherryHQ/cherry-studio",
+   "url": "https://github.com/CherryHQ/cherry-studio",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+   "heat": 0.483,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 47.0,
+    "stars": 55058.0
+   },
+   "extra": {
+    "language": "TypeScript",
+    "llm_score": 8.0
+   },
+   "id": "13b41c3b6fa0",
+   "score": 6.89,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+   "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+   "source": "github_new",
+   "section": "opensource",
+   "via": "GitHub 新项目",
+   "published": "",
+   "summary": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack",
+   "heat": 0.811,
+   "weight": 0.5,
+   "metrics": {
+    "stars": 376.0
+   },
+   "extra": {
+    "language": "Python",
+    "age_days": 1,
+    "llm_score": 7.0
+   },
+   "id": "e852b9167bb0",
+   "score": 6.82,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "zhayujie/CowAgent",
+   "url": "https://github.com/zhayujie/CowAgent",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
+   "heat": 0.44,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 33.0,
+    "stars": 48674.0
+   },
+   "extra": {
+    "language": "Python",
+    "llm_score": 8.0
+   },
+   "id": "bf177de4078f",
+   "score": 6.8,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "hatchet-dev/hatchet",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "source": "github_trending",
+   "section": "opensource",
+   "via": "GitHub Trending",
+   "published": "",
+   "summary": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+   "heat": 0.716,
+   "weight": 0.6,
+   "metrics": {
+    "stars_today": 309.0,
+    "stars": 9134.0
+   },
+   "extra": {
+    "language": "Go",
+    "llm_score": 7.0
+   },
+   "id": "3d39d825cf27",
+   "score": 6.75,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "sand-ai/MAGI-2",
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "source": "hot_models",
+   "section": "opensource",
+   "via": "Hugging Face 热门模型",
+   "published": "",
+   "summary": "文生视频模型，许可证 other",
+   "heat": 0.795,
+   "weight": 0.5,
+   "metrics": {
+    "likes": 751.0,
+    "downloads": 8481.0
+   },
+   "extra": {
+    "links": [
+     [
+      "国内镜像",
+      "https://hf-mirror.com/sand-ai/MAGI-2"
+     ]
+    ],
+    "llm_score": 6.0,
+    "llm_done": true
+   },
+   "id": "5d0462a341ac",
+   "score": 6.19,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [
+    "魔搭 ModelScope 热门模型"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+   "url": "https://arxiv.org/abs/2612.44359",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-28T06:59:09Z",
+   "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. webProgramBench requires agents to actively explore a live reference application and reconstruct its behavior in a deployable implementation, without access to its source code. To evaluate task performance, we introduce a novel cross-layer protocol that jointly verifies interface, service, and persistence behavior, preventing frontend-only mocks from passing. The benchmark comprises 40 real-world applications spanning six domains, with reference implementations totaling 18,510,582 lines of code. To scale this evaluation, our fully automated pipeline generates 14,302 verified executable tests with 526,229 assertions. Our experiments across five leading LLMs show that frontier LLMs remain far from complete real-world application reconstru…",
+   "heat": 0.542,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 21.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/NJUNLP/webProgramBench"
+     ]
+    ],
+    "llm_score": 8.0
+   },
+   "id": "d8548b0d25f3",
+   "score": 7.0,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+   "url": "https://arxiv.org/abs/2612.45391",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 智能体",
+   "published": "2026-12-28T18:59:43Z",
+   "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creative intent for individual scenes to supporting controlled experiments on video generation and encoding evolvable production strategies shared across tasks. This allows the division of control between code and the video model to evolve with experience. Within a hierarchical program evolution space, the agent uses evidence from its own experiments to choose the granularity of its revisions. It can refine behavioral instructions, develop reusable tools, or restructure workflows to jointly improve scene construction and video conditioning. Through dual inheritance of programs and knowledge, Reelvolve preserves both validated production capabilities and insights gained during exploration. We further introduce CVRSI-Bench to evaluate recursive self-improvement in code-video agents. Experiments…",
+   "heat": 0.761,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 76.0
+   },
+   "extra": {
+    "links": [
+     [
+      "代码",
+      "https://github.com/merrick-lei/reelvolve"
+     ]
+    ],
+    "llm_score": 7.0
+   },
+   "id": "11224e5464ae",
+   "score": 6.87,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [
+    "Hugging Face 热门论文"
+   ],
+   "merged_ids": []
+  },
+  {
+   "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+   "url": "https://arxiv.org/abs/2612.50110",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 语音",
+   "published": "2026-12-31T09:19:10Z",
+   "summary": "Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversations. As the dialogue continues, agents must make real-time decisions throughout the full lifecycle of tool calling and result delivery. However, existing benchmarks largely evaluate individual aspects of this process. To address this gap, we introduce the Full-Duplex Tool Bench (FD-ToolBench), a unified benchmark comprising 1,420 real-time dialogue scenarios. It covers seven core decisions across live tool calling and asynchronous result delivery. Our evaluation framework jointly assesses task correctness and interaction timing at each stage. Experiments with eleven commercial and open-source agents reveal substantial capability gaps between the two stages and distinct failure patterns across agent architectures. These findings highlight the importance of evaluating full-duplex voice agents throughout the entire interaction process. The benchmark and evaluation code are publicly available at https://github.com/RoyZYWei/FD-ToolBench.",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0
+   },
+   "id": "4ea53ff8eb93",
+   "score": 6.21,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval",
+   "url": "https://arxiv.org/abs/2612.49871",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 高效推理",
+   "published": "2026-12-31T06:13:56Z",
+   "summary": "Speculative decoding faces a fundamental tension between drafting parallelism and inter-token causality. Autoregressive drafters preserve strong causality by conditioning each token on preceding ones at the cost of sequential latency, whereas block-parallel drafters achieve single-pass speed by predicting positions independently, causing acceptance to drop rapidly along the block. Bridging both remains challenging because strong causal conditioning requires sequential token decisions, forcing prior designs to sacrifice parallel speed or settle for weak dependencies. We present DLeap, which achieves both single-pass parallelism and strong causality by reformulating block-parallel drafting as candidate recall followed by parallel conditional context retrieval. Because one parallel backbone pass already captures most target tokens in a compact candidate pool per position, DLeap's Conditional Refinement Layer (CRL) queries the cached context in parallel across top candidate predecessors at all positions to re-rank each pool. A Role-Aligned Loss trains the drafter jointly from scratch, prioritizing candidate recall in the backbone and conditional accuracy in CRL. To avoid wasting target compute under high concurrency, DLeap pairs CRL's conditional probabilities with a lightweight Null Candidate probe for calibrated dynamic verification that truncates low-acceptance draft suffixes. Across dense and MoE targets up to 196B parameters, DLeap outperforms prior parallel and built-in dr…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0
+   },
+   "id": "de60f0be1b61",
+   "score": 6.19,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  },
+  {
+   "title": "Learning When to Forget at Long Contexts",
+   "url": "https://arxiv.org/abs/2612.49109",
+   "source": "papers",
+   "section": "papers",
+   "via": "arXiv · 长上下文与检索",
+   "published": "2026-12-30T18:49:49Z",
+   "summary": "Decay-based position encodings such as ALiBi and FoX favor nearby tokens by down-weighting distant ones. This recency bias aids language modeling and extrapolation beyond the training length, where rotation-based encodings such as RoPE fail. However, this bias also makes the model forget distant information, hurting recall at long contexts. At the other extreme, removing the position encoding entirely (NoPE) keeps every token reachable, but without any recency bias language modeling suffers. Neither approach suits every query token: some need local context, others need distant information. Since attention keeps every past token in the cache already, each query could set its own decay at read time. To do just that, we introduce Query-Dependent Decay (QDecay), a controller that sets the strength of the decay for each query: keeping it to favor recent tokens, or removing it entirely to recover NoPE. Applied to ALiBi, QDecay keeps perplexity stable through 16x the training length, where every other tested encoding degrades. On RULER recall tasks, it beats every baseline by at least 17 absolute points at 32K and 64K, and after context extension to 128K, it more than doubles the recall of the strongest baseline. These gains come at no cost at short context, where QDecay matches the best tested encodings and outperforms RoPE. QDecay adds under 0.1% parameters, and is fully compatible with fast FlashAttention-style algorithms. Our efficient kernels are available at https://github.co…",
+   "heat": 0.3,
+   "weight": 0.8,
+   "metrics": {
+    "upvotes": 0.0
+   },
+   "extra": {
+    "llm_score": 7.0
+   },
+   "id": "08865c1b7a83",
+   "score": 6.13,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "also_in": [],
+   "merged_ids": []
+  }
+ ],
+ "kuaixun": {
+  "kind": "daily",
+  "day": "2027-01-02",
+  "start": "2027-01-02",
+  "end": "2027-01-02",
+  "title": "stanfordnlp/dspy",
+  "generated_at": "2027-01-02T00:41:56Z",
+  "models": [
+   "glm-4.7-flash"
+  ],
+  "prompt": "",
+  "tries": 0,
+  "pending": 23,
+  "club_period": {
+   "start": "2027-01-01",
+   "end": "2027-01-01"
+  },
+  "sources": [
+   {
+    "name": "club",
+    "title": "俱乐部开源仪表盘",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "policy",
+    "title": "中国政府网",
+    "ok": true,
+    "error": ""
+   },
+   {
+    "name": "events",
+    "title": "CCFDDL",
+    "ok": true,
+    "error": ""
+   }
+  ],
+  "entries": [
+   {
+    "cat": "domestic",
+    "headline": "8192张昇腾芯片训的国产大模型，智能指数超DeepSeek",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "中国电信开源 Xing4.1-Flash 模型，基于 8192 张昇腾 910C 芯片训练，智能指数领先部分模型。",
+    "url": "https://zhidx.com/p/625562.html",
+    "via": "智东西",
+    "id": "f49a78a12ca7",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "Strands Evals 治理框架优化：提升成功率并减少 token 使用",
+    "when": "1月1日",
+    "date": "2027-01-01",
+    "body": "亚马逊云科技发布治理框架优化功能，可在约束条件下自动调整参数，提升智能体性能。",
+    "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+    "via": "InfoQ 中文",
+    "id": "fdbd44c0b0da",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "2026 年可能是程序员停止手写代码的第一年",
+    "when": "1月1日",
+    "date": "2027-01-01",
+    "body": "前沿大模型在编程方面表现优异，智能体可完成代码编写、测试和部署，程序员只需下达指令。",
+    "url": "https://www.solidot.org/story?sid=86317",
+    "via": "Solidot",
+    "id": "488dff830fa5",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "把AI训疯的研究，顶会ICLR给全满分",
+    "when": "1月1日",
+    "date": "2027-01-01",
+    "body": "岁月静好的数据也能训出“降临派”AI。",
+    "url": "https://www.qbitai.com/2027/01/520618.html",
+    "via": "量子位",
+    "id": "24044b4fdb4e",
+    "ai": true
+   },
+   {
+    "cat": "domestic",
+    "headline": "美国 River AI 发布 2.66 万亿参数开放权重模型",
+    "when": "1月1日",
+    "date": "2027-01-01",
+    "body": "River AI 发布 River-1-Base 模型，激活参数 528 亿，上下文窗口 1M-token。",
+    "url": "https://www.solidot.org/story?sid=86315",
+    "via": "Solidot",
+    "id": "a1a255f29c57",
+    "ai": true
+   },
+   {
+    "cat": "overseas",
+    "headline": "黑客可能已访问你的私人录音和对话",
+    "when": "1月2日",
+    "date": "2027-01-02",
+    "body": "Plaud AI 语音记录器发生数据泄露，黑客可能获取了用户的录音、转录和 AI 摘要。",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "via": "The Verge",
+    "id": "4ec0f3e5eba8",
+    "ai": true
+   },
+   {
+    "cat": "opensource",
+    "headline": "QwenLM/qwen-code v0.36.0",
+    "when": "1月1日",
+    "date": "2027-01-01",
+    "body": "次版本更新。",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+    "via": "GitHub 版本发布",
+    "id": "2d1f26611b7f",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "stanfordnlp/dspy",
+    "when": "1月2日消息",
+    "date": "2027-01-02",
+    "body": "DSPy: The framework for programming—not prompting—language models。",
+    "url": "https://github.com/stanfordnlp/dspy",
+    "via": "GitHub Trending",
+    "id": "ab282fb12e1b",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "anomalyco/bleed",
+    "when": "1月2日消息",
+    "date": "2027-01-02",
+    "body": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free…",
+    "url": "https://github.com/anomalyco/bleed",
+    "via": "GitHub 新项目",
+    "id": "6096a1d90544",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "CherryHQ/cherry-studio",
+    "when": "1月2日消息",
+    "date": "2027-01-02",
+    "body": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer u…",
+    "url": "https://github.com/CherryHQ/cherry-studio",
+    "via": "GitHub Trending",
+    "id": "13b41c3b6fa0",
+    "ai": false
+   },
+   {
+    "cat": "opensource",
+    "headline": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+    "when": "1月2日消息",
+    "date": "2027-01-02",
+    "body": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9…",
+    "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+    "via": "GitHub 新项目",
+    "id": "e852b9167bb0",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling an…",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversatio…",
+    "url": "https://arxiv.org/abs/2612.50110",
+    "via": "arXiv · 语音",
+    "id": "4ea53ff8eb93",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval",
+    "when": "12月31日",
+    "date": "2026-12-31",
+    "body": "Speculative decoding faces a fundamental tension between drafting parallelism and inter-token causality. Autoregressive…",
+    "url": "https://arxiv.org/abs/2612.49871",
+    "via": "arXiv · 高效推理",
+    "id": "de60f0be1b61",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch v…",
+    "when": "1月2日消息",
+    "date": "2027-01-02",
+    "body": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repo…",
+    "url": "https://arxiv.org/abs/2612.44359",
+    "via": "arXiv · 智能体",
+    "id": "d8548b0d25f3",
+    "ai": false
+   },
+   {
+    "cat": "papers",
+    "headline": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+    "when": "1月2日消息",
+    "date": "2027-01-02",
+    "body": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However,…",
+    "url": "https://arxiv.org/abs/2612.45391",
+    "via": "arXiv · 智能体",
+    "id": "11224e5464ae",
+    "ai": false
+   },
+   {
+    "cat": "events",
+    "headline": "ACL 2027 论文截稿",
+    "when": "1月5日",
+    "date": "2027-01-05",
+    "body": "Annual Meeting of the Association for Computational Linguistics（ACL 2027，CCF-A 类，人工智能）ARR Submission的论文提交截止时间为北京时间1月5日 19:59。会议将于 August 20-22, 2027 在 Kyoto, Japan 举行。",
+    "url": "https://2027.aclweb.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "ICME 2027 论文截稿",
+    "when": "1月11日",
+    "date": "2027-01-11",
+    "body": "The IEEE International Conference on Multimedia & Expo（ICME 2027，CCF-B 类，图形学与多媒体）论文提交截止时间为北京时间1月11日 19:59。会议将于 July 13-17, 2027 在 Xiamen, China 举行。",
+    "url": "https://2027.ieeeicme.org/",
+    "via": "会议官网"
+   },
+   {
+    "cat": "events",
+    "headline": "IJCAI 2027 论文截稿",
+    "when": "1月12日",
+    "date": "2027-01-12",
+    "body": "International Joint Conference on Artificial Intelligence（IJCAI 2027，CCF-B 类，人工智能）Separate satellite event: August 15-17,…的论文提交截止时间为北京时间1月12日 19:59，摘要截止时间为1月5日 19:59。会议将于 August 7-13, 2027 在 Kyoto, Japan 举行。",
+    "url": "https://2027.ijcai.org/",
+    "via": "会议官网"
+   }
+  ],
+  "written": {}
+ }
+}

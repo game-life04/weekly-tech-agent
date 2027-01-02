@@ -1,0 +1,48 @@
+【每日科技快讯】1月2日 周六
+今日 AI 与开源要闻 15 条，3 分钟速读
+
+【国内动态】
+1. 8192张昇腾芯片训的国产大模型，智能指数超DeepSeek
+→ 中国电信开源 Xing4.1-Flash 模型，基于 8192 张昇腾 910C 芯片训练，智能指数领先部分模型。
+2. Strands Evals 治理框架优化：提升成功率并减少 token 使用
+→ 亚马逊云科技发布治理框架优化功能，可在约束条件下自动调整参数，提升智能体性能。
+3. 2026 年可能是程序员停止手写代码的第一年
+→ 前沿大模型在编程方面表现优异，智能体可完成代码编写、测试和部署，程序员只需下达指令。
+4. 把AI训疯的研究，顶会ICLR给全满分
+→ 岁月静好的数据也能训出“降临派”AI。
+5. 美国 River AI 发布 2.66 万亿参数开放权重模型
+→ River AI 发布 River-1-Base 模型，激活参数 528 亿，上下文窗口 1M-token。
+
+【海外动态】
+6. 黑客可能已访问你的私人录音和对话
+→ Plaud AI 语音记录器发生数据泄露，黑客可能获取了用户的录音、转录和 AI 摘要。
+
+【开源项目】
+7. QwenLM/qwen-code v0.36.0
+→ 次版本更新。
+8. stanfordnlp/dspy
+→ DSPy: The framework for programming—not prompting—language models。
+9. anomalyco/bleed
+→ A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free…
+10. CherryHQ/cherry-studio
+→ Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer u…
+11. 7shdcd77cb-ship-it/awesome-free-ai-apis
+→ 3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9…
+
+【学术前沿】
+12. FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling an…
+→ Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversatio…
+13. DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval
+→ Speculative decoding faces a fundamental tension between drafting parallelism and inter-token causality. Autoregressive…
+14. webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch v…
+→ Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repo…
+15. Reelvolve: Recursively Self-Evolving Code-Video Agents
+→ Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However,…
+
+【活动预告】
+· 1月5日 ACL 2027 论文截稿
+· 1月11日 ICME 2027 论文截稿
+· 1月12日 IJCAI 2027 论文截稿
+
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2027/2027-01-02-kuaixun.md
+标题和要点由 AI 整理，可能有误，请以原文为准。

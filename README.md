@@ -12,55 +12,62 @@
 
 <!-- wta:latest:start -->
 
-## 每日快讯 · 01.01（周五）
+## 每日快讯 · 01.02（周六）
 
-> 今日 AI 与开源要闻 **13** 条，3 分钟速读。<br>
-> [单独打开](daily/2027/2027-01-01-kuaixun.md) · [公众号排版版](daily/2027/2027-01-01-kuaixun.html) · [完整日报（含热度和原题）](daily/2027/2027-01-01.md) · [往期日报](daily/README.md)
+> 今日 AI 与开源要闻 **15** 条，3 分钟速读。<br>
+> [单独打开](daily/2027/2027-01-02-kuaixun.md) · [公众号排版版](daily/2027/2027-01-02-kuaixun.html) · [完整日报（含热度和原题）](daily/2027/2027-01-02.md) · [往期日报](daily/README.md)
 
 <details>
 <summary>群消息文字版（点开后，点代码框右上角的按钮整段复制）</summary>
 
 ```text
-【每日科技快讯】1月1日 周五
-今日 AI 与开源要闻 13 条，3 分钟速读
+【每日科技快讯】1月2日 周六
+今日 AI 与开源要闻 15 条，3 分钟速读
 
-【俱乐部动态】
-1. 开放原子开源俱乐部合并 2 个 PR、提交 5 次
-2. claude-pr-detector 合并 1 个 PR
-3. wechat-office-account-cli 合并 1 个 PR
+【国内动态】
+1. 8192张昇腾芯片训的国产大模型，智能指数超DeepSeek
+→ 中国电信开源 Xing4.1-Flash 模型，基于 8192 张昇腾 910C 芯片训练，智能指数领先部分模型。
+2. Strands Evals 治理框架优化：提升成功率并减少 token 使用
+→ 亚马逊云科技发布治理框架优化功能，可在约束条件下自动调整参数，提升智能体性能。
+3. 2026 年可能是程序员停止手写代码的第一年
+→ 前沿大模型在编程方面表现优异，智能体可完成代码编写、测试和部署，程序员只需下达指令。
+4. 把AI训疯的研究，顶会ICLR给全满分
+→ 岁月静好的数据也能训出“降临派”AI。
+5. 美国 River AI 发布 2.66 万亿参数开放权重模型
+→ River AI 发布 River-1-Base 模型，激活参数 528 亿，上下文窗口 1M-token。
 
 【海外动态】
-4. SpaceXSI 发布 Grok 5 模型
-→ SpaceXSI 推出 Grok 5 模型测试版，在工程基准测试中超越所有公开模型。
+6. 黑客可能已访问你的私人录音和对话
+→ Plaud AI 语音记录器发生数据泄露，黑客可能获取了用户的录音、转录和 AI 摘要。
 
 【开源项目】
-5. llama.cpp 发布 v1.3.0 版本
-→ llama.cpp 发布 v1.3.0 版本，新增多种模型支持和性能优化。
-6. River-1-Base 发布 2.66T 参数开源模型
-→ River-1-Base 是一个 2.66T 参数的开源基础模型，激活 52.8B 参数，原生支持 1M 上下文。
-7. voicedive：语音驱动 Mac 的开源工具
-→ voicedive 是开源版 OpenAI SkyDive，支持语音驱动 Mac、各类 AI Agent 与微信、飞书等软件。
-8. MiniCPM-o-5_5：Apache-2.0 许可证多模态模型
-→ openbmb 发布 MiniCPM-o-5_5 多模态模型，许可证为 Apache-2.0。
-9. speech-to-speech：使用开源模型构建语音代理
-→ huggingface 推出 speech-to-speech 项目，旨在使用开源模型构建语音代理。
+7. QwenLM/qwen-code v0.36.0
+→ 次版本更新。
+8. stanfordnlp/dspy
+→ DSPy: The framework for programming—not prompting—language models。
+9. anomalyco/bleed
+→ A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free…
+10. CherryHQ/cherry-studio
+→ Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer u…
+11. 7shdcd77cb-ship-it/awesome-free-ai-apis
+→ 3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9…
 
 【学术前沿】
-10. Youtu-VL-GUI：面向高性能计算机使用的GUI智能体
-→ Youtu-VL-GUI智能体通过屏幕截图、鼠标和键盘控制桌面系统，并利用强化学习和前缀树分配信用，在GUI控制下在多个桌面平台上表现出竞争力。
-11. SkyCUA：面向实时计算机使用智能体
-→ SkyCUA框架通过学习直接动作预测和蒸馏慢速教师模型的隐藏状态，实现了快速策略的推理，在桌面、网页和移动网页任务中显著减少了推理时间。
-12. WoRV-0：利用模拟演示实现原生机器人控制
-→ WoRV-0 是一个 9B 视觉语言模型，通过在模拟环境中训练，在 RoboMME 基准测试上达到 92.1% 零样本成功率。
-13. PinForge-QuasiQuant：GPU原生KV缓存压缩
-→ PinForge-QuasiQuant方案通过减去通道均值和量化技术，实现了高效的KV缓存压缩，在4K到16K token范围内显著减少内存占用并提升推理速度。
+12. FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling an…
+→ Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversatio…
+13. DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval
+→ Speculative decoding faces a fundamental tension between drafting parallelism and inter-token causality. Autoregressive…
+14. webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch v…
+→ Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repo…
+15. Reelvolve: Recursively Self-Evolving Code-Video Agents
+→ Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However,…
 
 【活动预告】
 · 1月5日 ACL 2027 论文截稿
 · 1月11日 ICME 2027 论文截稿
 · 1月12日 IJCAI 2027 论文截稿
 
-完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2027/2027-01-01-kuaixun.md
+完整版（含原文链接）：https://github.com/game-life04/weekly-tech-agent/blob/main/daily/2027/2027-01-02-kuaixun.md
 标题和要点由 AI 整理，可能有误，请以原文为准。
 ```
 
@@ -68,39 +75,43 @@
 
 ### 今日快讯
 
-#### 俱乐部动态
+#### 国内动态
 
-**开放原子开源俱乐部合并 2 个 PR、提交 5 次**<br>12月31日，据俱乐部开源仪表盘统计，开放原子开源俱乐部跟踪的 128 个仓库中有 5 个有人参与开发，共新增 PR 17 个、合并 2 个，提交 5 次，新增代码 31 行、删除 8 行，4 位贡献者参与。<br><sub>（来源：[俱乐部开源仪表盘](https://osd.openatom.club/)）</sub>
+**8192张昇腾芯片训的国产大模型，智能指数超DeepSeek**<br>12月31日，中国电信开源 Xing4.1-Flash 模型，基于 8192 张昇腾 910C 芯片训练，智能指数领先部分模型。<br><sub>（来源：[智东西](https://zhidx.com/p/625562.html)）</sub>
 
-**claude-pr-detector 合并 1 个 PR**<br>12月31日，Agent SIG的 claude-pr-detector 仓库新增 PR 1 个、合并 1 个、提交 3 次、新增代码 29 行，1 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/claude-pr-detector)）</sub>
+**Strands Evals 治理框架优化：提升成功率并减少 token 使用**<br>1月1日，亚马逊云科技发布治理框架优化功能，可在约束条件下自动调整参数，提升智能体性能。<br><sub>（来源：[InfoQ 中文](https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article)）</sub>
 
-**wechat-office-account-cli 合并 1 个 PR**<br>12月31日，HUST OS Infra SIG的 wechat-office-account-cli 仓库合并 1 个、提交 1 次，2 位贡献者参与。<br><sub>（来源：[GitHub](https://github.com/hust-open-atom-club/wechat-office-account-cli)）</sub>
+**2026 年可能是程序员停止手写代码的第一年**<br>1月1日，前沿大模型在编程方面表现优异，智能体可完成代码编写、测试和部署，程序员只需下达指令。<br><sub>（来源：[Solidot](https://www.solidot.org/story?sid=86317)）</sub>
+
+**把AI训疯的研究，顶会ICLR给全满分**<br>1月1日，岁月静好的数据也能训出“降临派”AI。<br><sub>（来源：[量子位](https://www.qbitai.com/2027/01/520618.html)）</sub>
+
+**美国 River AI 发布 2.66 万亿参数开放权重模型**<br>1月1日，River AI 发布 River-1-Base 模型，激活参数 528 亿，上下文窗口 1M-token。<br><sub>（来源：[Solidot](https://www.solidot.org/story?sid=86315)）</sub>
 
 #### 海外动态
 
-**SpaceXSI 发布 Grok 5 模型**<br>1月1日，SpaceXSI 推出 Grok 5 模型测试版，在工程基准测试中超越所有公开模型。<br><sub>（来源：[Simon Willison](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)）</sub>
+**黑客可能已访问你的私人录音和对话**<br>1月2日，Plaud AI 语音记录器发生数据泄露，黑客可能获取了用户的录音、转录和 AI 摘要。<br><sub>（来源：[The Verge](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)）</sub>
 
 #### 开源项目
 
-**llama.cpp 发布 v1.3.0 版本**<br>12月31日，llama.cpp 发布 v1.3.0 版本，新增多种模型支持和性能优化。<br><sub>（来源：[GitHub 版本发布](https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0)）</sub>
+**QwenLM/qwen-code v0.36.0**<br>1月1日，次版本更新。<br><sub>（来源：[GitHub 版本发布](https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0)）</sub>
 
-**River-1-Base 发布 2.66T 参数开源模型**<br>1月1日，River-1-Base 是一个 2.66T 参数的开源基础模型，激活 52.8B 参数，原生支持 1M 上下文。<br><sub>（来源：[Hacker News](https://river.ai/river-1-base)）</sub>
+**stanfordnlp/dspy**<br>1月2日消息，DSPy: The framework for programming—not prompting—language models。<br><sub>（来源：[GitHub Trending](https://github.com/stanfordnlp/dspy)）</sub>
 
-**voicedive：语音驱动 Mac 的开源工具**<br>1月1日消息，voicedive 是开源版 OpenAI SkyDive，支持语音驱动 Mac、各类 AI Agent 与微信、飞书等软件。<br><sub>（来源：[GitHub 新项目](https://github.com/KinGao294/voicedive)）</sub>
+**anomalyco/bleed**<br>1月2日消息，A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free…<br><sub>（来源：[GitHub 新项目](https://github.com/anomalyco/bleed)）</sub>
 
-**MiniCPM-o-5\_5：Apache-2.0 许可证多模态模型**<br>1月1日消息，openbmb 发布 MiniCPM-o-5\_5 多模态模型，许可证为 Apache-2.0。<br><sub>（来源：[Hugging Face 热门模型](https://huggingface.co/openbmb/MiniCPM-o-5_5)）</sub>
+**CherryHQ/cherry-studio**<br>1月2日消息，Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer u…<br><sub>（来源：[GitHub Trending](https://github.com/CherryHQ/cherry-studio)）</sub>
 
-**speech-to-speech：使用开源模型构建语音代理**<br>1月1日消息，huggingface 推出 speech-to-speech 项目，旨在使用开源模型构建语音代理。<br><sub>（来源：[GitHub Trending](https://github.com/huggingface/speech-to-speech)）</sub>
+**7shdcd77cb-ship-it/awesome-free-ai-apis**<br>1月2日消息，3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools &amp; Grants across 9…<br><sub>（来源：[GitHub 新项目](https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis)）</sub>
 
 #### 学术前沿
 
-**Youtu-VL-GUI：面向高性能计算机使用的GUI智能体**<br>12月30日，Youtu-VL-GUI智能体通过屏幕截图、鼠标和键盘控制桌面系统，并利用强化学习和前缀树分配信用，在GUI控制下在多个桌面平台上表现出竞争力。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.48633)）</sub>
+**FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling an…**<br>12月31日，Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversatio…<br><sub>（来源：[arXiv · 语音](https://arxiv.org/abs/2612.50110)）</sub>
 
-**SkyCUA：面向实时计算机使用智能体**<br>12月31日，SkyCUA框架通过学习直接动作预测和蒸馏慢速教师模型的隐藏状态，实现了快速策略的推理，在桌面、网页和移动网页任务中显著减少了推理时间。<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.48821)）</sub>
+**DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval**<br>12月31日，Speculative decoding faces a fundamental tension between drafting parallelism and inter-token causality. Autoregressive…<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.49871)）</sub>
 
-**WoRV-0：利用模拟演示实现原生机器人控制**<br>1月1日消息，WoRV-0 是一个 9B 视觉语言模型，通过在模拟环境中训练，在 RoboMME 基准测试上达到 92.1% 零样本成功率。<br><sub>（来源：[Hugging Face 热门论文](https://arxiv.org/abs/2612.47164)）</sub>
+**webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch v…**<br>1月2日消息，Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repo…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.44359)）</sub>
 
-**PinForge-QuasiQuant：GPU原生KV缓存压缩**<br>1月1日消息，PinForge-QuasiQuant方案通过减去通道均值和量化技术，实现了高效的KV缓存压缩，在4K到16K token范围内显著减少内存占用并提升推理速度。<br><sub>（来源：[arXiv · 高效推理](https://arxiv.org/abs/2612.42842)）</sub>
+**Reelvolve: Recursively Self-Evolving Code-Video Agents**<br>1月2日消息，Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However,…<br><sub>（来源：[arXiv · 智能体](https://arxiv.org/abs/2612.45391)）</sub>
 
 ### 活动预告
 
@@ -110,7 +121,7 @@
 
 **IJCAI 2027 论文截稿**<br>1月12日，International Joint Conference on Artificial Intelligence（IJCAI 2027，CCF-B 类，人工智能）Separate satellite event: August 15-17,…的论文提交截止时间为北京时间1月12日 19:59，摘要截止时间为1月5日 19:59。会议将于 August 7-13, 2027 在 Kyoto, Japan 举行。<br><sub>（来源：[会议官网](https://2027.ijcai.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 俱乐部动态的统计日期为12月31日，数据来自[俱乐部开源仪表盘](https://osd.openatom.club/)。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2027-01-01 08:32（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2027-01-02 08:41（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 11 期 · 12.21–12.27
 
