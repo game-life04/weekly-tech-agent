@@ -1136,13 +1136,13 @@
   "start": "2027-01-02",
   "end": "2027-01-02",
   "title": "Grok 5",
-  "generated_at": "2027-01-02T02:15:55Z",
+  "generated_at": "2027-01-02T07:44:06Z",
   "models": [
    "glm-4.7-flash"
   ],
   "prompt": "4f7b2f10",
-  "tries": 1,
-  "pending": 1,
+  "tries": 2,
+  "pending": 0,
   "club_period": {
    "start": "2027-01-01",
    "end": "2027-01-01"
@@ -1203,14 +1203,14 @@
    },
    {
     "cat": "opensource",
-    "headline": "QwenLM/qwen-code v0.36.0",
+    "headline": "QwenLM/qwen-code 发布 v0.36.0 版本",
     "when": "1月1日",
     "date": "2027-01-01",
-    "body": "次版本更新。",
+    "body": "QwenLM/qwen-code 发布 v0.36.0 版本，优化了会话管理和 Web Shell 的运行时动作。",
     "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
     "via": "GitHub 版本发布",
     "id": "2d1f26611b7f",
-    "ai": false
+    "ai": true
    },
    {
     "cat": "opensource",
@@ -1400,6 +1400,12 @@
     "cat": "opensource",
     "headline": "Bleed：浏览器设计工具",
     "body": "Bleed是一个浏览器中的设计工具，支持布局、照片编辑、实时着色器和代码，无需账号。"
+   },
+   "2d1f26611b7f": {
+    "v": "4f7b2f10",
+    "cat": "opensource",
+    "headline": "QwenLM/qwen-code 发布 v0.36.0 版本",
+    "body": "QwenLM/qwen-code 发布 v0.36.0 版本，优化了会话管理和 Web Shell 的运行时动作。"
    },
    "13b41c3b6fa0": {
     "v": "4f7b2f10",

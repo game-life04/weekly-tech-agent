@@ -35,8 +35,8 @@
 → Plaud AI 语音记录器发生数据泄露，黑客可能获取了用户的录音、转录和 AI 摘要。
 
 【开源项目】
-4. QwenLM/qwen-code v0.36.0
-→ 次版本更新。
+4. QwenLM/qwen-code 发布 v0.36.0 版本
+→ QwenLM/qwen-code 发布 v0.36.0 版本，优化了会话管理和 Web Shell 的运行时动作。
 5. DSPy：编程语言模型框架
 → DSPy是一个用于编程而非提示语言模型的框架，旨在优化大语言模型的调用方式。
 6. Bleed：浏览器设计工具
@@ -81,7 +81,7 @@
 
 #### 开源项目
 
-**QwenLM/qwen-code v0.36.0**<br>1月1日，次版本更新。<br><sub>（来源：[GitHub 版本发布](https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0)）</sub>
+**QwenLM/qwen-code 发布 v0.36.0 版本**<br>1月1日，QwenLM/qwen-code 发布 v0.36.0 版本，优化了会话管理和 Web Shell 的运行时动作。<br><sub>（来源：[GitHub 版本发布](https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0)）</sub>
 
 **DSPy：编程语言模型框架**<br>1月2日消息，DSPy是一个用于编程而非提示语言模型的框架，旨在优化大语言模型的调用方式。<br><sub>（来源：[GitHub Trending](https://github.com/stanfordnlp/dspy)）</sub>
 
@@ -109,7 +109,7 @@
 
 **IJCAI 2027 论文截稿**<br>1月12日，International Joint Conference on Artificial Intelligence（IJCAI 2027，CCF-B 类，人工智能）Separate satellite event: August 15-17,…的论文提交截止时间为北京时间1月12日 19:59，摘要截止时间为1月5日 19:59。会议将于 August 7-13, 2027 在 Kyoto, Japan 举行。<br><sub>（来源：[会议官网](https://2027.ijcai.org/)）</sub>
 
-<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2027-01-02 10:15（北京时间）自动生成。</sub>
+<sub>标题和正文由 AI 根据原文整理（glm-4.7-flash），可能有误，请以原文为准。 会议截稿时间来自[CCFDDL](https://ccfddl.com/)，已换算成北京时间，请以会议官网为准。 有新闻线索欢迎[提交 Issue](https://github.com/game-life04/weekly-tech-agent/issues)。 本期由[每周科技收集 Agent](https://github.com/game-life04/weekly-tech-agent)于 2027-01-02 15:44（北京时间）自动生成。</sub>
 
 ## 每周快讯 第 11 期 · 12.21–12.27
 
